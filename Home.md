@@ -38,7 +38,6 @@ _Last updated: May 15, 2018._
 - [[Plex Access Token]]
 - [[Plex Library Section IDs]]
 - [[UnionFS Cleaner]]
-- [[Cloudbox Tools]] (work in progress)
 - [[Backup and Restore]]
 - [[Pushover]]
 - [[Updating Cloudbox]]
@@ -47,7 +46,6 @@ _Last updated: May 15, 2018._
 - [[Useful Docker Commands]]
 - [[Migrating Cloudbox]]
 - [[Revoking SSL Certificates]]
-- [[Ports]]
 
 ## Extras ##
 - [[Adding a Subdomain | Extras: Adding a Subdomain]] (required for most containers)
@@ -69,7 +67,10 @@ _Last updated: May 15, 2018._
   - [[Cloudflare via Script]]
   - [[Cloudflare Manually]]
 
-
+## Reference ##
+- [[Ansible Tags|Reference: Ansible Tags|]]
+- [[Cloudbox Tools|Reference: Cloudbox Tools]] (work in progress)
+- [[Ports|Reference: Ports]]
 
 ## Troubleshooting ##
 - [[FAQ]]
