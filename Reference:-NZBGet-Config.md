@@ -17,6 +17,6 @@ Currently, this is just a tips page.
 |ParIgnoreExt: |`.sfv, .nzb, .nfo, .srr, .1.rar`|
 |RarRename| `Yes` |
 |DirectRename| `Yes`|
-|**HealthCheck**| `Delete`| No point in parking them, as I have never recovered/repaired any of them before. <br /> It will also keep the Incomplete folder clean. |
+|**HealthCheck**| `Delete`| No point in parking them, as I have never recovered/repaired any of them before. <br /><br /> It will also keep the incomplete downloads folder clean. |
 |ParTimeLimit| `0`|
 |ParPauseQueue| `No` | Yes, only if your CPU/drives are not fast enough.|
