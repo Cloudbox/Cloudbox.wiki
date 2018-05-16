@@ -49,7 +49,7 @@
 	- [Purpose of a Control File in Plex Autoscan](#purpose-of-a-control-file-in-plex-autoscan)
 - [UnionFS Cleaner](#unionfs-cleaner)
 - [Sonarr and Radarr](#sonarr-and-radarr)
-	- [Importing your previous Sonarr and Radarr database.](#importing-your-previous-sonarr-and-radarr-database)
+	- [Importing your previous Sonarr and Radarr database.](#importing-your-previous-sonarr-or-radarr-database)
 - [ruTorrent](#rutorrent)
 	- [To change your ruTorrent password after installation](#to-change-your-rutorrent-password-after-installation)
 - [Nextcloud](#nextcloud)
