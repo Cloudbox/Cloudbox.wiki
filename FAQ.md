@@ -49,7 +49,7 @@
 	- [Purpose of a Control File in Plex Autoscan](#purpose-of-a-control-file-in-plex-autoscan)
 - [UnionFS Cleaner](#unionfs-cleaner)
 - [Sonarr and Radarr](#sonarr-and-radarr)
-	- [If you are importing your previous Sonarr and Radarr database..](#if-you-are-importing-your-previous-sonarr-and-radarr-database)
+	- [Importing your previous Sonarr and Radarr database.](#importing-your-previous-sonarr-and-radarr-database)
 - [ruTorrent](#rutorrent)
 	- [To change your ruTorrent password after installation](#to-change-your-rutorrent-password-after-installation)
 - [Nextcloud](#nextcloud)
@@ -975,10 +975,10 @@ TLDR: Plex Autoscan will not remove deleted media out of Plex without it.
 See [[UnionFS Cleaner]].
 
 
-# Sonarr and Radarr
+# Sonarr / Radarr
 
 
-## If you are importing your previous Sonarr and Radarr database..
+## Importing a Previous Sonarr or Radarr database
 
 Cloudbox uses Sonarr's develop branch and Radarr's nightly branch during install. If you want to import an existing database that is on Sonarr's master branch or Radarr's develop branch (the two most stable branches), you should upgrade to those releases on a working installation first, make a backup, and then import into the respective folders (i.e. `/opt/sonarr/` or `/opt/radarr/`).
 
