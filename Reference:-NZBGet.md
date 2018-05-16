@@ -5,6 +5,11 @@ Currently, this is just a tips page.
 
 ## Check and Repair
 
+### Image
+
+![](https://i.imgur.com/H46nPTD.png)
+
+### Table
 | Setting <pre></pre>| Option <pre>                                </pre>| Notes <pre></pre>|
 :---------|:-------|:-------|
 |CRCCheck| `Yes` |
