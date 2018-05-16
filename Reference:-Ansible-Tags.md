@@ -1,5 +1,5 @@
 | Ansible Tags           | Function                                |
-|------------------------|-----------------------------------------|
+|:-----------------------|:----------------------------------------|
 | kernel                 | Update Kernel                           |
 | full                   | Install/Update Full Cloudbox            |
 | feeder                 | Install/Update Feederbox                |
