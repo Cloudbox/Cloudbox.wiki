@@ -9,7 +9,7 @@ Currently, this is just a tips page.
 
 ![](https://i.imgur.com/JHfwrzd.png)
 
-![](https://i.imgur.com/H46nPTD.png)
+
 
 ### Table
 | Setting <pre></pre>| Option <pre>                                </pre>| Notes <pre></pre>|
