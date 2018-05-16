@@ -48,7 +48,7 @@
 	- [Plex Autoscan error with metadata item id](#plex-autoscan-error-with-metadata-item-id)
 	- [Purpose of a Control File in Plex Autoscan](#purpose-of-a-control-file-in-plex-autoscan)
 - [UnionFS Cleaner](#unionfs-cleaner)
-- [Sonarr and Radarr](#sonarr-and-radarr)
+- [Sonarr / Radarr](#sonarr-radarr)
 	- [Importing your previous Sonarr and Radarr database.](#importing-your-previous-sonarr-or-radarr-database)
 - [ruTorrent](#rutorrent)
 	- [To change your ruTorrent password after installation](#to-change-your-rutorrent-password-after-installation)
