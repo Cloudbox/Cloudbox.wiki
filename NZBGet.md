@@ -5,7 +5,7 @@ Currently, this is just a tips page.
 
 ## Check and Repair
 
-| Setting | Option | Notes |
+| Setting <pre></pre>| Option <pre>                                </pre>| Notes <pre></pre>|
 :---------|:-------|:-------|
 |CRCCheck| `Yes` |
 |ParCheck| `Auto`|
