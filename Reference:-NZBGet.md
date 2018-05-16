@@ -7,6 +7,8 @@ Currently, this is just a tips page.
 
 ### Image
 
+![](https://i.imgur.com/JHfwrzd.png)
+
 ![](https://i.imgur.com/H46nPTD.png)
 
 ### Table
