@@ -43,4 +43,4 @@
 | `update-unionfs_cleaner` | Reinstall/Update UnionFS Cleaner        |
 | `update-watchtower`      | Reinstall/Update Watchtower             |
 | `update-znc`             | Install/Update ZNC                      |
-| `update-zsh`             | Install/Update ZSH / Oh-My-ZSH          |
+| `update-zsh`             | Install/Update ZSH & Oh-My-ZSH          |
