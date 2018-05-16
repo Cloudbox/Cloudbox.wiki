@@ -74,7 +74,7 @@
 
 ## Reference ##
 - [[Ansible Tags|Reference: Ansible Tags|]]
-- [[Cloudbox Tools]] (work in progress)
+- [[Cloudbox Tools|Reference: Cloudbox Tools]] (work in progress)
 - [[Ports]]
 
 ## Troubleshooting ##
