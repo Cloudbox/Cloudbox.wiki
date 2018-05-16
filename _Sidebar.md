@@ -43,7 +43,6 @@
 - [[Plex Access Token]]
 - [[Plex Library Section IDs]]
 - [[UnionFS Cleaner]]
-- [[Cloudbox Tools]] (work in progress)
 - [[Backup and Restore]]
 - [[Pushover]]
 - [[Updating Cloudbox]]
@@ -52,7 +51,6 @@
 - [[Useful Docker Commands]]
 - [[Migrating Cloudbox]]
 - [[Revoking SSL Certificates]]
-- [[Ports]]
 
 
 ## Extras ##
@@ -74,7 +72,10 @@
   - [[Cloudflare via Script]]
   - [[Cloudflare Manually]]
 
-
+## Reference ##
+- [[Ansible Tags|Reference: Ansible Tags|]]
+- [[Cloudbox Tools]] (work in progress)
+- [[Ports]]
 
 ## Troubleshooting ##
 - [[FAQ]]
