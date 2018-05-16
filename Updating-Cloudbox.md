@@ -50,7 +50,7 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
       localhost                  : ok=8    changed=1    unreachable=0    failed=1
       ```
 
-   1. Take a look at your `settings.yml` file and/or the `settings_updater.log` log file to see what was added. 
+   1. Take a look at `settings.yml` or the `settings_updater.log` file to see what was added. 
 
    1. After making any necessary changes to your `settings.yml` file, re-run the Cloudbox installer (Step #3).
 
