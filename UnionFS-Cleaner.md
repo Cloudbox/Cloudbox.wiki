@@ -1,14 +1,19 @@
 ## What is UnionFS Cleaner?
 
 ### Basic Function
-[UnionFS Cleaner](https://github.com/l3uddz/unionfs_cleaner) is a script (by [l3uddz](https://github.com/l3uddz)) that moves all the content in `/mnt/local/Media/` (see [[Paths| Basics: Paths#unionfs_cleaner]]) to Google Drive after the folder reaches a size threshold. This was first set during initial install of Cloudbox via the [[settings.yml|First Time Install: Configuring Settings]] file, but can also be changed later (see below). 
+[UnionFS Cleaner](https://github.com/l3uddz/unionfs_cleaner) is a script by [l3uddz](https://github.com/l3uddz) that moves all the content in `/mnt/local/Media/` (see [[Paths| Basics: Paths#unionfs_cleaner]]) to Google Drive after the folder reaches a size threshold. This was first set during initial install of Cloudbox via the [[settings.yml|First Time Install: Configuring Settings]] file, but can also be changed later (see below). 
 
 
-_UnionFS Cleaner comes preset with a default configuration as related to Cloudbox, and as such, requires no configuration out of the box. However, on this page we mention a couple configuration settings you may use to  customize UnionFS Cleaner per your preference._
+_UnionFS Cleaner comes preset with a default configuration as related to Cloudbox, and as such, requires no configuration out of the box. However, on this page we mention a couple configuration settings you may use to customize UnionFS Cleaner per your preference._
 
 
 ### Detailed Function
-When Sonarr & Radarr upgrade your media files, they attempt delete the previous ones. When that data is still on the local server, it is deleted immediately, but when it has been moved to Google Drive, it is unable to do so because the Google Drive mount is set as read-only (via Plexdrive). Instead, UnionFS will create a whiteout file (a blank file in the format of `filename.ext_HIDDEN~`) that makes the file invisible to whatever tries to access it via the UnionFS mount (.e.g `/mnt/UnionFS/`) and, therefore, Sonarr & Radarr will consider the file deleted. However, the media file will still exist on Google Drive. To resolve this, UnionFS Cleaner will scan for the whiteout file, remove the corresponding media file from Google Drive, then remove the whiteout file (since it isn't needed anymore), and as a result, keep your content free of duplicates. 
+
+On top of uploading your media onto the Google Drive, UnionFS Cleaner also "cleans" the UnionFS Whiteout (i.e. `*_HIDDEN~` files. 
+
+When Sonarr & Radarr upgrade your media files, they attempt delete the previous ones. When that data is still on the local server, it is deleted immediately, but when it has been moved to Google Drive, it is unable to do so because the Google Drive mount is set as read-only (via Plexdrive). Instead, UnionFS will create a whiteout file (a blank file in the format of `filename.ext_HIDDEN~`) that makes the file invisible to whatever tries to access it via the UnionFS mount (.e.g. `/mnt/unionfs/`) and, therefore, Sonarr & Radarr will consider the file deleted, however, the media file will still exist on Google Drive. 
+
+To resolve this, UnionFS Cleaner will scan for the whiteout file, remove the corresponding media file from Google Drive, then remove the whiteout file (since it isn't needed anymore), and as a result, keep your content free of duplicates. 
 
 Recently, Google Drive has implemented a max upload of ~750GB per day. When this limit is reached, Google Drive will put you in a 24 hour soft ban. When UnionFS Cleaner encounters this (as "Error 403: User Rate Limit Exceeded"), it will go into a 25 hour ban sleep, and upon waking up, will resume checking and uploading tasks. This is so much better than having a Rclone task running all day long with the bwlimit set at 8M. To see what this looks like, checkout the screenshot below.
 
