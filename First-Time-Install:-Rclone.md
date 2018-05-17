@@ -2,6 +2,8 @@
 
 Rclone is used by [[UnionFS Cleaner]] and [[Backup|Backup-and-Restore]] to upload media and backup Cloudbox, respectively. 
 
+If you have an rclone remote pointed to Google Drive with the remote name `google`, you may skip this step. 
+
 
 ## New Rclone Setup
 
