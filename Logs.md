@@ -96,13 +96,14 @@ tail -f ~/logs/cloudbox_backup-2018-05-18_00-00-01.log
 
 Find the container name: `docker ps -a`
 
+### Live logs
 
-Live log (from the beginning of the log):
+#### Live log (from the beginning of the log):
 ```
 docker logs -follow <container_name>
 ```
 
-Live log (from the last 10 lines of the log):
+#### Live log (from the last 10 lines of the log):
 ```
 docker logs --follow --tail 10 <container_name>
 ```
