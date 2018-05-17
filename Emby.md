@@ -9,7 +9,7 @@
 
   1. Under "Expert", click "Advanced".
 
-     ![](https://i.imgur.com/HrdtUIf.png)
+     ![](https://i.imgur.com/dslwDdM.png)
  
   1. Click the "Security" tab. 
 
