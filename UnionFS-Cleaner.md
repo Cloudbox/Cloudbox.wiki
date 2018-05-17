@@ -9,7 +9,7 @@ _UnionFS Cleaner comes preset with a default configuration as related to Cloudbo
 
 ### Detailed Function
 
-On top of uploading your media onto the Google Drive, UnionFS Cleaner also "cleans" the UnionFS Whiteout (i.e. `*_HIDDEN~` files. 
+On top of uploading your media onto the Google Drive, UnionFS Cleaner functions as a UnionFS whiteout file (i.e. `*_HIDDEN~`) cleaner. 
 
 When Sonarr & Radarr upgrade your media files, they attempt delete the previous ones. When that data is still on the local server, it is deleted immediately, but when it has been moved to Google Drive, it is unable to do so because the Google Drive mount is set as read-only (via Plexdrive). Instead, UnionFS will create a whiteout file (a blank file in the format of `filename.ext_HIDDEN~`) that makes the file invisible to whatever tries to access it via the UnionFS mount (.e.g. `/mnt/unionfs/`) and, therefore, Sonarr & Radarr will consider the file deleted, however, the media file will still exist on Google Drive. 
 
