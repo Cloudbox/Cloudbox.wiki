@@ -15,6 +15,9 @@ When Sonarr & Radarr upgrade your media files, they attempt delete the previous 
 
 To resolve this, UnionFS Cleaner will scan for the whiteout file, remove the corresponding media file from Google Drive, then remove the whiteout file (since it isn't needed anymore), and as a result, keep your content free of duplicates. 
 
+
+### Sleep Function
+
 Recently, Google Drive has implemented a max upload of ~750GB per day. When this limit is reached, Google Drive will put you in a 24 hour soft ban. When UnionFS Cleaner encounters this (as "Error 403: User Rate Limit Exceeded"), it will go into a 25 hour ban sleep, and upon waking up, will resume checking and uploading tasks. This is so much better than having a Rclone task running all day long with the bwlimit set at 8M. To see what this looks like, checkout the screenshot below.
 
 
