@@ -7,6 +7,14 @@ Check Status:
 sudo systemctl status plex_autoscan.service
 ```
 
+Previous Activity:
+
+```
+cat /opt/unionfs_cleaner/activity.log
+```
+
+Older logs are named as plex_autoscan.log.1, plex_autoscan.log.2, etc.
+
 Live Log:
 ```
 tail -f /opt/plex_autoscan/plex_autoscan.log
@@ -24,6 +32,13 @@ Check Status:
 sudo systemctl status unionfs_cleaner.service
 ```
 
+Previous Activity:
+
+```
+cat /opt/unionfs_cleaner/activity.log
+```
+
+Older logs are named as activity.log.1, activity.log.2, etc.
 
 Live Log:
 ```
@@ -54,13 +69,25 @@ Check Status:
 sudo systemctl status unionfs.service
 ```
 
-
 See a live log:
 ```
 sudo journalctl -fu unionfs.service
 ```
 
+## Backups
 
+Logs are stored in `~/logs`. 
+
+Example of live log during backup:
+```
+tail -f ~/logs/cloudbox_backup-2018-05-18_00-00-01.log
+```
+
+Previous Logs:
+
+```
+cat ~/logs/cloudbox_backup-2018-05-17_00-00-01.log
+```
 
 ## Docker Logs
 
