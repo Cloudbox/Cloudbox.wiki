@@ -56,7 +56,7 @@ _Last updated: May 15, 2018._
 
 #### Docs coming soon for ... ####
 - Ombi
-- Emby
+- [[Emby]]
 - Radarr4K
 - [[ Traktarr | Extras: Traktarr ]]
 
