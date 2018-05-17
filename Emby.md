@@ -13,11 +13,11 @@
  
   1. Click the "Security" tab. 
 
-     ![](https://i.imgur.com/5JKNVe2.png)
+     ![](https://i.imgur.com/Zd1XW28.png)
 
   1. Under "Api Keys" click `+`. 
 
-     ![](https://i.imgur.com/pARQtUP.png)
+     ![](https://i.imgur.com/hcmabil.png)
 
   1. Fill in an App name (e.g. Ombi) and hit "OK".
 
@@ -25,4 +25,4 @@
 
   1. Copy your Api Key.
 
-     ![](https://i.imgur.com/ZFkiXqi.png)
+     ![](https://i.imgur.com/Ixi686z.png)
