@@ -111,9 +111,17 @@ If you have an rclone remote pointed to Google Drive with the remote name `googl
 
 ## Rclone already setup with Google Drive
 
-1. Edit your rclone configuration file (i.e `rclone.conf`). 
+Make sure your remote is named `google` or to whatever you specified in the [[settings|First Time Install: Configuring Settings]].
 
-1. Rename the Google Drive remote to what you have specified in [[settings.yml|First Time Install: Configuring Settings]] (default is `google` in lowercase). 
+1. Find your Rclone configuration file. 
+
+   ```
+   rclone config file
+   ```
+
+1. Edit your Rclone configuration file (e.g. `nano PATH`)
+
+1. Rename the Google Drive drive remote to `google`. 
 
 1. Copy this file into `~/.config/rclone/`.
 
