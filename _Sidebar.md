@@ -58,11 +58,11 @@
 - [[Nextcloud | Extras: Nextcloud]]
 - [[Resilio Sync | Extras: Resilio Sync]]
 - [[Plex Dupefinder | Extras: Plex Dupefinder]]
-- [[ Heimdall | Extras: Heimdall ]]
+- [[Heimdall | Extras: Heimdall]]
 
 #### Docs coming soon for ... ####
 - Ombi
-- Emby
+- [[Emby]]
 - Radarr4K 
 
 
