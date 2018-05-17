@@ -21,17 +21,17 @@
   
    ![](https://i.imgur.com/w6r1vfP.png)
 
-2. Select your media server of choice `emby` or `PLEX` by clicking the respected logo or `Skip` this portion for now.
+1. Select the media server of your choice `Emby` or `Plex` by clicking the respected logo (you may also `Skip` this step for now). In our example, we will choose Plex. 
 
-  ![](https://i.imgur.com/WCDwAde.png)
+   ![](https://i.imgur.com/tbLysFM.png)
 
-3. Plex Authentication: enter your username and password for your Plex server and hit the `Request Token` button.
+   1. Plex Authentication: enter your username and password for your Plex server and hit the `Request Token` button.
  
-  ![](https://i.imgur.com/KosZzF2.png)
+       ![](https://i.imgur.com/KLrjDTU.png)
 
-4. Emby Authentication (if installed optionally): enter your Emby hostname or IP address along with the Api Key for your Emby media server.  Tic the SSL box if you are using https://emby._mydomain_.com
+   1. Emby Authentication (if installed optionally): enter your Emby hostname or IP address along with the Api Key for your Emby media server.  Tic the SSL box if you are using https://emby._mydomain_.com
 
-  ![](https://i.imgur.com/fWr5UhM.png)
+      ![](https://i.imgur.com/fWr5UhM.png)
 
 5. Whether you selected `Plex` or `emby` once you enter the proper authentication info and all goes well you will see the "Sign in" prompt asking you for a Username and Password, simply enter your credentials from the previous screen in order to sign in.
 
