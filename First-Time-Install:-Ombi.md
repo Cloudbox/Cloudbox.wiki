@@ -19,7 +19,7 @@
 
 1. First time you go to the Ombi page, you will be presented with the "Welcome to Ombi" screen. Click the orange-colored `Next` link to be taken to the "Media Server Selection" page.
   
-  ![](https://i.imgur.com/w69ajDs.png)
+   ![](https://i.imgur.com/w6r1vfP.png)
 
 2. Select your media server of choice `emby` or `PLEX` by clicking the respected logo or `Skip` this portion for now.
 
