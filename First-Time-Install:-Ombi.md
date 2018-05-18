@@ -25,11 +25,18 @@
 
    ![](https://i.imgur.com/tbLysFM.png)
 
-   1. Plex Authentication: enter your username and password for your Plex server and hit the `Request Token` button.
+   1. Plex:
+
+      Enter your Plex username and password and click the `Request Token` button.
  
        ![](https://i.imgur.com/KLrjDTU.png)
 
-   1. Emby Authentication (if installed optionally): enter your Emby hostname or IP address along with the Api Key for your Emby media server.  Tic the SSL box if you are using https://emby._mydomain_.com
+   1. Emby: 
+
+      1. Fill in the following: 
+         1. Emby Hostname or IP Address: `emby`
+         1. Port: `8096`
+         1. Api Key: Emby Api Key (Settings -> Expert -> Advanced -> Security (tab) -> Api Keys -> Add one in for Ombi).  Tic the SSL box if you are using https://emby._mydomain_.com
 
       ![](https://i.imgur.com/fWr5UhM.png)
 
