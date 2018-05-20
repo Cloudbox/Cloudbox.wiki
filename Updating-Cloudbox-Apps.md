@@ -50,6 +50,8 @@ Run the following "tags:
    sudo ansible-playbook cloudbox.yml --tags TAG
    ```
    Replace `TAG` with the one below. 
+
+   You can also run multiple tags, by placing them next to each other, separated by a comma (no space).
   
 
 ### List 
