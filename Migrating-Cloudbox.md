@@ -5,9 +5,9 @@ Listed below are some scenarios and steps to follow for them.
 
 ### Move Cloudbox to Another Server and Keep the Same Domain Name
 
-1. Create a [backup](Backup-and-Restore#manual-backup) of your Cloudbox server. 
+1. Create a [backup](Cloudbox-Backup-and-Restore#manual-backup) of your Cloudbox server. 
 
-1. [Restore](Backup-and-Restore#restore) Cloudbox to the new server (skip step #7). 
+1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip step #7). 
 
    - _Note: Next steps are done on the new server._
 
