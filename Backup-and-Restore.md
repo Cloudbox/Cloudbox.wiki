@@ -19,8 +19,11 @@ Backup and Restore is an integral part of Cloudbox, this is what makes it so gre
 
 _Note: Torrent seeding content, anything in `/mnt/`, `/home/`, or anywhere else other than the `/opt/` folder, will **NOT** be backed up (media files are moved to Google Drive via [[UnionFS Cleaner]], anyway)._
 
+## Cloudbox Backup
+
 **Cloudbox Backup** creates a backup .tar file of the entire `/opt` folder, which includes all settings and configuration files for the Docker apps installed with Cloudbox, and uploads it to your Google Drive or Rsync remote. Backup can be ran manually for an immediate backup or scheduled to run periodically.
 
+## Cloudbox Restore
 **Cloudbox Restore** downloads the backup .tar file and and restores it to the `/opt` folder. This can be done on the same server or brand new one, with everything exactly as you left it at the time of backup. 
 
 _Note: If you wish to move your Cloudbox to another server, see [[Migrating Cloudbox]]._
