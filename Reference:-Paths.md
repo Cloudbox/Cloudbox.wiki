@@ -1,6 +1,7 @@
 Full list of paths.
 
-
+| Apps                      | Backed Up From            | Restored To              |
+|:------------------------- |:------------------------- |:------------------------ |
 | Plex                      | `/opt/plex/`              | `/opt/plex/`             |
 | PlexPy                    | `/opt/plexpy/`            | `/opt/plexpy/`           |
 | Plex Requests - Meteor    | `/opt/plexrequests/`      | `/opt/plexrequests/`     |
