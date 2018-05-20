@@ -52,7 +52,7 @@ _Last updated: May 20, 2018._
 - [[Nextcloud | Extras: Nextcloud]]
 - [[Resilio Sync | Extras: Resilio Sync]]
 - [[Plex Dupefinder | Extras: Plex Dupefinder]] 
-- [[ Heimdall | Extras: Heimdall ]] (submitted by _Captain-NaCl_)
+- [[ Heimdall | Extras: Heimdall ]]
 
 #### Docs coming soon for ... ####
 - Ombi
