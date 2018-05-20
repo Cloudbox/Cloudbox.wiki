@@ -23,25 +23,25 @@ The info below will show you how to update your Cloudbox apps (to update your en
 
    See the next section on how to update Cloudbox apps via the update-tag. 
 
-| Cloudbox Apps          | How to update         |
-|:---------------------- |:--------------------- |
-| Plex                   | Container restart     |
-| PlexPy                 | Update within the app |
-| Plex AutoScan          | Cloudbox update tag   |
-| Sonarr                 | Container restart     |
-| Radarr                 | Container restart     |
-| NZBGet                 | Container restart     |
-| ruTorrent              | Cloudbox update tag   |
-| Jackett                | Container restart     |
-| NZB Hydra              | Container restart     |
-| Plex Requests - Meteor | Update within the app |
-| Organizr               | Update within the app |
-| Portainer              | Cloudbox update tag   |
-| UnionFS Cleaner        | Cloudbox update tag   |
-| Emby                   | Cloudbox update tag   | 
+| Cloudbox Apps                                      | How to update         |
+|:-------------------------------------------------- |:--------------------- |
+| Plex                                               | Container restart     |
+| PlexPy                                             | Update within the app |
+| Plex AutoScan                                      | Cloudbox update tag   |
+| Sonarr                                             | Container restart     |
+| Radarr                                             | Container restart     |
+| NZBGet                                             | Container restart     |
+| ruTorrent                                          | Cloudbox update tag   |
+| Jackett                                            | Container restart     |
+| NZB Hydra                                          | Container restart     |
+| Plex Requests - Meteor                             | Update within the app |
+| Organizr                                           | Update within the app |
+| Portainer                                          | Cloudbox update tag   |
+| UnionFS Cleaner <sup name="a1">[\[1\]](#f1) </sup> | Cloudbox update tag   |
+| Emby                                               | Cloudbox update tag   |
 <br />
 
-<sup><b name="f1">[1](#a1)</b></sup> To turn on auto-update:  edit `/opt/unionfs_cleaner/config.json` and set `"use_git_autoupdater"` to `true`. 
+<sup><b name="f1">[1](#a1)</b></sup> UnionFS Cleaner can also auto-update itself. To enable this, edit `/opt/unionfs_cleaner/config.json` and set `"use_git_autoupdater"` to `true`. 
 
 
 <br />
