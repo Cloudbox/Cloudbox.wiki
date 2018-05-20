@@ -35,10 +35,26 @@ _Note: We prefer `docker stop/start <container>` vs `docker restart <container>`
 
 Alternatively, you can rebuild the docker container, outright.  This is particularly useful if you have made certain modifications to the Ansible role and need it to run without having to reinstall Cloudbox. 
 
-Run the following commands in `~/cloudbox/`, and will start with `sudo ansible-playbook cloudbox.yml --tags `.
+### Instructions
 
+Run the following "tags:
+1. Go to `~/cloudbox/`
 
-| Cloudbox Docker-based Apps  | How to rebuild                                                 |
+   ```
+   cd ~/cloudbox
+   ```
+
+2. Run the tag command:
+
+   ```
+   sudo ansible-playbook cloudbox.yml --tags <TAG>
+   ```
+   Replace `<tag>` with the one below. 
+  
+
+### List 
+
+| Cloudbox Docker-based Apps  | Ansible Tags                                                |
 |:--------------------------- |--------------------------------------------------------------- |
 | Plex                        | `update-plex`         |
 | PlexPy                      | `update-plexpy`       |
