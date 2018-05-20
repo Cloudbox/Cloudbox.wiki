@@ -1,10 +1,10 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:0 -->
 
 - [Intro](#intro)
-- [Backup](#backup)
+- [Cloudbox Backup](#cloudbox-backup)
 	- [Manual Backup](#manual-backup)
 	- [Scheduled Backup](#scheduled-backup)
-- [Restore](#restore)
+- [Cloudbox Restore](#cloudbox-restore)
 
 
 <!-- /TOC -->
@@ -17,16 +17,10 @@
 
 Backup and Restore is an integral part of Cloudbox, this is what makes it so great! Everything related to installed applications can be backed up. 
 
-_Note: Torrent seeding content, anything in `/mnt/`, `/home/`, or anywhere else other than the `/opt/` folder, will **NOT** be backed up (media files are moved to Google Drive via [[UnionFS Cleaner]], anyway)._
+_Note 1: Torrent seeding content, anything in `/mnt/`, `/home/`, or anywhere else other than the `/opt/` folder, will **NOT** be backed up (media files are moved to Google Drive via [[UnionFS Cleaner]], anyway)._
 
-## Cloudbox Backup
 
-**Cloudbox Backup** creates a backup .tar file of the entire `/opt` folder, which includes all settings and configuration files for the Docker apps installed with Cloudbox, and uploads it to your Google Drive or Rsync remote. Backup can be ran manually for an immediate backup or scheduled to run periodically.
-
-## Cloudbox Restore
-**Cloudbox Restore** downloads the backup .tar file and and restores it to the `/opt` folder. This can be done on the same server or brand new one, with everything exactly as you left it at the time of backup. 
-
-_Note: If you wish to move your Cloudbox to another server, see [[Migrating Cloudbox]]._
+_Note 2: If you wish to move your Cloudbox to another server, see [[Migrating Cloudbox]]._
 
 <br />
 
@@ -38,7 +32,10 @@ _Note: If you wish to move your Cloudbox to another server, see [[Migrating Clou
 | Rclone config             | `~/.config/rclone/rclone.conf`  | `~/.config/rclone/rclone.conf`| 
 
 
-# Backup
+# Cloudbox Backup
+
+**Cloudbox Backup** creates a backup .tar file of the entire `/opt` folder, which includes all settings and configuration files for the Docker apps installed with Cloudbox, and uploads it to your Google Drive or Rsync remote. Backup can be ran manually for an immediate backup or scheduled to run periodically.
+
 
 ## Manual Backup
 
@@ -153,6 +150,8 @@ There are 2 ways to set this up:
 
 
 # Restore
+
+**Cloudbox Restore** downloads the backup .tar file and and restores it to the `/opt` folder. This can be done on the same server or brand new one, with everything exactly as you left it at the time of backup. 
 
 We will assume you are restoring to a new / clean server. 
 
