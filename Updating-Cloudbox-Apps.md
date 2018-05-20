@@ -3,25 +3,7 @@ The info below will show you how to update your Cloudbox apps (to update your en
 
 ## Update to a newer version
 
-### How to update options
 
-- **"Container restart"**
-   
-   This means that the Docker container will auto-update the app on container restart. 
-
-   ```
-   docker stop <name> && docker start <name>
-   ```
-
-   _Note: We prefer `docker stop/start <container>` vs `docker restart <container>`, to prevent corrupting data, especially on apps like ruTorrent._
-
-- **"Update within the app"**
-
-   You can simply update within the app itself. Changes will persist after docker restarts. 
-
-- **"Cloudbox update tag"**
-
-   See the next section on how to update Cloudbox apps via the update-tag. 
 
 | Cloudbox Apps                                      | How to update         |
 |:-------------------------------------------------- |:--------------------- |
@@ -41,7 +23,26 @@ The info below will show you how to update your Cloudbox apps (to update your en
 | Emby                                               | Cloudbox update tag   |
 <br />
 
-<sup><b name="f1">[1](#a1)</b></sup> UnionFS Cleaner can also auto-update itself. To enable this, edit `/opt/unionfs_cleaner/config.json` and set `"use_git_autoupdater"` to `true`. 
+
+### "How to update" options
+
+- **"Container restart"**
+   
+   This means that the Docker container will auto-update the app on container restart. 
+
+   ```
+   docker stop <name> && docker start <name>
+   ```
+
+   _Note: We prefer `docker stop/start <container>` vs `docker restart <container>`, to prevent corrupting data, especially on apps like ruTorrent._
+
+- **"Update within the app"**
+
+   You can simply update within the app itself. Changes will persist after docker restarts. 
+
+- **"Cloudbox update tag"**
+
+   See the next section on how to update Cloudbox apps via the update-tag. 
 
 
 <br />
@@ -88,3 +89,9 @@ Run the following "tags:
 | Watchtower                  | `update-watchtower`   |
 | Nginx-Proxy and Letsencrypt | `update-nginx`        |
 
+
+
+---
+
+
+<sup><b name="f1">[1](#a1)</b></sup> UnionFS Cleaner can also auto-update itself. To enable this, edit `/opt/unionfs_cleaner/config.json` and set `"use_git_autoupdater"` to `true`. 
