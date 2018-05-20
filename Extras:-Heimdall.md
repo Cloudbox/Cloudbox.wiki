@@ -4,7 +4,7 @@
 ![alt text](https://i.imgur.com/MrC4QpN.gif)
 
 
-_Guide submitted by Captain-NaCl_
+_Guide submitted by Captain-NaCl._
 
 ## 1. Accessing Heimdall
 
