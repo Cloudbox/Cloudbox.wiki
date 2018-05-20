@@ -28,7 +28,7 @@ _Note: If you wish to move your Cloudbox to another server, see [[Migrating Clou
 <br />
 
 
-|                           | Backed Up From            | Restored To              |
+| Items Backed UP           | Backed Up From            | Restored To              |
 |:------------------------- |:------------------------- |:------------------------ |
 | Apps                      | `/opt/<apps>/`             | `/opt/<apps>/`          |
 | Cloudbox settings         | `~/cloudbox/settings.yml` |                          |
