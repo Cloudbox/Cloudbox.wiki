@@ -3,26 +3,42 @@ The info below will show you how to update your Cloudbox apps (to update your en
 
 ## Update to a newer version
 
-To simply update to a newer version, see table below. 
+### How to update options
 
-_Note: We prefer `docker stop/start <container>` vs `docker restart <container>`, to prevent corrupting data, especially on apps like ruTorrent._
+- **"Container restart"**
+   
+   This means that the Docker container will auto-update the app on container restart. 
 
-| Cloudbox Apps                                      | How to update                                                                                                                      |
-|:-------------------------------------------------- |:---------------------------------------------------------------------------------------------------------------------------------- |
-| Plex                                               | Auto updates on container restart: `docker stop plex && docker start plex`                                                         |
-| PlexPy                                             | Update within the app                                                                                                              |
-| Plex AutoScan                                      | Update git project: `cd /opt/plex_autoscan && git pull` <br /> Restart service: `sudo systemctl restart plex_autoscan.service`     |
-| Sonarr                                             | Auto updates on container restart: `docker stop sonarr && docker start sonarr`                                                     |
-| Radarr                                             | Auto updates on container restart: `docker stop radarr && docker start radarr`                                                     |
-| NZBGet                                             | Auto updates on container restart: `docker stop nzbget && docker start nzbget`                                                     |
-| ruTorrent                                          | Update the docker container (see next table)                                                                                       |
-| Jackett                                            | Auto updates on container restart: `docker stop jackett && docker start jackett`                                                   |
-| NZB Hydra                                          | Auto updates on container restart: `docker stop nzbhydra && docker start nzbhydra`                                                 |
-| Plex Requests - Meteor                             | Update within the app                                                                                                              |
-| Organizr                                           | Update within the app                                                                                                              |
-| Portainer                                          | Update the docker container (see next table)                                                                                       | 
-| UnionFS Cleaner<sup name="a1">[\[1\]](#f1) </sup> | Update git project: `cd /opt/unionfs_cleaner && git pull` <br /> Restart service: `sudo systemctl restart unionfs_cleaner.service` |
+   ```
+   docker stop <name> && docker start <name>
+   ```
 
+   _Note: We prefer `docker stop/start <container>` vs `docker restart <container>`, to prevent corrupting data, especially on apps like ruTorrent._
+
+- **"Update within the app"**
+
+   You can simply update within the app itself. Changes will persist after docker restarts. 
+
+- **"Cloudbox update tag"**
+
+   See the next section on how to update Cloudbox apps via the update-tag. 
+
+| Cloudbox Apps          | How to update         |
+|:---------------------- |:--------------------- |
+| Plex                   | Container restart     |
+| PlexPy                 | Update within the app |
+| Plex AutoScan          | Cloudbox update tag   |
+| Sonarr                 | Container restart     |
+| Radarr                 | Container restart     |
+| NZBGet                 | Container restart     |
+| ruTorrent              | Cloudbox update tag   |
+| Jackett                | Container restart     |
+| NZB Hydra              | Container restart     |
+| Plex Requests - Meteor | Update within the app |
+| Organizr               | Update within the app |
+| Portainer              | Cloudbox update tag   |
+| UnionFS Cleaner        | Cloudbox update tag   |
+| Emby                   | Cloudbox update tag   | 
 <br />
 
 <sup><b name="f1">[1](#a1)</b></sup> To turn on auto-update:  edit `/opt/unionfs_cleaner/config.json` and set `"use_git_autoupdater"` to `true`. 
@@ -31,9 +47,9 @@ _Note: We prefer `docker stop/start <container>` vs `docker restart <container>`
 <br />
 
 
-## Rebuild the Docker containers
+## Cloudbox Update Tag
 
-Alternatively, you can rebuild the docker container, outright.  This is particularly useful if you have made certain modifications to the Ansible role and need it to run without having to reinstall Cloudbox. 
+
 
 ### Instructions
 
@@ -56,7 +72,7 @@ Run the following "tags:
 
 ### List 
 
-| Cloudbox Docker-based Apps  | Ansible Tags                                                |
+| Apps                        | Ansible Tags                                                |
 |:--------------------------- |--------------------------------------------------------------- |
 | Plex                        | `update-plex`         |
 | PlexPy                      | `update-plexpy`       |
