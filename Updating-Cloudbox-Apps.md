@@ -47,9 +47,9 @@ Run the following "tags:
 2. Run the tag command:
 
    ```
-   sudo ansible-playbook cloudbox.yml --tags <TAG>
+   sudo ansible-playbook cloudbox.yml --tags TAG
    ```
-   Replace `<TAG>` with the one below. 
+   Replace `TAG` with the one below. 
   
 
 ### List 
