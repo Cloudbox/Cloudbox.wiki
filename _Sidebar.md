@@ -80,6 +80,7 @@
 
 ## Troubleshooting ##
 - [[FAQ]]
+- [[FAQ - Archived]]
 - [[Logs]]
 
 
