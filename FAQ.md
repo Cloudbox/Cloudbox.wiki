@@ -294,15 +294,13 @@ In short, no.
 
 ## Why does Cloudbox not support encryption data on Google Drive?
 
-While there are pro's and cons for using either encrypted or unencrypted data on cloud services, Cloudbox developer(s) have decided to not support encrypted cloud data.
+While there are pro's and cons for using either encrypted or unencrypted data on cloud services, Cloudbox Team have decided to not support encrypted cloud data.
 
 Note: You may be able to modify Cloudbox to use encrypted data stored on the cloud (see [here](https://github.com/dweidenfeld/plexdrive/blob/master/TUTORIAL.md)), but that will be on you to setup yourself with no support from us.
 
 ## Does Cloudbox support any other cloud storage provider other than Google Drive?
 
-In short, no.
-
-Note: You may be able to modify Cloudbox to use another cloud storage provider (see [here](https://rclone.org/commands/rclone_mount/)), but that will be on you to setup yourself with no support from us.
+Not OOB. But you can use Rclone mount instead of Plexdrive, which is Google Drive only, for your cloud storage provider.
 
 
 # Cloudbox Installer
@@ -321,6 +319,10 @@ sudo rm -rf /home/USER1/cloudbox
 
 
 ## "No package matching 'unrar' is available" 
+
+**Update: Now taken care of by Ansible.**
+
+---
 
 <pre>
 failed: [localhost] (item=[u'unrar', u'unzip', u'p7zip', u'curl', u'sqlite3', 
@@ -423,6 +425,10 @@ sudo service docker start
 
 
 ## apt-get Gets Stuck at 0% Because of IPv6
+
+**Update: Now taken care of by the [Dependencies Installer Script](First-Time-Install%3A-Downloading-Cloudbox#1-install-dependencies).**
+
+---
 
 Example:
 ```
