@@ -16,12 +16,9 @@
 	- [Does Cloudbox support any other cloud storage provider other than Google Drive?](#does-cloudbox-support-any-other-cloud-storage-provider-other-than-google-drive)
 - [Cloudbox Installer](#cloudbox-installer)
 	- [If you cloned the script as USER1 but installed as USER2](#if-you-cloned-the-script-as-user1-but-installed-as-user2)
-	- ["No package matching 'unrar' is available" ](#no-package-matching-unrar-is-available)
-	- [Misc SSL Errors During Install](#misc-ssl-errors-during-install)
 	- [Error while fetching server API version](#error-while-fetching-server-api-version)
 	- [403 Client Error: Forbidden: endpoint with name \<container name\> already exists in network \<network name\>](#403-client-error-forbidden-endpoint-with-name-container-name-already-exists-in-network-network-name)
 	- [500 Server Error: Internal Server Error: driver failed programming external connectivity on endpoint \<container name\> bind for 0.0.0.0:\<port number\> failed: port is already allocated](#500-server-error-internal-server-error-driver-failed-programming-external-connectivity-on-endpoint-container-name-bind-for-0000port-number-failed-port-is-already-allocated)
-	- [apt-get Gets Stuck at 0% Because of IPv6](#apt-get-gets-stuck-at-0-because-of-ipv6)
 - [Docker](#docker)
 	- [Why does Cloudbox use the Docker network "cloudbox" instead of bridge?](#why-does-cloudbox-use-the-docker-network-cloudbox-instead-of-bridge)
 	- [Docker Commands Hang](#docker-commands-hang)
@@ -39,8 +36,6 @@
 	- [If you are unable to find your Plex server](#if-you-are-unable-to-find-your-plex-server)
 	- [If Plex shows you an incorrect title with the filename (eg RARBG releases)](#if-plex-shows-you-an-incorrect-title-with-the-filename-eg-rarbg-releases)
 	- [Fix permission issues with Plex logs](#fix-permission-issues-with-plex-logs)
-	- [Missing Thumbnails in Plex (due to http/https redirect errors)](#missing-thumbnails-in-plex-due-to-httphttps-redirect-errors)
-	- [Update WebTools](#update-webtools)
 - [Plex Autoscan](#plex-autoscan)
 	- [If during the first time setup, you switched the order of Plex libraries (i.e TV first then Movies)](#if-during-the-first-time-setup-you-switched-the-order-of-plex-libraries-ie-tv-first-then-movies)
 	- [Newly downloaded media from Sonarr and Radarr are not being added to Plex?](#newly-downloaded-media-from-sonarr-and-radarr-are-not-being-added-to-plex)
@@ -296,7 +291,7 @@ In short, no.
 
 While there are pro's and cons for using either encrypted or unencrypted data on cloud services, Cloudbox Team have decided to not support encrypted cloud data.
 
-Note: You may be able to modify Cloudbox to use encrypted data stored on the cloud (see [here](https://github.com/dweidenfeld/plexdrive/blob/master/TUTORIAL.md)), but that will be on you to setup yourself with no support from us.
+Note: You may be able to modify Cloudbox to use encrypted data stored on the cloud (see [here](https://github.com/dweidenfeld/plexdrive/blob/master/TUTORIAL.md)), but that will be on you to setup, yourself.
 
 ## Does Cloudbox support any other cloud storage provider other than Google Drive?
 
@@ -317,62 +312,6 @@ cp -R /home/USER1/cloudbox /home/USER2
 sudo rm -rf /home/USER1/cloudbox
 ```
 
-
-## "No package matching 'unrar' is available" 
-
-**Update: Now taken care of by Ansible.**
-
----
-
-<pre>
-failed: [localhost] (item=[u'unrar', u'unzip', u'p7zip', u'curl', u'sqlite3', 
-u'vnstat', u'tree', u'lsof', u'man-db', u'ksmtuned', u'git', u'pwgen', u'rsync', 
-u'logrotate', u'htop', u'iotop', u'nload', u'fail2ban', u'ufw', u'ncdu', u'mc', 
-u'speedtest-cli', u'nethogs', u'nodejs-legacy', u'npm', u'glances', u'screen', 
-u'tmux', u'apache2-utils']) => {"changed": false, "item": ["unrar", "unzip", 
-"p7zip", "curl", "sqlite3", "vnstat", "tree", "lsof", "man-db", "ksmtuned", 
-"git", "pwgen", "rsync", "logrotate", "htop", "iotop", "nload", "fail2ban",
- "ufw", "ncdu", "mc", "speedtest-cli", "nethogs", "nodejs-legacy", "npm", 
-"glances", "screen", "tmux", "apache2-utils"], 
-"msg": "No package matching 'unrar' is available"}
-</pre>
-
-  1. Edit the Common Task role:
-
-      ```
-      nano ~/cloudbox/roles/common/tasks/main.yml
-      ```
-
-  1. Replace `unrar` with `unrar-free` under the `Install common packages` section (below `with_items:`)
-
-      ```
-      - name: Install common packages
-         apt: "name={{item}} state=installed"
-         with_items:
-
-      ```
-  1. `Ctrl-x`, `y`, and `enter` to save.
-
-  1. Retry setup. 
-
-
-## Misc SSL Errors during Install
-
-Example:
-```
-An exception occurred during task execution. To see the full traceback, use -vvv. The error was: AttributeError: 'module' object has no attribute 'Cryptography_HAS_SSL_ST'
-```
-
-This seems to occur on certain VM systems.
-
-To fix it the issue, run the following command:
-
-```
-sudo easy_install pyOpenSSL
-
-```
-
-Rerun the [Install Dependencies](First-Time-Install%3A-Downloading-Cloudbox#1-install-dependencies) command and retry Cloudbox Install..
 
 
 ## Error while fetching server API version
@@ -397,7 +336,7 @@ Example:
 fatal: [localhost]: FAILED! => {"changed": false, "failed": true, "msg": "Error starting container 6fb60d4cdabe938986042e06ef482012a1d85a66a099d861f08062d8262c2ef7: 403 Client Error: Forbidden (\"{\"message\":\"endpoint with name jackett already exists in network bridge\"}\")"}
     to retry, use: --limit @/home/seed/cloudbox/cloudbox.retry
 PLAY RECAP *********************************************************************
-localhost                  : ok=2    changed=1    unreachable=0    failed=1  
+localhost                  : ok=2    changed=1    unreachable=0    failed=1
 ```
 
 You have a remnant of the container in the Docker's network.
@@ -422,40 +361,6 @@ sudo service docker start
 ```
 
 
-
-
-## apt-get Gets Stuck at 0% Because of IPv6
-
-**Update: Now taken care of by the [Dependencies Installer Script](First-Time-Install%3A-Downloading-Cloudbox#1-install-dependencies).**
-
----
-
-Example:
-```
-Get:65 http://mirror.hetzner.de/ubuntu/packages xenial-updates/multiverse amd64 Packages [16.2 kB]
-Get:66 http://mirror.hetzner.de/ubuntu/packages xenial-updates/multiverse i386 Packages [15.3 kB]
-Get:67 http://mirror.hetzner.de/ubuntu/packages xenial-updates/multiverse Translation-en [8,076 B]
-Get:68 http://mirror.hetzner.de/ubuntu/security xenial-security/main amd64 Packages [472 kB]
-Get:69 http://mirror.hetzner.de/ubuntu/security xenial-security/main i386 Packages [424 kB]
-Get:70 http://mirror.hetzner.de/ubuntu/security xenial-security/main Translation-en [204 kB]
-Get:71 http://mirror.hetzner.de/ubuntu/security xenial-security/restricted amd64 Packages [7,224 B]
-Get:72 http://mirror.hetzner.de/ubuntu/security xenial-security/restricted i386 Packages [7,224 B]
-Get:73 http://mirror.hetzner.de/ubuntu/security xenial-security/restricted Translation-en [2,152 B]
-Get:74 http://mirror.hetzner.de/ubuntu/security xenial-security/universe amd64 Packages [340 kB]
-Get:75 http://mirror.hetzner.de/ubuntu/security xenial-security/universe i386 Packages [297 kB]
-Get:76 http://mirror.hetzner.de/ubuntu/security xenial-security/universe Translation-en [127 kB]
-Get:77 http://mirror.hetzner.de/ubuntu/security xenial-security/multiverse amd64 Packages [3,208 B]
-Get:78 http://mirror.hetzner.de/ubuntu/security xenial-security/multiverse i386 Packages [3,376 B]
-Get:79 http://mirror.hetzner.de/ubuntu/security xenial-security/multiverse Translation-en [1,408 B]
-0% [Connecting to security.ubuntu.com (2001:67c:1360:8001::21)]
-```
-
-Run this command:
-``` bash
-echo 'Acquire::ForceIPv4 "true";' | sudo tee /etc/apt/apt.conf.d/99force-ipv4
-```
-
-Retry install.
 
 
 
@@ -590,16 +495,16 @@ Due to a recent change with the Suitarr image, the ports for the five Suitarr co
 
 If your docker images haven't been updated yet, you can preemptively avoid any Error 502 issues by going in to each of these apps settings pages and changing the ports to 8989, 7878, 9117, 6789, 5075, respectively, and then update all five of these docker containers with the --tags update-xxxxx command (see [here](Updating-Cloudbox-Apps#rebuild-the-docker-containers)).
 
-If the Suitarr docker image has been updated (e.g. Cloudbox update) and now you are getting Error 502s, you will need to edit the config files in the /opt/ folder and manually put in these ports. 
+If the Suitarr docker image has been updated (e.g. Cloudbox update) and now you are getting Error 502s, you will need to edit the config files in the /opt/ folder and manually put in these ports.
 
 1. `/opt/sonarr/config.xml`
 
    ```
    <Port>8989</Port>
-   ``` 
+   ```
 
 
-1. `/opt/radarr/config.xml` 
+1. `/opt/radarr/config.xml`
 
    ```
    <Port>7878</Port>
@@ -619,7 +524,7 @@ If the Suitarr docker image has been updated (e.g. Cloudbox update) and now you 
    ControlPort=6789
    ```
 
-1. `/opt/nzbhydra/nzbhydra.cfg` 
+1. `/opt/nzbhydra/nzbhydra.cfg`
 
    Under:
    ```
@@ -631,14 +536,14 @@ If the Suitarr docker image has been updated (e.g. Cloudbox update) and now you 
    "port": 5075,
    ```
 
-1. After the above edits, restart the docker containers: 
+1. After the above edits, restart the docker containers:
 
    ```
    docker restart sonarr radarr jackett nzbget nzbhydra
    ```
 
 1. The apps above will now load OK, however, you will still to edit the ports within the app settings:
- 
+
    1. Jackett, NZBGet, and NZBHydra in Sonarr/Radarr settings.
 
    1. NZBGet port in NZBHydra settings.
@@ -727,7 +632,7 @@ sudo systemctl restart plex_autoscan.service
 
 You may resolve this by either
 
- - Installing Cloudbox again
+ - Installing Cloudbox again (do this for new Plex DBs/installs):
 
    - Remove Plex Container (it may show "Error response from daemon: No such container" if not created yet):
 
@@ -748,7 +653,7 @@ You may resolve this by either
      ```
 
 
- - Using SSH Tunneling to log into Plex and set your credentials
+ - Using SSH Tunneling to log into Plex and set your credentials:
 
    - On your host PC (replace `<user>` with your user name and `<yourserveripaddress>` with your serveripaddress - no arrows):
 
@@ -779,8 +684,6 @@ You may resolve this by either
 Reorder the Plex agents for TV/Movies so that local assets are at the bottom.
 
 
-
-
 ## Fix permission issues with Plex logs
 
 
@@ -797,70 +700,6 @@ _Note: If you have a separate Plex and Feeder setup, this will be done on the se
 
 
 
-
-## Missing Thumbnails in Plex (due to http/https redirect errors)
-
-**Update:** This has been added to Cloudbox as default config. Just [[update Cloudbox|Updating Cloudbox]] and [[reinstall nginx proxy|Updating Cloudbox Apps]]
-
-~~_A recent update to Plex AND/OR nginx-proxy has resulted in an issue where Plex decides to try and load item posters from http via port 443. This behavior is limited to Android clients, as iOS and Web clients work perfectly fine. It is unsure which piece of software is at fault here, be it nginx-proxy or most likely Plex. However, a temporary fix is provided below._~~
-
-
-
-~~1. Go into the folder:~~
-
-   ```
-   cd ~/cloudbox
-   ```
-~~1. Edit the nginx-role~~
-   ```
-   nano roles/nginx-proxy/tasks/main.yml
-   ```
-
-~~1. Change `image:` info~~
-
-  ~~ Replace ...~~
-   ```    
-   image: "jwilder/nginx-proxy"
-   ```
-
-   ~~With ...~~
-   ```    
-   image: "jwilder/nginx-proxy@sha256:76d9ed11c131fadc7546e3b9b085970e13ff45186171b975ad60830f5ca0d689"
-   ```
-
-~~1. Save the file: `Ctrl-X` + `Y`.~~
-
-~~1. Recreate the nginx-proxy container~~
-
-   ```    
-   sudo ansible-playbook cloudbox.yml --tags update-nginx
-   ```
-
-## Update WebTools
-
-1. Remove your current WebTools.bundle folder.
-
-   ```
-   rm -rf "/opt/plex/Library/Application Support/Plex Media Server/Plug-ins/WebTools.bundle"
-   ```
-
-2. Update the Plex container
-
-   ```
-   cd ~/cloudbox
-   sudo ansible-playbook cloudbox.yml --tags update-plex
-   ```
-
-3. Access Webtools
-
-   ```
-   http://plex.yourdomain.com:33400 (or http://youripaddress:33400)
-   ```
-
-
-
-
-
 # Plex Autoscan
 
 ## If during the first time setup, you switched the order of Plex libraries (i.e TV first then Movies)
@@ -871,7 +710,7 @@ _Note: If you have a separate Plex and Feeder setup, this will be done on the se
 
   2. Edit the Plex Autoscan config via `nano /opt/plex_autoscan/config/config.json` and switch the ID numbers to match the Section IDs from Step 1 (for a more detailed explanation on this, see [[this|Customizing-Plex-Libraries#3-retrieving-plex-library-section-ids]]).
 
-  3. Restart Plex Autoscan: `sudo systemctl restart plex_autoscan`   
+  3. Restart Plex Autoscan: `sudo systemctl restart plex_autoscan`
 
 
 
@@ -974,7 +813,7 @@ Once Google Drive is remounted, all the files marked unavailable in Plex will be
 
 To learn more about Plex Autoscan, visit https://github.com/l3uddz/plex_autoscan.
 
-TLDR: Plex Autoscan will not remove deleted media out of Plex without it. 
+TLDR: Plex Autoscan will not remove deleted media out of Plex without it.
 
 # UnionFS Cleaner
 
@@ -1032,9 +871,9 @@ You may do this 2 ways:
 
 ## Backup/Restore DB
 
-DB data is stored in /opt/mariadb and backedup along with Cloudbox Backup. 
+DB data is stored in /opt/mariadb and backedup along with Cloudbox Backup.
 
-However, you can separately make a backup of the DB into a single `nextcloud_backup.sql` file, by running the following command. 
+However, you can separately make a backup of the DB into a single `nextcloud_backup.sql` file, by running the following command.
 
 ```
 docker exec mariadb /usr/bin/mysqldump -u root --password=password321 nextcloud  > nextcloud_backup.sql
