@@ -49,7 +49,7 @@ Run the following "tags:
    ```
    sudo ansible-playbook cloudbox.yml --tags <TAG>
    ```
-   Replace `<tag>` with the one below. 
+   Replace `<TAG>` with the one below. 
   
 
 ### List 
