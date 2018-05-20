@@ -73,9 +73,9 @@
   - [[Cloudflare Manually]]
 
 ## Reference ##
-- [[Ansible Tags|Reference: Ansible Tags|]]
+- [[Ansible Tags|Reference: Cloudbox Ansible Tags|]]
 - [[Cloudbox Tools|Reference: Cloudbox Tools]] (work in progress)
-- [[Ports|Reference: Ports]]
+- [[Ports|Reference: Cloudbox Ports]]
 
 ## Troubleshooting ##
 - [[FAQ]]
