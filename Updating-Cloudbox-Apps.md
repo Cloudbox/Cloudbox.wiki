@@ -51,7 +51,7 @@ The info below will show you how to update your Cloudbox apps (to update your en
 ## Cloudbox Update Tag
 
 | Apps                        | Ansible Tags                                                |
-|:--------------------------- |--------------------------------------------------------------- |
+|:--------------------------- |:--------------------------------------------------------------- |
 | Plex                        | `update-plex`         |
 | PlexPy                      | `update-plexpy`       |
 | Sonarr                      | `update-sonarr`       |
