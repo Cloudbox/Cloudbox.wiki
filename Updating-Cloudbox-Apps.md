@@ -24,7 +24,7 @@ The info below will show you how to update your Cloudbox apps (to update your en
 <br />
 
 
-### "How to update" options
+**"How to update" options:**
 
 - **"Container restart"**
    
