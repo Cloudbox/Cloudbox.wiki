@@ -50,11 +50,27 @@ The info below will show you how to update your Cloudbox apps (to update your en
 
 ## Cloudbox Update Tag
 
+| Apps                        | Ansible Tags                                                |
+|:--------------------------- |--------------------------------------------------------------- |
+| Plex                        | `update-plex`         |
+| PlexPy                      | `update-plexpy`       |
+| Sonarr                      | `update-sonarr`       |
+| Radarr                      | `update-radarr`       |
+| NZBGet                      | `update-nzbget`       |
+| ruTorrent                   | `update-rutorrent`    | 
+| Jackett                     | `update-jackett`      |
+| NZB Hydra                   | `update-nzbhydra`     |
+| Plex Requests - Meteor      | `update-plexrequests` |
+| Organizr                    | `update-organizr`     |
+| Portainer                   | `update-portainer`    |
+| Watchtower                  | `update-watchtower`   |
+| Nginx-Proxy and Letsencrypt | `update-nginx`        |
 
 
-### Instructions
 
-Run the following "tags:
+
+**Instructions:**
+
 1. Go to `~/cloudbox/`
 
    ```
@@ -72,22 +88,6 @@ Run the following "tags:
   
 
 ### List 
-
-| Apps                        | Ansible Tags                                                |
-|:--------------------------- |--------------------------------------------------------------- |
-| Plex                        | `update-plex`         |
-| PlexPy                      | `update-plexpy`       |
-| Sonarr                      | `update-sonarr`       |
-| Radarr                      | `update-radarr`       |
-| NZBGet                      | `update-nzbget`       |
-| ruTorrent                   | `update-rutorrent`    | 
-| Jackett                     | `update-jackett`      |
-| NZB Hydra                   | `update-nzbhydra`     |
-| Plex Requests - Meteor      | `update-plexrequests` |
-| Organizr                    | `update-organizr`     |
-| Portainer                   | `update-portainer`    |
-| Watchtower                  | `update-watchtower`   |
-| Nginx-Proxy and Letsencrypt | `update-nginx`        |
 
 
 
