@@ -1,10 +1,10 @@
-_Submitted by Captain-NaCl_
-
 [Heimdall](https://heimdall.site/) is a dashboard for all your web applications and any other links you like to add. It can be set as your browser's start page, with the ability to include a search bar using either Google, Bing or DuckDuckGo. 
 
 
 ![alt text](https://i.imgur.com/MrC4QpN.gif)
 
+
+_Guide submitted by Captain-NaCl_
 
 ## 1. Accessing Heimdall
 
