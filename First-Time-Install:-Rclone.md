@@ -1,17 +1,17 @@
-[Rclone](https://rclone.org) (by Nick Craig-Wood) is "rsync for the cloud". Basically, it is used to transfer data to or from a variety of supported cloud storage providers (eg Google Drive). 
+[Rclone](https://rclone.org) (by Nick Craig-Wood) is "rsync for the cloud". Basically, it is used to transfer data to or from a variety of supported cloud storage providers (eg Google Drive).
 
-Rclone is used by [[UnionFS Cleaner]] and [[Backup|Backup-and-Restore]] to upload media and backup Cloudbox, respectively. 
+Rclone is used by [[UnionFS Cleaner]] and [[Backup|Cloudbox-Backup-and-Restore]] to upload media and backup Cloudbox, respectively.
 
-If you have an rclone remote pointed to Google Drive with the remote name `google`, you may skip this step. 
+If you have an rclone remote pointed to Google Drive with the remote name `google`, you may skip this step.
 
 
 ## New Rclone Setup
 
-1. Run the command: 
+1. Run the command:
 
    ```
    rclone config
-   ``` 
+   ```
 
 1. `Rclone Config Menu:`
 
@@ -34,7 +34,7 @@ If you have an rclone remote pointed to Google Drive with the remote name `googl
    drive
    ```
 
-   _Note: You can also type in the number for Google Drive._ 
+   _Note: You can also type in the number for Google Drive._
 
 1. Create a [[Google Drive API Client ID and Client Secret]] for Rclone.
 
@@ -53,9 +53,9 @@ If you have an rclone remote pointed to Google Drive with the remote name `googl
    ```
    (Full access all files, excluding Application Data Folder)
 
-   _Note: You can also type in the number for the option._ 
+   _Note: You can also type in the number for the option._
 
-1. (New for Rclone 1.40) `ID of the root folder`: 
+1. (New for Rclone 1.40) `ID of the root folder`:
 
    Leave blank and press `enter`.
 
@@ -68,23 +68,23 @@ If you have an rclone remote pointed to Google Drive with the remote name `googl
    ```
    n
    ```
-   
+
    (you are working on a remote or headless machine)
 
 1. `If your browser doesn't open automatically go to the following link:`
 
-   - Copy the link the screen shows and paste it in your browser on the host computer. 
+   - Copy the link the screen shows and paste it in your browser on the host computer.
 
-   - If asked, login with your Google account and click `Allow`. 
+   - If asked, login with your Google account and click `Allow`.
 
       - _Note: You must use the same Google account as the Google Drive one you intend to use (see [[Prerequisites| Basics: Prerequisites#4-google-drive-account]])._
 
-   - Copy the `verification code`.     
+   - Copy the `verification code`.
 
 
 1. `Enter verification code>`
 
-   Paste the `verification code` from above. 
+   Paste the `verification code` from above.
 
 1. `Configure this as a team drive?`
 
@@ -113,7 +113,7 @@ If you have an rclone remote pointed to Google Drive with the remote name `googl
 
 Make sure your remote is named `google` or to whatever you specified in the [[settings|First Time Install: Configuring Settings]].
 
-1. Find your Rclone configuration file. 
+1. Find your Rclone configuration file.
 
    ```
    rclone config file
@@ -121,7 +121,6 @@ Make sure your remote is named `google` or to whatever you specified in the [[se
 
 1. Edit your Rclone configuration file (e.g. `nano PATH`)
 
-1. Rename the Google Drive drive remote to `google`. 
+1. Rename the Google Drive drive remote to `google`.
 
 1. Copy this file into `~/.config/rclone/`.
-

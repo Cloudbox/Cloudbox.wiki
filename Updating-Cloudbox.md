@@ -2,9 +2,9 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
 
 ### Foreward
 
- - You will not lose your existing data (e.g. Plex/Sonarr/Radarr libraries, configs, etc) as that is stored in `/opt`, but it is still prudent to have a recent [[backup | Backup and Restore#backup]], anyway.
+ - You will not lose your existing data (e.g. Plex/Sonarr/Radarr libraries, configs, etc) as that is stored in `/opt`, but it is still prudent to have a recent [[backup|Cloudbox-Backup-and-Restore#cloudbox-backup]], anyway.
 
- - You will not lose any custom/extra Docker containers you have installed since only Cloudbox related apps and Docker containers are rebuilt. 
+ - You will not lose any custom/extra Docker containers you have installed since only Cloudbox related apps and Docker containers are rebuilt.
 
 - Your `settings.yml` file will remain intact.
 
@@ -29,13 +29,13 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
    git reset --hard origin/develop
    ```
 
-1. Run the Cloudbox installer with your preferred [["tag"|First Time Install: Installing-Cloudbox]]. 
+1. Run the Cloudbox installer with your preferred [["tag"|First Time Install: Installing-Cloudbox]].
 
 
    ```bash
    sudo ansible-playbook cloudbox.yml --tags full
    ```
-   
+
 1. If new variables were added to the `settings.yml` file...
 
    1. You will get the following message before Cloudbox exists:
@@ -50,7 +50,7 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
       localhost                  : ok=8    changed=1    unreachable=0    failed=1
       ```
 
-   1. Take a look at `settings.yml` or the `settings_updater.log` file to see what was added. 
+   1. Take a look at `settings.yml` or the `settings_updater.log` file to see what was added.
 
    1. After making any necessary changes to your `settings.yml` file, re-run the Cloudbox installer (step #3).
 
