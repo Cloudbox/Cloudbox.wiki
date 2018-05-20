@@ -15,8 +15,8 @@ The info below will show you how to update your Cloudbox apps (to update your en
 | NZBGet                                             | Container restart     |
 | ruTorrent                                          | Cloudbox update tag   |
 | Jackett                                            | Container restart     |
-| NZB Hydra                                          | Container restart     |
-| Plex Requests - Meteor                             | Update within the app |
+| NZBHydra                                           | Container restart     |
+| PlexRequests                                       | Update within the app |
 | Organizr                                           | Update within the app |
 | Portainer                                          | Cloudbox update tag   |
 | UnionFS Cleaner <sup name="a1">[\[1\]](#f1) </sup> | Cloudbox update tag   |
