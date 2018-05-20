@@ -149,7 +149,7 @@ There are 2 ways to set this up:
    **Note**: If you modify the one that Ansible creates, you must remove the comment header (`#Ansible: Backup Cloudbox`), or else Ansible will reset it back to what `settings.yml` is set to. 
 
 
-# Restore
+# Cloudbox Restore
 
 **Cloudbox Restore** downloads the backup .tar file and and restores it to the `/opt` folder. This can be done on the same server or brand new one, with everything exactly as you left it at the time of backup. 
 
