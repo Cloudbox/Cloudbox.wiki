@@ -84,12 +84,8 @@ The info below will show you how to update your Cloudbox apps (to update your en
    ```
    Replace `TAG` with the one below. 
 
-   You can also run multiple tags, by placing them next to each other, separated by a comma (no space).
+   You can also run multiple tags, by placing them next to each other, separated by a comma, without spaces (e.g. --tags TAG1,TAG2).
   
-
-### List 
-
-
 
 ---
 
