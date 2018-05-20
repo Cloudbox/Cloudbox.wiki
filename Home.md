@@ -38,7 +38,7 @@ _Last updated: May 20, 2018._
 - [[Plex Access Token]]
 - [[Plex Library Section IDs]]
 - [[UnionFS Cleaner]]
-- [[Backup and Restore]]
+- [[Cloudbox Backup and Restore]]
 - [[Pushover]]
 - [[Updating Cloudbox]]
 - [[Updating Cloudbox Apps]]
