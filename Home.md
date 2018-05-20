@@ -63,14 +63,16 @@ _Last updated: May 20, 2018._
 
 ## Misc Guides ##
 - [[Nativefier]] (Create desktop apps for Cloudbox)
-- [[Setup Plex CDN with Cloudflare|Cloudflare]]
+- [[Setup Plex CDN with Cloudflare|Cloudflare]] (deprecated)
   - [[Cloudflare via Script]]
   - [[Cloudflare Manually]]
 
 ## Reference ##
-- [[Ansible Tags|Reference: Ansible Tags|]]
+- [[Cloudbox Paths|Reference: Cloudbox Paths]]
+- [[Cloudbox Ansible Tags|Reference: Cloudbox Ansible Tags]]
 - [[Cloudbox Tools|Reference: Cloudbox Tools]] (work in progress)
-- [[Ports|Reference: Ports]]
+- [[Cloudbox Ports|Reference: Cloudbox Ports]]
+
 
 ## Troubleshooting ##
 - [[FAQ]]
