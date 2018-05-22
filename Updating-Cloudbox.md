@@ -20,7 +20,7 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
 
    Note: If you get any errors here, see [this](FAQ#errors-during-git-pull).
 
-1. Run the Cloudbox installer with your preferred [["tag"|First Time Install: Installing-Cloudbox]].
+1. Run the Cloudbox installer with your preferred [[tag|Basics:-Cloudbox-Install-Types]].
 
 
    ```bash
