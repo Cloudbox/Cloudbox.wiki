@@ -387,7 +387,7 @@ If you get any errors during `git pull`, you will need to reset the Cloudbox git
 ## Settings Updater
 
 
-- Cloudbox will now come with a `settings.yml.default` file in lieu of `settings.yml`.
+- Cloudbox will now come with a `settings.yml.default` file, in lieu of `settings.yml`.
 
 - Doing a git pull/hard reset will no longer wipe out a one's `settings.yml` file.
     
