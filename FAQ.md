@@ -21,6 +21,7 @@
 	- [500 Server Error: Internal Server Error: driver failed programming external connectivity on endpoint \<container name\> bind for 0.0.0.0:\<port number\> failed: port is already allocated](#500-server-error-internal-server-error-driver-failed-programming-external-connectivity-on-endpoint-container-name-bind-for-0000port-number-failed-port-is-already-allocated)
 - [Updating Cloudbox](#updating-cloudbox)
    - [Errors during git pull](#errors-during-git-pull)
+   - [Settings Updater](#settings-updater)
 - [Docker](#docker)
 	- [Why does Cloudbox use the Docker network "cloudbox" instead of bridge?](#why-does-cloudbox-use-the-docker-network-cloudbox-instead-of-bridge)
 	- [Docker Commands Hang](#docker-commands-hang)
@@ -403,28 +404,11 @@ If you get any errors during `git pull`, you will need to reset the Cloudbox git
      
 
 
-- User can then take a look at `settings-updater.log` file to see what was added.
+- User can then take a look at `settings.yml` or the `settings_updater.log` file to see what was added.
  
+- After making any necessary changes to the `settings.yml` file, user can re-run the Cloudbox install/update.
+
 - This allows new features and variable changes to be added directly into the settings file so that Cloudbox continues to function.
-
-
-1. If new variables were added to the `settings.yml` file...
-
-   1. You will get the following message before Cloudbox exists:
-
-      ```
-      TASK [settings : Check 'settings-updater.py' run status for new settings] **********************************************************************************************************************************************************
-      Tuesday 01 May 2018  14:54:42 +0200 (0:00:00.019)       0:00:03.900 ***********
-      fatal: [localhost]: FAILED! => {"changed": false, "failed": true, "msg": "The script 'settings_updater.py' added new settings. Check `settings-updater.log` for details of new setting names added."}
-             to retry, use: --limit @/home/seed/cloudbox/cloudbox.retry
-
-      PLAY RECAP *************************************************************************************************************************************************************************************************************************
-      localhost                  : ok=8    changed=1    unreachable=0    failed=1
-      ```
-
-   1. Take a look at `settings.yml` or the `settings_updater.log` file to see what was added.
-
-   1. After making any necessary changes to your `settings.yml` file, re-run the Cloudbox installer (step #3).
 
 
 
