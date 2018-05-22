@@ -31,6 +31,8 @@
 	- [Too many certificates already issued for domain.com](#too-many-certificates-already-issued-for-domaincom)
 	- [CA marked some of the authorizations as invalid](#ca-marked-some-of-the-authorizations-as-invalid)
 	- [Error 502](#error-502)
+- [Cloudbox Backup](#cloudbox-backup)
+   - [Error: File changed as we read it](#errors-during-git-pull)
 - [Rclone](#rclone)
 	- [Rclone error: Failed to save config file: open /home/\<user\>/.config/rclone/rclone.conf: permission denied](#rclone-error-failed-to-save-config-file-open-homeuserconfigrclonercloneconf-permission-denied)
 - [Plexdrive](#plexdrive)
@@ -600,6 +602,19 @@ If the Suitarr docker image has been updated (e.g. Cloudbox update) and now you 
 
    1. Radarr, Sonarr, and NZBGet in Organizr settings.
 
+
+# Cloudbox Backup
+
+## Error: File changed as we read it
+
+When backup occurs, it shut's down all running Docker containers and apps. If you were to start them before backup completed and something was modified within the /opt folder, you'd get a message like this: 
+
+```
+fatal: [localhost]: FAILED! => {"changed": true, "cmd": "tar --exclude='./plex/Library/Application Support/Plex Media Server/Cache/PhotoTranscoder' --ignore-failed-read -cf '/home/seed/Backups/Cloudbox/Feeder/cloudbox.tar' -C /opt .", "delta": "0:06:15.552758", "end": "2018-05-22 13:06:43.735333", "msg": "non-zero return code", "rc": 1, "start": "2018-05-22 13:00:28.182575", "stderr": "tar: ./radarr: file changed as we read it", "stderr_lines": ["tar: ./radarr: file changed as we read it"], "stdout": "", "stdout_lines": []}
+
+```
+
+If this occurs, simply rerun the backup again. You may need to start up the docker containers manually after it completes (run `docker ps -a` to see what containers are still stopped).  
 
 
 # Rclone
