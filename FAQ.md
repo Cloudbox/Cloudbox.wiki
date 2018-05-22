@@ -398,7 +398,7 @@ Few points regarding this:
 
 - Doing a git pull/hard reset will no longer wipe out a one's `settings.yml` file.
     
-- Any new additions to `settings.yml.default` (e.g. new variables) will be added into the user's `settings.yml`, automatically, when you run a cloudbox install command. The message will look like this:
+- When the cloudbox install/update command is run, any new additions to `settings.yml.default` (e.g. new variables) will be added into the user's `settings.yml`, automatically. The install/update will then immediately exit and show this message:
 
      
       TASK [settings : Check 'settings-updater.py' run status for new settings] **********************************************************************************************************************************************************
