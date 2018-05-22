@@ -382,6 +382,52 @@ If you get any errors during `git pull`, you will need to reset the Cloudbox git
    git reset --hard origin/develop
    ```
 
+
+## Settings Updater
+
+
+- Cloudbox will now come with a `settings.yml.default` file in lieu of `settings.yml`.
+
+- Doing a git pull/hard reset will no longer wipe out a one's `settings.yml` file.
+    
+- Any new additions to `settings.yml.default` (e.g. new variables) will be added into the user's `settings.yml`, automatically, when you run a cloudbox install command. The message will look like this:
+
+     
+      TASK [settings : Check 'settings-updater.py' run status for new settings] **********************************************************************************************************************************************************
+      Tuesday 01 May 2018  14:54:42 +0200 (0:00:00.019)       0:00:03.900 ***********
+      fatal: [localhost]: FAILED! => {"changed": false, "failed": true, "msg": "The script 'settings_updater.py' added new settings. Check `settings-updater.log` for details of new setting names added."}
+             to retry, use: --limit @/home/seed/cloudbox/cloudbox.retry
+
+      PLAY RECAP *************************************************************************************************************************************************************************************************************************
+      localhost                  : ok=8    changed=1    unreachable=0    failed=1
+     
+
+
+- User can then take a look at `settings-updater.log` file to see what was added.
+ 
+- This allows new features and variable changes to be added directly into the settings file so that Cloudbox continues to function.
+
+
+1. If new variables were added to the `settings.yml` file...
+
+   1. You will get the following message before Cloudbox exists:
+
+      ```
+      TASK [settings : Check 'settings-updater.py' run status for new settings] **********************************************************************************************************************************************************
+      Tuesday 01 May 2018  14:54:42 +0200 (0:00:00.019)       0:00:03.900 ***********
+      fatal: [localhost]: FAILED! => {"changed": false, "failed": true, "msg": "The script 'settings_updater.py' added new settings. Check `settings-updater.log` for details of new setting names added."}
+             to retry, use: --limit @/home/seed/cloudbox/cloudbox.retry
+
+      PLAY RECAP *************************************************************************************************************************************************************************************************************************
+      localhost                  : ok=8    changed=1    unreachable=0    failed=1
+      ```
+
+   1. Take a look at `settings.yml` or the `settings_updater.log` file to see what was added.
+
+   1. After making any necessary changes to your `settings.yml` file, re-run the Cloudbox installer (step #3).
+
+
+
 # Docker
 
 
