@@ -17,17 +17,7 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
    cd ~/cloudbox && git pull
    ```
 
-1. If you get any errors during `git pull`, you will need to reset the Cloudbox git folder (i.e. `~/cloudbox/`).
-
-   If you are on the `master` branch (default):
-   ```bash
-   git reset --hard origin/master
-   ```
-
-   If you are on the `develop` branch:
-   ```bash
-   git reset --hard origin/develop
-   ```
+   Note: If you get any errors here, see [this](FAQ#errors-during-git-pull).
 
 1. Run the Cloudbox installer with your preferred [["tag"|First Time Install: Installing-Cloudbox]].
 
