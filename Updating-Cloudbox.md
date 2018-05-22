@@ -2,9 +2,9 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
 
 ### Foreward
 
- - You will not lose your existing data (e.g. Plex/Sonarr/Radarr libraries, configs, etc) as that is stored in `/opt`, but it is still prudent to have a recent [[backup|Cloudbox-Backup-and-Restore#cloudbox-backup]], anyway.
+ - You will not lose your existing data (e.g. Plex/Sonarr/Radarr libraries, configs, etc) as that is stored in `/opt`.
 
- - You will not lose any custom/extra Docker containers you have installed since only Cloudbox related apps and Docker containers are rebuilt.
+ - You will not lose any custom Docker containers you have installed, since only Cloudbox related apps and Docker containers are rebuilt.
 
 - Your `settings.yml` file will remain intact.
 
