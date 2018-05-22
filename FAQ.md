@@ -14,11 +14,12 @@
 	- [Does Cloudbox support encryption data on Google Drive?](#does-cloudbox-support-encryption-data-on-google-drive)
 	- [Why does Cloudbox not support encryption data on Google Drive?](#why-does-cloudbox-not-support-encryption-data-on-google-drive)
 	- [Does Cloudbox support any other cloud storage provider other than Google Drive?](#does-cloudbox-support-any-other-cloud-storage-provider-other-than-google-drive)
-- [Cloudbox Installer](#cloudbox-installer)
+- [Installing Cloudbox](#installing-cloudbox)
 	- [If you cloned the script as USER1 but installed as USER2](#if-you-cloned-the-script-as-user1-but-installed-as-user2)
 	- [Error while fetching server API version](#error-while-fetching-server-api-version)
 	- [403 Client Error: Forbidden: endpoint with name \<container name\> already exists in network \<network name\>](#403-client-error-forbidden-endpoint-with-name-container-name-already-exists-in-network-network-name)
 	- [500 Server Error: Internal Server Error: driver failed programming external connectivity on endpoint \<container name\> bind for 0.0.0.0:\<port number\> failed: port is already allocated](#500-server-error-internal-server-error-driver-failed-programming-external-connectivity-on-endpoint-container-name-bind-for-0000port-number-failed-port-is-already-allocated)
+- [Updating Cloudbox](#updating-cloudbox)
 - [Docker](#docker)
 	- [Why does Cloudbox use the Docker network "cloudbox" instead of bridge?](#why-does-cloudbox-use-the-docker-network-cloudbox-instead-of-bridge)
 	- [Docker Commands Hang](#docker-commands-hang)
@@ -298,7 +299,7 @@ Note: You may be able to modify Cloudbox to use encrypted data stored on the clo
 Not OOB. But you can use Rclone mount instead of Plexdrive, which is Google Drive only, for your cloud storage provider.
 
 
-# Cloudbox Installer
+# Installing Cloudbox
 
 
 ## If you cloned the script as USER1 but installed as USER2
@@ -360,7 +361,7 @@ sudo service docker stop
 sudo service docker start
 ```
 
-
+# Updating Cloudbox
 
 
 
