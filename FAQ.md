@@ -363,7 +363,23 @@ sudo service docker start
 
 # Updating Cloudbox
 
+## Errors during git pull
 
+If you get any errors during `git pull`, you will need to reset the Cloudbox git folder (i.e. `~/cloudbox/`).
+
+- If you are on the `master` branch (default):
+
+   ```bash
+   cd ~/cloudbox
+   git reset --hard origin/master
+   ```
+
+- If you are on the `develop` branch:
+
+   ```bash
+   cd ~/cloudbox
+   git reset --hard origin/develop
+   ```
 
 # Docker
 
