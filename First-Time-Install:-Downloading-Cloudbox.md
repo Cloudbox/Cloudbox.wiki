@@ -7,14 +7,14 @@
 
 
 ```bash
-curl -s https://cloudbox.rocks/install_dependencies.sh | sudo -H sh
+curl -s https://cloudbox.rocks/install_dependencies.sh | sudo -H sh -s 2.5.1
 
 ```
 
   or
 
 ```bash
-wget -qO- https://cloudbox.rocks/install_dependencies.sh | sudo -H sh
+wget -qO- https://cloudbox.rocks/install_dependencies.sh | sudo -H sh -s 2.5.1
 ```
 
 
