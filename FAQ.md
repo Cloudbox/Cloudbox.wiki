@@ -388,6 +388,11 @@ If you get any errors during `git pull`, you will need to reset the Cloudbox git
 
 ## Settings Updater
 
+Cloudbox now comes with Settings Updater, which updates your `settings.yml` file with new changes.
+
+This allows new features and variable changes to be added directly into the settings file so that Cloudbox continues to function.
+
+Few points regarding this:
 
 - Cloudbox will now come with a `settings.yml.default` file, in lieu of `settings.yml`.
 
@@ -410,7 +415,6 @@ If you get any errors during `git pull`, you will need to reset the Cloudbox git
  
 - After making any necessary changes to the `settings.yml` file, user can re-run the Cloudbox install/update.
 
-- This allows new features and variable changes to be added directly into the settings file so that Cloudbox continues to function.
 
 
 
