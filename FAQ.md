@@ -32,7 +32,7 @@
 	- [CA marked some of the authorizations as invalid](#ca-marked-some-of-the-authorizations-as-invalid)
 	- [Error 502](#error-502)
 - [Cloudbox Backup](#cloudbox-backup)
-   - [Error: File changed as we read it](#errors-during-git-pull)
+   - [Error: File changed as we read it](#error-file-changed-as-we-read-it)
 - [Rclone](#rclone)
 	- [Rclone error: Failed to save config file: open /home/\<user\>/.config/rclone/rclone.conf: permission denied](#rclone-error-failed-to-save-config-file-open-homeuserconfigrclonercloneconf-permission-denied)
 - [Plexdrive](#plexdrive)
