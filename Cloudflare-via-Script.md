@@ -16,9 +16,9 @@ Steps to setup Cloudflare are as follows:
 
       ![](https://i.imgur.com/ph1pNZx.png)
 
-   1. Under the "Overview" tab, click "Get your API key", then retrieve your "Global API Key".
+   1. Under the "Overview" tab, click "Get your API key", then click `View` to get your "Global API Key".
 
-      ![](https://i.imgur.com/9ANNz68.png)
+      ![](https://i.imgur.com/JbS7php.png)
 
 1. Run the following python script:
 
