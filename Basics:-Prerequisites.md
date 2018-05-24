@@ -46,7 +46,9 @@ _Note 4: If using Ubuntu Desktop, make sure SSH is installed._
 
   ![](https://i.imgur.com/DcZAAWM.png)
 
+- Exanple from OVH
 
+  ![](https://i.imgur.com/X7gaj9D.png)
 
 
 
