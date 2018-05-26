@@ -25,7 +25,7 @@
     1. [[ruTorrent | First-Time-Install: ruTorrent]]
     1. [[NZBHydra | First-Time-Install: NZBHydra]]
     1. [[Jackett | First-Time-Install: Jackett]]
-    1. [[Plex | First-Time-Install: Plex]]
+    1. [[Plex Media Server | First-Time-Install: Plex Media Server]]
     1. [[Plex Autoscan | First-Time-Install: Plex Autoscan]]
     1. [[Sonarr | First-Time-Install: Sonarr]]
     1. [[Radarr | First-Time-Install: Radarr]]
