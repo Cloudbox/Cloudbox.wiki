@@ -36,7 +36,7 @@ _Note 4: If using Ubuntu Desktop, make sure SSH is installed._
 >- If you have multiple hard drives on the server (eg. 2 x 4 TB), put them in RAID 0 to maximize space and speed, and enable weekly backups in Cloudbox.
 >- Remove `/home` and `/data` partitions, and set all available space on `/`.
 >- Leave ample space in `/boot` (e.g. 4GB)
->- See example here: https://i.imgur.com/2upULsG.png (Online.net); https://i.imgur.com/GRTjQvt.png  and https://imgur.com/a/nMi2LMc (OVH)
+>- See example here: https://i.imgur.com/2upULsG.png (Online.net); https://i.imgur.com/GRTjQvt.png  and https://i.imgur.com/DtSHczk.png (OVH)
 
 - When installing the server yourself, select `Install Ubuntu Server with the HWE kernel`. 
 
