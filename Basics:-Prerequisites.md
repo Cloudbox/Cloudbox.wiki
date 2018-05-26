@@ -33,7 +33,7 @@ _Note 3: If you are setting this up on a home server, make sure you open the rel
 _Note 4: If using Ubuntu Desktop, make sure SSH is installed._
 
 >Tips:
->- If you have multiple hard drives on the server (eg. 2 x 4 TB), put them in RAID 0 to maximize space and speed, and enable weekly backups in Cloudbox.
+>- If you have multiple hard drives on the server (eg. 2 x 4 TB), put them in RAID 0 to maximize space and speed (you don't need redundancy as Cloudbox can backup on a schedule).
 >- Remove `/home` and `/data` partitions, and set all available space on `/`.
 >- Leave ample space in `/boot` (e.g. 4GB)
 >- See example here: https://i.imgur.com/2upULsG.png (Online.net); https://i.imgur.com/GRTjQvt.png  and https://i.imgur.com/DtSHczk.png (OVH)
