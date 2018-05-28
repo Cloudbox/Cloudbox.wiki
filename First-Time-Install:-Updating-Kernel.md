@@ -1,4 +1,4 @@
-Before Cloudbox can be installed, the Ubuntu kernel needs to be updated to 4.10-generic or higher. 
+Before Cloudbox can be installed, the Ubuntu kernel needs to be updated to 4.10+ (eg 4.13, 4.15, etc).
 
 If you installed with Ubuntu Server 16.04 LTS with the HWE kernel (see [here](Basics%3A-Prerequisites#2-dedicated-server)), then you can skip this page. 
 
