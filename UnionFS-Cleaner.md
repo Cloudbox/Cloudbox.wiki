@@ -4,7 +4,7 @@
 [UnionFS Cleaner](https://github.com/l3uddz/unionfs_cleaner) is a script by [l3uddz](https://github.com/l3uddz) that moves all the content in `/mnt/local/Media/` (see [[Paths| Basics: Paths#unionfs_cleaner]]) to cloud storage (e.g. Google Drive) after the folder reaches a size threshold. This was first set during initial install of Cloudbox via the [[settings.yml|First Time Install: Configuring Settings]] file, but can also be changed later (see below). 
 
 
-_UnionFS Cleaner comes preset with a default configuration as related to Cloudbox, and as such, requires no configuration out of the box, for most users. However, on this page we mention a couple configuration settings you may use to customize UnionFS Cleaner per your preferences._
+_UnionFS Cleaner comes preset with default configuration as related to Cloudbox, and as such, requires no configuration out of the box, for most users. However, on this page mentions a couple configuration settings you may use to customize UnionFS Cleaner._
 
 
 ### Cleaner Function
