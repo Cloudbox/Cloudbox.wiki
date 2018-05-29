@@ -155,7 +155,7 @@ There are 2 ways to set this up:
 
 We will assume you are restoring to a new / clean server. 
 
-1. [[Download Cloudbox|First Time Install: User Account Setup]] - Create a user account and login as that user. 
+1. [[User Account Setup]|First Time Install: User Account Setup]] - Create a user account and login as that user. 
 
 1. [[Download Cloudbox|First Time Install: Downloading Cloudbox]] - Install dependencies and download Cloudbox project folder.
 
