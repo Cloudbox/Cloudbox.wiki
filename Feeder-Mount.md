@@ -13,4 +13,4 @@ The following steps will be done on the Plexbox.
    ```
    sudo ansible-playbook cloudbox.yml --skip-tags update-settings --tags mount-feeder
    ```
-3. Your docker containers will all restart and media on Feederbox will be available in Plex. 
+3. Your docker containers will restart and media on Feederbox will be available in Plex (and Emby). 
