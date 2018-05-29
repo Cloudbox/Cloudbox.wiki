@@ -1,4 +1,4 @@
-_Last updated: May 22, 2018._
+_Last updated: May 29, 2018._
 
 ## Basics ##
 1. [[Introduction | Basics: Introduction]]
@@ -53,7 +53,7 @@ _Last updated: May 22, 2018._
 - [[Nextcloud | Extras: Nextcloud]]
 - [[Resilio Sync | Extras: Resilio Sync]]
 - [[Plex Dupefinder | Extras: Plex Dupefinder]] 
-- [[ Heimdall | Extras: Heimdall ]]
+- [[Heimdall | Extras: Heimdall ]]
 
 #### Docs coming soon for ... ####
 - Ombi
@@ -73,7 +73,7 @@ _Last updated: May 22, 2018._
 - [[Cloudbox Ansible Tags|Reference: Cloudbox Ansible Tags]]
 - [[Cloudbox Tools|Reference: Cloudbox Tools]] (work in progress)
 - [[Cloudbox Ports|Reference: Cloudbox Ports]]
-
+- [[Cloudbox Config Files|Reference: Cloudbox Config Files]]
 
 ## Troubleshooting ##
 - [[FAQ]]
