@@ -1,4 +1,4 @@
-Before Cloudbox can be installed, the Ubuntu kernel needs to be updated to 4.10+ (eg 4.13, 4.15, etc).
+Before Cloudbox can be installed, the server needs to be on a kernel version of 4.10+ (you can run `uname -r` to verify).
 
 If you are running Ubuntu Server 16.04 LTS, with HWS Kernel, or Ubuntu Server 18.04 LTS, you can skip this page. 
 
