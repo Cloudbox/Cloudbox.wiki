@@ -77,6 +77,7 @@
 - [[Cloudbox Ansible Tags|Reference: Cloudbox Ansible Tags]]
 - [[Cloudbox Tools|Reference: Cloudbox Tools]] (work in progress)
 - [[Cloudbox Ports|Reference: Cloudbox Ports]]
+- [[Cloudbox Config Files|Reference: Cloudbox Config Files]]
 
 ## Troubleshooting ##
 - [[FAQ]]
