@@ -66,7 +66,7 @@
 1. Click the Settings icon (top right) -> "Server" (top) -> "Library" (left).
 
 1. Set the following:
-   - "Empty trash automatically after every scan": `disabled`
+   - "Empty trash automatically after every scan": `disabled` (Plex Autoscan will take care of this).
    - "Allow media deletion": `enabled`
    - "Generate video preview thumbnails": `never`
    - "Generate chapter thumbnails": `never`
