@@ -31,7 +31,7 @@ _To learn more about UnionFS Cleaner and all the options available, see [https:/
 
 
 
-### Overview of the config.json file
+### Default config.json file
 
 ```json
 
