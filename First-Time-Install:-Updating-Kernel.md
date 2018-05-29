@@ -1,6 +1,6 @@
 Before Cloudbox can be installed, the Ubuntu kernel needs to be updated to 4.10+ (eg 4.13, 4.15, etc).
 
-If you are running Ubuntu Server 16.04 LTS with HWS Kernel or 18.04 LTS, you can skip this page. 
+If you are running Ubuntu Server 16.04 LTS, with HWS Kernel, or Ubuntu Server 18.04 LTS, you can skip this page. 
 
 _Note: You'll need to update the kernel a different way if you are using: [[Scaleway|FAQ#if-you-are-using-a-scaleway-server]] or [[OVH|FAQ#if-you-are-using-an-ovh-server]]._
 
