@@ -86,7 +86,7 @@ _To learn more about UnionFS Cleaner and all the options available, see [https:/
 
    - Note: Make sure there is a comma (`,`) at the end.
 
-1. Set `"local_folder_size":` to specify the max size, in GB (but not less than 2GBs), UnionFS Cleaner will allow the local_folder (i.e. /mnt/local/Media) to get before initiating an upload/move to Google Drive. 
+1. Set `"local_folder_size":` to specify the max size, in GB (but not less than 2GB), UnionFS Cleaner will allow the local_folder (i.e. /mnt/local/Media) to get before initiating an upload/move to Google Drive. 
 
    - Note: Make sure there is a comma (`,`) at the end.
 
