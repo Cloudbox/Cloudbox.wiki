@@ -73,7 +73,7 @@ _To learn more about UnionFS Cleaner and all the options available, see [https:/
 
 
 
-### Modify Upload Threshold
+### Modify Upload Threshold and Interval
 
 
 1. On the server's shell, run the following command:
