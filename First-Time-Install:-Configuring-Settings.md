@@ -144,8 +144,8 @@ To see the information below in a nice-looking table, click [[here|https://pste.
   - `pushover_user_key`: Pushover User Key. Enables notifications to be sent when a backup task starts and finishes (requires both the `Pushover App Token` and the `Pushover User Key`). Default is blank.
 
 
-## 3. Saving Settings ## 
+## 4. Saving Settings ## 
 
-- `Ctrl-x`, `y`, and `enter` to save.
+- <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
 
 
