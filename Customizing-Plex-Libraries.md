@@ -156,7 +156,7 @@ _Note: If you have a separate Plex and Feeder setup, this will be done on the se
        },
        ```
 
-1. `Ctrl-x`, `y`, and `enter` to save.
+1. <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
 
 
 1. Restart Plex Autoscan: `sudo systemctl restart plex_autoscan`
@@ -191,7 +191,7 @@ _Note: If you have a separate Plex and Feeder setup, this will be done on the se
    },
    ```
 
-1. `Ctrl-x`, `y`, and `enter` to save.
+1. <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
 
 1. UnionFS Cleaner will restart itself when it detects config.json has changed.
 
@@ -387,7 +387,7 @@ _Note: If you have a separate Plex and Feeder setup, this will be done on the se
    },
    ```
 
-1. `Ctrl-x`, `y`, and `enter` to save.
+1. <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
 
 1. UnionFS Cleaner will restart itself when it detects config.json has changed.
 
