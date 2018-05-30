@@ -111,7 +111,7 @@ If your server has < 16GB RAM, it's possible Plexdrive is maxing it out (you can
 
   1. Modify the `--max-chunks=250` to something lower (e.g. `--max-chunks=100`).
 
-  1. `Ctrl-x`, `y`, and `enter` to save.
+  1. <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
 
   1. `sudo systemctl daemon-reload`
 
