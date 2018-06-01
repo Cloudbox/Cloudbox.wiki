@@ -1,4 +1,4 @@
-# Getting a Server
+## Getting a Server
 
 You will need a server from a server provider (e.g. Hetzner, kimsufi, OVH, etc) with [Ubuntu Server 16.04 LTS (AMD64)](http://releases.ubuntu.com/xenial/) installed. 
 
@@ -17,9 +17,13 @@ _Note 4: If using Ubuntu Desktop, make sure SSH is pre-installed._
 
 
 ## Tips
->Tips:
->- If you have multiple hard drives on the server (eg. 2 x 4 TB), put them in RAID 0 to maximize space and speed (you don't need redundancy as you can schedule backups of Cloudbox).
->- Set all available space to `/` (remove `/home` and `/data` partitions).
->- Leave ample space in `/boot` (e.g. 4GB).
->- See examples here: https://i.imgur.com/2upULsG.png (Online.net); https://i.imgur.com/GRTjQvt.png and https://i.imgur.com/DtSHczk.png (OVH).
->- When installing the server yourself, select [Install Ubuntu Server with the HWE kernel](https://i.imgur.com/nBCsD9E.png). You can then skip the Kernel updating page in the wiki.
+
+- If you have multiple hard drives on the server (eg. 2 x 4 TB), put them in RAID 0 to maximize space and speed (you don't need redundancy as you can schedule backups of Cloudbox).
+
+- Set all available space to `/` (remove `/home` and `/data` partitions).
+
+- Leave ample space in `/boot` (e.g. 4GB).
+
+- See examples here: https://i.imgur.com/2upULsG.png (Online.net); https://i.imgur.com/GRTjQvt.png and https://i.imgur.com/DtSHczk.png (OVH).
+
+- When installing the server yourself, select [Install Ubuntu Server with the HWE kernel](https://i.imgur.com/nBCsD9E.png). You can then skip the Kernel updating page in the wiki.
