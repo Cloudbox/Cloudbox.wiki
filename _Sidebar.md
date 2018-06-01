@@ -2,19 +2,19 @@
 
 
 ## Basics ##
-1. [[Introduction | Basics: Introduction]]
-1. [[Prerequisites | Basics: Prerequisites]]
-1. [[Cloudbox Install Types| Basics: Cloudbox Install Types]]
-1. [[Paths| Basics: Paths]]
-1. [[Accessing Cloudbox Apps |Basics: Accessing Cloudbox Apps]]
+1. [[Introduction|Basics: Introduction]]
+1. [[Prerequisites|Basics: Prerequisites]]
+1. [[Cloudbox Install Types|Basics: Cloudbox Install Types]]
+1. [[Paths|Basics: Paths]]
+1. [[Accessing Cloudbox Apps|Basics: Accessing Cloudbox Apps]]
 
 
 ## Prerequisites ##
-1. [[Assumptions | Prerequisites: Assumptions]]
-1. [[Prerequisites | Prerequisites: Prerequisites]]
-1. [[Cloudbox Install Types| Prerequisites: Cloudbox Install Types]]
-1. [[Paths| Prerequisites: Paths]]
-1. [[Accessing Cloudbox Apps |Prerequisites: Accessing Cloudbox Apps]]
+1. [[Assumptions|Prerequisites: Assumptions]]
+1. [[Dedicated Server|Prerequisites: Dedicated Server]]
+1. [[Cloudbox Install Types|Prerequisites: Cloudbox Install Types]]
+1. [[Paths|Prerequisites: Paths]]
+1. [[Accessing Cloudbox Apps|Prerequisites: Accessing Cloudbox Apps]]
 
 
 ## First Time Install ##
