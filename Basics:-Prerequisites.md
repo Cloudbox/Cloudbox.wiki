@@ -75,6 +75,10 @@ _Note: Free domain name providers, such as Freenom, do not support wildcard DNS 
 
 4. Save Changes.
 
+## 3. Cloudflare Account
+
+
+
 ## 4. Google Drive Account
 
 Cloudbox stores the media unencrypted in Google Drive and utilizes Plexdrive to access it. So if you want to use another cloud storage provider and/or prefer encryption, Cloudbox may not be for you (see [[FAQ]]). We recommend creating a [G-Suite Business](https://gsuite.google.com/pricing.html) account for larger storage space.
