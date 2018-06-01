@@ -16,7 +16,7 @@
 1. [[Cloud Storage|Prerequisites: Cloud Storage]]
 1. [[Plex|Prerequisites: Plex]] / [[Emby|Prerequisites: Emby]]
 1. [[Cloud Storage|Prerequisites: Cloud Storage]]
-1. [[Accessing Cloudbox Apps|Prerequisites: Accessing Cloudbox Apps]]
+1. [[Preferred Downloading Method|Prerequisites: Preferred Downloading Method]]
 
 
 ## First Time Install ##
