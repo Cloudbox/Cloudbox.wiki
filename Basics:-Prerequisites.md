@@ -48,10 +48,14 @@ _Note 4: If using Ubuntu Desktop, make sure SSH is pre-installed._
 
 ## 3. Domain Name
 
-Cloudbox apps will be accessed via https://appname._yourdomain.com_ (see [[Basics: Accessing Cloudbox Apps]]). To set this app follow the below instructions.
+You will need a paid domain name as Cloudbox apps are accessed via https://appname._yourdomain.com_ (see [[Basics: Accessing Cloudbox Apps]]).
 
-### i. Paid Domain Name (recommended)
+_Note: Free domain name providers, such as Freenom, do not support wildcard DNS settings. Also paid domain names can be had for less than a dollar (see promo deals on various sites)._
+
+**Setup:**
+
 1. Get a domain name from any domain name registry (e.g. Namecheap.com, Godaddy.com, Namesilo.com, etc).
+
 2. Created an A Record for your subdomains with `*` for host and set the value to your server IP address.
 
    | **Type** | **Host** | **Value**                | **TTL**   |
