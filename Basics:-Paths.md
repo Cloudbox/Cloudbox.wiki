@@ -50,7 +50,7 @@ mnt
 
 | Path                   | Purpose                                                                                                                                                            |
 |:---------------------- |:------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| <pre>/mnt/local/Media/</pre>     | <pre> Location of media stored on the server.  <br /><br />  This is the local part of /mnt/unionfs/Media.</pre>                                                                                                                         |
+| <pre>/mnt/local/Media/</pre>     | <pre> Location of media stored on the server.  <br /><br />This is the local part of /mnt/unionfs/Media.</pre>                                                                                                                         |
 | <pre>/mnt/plexdrive/Media/</pre> | <pre> Location of media stored on Google Drive (mounted by Plexdrive) </pre>                                                                                                  |
 | <pre>/mnt/unionfs/Media/</pre>   | <pre> Combined folder of local media ("/mnt/local/Media/") and online media ("/mnt/plexdrive/Media/"). <br /><br /> This is the folder that Plex, Sonarr, and Radarr read when scanning for media.</pre> |
 
