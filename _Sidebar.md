@@ -11,8 +11,8 @@
 
 ## Prerequisites ##
 1. [[Assumptions|Prerequisites: Assumptions]]
-1. [[Dedicated Server|Prerequisites: Dedicated Server]]
-1. [[Domain Name|Prerequisites: Domain Name]]
+1. [[Server|Prerequisites: Server]]
+1. [[Cloudflare|Prerequisites: Cloudflare]]
 1. [[Paths|Prerequisites: Paths]]
 1. [[Accessing Cloudbox Apps|Prerequisites: Accessing Cloudbox Apps]]
 
