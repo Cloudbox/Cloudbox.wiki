@@ -3,9 +3,10 @@
 1. [Assumptions](#1-assumptions)
 2. [Dedicated Server](#2-dedicated-server)
 3. [Domain Name](#3-domain-name)
-4. [Google Drive Account](#4-google-drive-account)
-5. [Plex Account](#5-plex-account)
-6. [Preferred Downloading Method](#6-preferred-downloading-method)
+4. [Cloudflare Account](#4-cloudflare-account)
+5. [Google Drive Account](#5-google-drive-account)
+6. [Plex Account](#6-plex-account)
+7. [Preferred Downloading Method](#7-preferred-downloading-method)
 
 <!-- /TOC -->
 ---
