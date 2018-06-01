@@ -1,3 +1,5 @@
+# Getting a Server
+
 You will need a server from a server provider (e.g. Hetzner, kimsufi, OVH, etc) with [Ubuntu Server 16.04 LTS (AMD64)](http://releases.ubuntu.com/xenial/) installed. 
 
 - Example from Hetzner: 
@@ -14,7 +16,7 @@ _Note 3: If you are setting this up on a home server, make sure you open the rel
 _Note 4: If using Ubuntu Desktop, make sure SSH is pre-installed._
 
 
-
+## Tips
 >Tips:
 >- If you have multiple hard drives on the server (eg. 2 x 4 TB), put them in RAID 0 to maximize space and speed (you don't need redundancy as you can schedule backups of Cloudbox).
 >- Set all available space to `/` (remove `/home` and `/data` partitions).
