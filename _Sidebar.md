@@ -12,7 +12,7 @@
 ## Prerequisites ##
 1. [[Assumptions|Prerequisites: Assumptions]]
 1. [[Dedicated Server|Prerequisites: Dedicated Server]]
-1. [[Cloudbox Install Types|Prerequisites: Cloudbox Install Types]]
+1. [[Domain Name|Prerequisites: Domain Name]]
 1. [[Paths|Prerequisites: Paths]]
 1. [[Accessing Cloudbox Apps|Prerequisites: Accessing Cloudbox Apps]]
 
