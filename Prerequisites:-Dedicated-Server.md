@@ -34,7 +34,7 @@ _Note 4: If using Ubuntu Desktop, make sure SSH is pre-installed._
 
    - Online.net
      
-     ![](https://i.imgur.com/2upULsG.png) 
+     ![](https://i.imgur.com/1rDCs4z.png) 
 
    - OVH
      
