@@ -3,7 +3,6 @@
 
 ## Basics ##
 1. [[Introduction|Basics: Introduction]]
-1. [[Prerequisites|Basics: Prerequisites]]
 1. [[Cloudbox Install Types|Basics: Cloudbox Install Types]]
 1. [[Paths|Basics: Paths]]
 1. [[Accessing Cloudbox Apps|Basics: Accessing Cloudbox Apps]]
