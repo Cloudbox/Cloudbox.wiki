@@ -10,41 +10,40 @@
 <!-- /TOC -->
 ---
 
-## 1. Presumptions
+## 1. Assumptions
 
 Cloudbox assumes you have a basic understanding of Linux, Docker containers, BitTorrent, and Usenet, and are also familiar with Sonarr, Radarr, NZBGet, rTorrent/ruTorrent, and Plex/Emby.
 
-The guides in this wiki are only meant to setup Cloudbox specific settings into the various apps that are installed with Cloudbox (e.g. Sonarr, Radarr, Plex, etc) and are not meant to be a full setup for, or an introduction to, the workings of these apps.
+The guides in this wiki are only meant to setup Cloudbox specific settings into the various apps that are installed with Cloudbox (e.g. Sonarr, Radarr, Plex, etc) and are not meant to be a full setup for, or an introduction to, the workings of these apps. However, you may pickup a few things as you go thru the guides. 
 
-If you wish to learn more about them, you can easily find a ton of guides for them online (e.g. [HTPC Guides](https://www.htpcguides.com), YouTube, etc).
+If you wish to learn more about them in detail, you can easily find a ton of guides for them online (e.g. [HTPC Guides](https://www.htpcguides.com), YouTube, etc).
 
 
 ## 2. Dedicated Server
 
-Get a server hosting company (e.g. Hetzner, kimsufi, OVH, Wholesaleinternet, etc) with [Ubuntu Server 16.04 LTS (AMD64)](http://releases.ubuntu.com/xenial/) installed. 
+You will need a server from a server provider (e.g. Hetzner, kimsufi, OVH, etc) with [Ubuntu Server 16.04 LTS (AMD64)](http://releases.ubuntu.com/xenial/) installed. 
+
+- Example from Hetzner: 
+
+  ![](https://i.imgur.com/DcZAAWM.png)
 
 
-_Note 1: Cloudbox has only been tested to work on on an AMD64 (ie 64 bit Intel and AMD machines). ARM based hardware is not currently supported._
+_Note 1: Cloudbox only supports an x64 (ie AMD64) machines. ARM based hardware is not supported._
 
 _Note 2: If you are using a Scaleway server, read [[this|FAQ#if-you-are-using-a-scaleway-server]]._
 
 _Note 3: If you are setting this up on a home server, make sure you open the relevant [[ports|Reference: Cloudbox Ports]] (eg `80`, `443`, etc) in your [router](https://portforward.com/router.htm)/firewall, before installing Cloudbox._
 
-_Note 4: If using Ubuntu Desktop, make sure SSH is installed._
+_Note 4: If using Ubuntu Desktop, make sure SSH is pre-installed._
+
+
 
 >Tips:
->- If you have multiple hard drives on the server (eg. 2 x 4 TB), put them in RAID 0 to maximize space and speed (you don't need redundancy as Cloudbox can backup on a schedule).
->- set all available space to `/` (remove `/home` and `/data` partitions).
+>- If you have multiple hard drives on the server (eg. 2 x 4 TB), put them in RAID 0 to maximize space and speed (you don't need redundancy as you can schedule backups of Cloudbox).
+>- Set all available space to `/` (remove `/home` and `/data` partitions).
 >- Leave ample space in `/boot` (e.g. 4GB).
->- See examples here: https://i.imgur.com/2upULsG.png (Online.net); https://i.imgur.com/GRTjQvt.png  and https://i.imgur.com/DtSHczk.png (OVH).
-
-- When installing the server yourself, select `Install Ubuntu Server with the HWE kernel`. 
-
-  ![](https://i.imgur.com/nBCsD9E.png)
-
-- Example from Hetzner: 
-
-  ![](https://i.imgur.com/DcZAAWM.png)
+>- See examples here: https://i.imgur.com/2upULsG.png (Online.net); https://i.imgur.com/GRTjQvt.png and https://i.imgur.com/DtSHczk.png (OVH).
+>-When installing the server yourself, select `Install Ubuntu Server with the HWE kernel`. You can then skip the Kernel updating page in the wiki. See: https://i.imgur.com/nBCsD9E.png.
 
 
 ## 3. Domain Name
