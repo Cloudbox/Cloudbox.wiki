@@ -1,6 +1,6 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:1 -->
 
-1. [Presumptions](#1-presumptions)
+1. [Assumptions](#1-assumptions)
 2. [Dedicated Server](#2-dedicated-server)
 3. [Domain Name](#3-domain-name)
 4. [Google Drive Account](#4-google-drive-account)
