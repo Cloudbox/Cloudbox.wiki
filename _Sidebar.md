@@ -14,6 +14,8 @@
 1. [[Server|Prerequisites: Server]]
 1. [[Cloudflare|Prerequisites: Cloudflare]]
 1. [[Cloud Storage|Prerequisites: Cloud Storage]]
+1. [[Plex|Prerequisites: Plex]] / [[Emby|Prerequisites: Emby]]
+1. [[Cloud Storage|Prerequisites: Cloud Storage]]
 1. [[Accessing Cloudbox Apps|Prerequisites: Accessing Cloudbox Apps]]
 
 
