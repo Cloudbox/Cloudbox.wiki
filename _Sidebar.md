@@ -10,7 +10,7 @@
 
 
 ## Prerequisites ##
-1. [[Introduction | Prerequisites: Introduction]]
+1. [[Assumptions | Prerequisites: Assumptions]]
 1. [[Prerequisites | Prerequisites: Prerequisites]]
 1. [[Cloudbox Install Types| Prerequisites: Cloudbox Install Types]]
 1. [[Paths| Prerequisites: Paths]]
