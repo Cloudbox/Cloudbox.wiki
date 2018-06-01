@@ -40,6 +40,6 @@ _Note 4: If using Ubuntu Desktop, make sure SSH is pre-installed._
      
      ![](https://i.imgur.com/GRTjQvt.png) 
 
-     ![](https://i.imgur.com/DtSHczk.png) 
+     ![](https://i.imgur.com/UqR2GCv.png) 
 
 
