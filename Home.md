@@ -10,6 +10,7 @@ _Last updated: Jun 1, 2018._
 ## Prerequisites ##
 1. [[Assumptions|Prerequisites: Assumptions]]
 1. [[Server|Prerequisites: Server]]
+1. [[Domain Name|Prerequisites: Domain Name]]
 1. [[Cloudflare|Prerequisites: Cloudflare]]
 1. [[Cloud Storage|Prerequisites: Cloud Storage]]
 1. [[Plex|Prerequisites: Plex]] / [[Emby|Prerequisites: Emby]] - Account
