@@ -1,11 +1,20 @@
 _Last updated: Jun 1, 2018._
 
 ## Basics ##
-1. [[Introduction | Basics: Introduction]]
-1. [[Prerequisites | Basics: Prerequisites]]
-1. [[Cloudbox Install Types| Basics: Cloudbox Install Types]]
-1. [[Paths| Basics: Paths]]
-1. [[Accessing Cloudbox Apps |Basics: Accessing Cloudbox Apps]]
+1. [[Introduction|Basics: Introduction]]
+1. [[Cloudbox Install Types|Basics: Cloudbox Install Types]]
+1. [[Paths|Basics: Paths]]
+1. [[Accessing Cloudbox Apps|Basics: Accessing Cloudbox Apps]]
+
+
+## Prerequisites ##
+1. [[Assumptions|Prerequisites: Assumptions]]
+1. [[Server|Prerequisites: Server]]
+1. [[Cloudflare|Prerequisites: Cloudflare]]
+1. [[Cloud Storage|Prerequisites: Cloud Storage]]
+1. [[Plex|Prerequisites: Plex]] / [[Emby|Prerequisites: Emby]] - Account
+1. [[Preferred Downloading Method|Prerequisites: Preferred Downloading Method]]
+
 
 ## First Time Install ##
 
