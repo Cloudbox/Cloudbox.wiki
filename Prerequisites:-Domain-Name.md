@@ -1,12 +1,11 @@
-You will need a paid domain name as Cloudbox apps are accessed via https://appname._yourdomain.com_ (see [[Basics: Accessing Cloudbox Apps]]).
+1. Get a domain name: 
 
-_Note: Free domain name providers, such as Freenom, do not support wildcard DNS settings. Also, paid domain name are not that expensive; some can be had for less than a dollar (see promo deals on various sites)._
+   Since Cloudbox apps are accessed via https://appname._yourdomain.com_, you will need to get a paid domain name from any domain name registry (e.g. Namecheap.com, Godaddy.com, Namesilo.com, etc). 
 
-**Setup:**
+   _Note: Free domain name providers, such as Freenom, do not support wildcard DNS settings. Also, paid domain name are not that expensive; some can be had for less than a dollar (see promo deals on various sites)._
 
-1. Get a domain name from any domain name registry (e.g. Namecheap.com, Godaddy.com, Namesilo.com, etc).
 
-2. Created an A Record for your subdomains with `*` for host and set the value to your server IP address.
+- Created an A Record for your subdomains with `*` for host and set the value to your server IP address.
 
    | **Type** | **Host** | **Value**                | **TTL**   |
    | -------- |:-------- | ------------------------ |:--------- |
