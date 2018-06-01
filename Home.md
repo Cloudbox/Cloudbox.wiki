@@ -1,4 +1,4 @@
-_Last updated: May 29, 2018._
+_Last updated: Jun 1, 2018._
 
 ## Basics ##
 1. [[Introduction | Basics: Introduction]]
