@@ -5,7 +5,7 @@
    _Note: Free domain name providers, such as Freenom, do not support wildcard DNS settings. Also, paid domain name are not that expensive; some can be had for less than a dollar (see promo deals on various sites)._
 
 
-- Created an A Record for your subdomains with `*` for host and set the value to your server IP address.
+2. Created an A Record for your subdomains with `*` for host and set the value to your server IP address.
 
    | **Type** | **Host** | **Value**                | **TTL**   |
    | -------- |:-------- | ------------------------ |:--------- |
