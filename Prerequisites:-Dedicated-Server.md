@@ -18,11 +18,11 @@ _Note 4: If using Ubuntu Desktop, make sure SSH is pre-installed._
 
 ## Tips
 
-Ubuntu Install:
+### Ubuntu Install:
 - When installing the server yourself, select [Install Ubuntu Server with the HWE kernel](https://i.imgur.com/nBCsD9E.png). You can then skip the Kernel updating page in the wiki.
 
 
-Partitioning: 
+### Partitioning: 
 - If you have multiple hard drives on the server (eg. 2 x 4 TB), put them in RAID 0 to maximize space and speed (you don't need redundancy as you can schedule backups of Cloudbox).
 
 - Set all available space to `/` (remove `/home` and `/data` partitions).
