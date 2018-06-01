@@ -28,7 +28,7 @@ You will need a server from a server provider (e.g. Hetzner, kimsufi, OVH, etc) 
   ![](https://i.imgur.com/DcZAAWM.png)
 
 
-_Note 1: Cloudbox only supports an x64 (ie AMD64) machines. ARM based hardware is not supported._
+_Note 1: Cloudbox only supports a x64 (ie AMD64) machines. ARM based hardware is not supported._
 
 _Note 2: If you are using a Scaleway server, read [[this|FAQ#if-you-are-using-a-scaleway-server]]._
 
