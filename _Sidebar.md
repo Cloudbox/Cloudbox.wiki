@@ -13,7 +13,7 @@
 1. [[Assumptions|Prerequisites: Assumptions]]
 1. [[Server|Prerequisites: Server]]
 1. [[Cloudflare|Prerequisites: Cloudflare]]
-1. [[Paths|Prerequisites: Paths]]
+1. [[Cloud Storage|Prerequisites: Cloud Storage]]
 1. [[Accessing Cloudbox Apps|Prerequisites: Accessing Cloudbox Apps]]
 
 
