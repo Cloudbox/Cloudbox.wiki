@@ -43,7 +43,7 @@ _Note 4: If using Ubuntu Desktop, make sure SSH is pre-installed._
 >- Set all available space to `/` (remove `/home` and `/data` partitions).
 >- Leave ample space in `/boot` (e.g. 4GB).
 >- See examples here: https://i.imgur.com/2upULsG.png (Online.net); https://i.imgur.com/GRTjQvt.png and https://i.imgur.com/DtSHczk.png (OVH).
->-When installing the server yourself, select `Install Ubuntu Server with the HWE kernel`. You can then skip the Kernel updating page in the wiki. See: https://i.imgur.com/nBCsD9E.png.
+>- When installing the server yourself, select `Install Ubuntu Server with the HWE kernel`. You can then skip the Kernel updating page in the wiki. See: https://i.imgur.com/nBCsD9E.png.
 
 
 ## 3. Domain Name
