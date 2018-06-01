@@ -73,31 +73,6 @@ _Note: Free domain name providers, such as Freenom, do not support wildcard DNS 
 
    ![](http://i.imgur.com/I7h5jSs.png)
 
-### ii. Free Domain Name (via freenom.com)
-
-**Update:** Freenom has pushed an update to their site which has broken the ability to register new domain names. So it may or may not work for you.
-
-1. Visit http://www.freenom.com, create a free account, and find a domain name to register.
-2. Go to "Services" > "My Domains" > "Manage Domain" > "Manage Freenom DNS".
-3. Add these A Records, with "Target" being your server IP address (wildcard DNS is not allowed at Freenom).
-
-    |   **Name**   | **Type** | **TTL** |        **Target**        |
-    | ------------ | -------- | ------- | ------------------------ |
-    | jackett      | A        | 14440   | _your server ip address_ |
-    | nzbget       | A        | 14440   | _your server ip address_ |
-    | nzbhydra     | A        | 14440   | _your server ip address_ |
-    | organizr     | A        | 14440   | _your server ip address_ |
-    | plex         | A        | 14440   | _your server ip address_ |
-    | plexpy       | A        | 14440   | _your server ip address_ |
-    | plexrequests | A        | 14440   | _your server ip address_ |
-    | portainer    | A        | 14440   | _your server ip address_ |
-    | radarr       | A        | 14440   | _your server ip address_ |
-    | rutorrent    | A        | 14440   | _your server ip address_ |
-    | sonarr       | A        | 14440   | _your server ip address_ |
-
-
-   _Note: If you have a separate Plex and Feeder setup, you will need to create A Records for both IP addresses (Plex and Feeder boxes) and set them to their respective subdomains._
-
 
 4. Save Changes.
 
