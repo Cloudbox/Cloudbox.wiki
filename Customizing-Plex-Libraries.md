@@ -45,6 +45,8 @@ If you would like to have custom libraries in Plex, you may do so with this guid
 > │   └── Movies-Kids
 > ├── Music
 > └── TV
+>     ├── TV
+>     └── TV-4K
 > ```
 >
 > "Movies/Movies" is my main movies folder (mostly Hollywood films and a few misc foreign ones). <br />
