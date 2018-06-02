@@ -80,11 +80,14 @@ ARM is not supported.
 
 1. Under "ADVANCED OPTIONS", click "SHOW".
 
-1. Under "BOOTSCRIPT", select `x86_64 4.10.8 docker #1`.
+1. Set "ENABLE LOCAL BOOT" to `off`. 
 
-   ![](https://i.imgur.com/MrgL8mN.png)
+   ![](https://i.imgur.com/3U3G8eP.png)
 
-   ![](https://i.imgur.com/8cfqjnR.png)
+
+1. Click the "BOOTSCRIPT" link and select one above > 4.10.
+
+   ![](https://i.imgur.com/xiI51LS.png)
 
 1. Start the server.
 
