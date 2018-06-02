@@ -4,7 +4,7 @@ _Note: Cloudbox does not enable CDN/Proxy by default, you may do so on your own.
 
 The steps below will take you through setting up your Cloudflare account.
 
-## Signup
+## Signing-Up
 
 1. Sign up for a free [Cloudflare](https://www.cloudflare.com/) account. 
 
@@ -20,6 +20,7 @@ The steps below will take you through setting up your Cloudflare account.
 
        ![](https://i.imgur.com/a7DMp0I.png)
 
+## Setup
 
 1. Go to [Cloudflare.com](https://www.cloudflare.com/). 
 
