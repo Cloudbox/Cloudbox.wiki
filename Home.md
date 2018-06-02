@@ -1,4 +1,4 @@
-_Last updated: Jun 1, 2018._ <br /><br />
+_Last updated: Jun 1, 2018._ 
 
 Note: Heavy reorganization of "Prerequisites" section in progress. 
 Other pages are being made or edited as well.
