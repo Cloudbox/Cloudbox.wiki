@@ -40,11 +40,9 @@ If you would like to have custom libraries in Plex, you may do so with this guid
 > Media
 > ├── Movies
 > │   ├── Movies
-> │   ├── Movies-3D
+> │   ├── Movies-4K
 > │   ├── Movies-Anime
-> │   ├── Movies-Kids
-> │   ├── Movies-Remux-HD
-> │   └── Movies-Remux-UHD
+> │   └── Movies-Kids
 > ├── Music
 > └── TV
 > ```
