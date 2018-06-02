@@ -1,4 +1,5 @@
-_Last updated: Jun 1, 2018._
+_Last updated: Jun 1, 2018._ 
+Update: Heavy reorganization with "Prerequisites" in progress. 
 
 ## Basics ##
 1. [[Introduction|Basics: Introduction]]
