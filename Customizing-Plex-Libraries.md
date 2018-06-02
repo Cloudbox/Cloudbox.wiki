@@ -44,10 +44,7 @@ If you would like to have custom libraries in Plex, you may do so with this guid
 > │   ├── Movies-Anime
 > │   ├── Movies-Kids
 > │   ├── Movies-Remux-HD
-> │   ├── Movies-Remux-UHD
-> │   ├── Other-Documentaries
-> │   ├── Other-FanFilms
-> │   └── Other-Standup-Comedy
+> │   └── Movies-Remux-UHD
 > ├── Music
 > └── TV
 > ```
