@@ -57,7 +57,7 @@
 - [Nextcloud](#nextcloud)
 	- [Backup/Restore DB](#backuprestore-db)
 - [Misc](#misc)
-        - [JSON Format Errors](#json-format-errors)
+   - [JSON Format Errors](#json-format-errors)
 
 <!-- /TOC -->
 
