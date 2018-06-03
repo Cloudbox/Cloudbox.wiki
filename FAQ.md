@@ -48,6 +48,7 @@
 	- [Plex Autoscan error with metadata item id](#plex-autoscan-error-with-metadata-item-id)
 	- [Purpose of a Control File in Plex Autoscan](#purpose-of-a-control-file-in-plex-autoscan)
 - [UnionFS Cleaner](#unionfs-cleaner)
+- [Cloudplow](#cloudplow)
 - [Sonarr / Radarr](#sonarr-radarr)
 	- [Importing your previous Sonarr and Radarr database.](#importing-your-previous-sonarr-or-radarr-database)
 - [ruTorrent](#rutorrent)
@@ -893,6 +894,18 @@ TLDR: Plex Autoscan will not remove deleted media out of Plex without it.
 # UnionFS Cleaner
 
 See [[UnionFS Cleaner]].
+
+# Cloudplow
+
+## Stuck on "Waiting for running upload to finish before proceeding..."
+
+This happens when an upload task was forcefully aborted and it left a lock file to prevent multiple uploads.
+
+To fix this, run this command:
+
+```
+rm -rf /opt/cloudplow/locks/*
+```
 
 
 # Sonarr / Radarr
