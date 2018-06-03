@@ -56,7 +56,8 @@
 	- [To change your ruTorrent password after installation](#to-change-your-rutorrent-password-after-installation)
 - [Nextcloud](#nextcloud)
 	- [Backup/Restore DB](#backuprestore-db)
-
+- [Misc](#misc)
+        - [JSON Format Errors](#json-format-errors)
 
 <!-- /TOC -->
 
@@ -995,3 +996,67 @@ And restoring it back:
 cat nextcloud_backup.sql | docker exec -i mariadb /usr/bin/mysql -u root --password=password321 nextcloud
 
 ```
+
+# Misc
+
+## JSON Format Errors
+
+**Tip #14 :  JSON Format Errors**
+
+Summary:  Invalid JSON format of config files causes scripts to break. 
+
+Details: Any type of Python or script error that mentions an issue with the config or JSON, is usually due to an incorrect JSON format in your config file.  
+
+Examples:
+```
+Traceback (most recent call last):
+  File "scan.py", line 52, in <module>
+    conf.load()
+  File "/opt/plex_autoscan/config.py", line 157, in load
+    cfg = self.upgrade(json.load(fp))
+  File "/usr/lib/python2.7/json/__init__.py", line 291, in load
+    **kw)
+  File "/usr/lib/python2.7/json/__init__.py", line 339, in loads
+    return _default_decoder.decode(s)
+  File "/usr/lib/python2.7/json/decoder.py", line 364, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/usr/lib/python2.7/json/decoder.py", line 380, in raw_decode
+    obj, end = self.scan_once(s, idx)
+ValueError: Expecting , delimiter: line 20 column 2 (char 672)
+```
+
+```
+Traceback (most recent call last):
+  File "/opt/plex_autoscan/scan.py", line 52, in <module>
+    conf.load()
+  File "/opt/plex_autoscan/config.py", line 157, in load
+    cfg = self.upgrade(json.load(fp))
+  File "/usr/lib/python2.7/json/init.py", line 291, in load
+    **kw)
+  File "/usr/lib/python2.7/json/init.py", line 339, in loads
+    return _default_decoder.decode(s)
+  File "/usr/lib/python2.7/json/decoder.py", line 364, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/usr/lib/python2.7/json/decoder.py", line 382, in raw_decode
+    raise ValueError("No JSON object could be decoded")
+ValueError: No JSON object could be decoded
+```
+
+Fixes:
+
+1. Take the JSON file and paste it at https://jsonformatter.curiousconcept.com/ and click `process`. This will tell you what the issue is and fix it for you.
+
+   or
+
+2. Run:  
+
+   ```
+   jq '.' config.json
+   ```
+
+   If there are no issues, it will simply dump out the full json file. If there are issues, you will get a message like this: 
+
+   ```
+   parse error: Expected separator between values at line 7, column 10
+   ```
+
