@@ -1001,11 +1001,7 @@ cat nextcloud_backup.sql | docker exec -i mariadb /usr/bin/mysql -u root --passw
 
 ## JSON Format Errors
 
-**Tip #14 :  JSON Format Errors**
-
-Summary:  Invalid JSON format of config files causes scripts to break. 
-
-Details: Any type of Python or script error that mentions an issue with the config or JSON, is usually due to an incorrect JSON format in your config file.  
+Any type of Python or script error that mentions an issue with the config or JSON, is usually due to an incorrect JSON format in your config file.  
 
 Examples:
 ```
