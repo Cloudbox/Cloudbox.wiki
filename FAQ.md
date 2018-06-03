@@ -14,7 +14,7 @@
 	- [Does Cloudbox support encryption data on Google Drive?](#does-cloudbox-support-encryption-data-on-google-drive)
 	- [Why does Cloudbox not support encryption data on Google Drive?](#why-does-cloudbox-not-support-encryption-data-on-google-drive)
 	- [Does Cloudbox support any other cloud storage provider other than Google Drive?](#does-cloudbox-support-any-other-cloud-storage-provider-other-than-google-drive)
-- [Installing Cloudbox](#installing-cloudbox)
+- [Cloudbox Install](#cloudbox-install)
 	- [If you cloned the script as USER1 but installed as USER2](#if-you-cloned-the-script-as-user1-but-installed-as-user2)
 	- [Error while fetching server API version](#error-while-fetching-server-api-version)
 	- [403 Client Error: Forbidden: endpoint with name \<container name\> already exists in network \<network name\>](#403-client-error-forbidden-endpoint-with-name-container-name-already-exists-in-network-network-name)
@@ -306,7 +306,7 @@ Note: You may be able to modify Cloudbox to use encrypted data stored on the clo
 Not OOB. But you can use Rclone mount instead of Plexdrive, which is Google Drive only, for your cloud storage provider.
 
 
-# Installing Cloudbox
+# Cloudbox Install
 
 
 ## If you cloned the script as USER1 but installed as USER2
@@ -622,6 +622,11 @@ fatal: [localhost]: FAILED! => {"changed": true, "cmd": "tar --exclude='./plex/L
 ```
 
 If this occurs, simply rerun the backup again. You may need to start up the docker containers manually after it completes (run `docker ps -a` to see what containers are still stopped).  
+
+
+## Backup.lock
+
+
 
 
 # Rclone
