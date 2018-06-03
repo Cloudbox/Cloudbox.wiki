@@ -4,6 +4,8 @@ These are FAQs that are now obsolete to do some fixes/tweaks and are just here f
 	- ["No package matching 'unrar' is available" ](#no-package-matching-unrar-is-available)
 	- [Misc SSL Errors During Install](#misc-ssl-errors-during-install)
 	- [apt-get Gets Stuck at 0% Because of IPv6](#apt-get-gets-stuck-at-0-because-of-ipv6)
+- [Cloudbox Backup](#cloudbox-backup)
+   - [Error: File changed as we read it](#error-file-changed-as-we-read-it)
 - [Plex](#plex)
 	- [Missing Thumbnails in Plex (due to http/https redirect errors)](#missing-thumbnails-in-plex-due-to-httphttps-redirect-errors)
 	- [Update WebTools](#update-webtools)
@@ -102,6 +104,20 @@ echo 'Acquire::ForceIPv4 "true";' | sudo tee /etc/apt/apt.conf.d/99force-ipv4
 ```
 
 Retry install.
+
+# Cloudbox Backup
+
+## Error: File changed as we read it
+
+When backup occurs, it shut's down all running Docker containers and apps. If you were to start them before backup completed and something was modified within the /opt folder, you'd get a message like this: 
+
+```
+fatal: [localhost]: FAILED! => {"changed": true, "cmd": "tar --exclude='./plex/Library/Application Support/Plex Media Server/Cache/PhotoTranscoder' --ignore-failed-read -cf '/home/seed/Backups/Cloudbox/Feeder/cloudbox.tar' -C /opt .", "delta": "0:06:15.552758", "end": "2018-05-22 13:06:43.735333", "msg": "non-zero return code", "rc": 1, "start": "2018-05-22 13:00:28.182575", "stderr": "tar: ./radarr: file changed as we read it", "stderr_lines": ["tar: ./radarr: file changed as we read it"], "stdout": "", "stdout_lines": []}
+
+```
+
+If this occurs, simply rerun the backup again. You may need to start up the docker containers manually after it completes (run `docker ps -a` to see what containers are still stopped).  
+
 
 
 # Plex
