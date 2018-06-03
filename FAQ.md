@@ -1004,7 +1004,8 @@ cat nextcloud_backup.sql | docker exec -i mariadb /usr/bin/mysql -u root --passw
 Any type of Python or script error that mentions an issue with the config or JSON, is usually due to an incorrect JSON format in your config file.  
 
 Examples:
-```
+
+```python
 Traceback (most recent call last):
   File "scan.py", line 52, in <module>
     conf.load()
@@ -1021,7 +1022,7 @@ Traceback (most recent call last):
 ValueError: Expecting , delimiter: line 20 column 2 (char 672)
 ```
 
-```
+```python
 Traceback (most recent call last):
   File "/opt/plex_autoscan/scan.py", line 52, in <module>
     conf.load()
