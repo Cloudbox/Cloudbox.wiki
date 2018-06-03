@@ -614,21 +614,35 @@ If the Suitarr docker image has been updated (e.g. Cloudbox update) and now you 
 
 # Cloudbox Backup
 
-## Error: File changed as we read it
 
-When backup occurs, it shut's down all running Docker containers and apps. If you were to start them before backup completed and something was modified within the /opt folder, you'd get a message like this: 
+## "A Backup task is currently in progress. Please wait for it to complete."
+
+
+If you try to run any CB task and get this message:
 
 ```
-fatal: [localhost]: FAILED! => {"changed": true, "cmd": "tar --exclude='./plex/Library/Application Support/Plex Media Server/Cache/PhotoTranscoder' --ignore-failed-read -cf '/home/seed/Backups/Cloudbox/Feeder/cloudbox.tar' -C /opt .", "delta": "0:06:15.552758", "end": "2018-05-22 13:06:43.735333", "msg": "non-zero return code", "rc": 1, "start": "2018-05-22 13:00:28.182575", "stderr": "tar: ./radarr: file changed as we read it", "stderr_lines": ["tar: ./radarr: file changed as we read it"], "stdout": "", "stdout_lines": []}
+TASK [sanity_check : Fail when backup.lock exists] *******************************************************************************************************************************
+Sunday 03 June 2018  21:24:05 +0200 (0:00:00.337)       0:00:01.917 ***********
+fatal: [localhost]: FAILED! => {"changed": false, "msg": "A Backup task is currently in progress. Please wait for it to complete."}
+	to retry, use: --limit @/home/seed/cloudbox/cloudbox.retry
+
+PLAY RECAP ***********************************************************************************************************************************************************************
+localhost                  : ok=3    changed=0    unreachable=0    failed=1
 
 ```
 
-If this occurs, simply rerun the backup again. You may need to start up the docker containers manually after it completes (run `docker ps -a` to see what containers are still stopped).  
+This means that:
+ 
+  - A backup is taking place, so you will need to wait for it to complete, before running any other task.
+  <br /><br /> or
+  - A backup didnt complete properly (e.g. forced quit), and so backup task was unable to remove the backup.lock file. 
 
+    To fix this, run simply remove the backup.lock file:
 
-## Backup.lock
-
-
+    ```
+    cd ~/cloudbox
+    rm backup.lock
+    ```
 
 
 # Rclone
