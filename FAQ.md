@@ -49,6 +49,7 @@
 	- [Purpose of a Control File in Plex Autoscan](#purpose-of-a-control-file-in-plex-autoscan)
 - [UnionFS Cleaner](#unionfs-cleaner)
 - [Cloudplow](#cloudplow)
+	- [Importing your previous Sonarr and Radarr database.](#stuck-on-waiting-for-running-upload-to-finish-before-proceeding)
 - [Sonarr / Radarr](#sonarr-radarr)
 	- [Importing your previous Sonarr and Radarr database.](#importing-your-previous-sonarr-or-radarr-database)
 - [ruTorrent](#rutorrent)
