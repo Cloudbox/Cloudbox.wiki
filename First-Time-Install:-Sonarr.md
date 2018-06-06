@@ -155,7 +155,7 @@
 
 1. Your settings will look like this:
 
-    ![Sonarr ruTorrent Downloader](https://i.imgur.com/GBW7jRO.png)
+   ![Sonarr ruTorrent Downloader](https://i.imgur.com/GBW7jRO.png)
 
 1. Click "Save" to add ruTorrent.
 
@@ -169,11 +169,11 @@ After adding in your favorite [[indexers| Basics: Prerequisites#6-preferred-down
 
 1. Click "Settings" -> "Indexers".
 
-1. Click Add Indexer (`+`).
+2. Click Add Indexer (`+`).
 
-1. Select "Newznab".  
+3. Select "Newznab".  
 
-1. Add the following:
+4. Add the following:
 
    1. Name: NZB Hydra
 
@@ -189,11 +189,11 @@ After adding in your favorite [[indexers| Basics: Prerequisites#6-preferred-down
 
    1. Additional Parameters: _Leave Blank_
 
-1. Your settings will look like this:
+5. Your settings will look like this:
 
     ![Sonarr NZBHydra](https://i.imgur.com/lQeKy7w.png)
 
-1. Click "Save" to add NZBHydra.
+6. Click "Save" to add NZBHydra.
 
 Note: The "Test" will keep failing until you add an indexer in [[NZBHydra|First-Time-Install: NZBHydra]].
 
