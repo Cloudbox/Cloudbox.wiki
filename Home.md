@@ -14,7 +14,7 @@ Other pages are being made or edited as well.
 1. [[Assumptions|Prerequisites: Assumptions]]
 1. [[Server|Prerequisites: Server]]
 1. [[Domain Name|Prerequisites: Domain Name]]
-1. [[Cloudflare|Prerequisites: Cloudflare]]
+1. [[Cloudflare|Prerequisites: Cloudflare]] (optional, but recommended)
 1. [[Cloud Storage|Prerequisites: Cloud Storage]]
 1. [[Plex|Prerequisites: Plex]] / [[Emby|Prerequisites: Emby]] - Account
 1. [[Preferred Downloading Method|Prerequisites: Preferred Downloading Method]]
