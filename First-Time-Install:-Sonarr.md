@@ -52,7 +52,7 @@
 1. Set your preferred naming format (you can use the ones mentioned below). 
 
    <details>
-   <summary>Plex's Naming Preference</summary> 
+   <summary>Plex's Naming Preference</summary> <br />
    
       Example: <br /> 
       `/Gotham/Season 01/Gotham - s01e01 - Pilot.mkv`
@@ -77,7 +77,7 @@
 
 
    <details>
-   <summary>Desimaniac's Naming Preference</summary> 
+   <summary>Desimaniac's Naming Preference</summary> <br />
    
       Example:  <br />
       `/Gotham/Season 01/Gotham.S01E01.1080p.BluRay.x264-DEMAND.mkv`
