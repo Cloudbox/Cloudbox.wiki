@@ -931,6 +931,12 @@ To fix this, run this command:
 rm -rf /opt/cloudplow/locks/*
 ```
 
+or
+
+```
+sudo systemctl restart cloudplow
+```
+
 
 # Sonarr / Radarr
 
