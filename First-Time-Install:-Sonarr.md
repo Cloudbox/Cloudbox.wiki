@@ -51,37 +51,39 @@
 
 1. Set your preferred naming format (you can use the ones mentioned below). 
 
-   >   ### Plex's Naming Style
-   >
-   >   https://support.plex.tv/articles/200220687-naming-series-season-based-tv-shows/
-   >
-   >   Example: <br /> 
-   >   /Gotham/Season 01/Gotham - s01e01 - Pilot.mkv
-   >
-   >   Standard Episode Format: <br />
-   >   {Series Title} - s{season:00}e{episode:00} - {Episode Title}
-   >
-   >   Anime Episode Format: <br />
-   >   {Series Title} - s{season:00}e{episode:00} - {Episode Title}
-   >
-   >   Daily Episode Format: <br />
-   >   {Series Title} - {Air-Date} - {Episode Title}
-   >
-   >   Season Folder Format: <br />
-   >   Season {season:00}
-   >
-   >   Multi-Episode Style: <br />
-   >   Prefixed Range
-   <br />
+   <details>
+   <summary>Plex's Naming Preference</summary> 
    
-   >   ### Desimaniac's Naming Style
-   >   
-   >   https://github.com/desimaniac/docs/blob/master/my_sonarr_and_radarr_naming_preferences.md
-   >
-   >   Example:  <br />
-   >   /Gotham/Season 01/Gotham.S01E01.1080p.BluRay.x264-DEMAND.mkv
+      Example: <br /> 
+      `/Gotham/Season 01/Gotham - s01e01 - Pilot.mkv`
    
+      Standard Episode Format: <br />
+      `{Series Title} - s{season:00}e{episode:00} - {Episode Title}`
+   
+      Anime Episode Format: <br />
+      `{Series Title} - s{season:00}e{episode:00} - {Episode Title}`
+   
+      Daily Episode Format: <br />
+      `{Series Title} - {Air-Date} - {Episode Title}`
+   
+      Season Folder Format: <br />
+      `Season {season:00}`
+   
+      Multi-Episode Style: <br />
+      `Prefixed Range`
 
+      Ref: https://support.plex.tv/articles/200220687-naming-series-season-based-tv-shows/  <br />
+   </details>
+
+
+   <details>
+   <summary>Desimaniac's Naming Preference</summary> 
+   
+      Example:  <br />
+      `/Gotham/Season 01/Gotham.S01E01.1080p.BluRay.x264-DEMAND.mkv`
+   
+      ref: https://github.com/desimaniac/docs/blob/master/my_sonarr_and_radarr_naming_preferences.md
+   </details>
 
 1. Disable "Analyse video files".
 
