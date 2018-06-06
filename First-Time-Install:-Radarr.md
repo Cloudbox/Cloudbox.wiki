@@ -54,27 +54,32 @@
 
 1. Set your preferred naming format (you can use the ones mentioned below). 
 
-   >   ### Plex's Naming Style
-   >
-   >   https://support.plex.tv/articles/200381023-naming-movie-files/
-   >
-   >   Example: <br /> 
-   >   /Guardians of the Galaxy (2014)/Guardians of the Galaxy (2014).mkv
-   >
-   >   Standard Movie Format: <br />
-   >   {Movie Title} ({Release Year})
-   >
-   >   Movie Folder Format: <br />
-   >   {Movie Title} ({Release Year})
-   <br />
+   <details>
+   <summary>Plex's Naming Preference</summary> <br />
    
-   >   ### Desimaniac's Naming Style
-   >   
-   >   https://github.com/desimaniac/docs/blob/master/my_sonarr_and_radarr_naming_preferences.md
-   >
-   >   Example: <br /> 
-   >   /Guardians of the Galaxy (2014)/Guardians.of.the.Galaxy.2014.1080p.BluRay.x264-SPARKS.mkv
+      Example: <br /> 
+      `/Guardians of the Galaxy (2014)/Guardians of the Galaxy (2014).mkv`
    
+      Standard Movie Format: <br />
+      `{Movie Title} ({Release Year})`
+   
+      Movie Folder Format: <br />
+      `{Movie Title} ({Release Year})`
+   
+      Ref: https://support.plex.tv/articles/200381023-naming-movie-files/  <br />
+   </details>
+
+
+   <details>
+   <summary>Desimaniac's Naming Preference</summary> <br />
+   
+      Example:  <br />
+      `/Guardians of the Galaxy (2014)/Guardians.of.the.Galaxy.2014.1080p.BluRay.x264-SPARKS.mkv`
+   
+      ref: https://github.com/desimaniac/docs/blob/master/my_sonarr_and_radarr_naming_preferences.md
+   </details>
+
+
 1. Disable "Analyse video files".
 
 1. Click "Save".
