@@ -12,7 +12,7 @@
 	- [Freenom email](#freenom-email)
 - [Cloud Storage](#cloud-storage)
 	- [Does Cloudbox support encryption data on Google Drive?](#does-cloudbox-support-encryption-data-on-google-drive)
-	- [Why does Cloudbox not support encryption data on Google Drive?](#why-does-cloudbox-not-support-encryption-data-on-google-drive)
+	- [Why does Cloudbox not supporgt encryption data on Google Drive?](#why-does-cloudbox-not-support-encryption-data-on-google-drive)
 	- [Does Cloudbox support any other cloud storage provider other than Google Drive?](#does-cloudbox-support-any-other-cloud-storage-provider-other-than-google-drive)
 - [Cloudbox Install](#cloudbox-install)
 	- [If you cloned the script as USER1 but installed as USER2](#if-you-cloned-the-script-as-user1-but-installed-as-user2)
@@ -381,6 +381,7 @@ If you get any errors during `git pull`, you will need to reset the Cloudbox git
 
    ```bash
    cd ~/cloudbox
+   git clean -f
    git reset --hard origin/master
    ```
 
@@ -388,6 +389,7 @@ If you get any errors during `git pull`, you will need to reset the Cloudbox git
 
    ```bash
    cd ~/cloudbox
+   git clean -f
    git reset --hard origin/develop
    ```
 
