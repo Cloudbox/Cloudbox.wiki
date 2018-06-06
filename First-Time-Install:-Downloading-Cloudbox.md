@@ -7,14 +7,14 @@
 
 
 ```bash
-curl -s https://cloudbox.rocks/install_dependencies.sh | sudo -H sh -s 2.5.1
+curl -s https://cloudbox.rocks/install_dependencies.sh | sudo -H sh
 
 ```
 
   or
 
 ```bash
-wget -qO- https://cloudbox.rocks/install_dependencies.sh | sudo -H sh -s 2.5.1
+wget -qO- https://cloudbox.rocks/install_dependencies.sh | sudo -H sh
 ```
 
 **Info: Current Compatible Ansible Version: `2.5.1`**
