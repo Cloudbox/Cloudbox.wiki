@@ -18,7 +18,7 @@ The following steps will be done on the Plexbox.
 3. Your docker containers will restart and media on Feederbox will be available in Plex (and Emby). 
 
 
-## Undo Setup
+# Undo Setup
 
 1. Disable `feeder.service`.
 
