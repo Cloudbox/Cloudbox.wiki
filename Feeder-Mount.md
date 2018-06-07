@@ -16,3 +16,33 @@ The following steps will be done on the Plexbox.
    sudo ansible-playbook cloudbox.yml --tags mount-feederbox
    ```
 3. Your docker containers will restart and media on Feederbox will be available in Plex (and Emby). 
+
+
+## Undo Setup
+
+1. Disable `feeder.service`.
+
+   ```
+   sudo systemctl stop feeder.service
+   sudo systemctl disable feeder.service
+   ```
+
+1. Edit `/etc/systemd/system/unionfs.service` and change this line:
+
+   ```
+   ExecStart=/usr/bin/unionfs-fuse -o cow,allow_other,nonempty /mnt/feeder=RW:/mnt/plexdrive=RO /mnt/unionfs
+   ```
+
+   to
+
+ 
+   ```
+   ExecStart=/usr/bin/unionfs-fuse -o cow,allow_other,nonempty /mnt/local=RW:/mnt/plexdrive=RO /mnt/unionfs
+   ```
+ 
+1. Reload Daemon and Restart Unionfs
+
+   ```
+   sudo systemctl daemon-reload
+   sudo systemctl restart unionfs.service
+   ```
