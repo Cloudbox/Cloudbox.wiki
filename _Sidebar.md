@@ -68,6 +68,7 @@
 - [[Resilio Sync | Extras: Resilio Sync]]
 - [[Plex Dupefinder | Extras: Plex Dupefinder]]
 - [[Heimdall | Extras: Heimdall]]
+- [[Lidarr | Extras: Lidarr ]]
 
 #### Docs coming soon for ... ####
 - Ombi
