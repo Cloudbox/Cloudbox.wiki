@@ -25,13 +25,13 @@
 
    ![](https://i.imgur.com/tbLysFM.png)
 
-   1. Plex:
+   1. **Plex:**
 
       Enter your Plex username and password and click the `Request Token` button.
  
        ![](https://i.imgur.com/KLrjDTU.png)
 
-   1. Emby: 
+   1. **Emby:**
 
       1. Fill in the following: 
          1. Emby Hostname or IP Address: `emby`
