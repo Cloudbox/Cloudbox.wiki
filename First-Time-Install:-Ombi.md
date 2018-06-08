@@ -21,7 +21,7 @@
   
    ![](https://i.imgur.com/w6r1vfP.png)
 
-1. Select the media server of your choice `Emby` or `Plex` by clicking the respected logo (you may also `Skip` this step for now). In our example, we will choose Plex. 
+1. Select the media server of your choice `Emby` or `Plex` by clicking the respected logo (you may also `Skip` this step for now). Both setups are shown below. 
 
    ![](https://i.imgur.com/tbLysFM.png)
 
