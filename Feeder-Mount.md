@@ -6,9 +6,7 @@ To remedy this issue, you can use Cloudbox's Feeder Mounter to mount your Feeder
 # Mount Feeder
 The following steps will be done on the Plexbox.
 
-1. In rclone config, create an sftp remote, called `feeder`, to your Feederbox.
-
-   [![asciicast](https://asciinema.org/a/184084.png)](https://asciinema.org/a/184084)
+1. In rclone config, create an sftp remote to your feederbox called `feeder` ([asciicast](https://asciinema.org/a/184084)).
 
 2. In your Cloudbox folder, run the following command: 
 
