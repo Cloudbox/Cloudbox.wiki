@@ -3,7 +3,7 @@ For setups with separate Feeder and Plex boxes, you will have newly downloaded m
 
 To remedy this issue, you can use Cloudbox's Feeder Mounter to mount your Feederbox's `/mnt/local` path, onto your Plexbox's `/mnt/feeder`, so that you are able to play those newly downloaded media files even if they haven't been uploaded to the cloud. 
 
-# Setup
+# Mount Feeder
 The following steps will be done on the Plexbox.
 
 1. In rclone config, create an sftp remote, called `feeder`, to your Feederbox.
@@ -13,36 +13,15 @@ The following steps will be done on the Plexbox.
 2. In your Cloudbox folder, run the following command: 
 
    ```
-   sudo ansible-playbook cloudbox.yml --tags mount-feederbox
+   sudo ansible-playbook cloudbox.yml --tags feeder-mount
    ```
-3. Your docker containers will restart and media on Feederbox will be available in Plex (and Emby). 
+3. Your docker containers will restart and media on feederbox will be available in Plex (and Emby). 
 
 
-# Undo Setup
+# Dismount Feeder
 
-1. Disable `feeder.service`.
-
-   ```
-   sudo systemctl stop feeder.service
-   sudo systemctl disable feeder.service
-   ```
-
-1. Edit `/etc/systemd/system/unionfs.service` and change this line:
+- In your Cloudbox folder, run the following command: 
 
    ```
-   ExecStart=/usr/bin/unionfs-fuse -o cow,allow_other,nonempty /mnt/feeder=RW:/mnt/plexdrive=RO /mnt/unionfs
-   ```
-
-   to
-
- 
-   ```
-   ExecStart=/usr/bin/unionfs-fuse -o cow,allow_other,nonempty /mnt/local=RW:/mnt/plexdrive=RO /mnt/unionfs
-   ```
- 
-1. Reload Daemon and Restart Unionfs
-
-   ```
-   sudo systemctl daemon-reload
-   sudo systemctl restart unionfs.service
+   sudo ansible-playbook cloudbox.yml --tags feeder-dismount
    ```
