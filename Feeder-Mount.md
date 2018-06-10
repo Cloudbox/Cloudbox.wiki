@@ -13,13 +13,14 @@ The following steps will be done on the Plexbox.
    ```
    sudo ansible-playbook cloudbox.yml --tags feeder-mount
    ```
-3. Your docker containers will restart and media on feederbox will be available in Plex (and Emby). 
+3. Your docker containers will restart and media on feederbox will be available in UnionFS mount. 
 
 
 # Dismount Feeder
 
-- In your Cloudbox folder, run the following command: 
+1. In your Cloudbox folder, run the following command: 
 
    ```
    sudo ansible-playbook cloudbox.yml --tags feeder-dismount
    ```
+3. Your docker containers will restart and media on local drive will be available in UnionFS mount. 
