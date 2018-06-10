@@ -3,6 +3,9 @@ For setups with separate Feeder and Plex boxes, you will have newly downloaded m
 
 To remedy this issue, you can use Cloudbox's Feeder Mounter to mount your Feederbox's `/mnt/local` path, onto your Plexbox's `/mnt/feeder`, so that you are able to play those newly downloaded media files even if they haven't been uploaded to the cloud. 
 
+_Note: Running the below commands will replace your unionfs.service file. If you have any custom paths in there (e.g. `/mnt/rclone`), make sure you back that up and add them back in once you mount/dismount the feederbox._
+
+
 # Mount Feeder
 The following steps will be done on the Plexbox.
 
@@ -23,4 +26,4 @@ The following steps will be done on the Plexbox.
    ```
    sudo ansible-playbook cloudbox.yml --tags feeder-dismount
    ```
-3. Your docker containers will restart and media on local drive will be available in the UnionFS mount. 
+2. Your docker containers will restart and media on local drive will be available in the UnionFS mount. 
