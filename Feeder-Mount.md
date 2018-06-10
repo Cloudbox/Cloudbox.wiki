@@ -13,7 +13,7 @@ The following steps will be done on the Plexbox.
    ```
    sudo ansible-playbook cloudbox.yml --tags feeder-mount
    ```
-3. Your docker containers will restart and media on feederbox will be available in UnionFS mount. 
+3. Your docker containers will restart and media on feederbox will be available in the UnionFS mount. 
 
 
 # Dismount Feeder
@@ -23,4 +23,4 @@ The following steps will be done on the Plexbox.
    ```
    sudo ansible-playbook cloudbox.yml --tags feeder-dismount
    ```
-3. Your docker containers will restart and media on local drive will be available in UnionFS mount. 
+3. Your docker containers will restart and media on local drive will be available in the UnionFS mount. 
