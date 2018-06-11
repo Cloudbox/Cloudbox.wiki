@@ -20,7 +20,7 @@
 
 _Note: By default, Cloudbox will install NZBHydra1. Once NZBHydra2 is out of beta, it will be replaced the current one (you may still install NZBHydra2, if you decide)._ 
 
-> Personal tip:
+> Personal tip: <br />
 Personally, I add all my indexers in to NZBHydra _and_ separately into Sonarr/Radarr, 
 but I don't connect up NZBHydra to Sonarr/Radarr. I do this because I like seeing the the indexer source during manual lookups vs just "NZBHydra. Instead, I use NZBHydra as a separate tool for manual downloads (to send directly to NZBGet).
 
