@@ -38,8 +38,11 @@ Enter setup by clicking on "Config" at the top.
     1. Click "Add new user". 
     1. Fill in your username and password.
     1. Click "Save" (top right).
+    1. Click "OK" on the "Config validation warnings" popup.
+
     
-    ![](https://i.imgur.com/IAxSk4P.png)
+    ![](https://i.imgur.com/v66bXa1.png)
+    ![](https://i.imgur.com/ZwDyL3R.png)
 
  1. Indexers:
 
