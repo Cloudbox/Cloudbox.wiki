@@ -19,7 +19,7 @@
 
 
 > Personal tip: <br />
-I add all my indexers in to NZBHydra AND separately into Sonarr/Radarr as well. However, I do not connect add NZBHydra into Sonarr/Radarr. I do this because I like seeing the the indexer source during manual lookups vs a generic "NZBHydra". Instead, I use NZBHydra as a separate tool for manual downloads (to send directly to NZBGet).
+I add all my indexers in to NZBHydra AND separately into Sonarr/Radarr as well. However, I do not connect add NZBHydra into Sonarr/Radarr. I do this because I like seeing the the indexer source during manual lookups vs a generic "NZBHydra". Instead, I use NZBHydra as a separate tool for manual downloads by sending NZBs directly to NZBGet.
 
 
 ## URL
