@@ -1,4 +1,4 @@
-- "Authorization":
+- Authorization:
 
   ![](https://i.imgur.com/v66bXa1.png)
 
