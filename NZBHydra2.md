@@ -36,22 +36,8 @@ Enter setup by clicking on "Config" at the top.
 
     - Add your indexers. Be sure to click "Save" when done.
 
- 1. Downloaders:
 
-    1. "Add new downloader" -> "NZBGet".
 
-    1. Fill in the following:
-       - Name: NZBGet
-       - Host: `nzbget`
-       - Port: `6789`
-       - Use SSL: `OFF`
-       - Username: [[Your NZBGet Username| First-Time-Install: NZBGet]]
-       - Password: [[Your NZBGet Password| First-Time-Install: NZBGet]]
-       - Default category: _Leave Blank_ (`No category` doesn't work too well)
-       - NZB access type: `Redirect to indexer`
-       - NZB adding type: `Upload NZB` (works better than `Send link`) 
-  
-       ![](https://i.imgur.com/n3ZV0Ki.png)
 
 ## API Key
 
