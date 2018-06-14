@@ -146,8 +146,24 @@ nativefier --name "Sonarr" --basic-auth-username myusername --basic-auth-passwor
 Copy the app (e.g.  `.app` in MacOS, `.exe` in Windows) to your desktop or the applications location (i.e. Applications folder in MacOS, Start Menu in Windows)
 
 
-# Docker (coming soon)
+# Docker
 
-The following steps will guide you through setting up Nativefier on your server via docker and using that to generate the app for your PC. 
+You can also use the Docker image to create binaries for you and transfer the apps to your PC. 
+
+```
+docker run  -v ~/:/target jiahaog/nativefier --name "APP NAME" --platform linux/windows/mac --arch x64 --disable-dev-tools --basic-auth-username USERNAME --basic-auth-password PASSWORD https://APP.domain.ltd /target/
+```
 
 
+Examples
+
+NZBHydra2 on Windows
+```
+docker run  -v ~/:/target jiahaog/nativefier --name "NZBHydra2" -p windows -a x64 --disable-dev-tools --basic-auth-username myusername --basic-auth-password mypassword https://nzbhydra2.domain.com /target/
+```
+
+
+Ombi on Mac
+```
+docker run  -v ~/:/target jiahaog/nativefier --name "Ombi" -p mac -a x64 --disable-dev-tools --basic-auth-username myusername --basic-auth-password mypassword https://nzbhydra2.domain.com /target/
+```
