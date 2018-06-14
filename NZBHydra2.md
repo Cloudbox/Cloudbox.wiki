@@ -25,7 +25,7 @@ I add all my indexers in to NZBHydra AND separately into Sonarr/Radarr as well. 
 
 ## URL
 
-- URL to access NZBHydra2, visit https://nzbhydra2._yourdomain.com._
+- URL to access NZBHydra2, visit https://nzbhydra2._yourdomain.com_.
 
 ## Setup
 
