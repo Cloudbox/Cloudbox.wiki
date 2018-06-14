@@ -7,7 +7,7 @@ Other pages are being made or edited as well.
 ## Basics ##
 1. [[Introduction|Basics: Introduction]]
 1. [[Cloudbox Install Types|Basics: Cloudbox Install Types]]
-1. [[Paths|Basics: Paths]]
+1. [[Cloudbox Paths|Basics: Cloudbox Paths]]
 1. [[Accessing Cloudbox Apps|Basics: Accessing Cloudbox Apps]]
 
 
