@@ -3,7 +3,7 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:1 -->
 
 - [Intro](#intro)
-- [Native](#native)
+- [NPM](#npm)
 - [Docker](#docker)
 
 
@@ -29,7 +29,7 @@ Screenshots (macOS):
 
 
 
-# Native
+# NPM
 
 The following steps will guide you through setting up Nativefier on your PC to generate apps. 
 
