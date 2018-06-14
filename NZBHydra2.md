@@ -15,7 +15,7 @@
 [NZBHydra2](https://github.com/theotherp/nzbhydra2), by _TheOtherP_, is a meta search tool for NZB indexers. It provides easy access to a number of NZB indexers. You can search all your indexers from one place and use it as indexer source for tools like Sonarr or CouchPotato.
 
 
-![](https://i.imgur.com/FZnV0Ru.png)
+![](https://i.imgur.com/gjciEYd.png)
 
 
 > Personal tip: <br />
