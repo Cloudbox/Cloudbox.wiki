@@ -53,7 +53,7 @@ The steps below will take you through setting up your Cloudflare account.
 
    ![](https://i.imgur.com/gTLXDH2.png)
 
-1. Save your API key as this will be used later in during [install][#configuring-settings]. 
+1. Save your API key as this will be used later in during [install](First-Time-Install%3A-Configuring-Settings). 
 
    ![](https://i.imgur.com/ET91JKG.png)
 
