@@ -20,7 +20,7 @@ This page will show you how to enable Hardlinking in Cloudbox so that it downloa
 
 ### ruTorrent
 
-1. Edit `/opt/rutorrent/rtorrent/rtorrent.rc`
+1. Open `/opt/rutorrent/rtorrent/rtorrent.rc`.
 
 2. Change `directory` to:
 
@@ -57,11 +57,11 @@ This page will show you how to enable Hardlinking in Cloudbox so that it downloa
 
    1. Enter in:
 
-   ```
-   /mnt/unionfs/Media/Movies/
-   ```
+      ```
+      /mnt/unionfs/Media/Movies/
+      ```
 
-   _Note: If you are using Customized paths, then select the proper movies path within `/mnt/unionfs/Media/`_
+      _Note: If you are using Customized paths, then select the proper movies path within `/mnt/unionfs/Media/`_
 
    1. Press the green check mark to close the window.
 
