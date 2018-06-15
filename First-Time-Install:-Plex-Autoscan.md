@@ -40,12 +40,15 @@ This will be in the format of:
 
 ```
 http://subdomain.domain.com:plex_autoscan_port/plex_autoscan_pass
-
+```
 or
-
+```
 http://server_ip_address:plex_autoscan_port/plex_autoscan_pass
+```
 
-eg. http://plex.domain.com:3468/aiG7Uwie9iodTTlaisahcieNaeVonu6I
+Example:
+```
+http://plex.domain.com:3468/aiG7Uwie9iodTTlaisahcieNaeVonu6I
 ```
 
 _Note 1: The url will not use _plex.domain.com_ if the IP address it points to does not match the server's IP address (e.g. if behind CDN)._
