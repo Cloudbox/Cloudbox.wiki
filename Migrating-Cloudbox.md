@@ -12,7 +12,9 @@ Listed below are some scenarios and their migration steps.
 
 ### New Server
 
-1. Point the DNS to the new server. This step is not needed if you are using Cloudflare with Cloudbox.
+1. Point the DNS to the new server. 
+
+   _Note: This step is not needed if you are using Cloudflare with Cloudbox._
 
 1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip step #7).
 
@@ -28,7 +30,7 @@ Listed below are some scenarios and their migration steps.
 ### Previous Server
 
 
-1. Create a [backup](Cloudbox-Backup-and-Restore#cloudbox-backup) of your current Cloudbox server.
+1. [Backup](Cloudbox-Backup-and-Restore#cloudbox-backup) your current Cloudbox server.
 
 1. [[Revoke|Revoking SSL Certificates]] your domain's SSL certificates.<sup name="a1">[\[1\]](#f1) </sup>
 
@@ -37,6 +39,8 @@ Listed below are some scenarios and their migration steps.
 ### New Server
 
 1. Point the new domain's [[DNS|Prerequisites: Domain Name]] to your new server. 
+
+1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip step #7).
 
 1. Add in your new domain name into [[settings|First Time Install: Configuring Settings]].
 
