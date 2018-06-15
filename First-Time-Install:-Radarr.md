@@ -103,7 +103,7 @@
     Movie Folder Format: <br />
     `{Movie Title} ({Release Year})`
    
-    Ref: https://support.plex.tv/articles/200381023-naming-movie-files/  <br />
+    Reference: https://support.plex.tv/articles/200381023-naming-movie-files/  <br />
    </details>
 
 
@@ -113,7 +113,7 @@
     Example:  <br />
     `/Guardians of the Galaxy (2014)/Guardians.of.the.Galaxy.2014.1080p.BluRay.x264-SPARKS.mkv`
    
-    ref: https://github.com/desimaniac/docs/blob/master/my_sonarr_and_radarr_naming_preferences.md
+    Reference: https://github.com/desimaniac/docs/blob/master/my_sonarr_and_radarr_naming_preferences.md
    </details>
 
 
