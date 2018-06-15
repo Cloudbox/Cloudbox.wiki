@@ -112,7 +112,7 @@
     Multi-Episode Style: <br />
     `Prefixed Range`
 
-    Ref: https://support.plex.tv/articles/200220687-naming-series-season-based-tv-shows/  <br />
+    Reference: https://support.plex.tv/articles/200220687-naming-series-season-based-tv-shows/  <br />
    </details>
 
 
@@ -122,7 +122,7 @@
     Example:  <br />
     `/Gotham/Season 01/Gotham.S01E01.1080p.BluRay.x264-DEMAND.mkv`
    
-    ref: https://github.com/desimaniac/docs/blob/master/my_sonarr_and_radarr_naming_preferences.md
+    Reference: https://github.com/desimaniac/docs/blob/master/my_sonarr_and_radarr_naming_preferences.md
    </details>
 
 
