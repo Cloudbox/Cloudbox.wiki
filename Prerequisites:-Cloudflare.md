@@ -26,7 +26,7 @@ The steps below will take you through setting up your Cloudflare account.
 
 1. Go to [Cloudflare.com](https://www.cloudflare.com/). 
 
-1. Your domain will have "Active" status. 
+1. Your domain will have an "Active" status. 
 
    ![](https://i.imgur.com/p1hAy3a.png) 
 
