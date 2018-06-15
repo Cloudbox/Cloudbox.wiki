@@ -6,13 +6,13 @@ Note: This is not required if you are simply [[Migrating Cloudbox]] to another s
 
 Revoking keys for the domain:
 
-   Run the following script:
+   1. Run the following script:
 
    ```bash
    /opt/scripts/nginx/revoke_certs.sh
    ```
 
-   If asked, chose `y` to delete the certificates.
+  2.  If asked, chose `y` to delete the certificates.
 
    ```
    -------------------------------------------------------------------------------
