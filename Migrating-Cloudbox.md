@@ -3,16 +3,16 @@ This guide will outline some basic steps to copy/move your Cloudbox setup to ano
 Listed below are some scenarios and steps to follow for them.
 
 
-### Move Cloudbox to Another Server and Keep the Same Domain Name
+## Move Cloudbox to Another Server and Keep the Same Domain Name
 
-#### Previous Server
+### Previous Server
 
 1. Create a [backup](Cloudbox-Backup-and-Restore#cloudbox-backup) of your Cloudbox server.
 
 1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip step #7).
 
 
-#### New Server
+### New Server
 
 1. Point the DNS to the new server. This step is not needed if you are using Cloudflare with Cloudbox.
 
@@ -25,9 +25,9 @@ Listed below are some scenarios and steps to follow for them.
 
 
 
-### Move Cloudbox to Another Server and Change the Domain Name
+## Move Cloudbox to Another Server and Change the Domain Name
 
-#### Previous Server
+### Previous Server
 
 
 1. Create a [backup](Cloudbox-Backup-and-Restore#cloudbox-backup) of your current Cloudbox server.
@@ -36,7 +36,7 @@ Listed below are some scenarios and steps to follow for them.
 
 1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip step #7).
 
-#### New Server
+### New Server
 
 1. Register your new domain name (if you haven't already) and point the DNS to your new server.
 
@@ -54,7 +54,7 @@ Listed below are some scenarios and steps to follow for them.
 
    - Update Plex Autoscan URL in Sonarr and Radarr.
 
-### Keep Cloudbox on the Same Server but Change the Domain Name
+## Keep Cloudbox on the Same Server but Change the Domain Name
 
 1. Create a [backup](Cloudbox-Backup-and-Restore#cloudbox-backup) of your current Cloudbox server (Optional, but recommended).
 
