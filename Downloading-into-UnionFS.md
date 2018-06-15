@@ -18,7 +18,7 @@ This page will show you how setup Cloudbox so that it downloads into UnionFS and
 
 ## ruTorrent
 
-**Warning**: Even though this section covers ruTorrent, it is advised that you don't do this, as the heavy load of torrents reading/writing to UnionFS could cause the mount point to crash, and leading to torrent downloading/seeding failures. 
+**Warning**: Even though this section covers ruTorrent, it is advised that you don't do this, as the heavy load of torrents reading/writing to UnionFS could crash the mount point and cause downloading/seeding failures. 
 
 1. Open `/opt/rutorrent/rtorrent/rtorrent.rc`.
 
