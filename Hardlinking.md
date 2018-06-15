@@ -3,8 +3,6 @@ This page will show you how to enable Hardlinking in Cloudbox so that it downloa
 **Warning**: Downloading within UnionFS can cause a high disk IO, so much so that it could lead to slow loading of Sonarr/Radarr and Error 502s. 
 
 
-**Warning**: Even though this guide covers ruTorrent, it is advised that you dont do this, as the heavy load of torrents reading/writing to UnionFS can cause the mount point to crash.
-
 ### NZBGet
 
 1. Go to "Settings" -> "Paths" -> "MainDir".
@@ -19,6 +17,8 @@ This page will show you how to enable Hardlinking in Cloudbox so that it downloa
 
 
 ### ruTorrent
+
+**Warning**: Even though this section covers ruTorrent, it is advised that you don't do this, as the heavy load of torrents reading/writing to UnionFS could cause the mount point to crash, and leading to torrent downloading/seeding failures. 
 
 1. Open `/opt/rutorrent/rtorrent/rtorrent.rc`.
 
