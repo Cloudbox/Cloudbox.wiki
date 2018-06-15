@@ -1,5 +1,3 @@
-WIP
-
 This page will show you how to enable Hardlinking in Cloudbox so that it downloads into UnionFS and allows for instant moves between downloads and media folders. 
 
 **Warning**: Downloading within UnionFS can cause a high disk IO, so much so that it could lead to slow loading of Sonarr/Radarr and Error 502s. 
@@ -17,6 +15,9 @@ This page will show you how to enable Hardlinking in Cloudbox so that it downloa
    /mnt/unionfs/downloads/nzbget
    ```
 
+   _Note: This assumes your NZBGet downloads folder was set to `/mnt/local/downloads/nzbget/` in the initial [setup][First Time Install: Configuring Settings], if it is located elsewhere (e.g. `~/downloads/nzbget/`), then you will need to move the download folder to `/mnt/local/downloads/nzbget/`, beforehand._ 
+
+
 ### ruTorrent
 
 1. Edit `/opt/rutorrent/rtorrent/rtorrent.rc`
@@ -26,6 +27,8 @@ This page will show you how to enable Hardlinking in Cloudbox so that it downloa
    ```
    directory = /mnt/unionfs/downloads/rutorrent
    ```
+
+   _Note: This assumes your ruTorrent downloads folder was set to`/mnt/local/downloads/rutorrent/` in the initial [setup][First Time Install: Configuring Settings], if it is located elsewhere (e.g. `~/downloads/rutorrent/`), then you will need to move the download folder to `/mnt/local/downloads/rutorrent/`, beforehand._ 
 
 ### Sonarr
 
