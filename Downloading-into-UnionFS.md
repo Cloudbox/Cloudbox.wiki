@@ -1,4 +1,4 @@
-This page will show you how to enable Hardlinking in Cloudbox so that it downloads into UnionFS and allows for instant moves between downloads and media folders. 
+This page will show you how setup Cloudbox so that it downloads into UnionFS and allows for instant moves between downloads and media folders. 
 
 **Warning**: Downloading within UnionFS can cause a high disk IO, so much so that it could lead to slow loading of Sonarr/Radarr and Error 502s. 
 
