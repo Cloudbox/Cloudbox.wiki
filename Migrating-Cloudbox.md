@@ -57,7 +57,7 @@ Listed below are some scenarios and their migration steps.
 
 ## Keep Cloudbox on the Same Server but Change the Domain Name
 
-1. Create a [backup](Cloudbox-Backup-and-Restore#cloudbox-backup) of your current Cloudbox server (Optional, but recommended).
+1. [Backup](Cloudbox-Backup-and-Restore#cloudbox-backup) your current Cloudbox server (Optional, but recommended).
 
 1. [[Revoke|Revoking SSL Certificates]] your domain's SSL certificates.<sup name="a1">[\[1\]](#f1) </sup>
 
