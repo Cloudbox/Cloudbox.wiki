@@ -26,8 +26,10 @@
 
 ## 2. General Settings
 
-1. Click "Settings" -> "General".
-1. Click "Show Advanced Settings".
+1. Go to "Settings" -> "General".
+
+1. Set "Advanced Settings": `Shown`.
+
 1. Set "Authentication" to `Forms`, then set a username and password.
 1. Under "Updates":
    
@@ -43,13 +45,18 @@
 
 ## 3. Media Management
 
-1. Click "Settings" -> "Media Management".
+1. Go to "Settings" -> "Media Management".
 
-1. Enable "Rename Episodes".
+1. Set "Advanced Settings": `Shown`.
 
-1. Enable "Replace Illegal Characters".
 
-1. Set your preferred naming format (you can use the ones mentioned below). 
+### 1. Episode Naming
+
+- "Rename Episodes": `Yes`.
+
+- "Replace Illegal Characters": `Yes`.
+
+- Set your preferred naming format (you can use the ones mentioned below). 
 
    <details>
    <summary>Plex's Naming Preference</summary> <br />
@@ -85,11 +92,44 @@
       ref: https://github.com/desimaniac/docs/blob/master/my_sonarr_and_radarr_naming_preferences.md
    </details>
 
-1. Disable "Analyse video files".
 
-1. Click "Save".
+### 2. Folders
+
+- "Create empty series folders": `No`.
+
+- "Delete empty folders": `No`.
 
 
+### 3. Importing
+
+- "Skip Free Space Check": `No`.
+
+- "Use Hardlinks instead of Copy": `No`.
+
+- "Import Extra Files": `Yes` (your preference).
+
+- "Extra File Extensions": `srt, sub, idx, rar`
+
+### 4. File Management
+
+- "Ignore Deleted Episodes": `No` (your preference).
+
+- "Download Propers": `Yes` (your preference).
+
+- "Analyse video files": `No`.
+
+- "Change File Date": `None`.
+
+- "Recycle Bin": _blank_ (Rclone deletes are sent to Gdrive trash folder).
+
+
+### 4. Permissions
+
+- Set Permissions: `No`
+
+### 5. Save
+
+- Click "Save".
 
 
 ## 4. Download Clients
