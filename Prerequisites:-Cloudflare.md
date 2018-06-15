@@ -32,11 +32,9 @@ The steps below will take you through setting up your Cloudflare account.
 
 1. Click on your domain to continue. 
 
-1. Click the "Cryto tab.
+1. Click the "Crypto" tab and set "SSL" to `Full (strict)`.
 
-   1. Set "SSL" to `Full (strict)`.
-
-      ![](https://i.imgur.com/ph1pNZx.png)
+   ![](https://i.imgur.com/ph1pNZx.png)
 
    1. Under the "DNS" tab, add the A records for all your [[subdomains | Basics: Accessing Cloudbox Apps#default apps]], with the IP address pointing to your server. Set the `plex` subdomain to `DNS and HTTP proxy (CDN)` (click the cloud icon). The others can be left as `DNS Only`, or  `DNS and HTTP proxy (CDN)` if you wish.
 
@@ -60,11 +58,13 @@ You can do this by:
 
 1. Clicking the "DNS" tab.
 
-2. On the subdomain of interest, click the gray cloud icon under "Status", to switch from "DNS Only" to "DNS and HTTP proxy (CDN)".
+1. Find the subdomain of interest.
+
+1. Under "Status", click the gray cloud icon ("DNS Only") to switch to an orange one ("DNS and HTTP proxy (CDN)").
 
    ![](https://i.imgur.com/3ni5DMr.png)
 
-   ![](https://i.imgur.com/NGGqI5A.png)
+   ![](https://i.imgur.com/vKlKOSL.png)
 
 
 
