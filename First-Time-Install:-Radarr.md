@@ -48,7 +48,7 @@
 
 - "Username": _your Radarr username_
 
-- "Password": _your Radarr passsword_
+- "Password": _your Radarr password_
 
  
 
