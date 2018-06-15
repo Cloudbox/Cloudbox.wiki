@@ -30,16 +30,49 @@
 
 1. Set "Advanced Settings": `Shown`.
 
-1. Set "Authentication" to `Forms`, then set a username and password.
-1. Under "Updates":
-   
-   1. set "Branch" to `develop` (type it in)
+### Start-Up
 
-      ![Sonarr Branch](http://i.imgur.com/JdQQlzS.png)
+- "Bind Address: `*`.
 
-   1. set "Automatic" to "off".  
+- "Port Number": `8989`.
 
-1. Click "Save".
+- "URL Base": _blank_.
+
+- "Enable SSL": `No` (_SSL is handled by Nginx-Proxy_).
+
+- "Open browser on start": `No`.
+
+### Security
+
+- "Authentication": `Forms (Login page)` (_can also be set to `Basic (Browser popup)`_).
+
+- "Username": _your Sonarr username_.
+
+- "Password": _your Sonarr password_.
+
+
+### Proxy Settings
+
+- "Use Proxy": `No`. 
+
+### Logging
+
+- "Log Level": `Debug`.
+
+
+### Analytics
+
+- "Enable": `No` (_your preference_).
+
+### Updates
+
+- "Branch": `develop` 
+
+- "Automatic": `Off`.  
+
+### Save
+
+- Click "Save".
 
 
 
