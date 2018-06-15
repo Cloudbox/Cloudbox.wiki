@@ -46,7 +46,7 @@ Listed below are some scenarios and steps to follow for them.
 
 1. Run the Cloudbox [[Installer|First Time Install: Installing Cloudbox]].
 
-1. Update [Plex Autoscan URL](First Time Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url) in Sonarr and Radarr.
+1. Update [[Plex Autoscan URL|First Time Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in Sonarr and Radarr.
 
 
 ## Keep Cloudbox on the Same Server but Change the Domain Name
@@ -61,7 +61,7 @@ Listed below are some scenarios and steps to follow for them.
 
 1. Run the Cloudbox [[Installer|First Time Install: Installing Cloudbox]].
 
-1. Update [Plex Autoscan URL](First Time Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url) in Sonarr and Radarr.
+1. Update [[Plex Autoscan URL|First Time Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in Sonarr and Radarr.
 
 
 
