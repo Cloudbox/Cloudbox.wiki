@@ -1,3 +1,19 @@
+## Editing Settings ##
+
+1. Create a settings from from the default one:
+
+   ```bash
+   cd ~/cloudbox/
+   cp settings.yml.default settings.yml
+   ```
+
+1. Open the file in nano:
+
+   ```bash
+   nano settings.yml
+   ```
+
+1. When done editing, save the file: <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
 
 
 ##  Overview of Settings ## 
@@ -138,21 +154,5 @@ To see the information below in a nice-looking table, click [[here|https://pste.
   - `pushover_user_key`: Pushover User Key. Enables notifications to be sent when a backup task starts and finishes (requires both the `Pushover App Token` and the `Pushover User Key`). Default is blank.
 
 
-## Editing Settings ##
-
-1. Create a settings from from the default one:
-
-   ```bash
-   cd ~/cloudbox/
-   cp settings.yml.default settings.yml
-   ```
-
-1. Open the file in nano:
-
-   ```bash
-   nano settings.yml
-   ```
-
-1. When done editing, save the file: <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
 
 
