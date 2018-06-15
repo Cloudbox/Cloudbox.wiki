@@ -2,7 +2,7 @@ You will need a paid domain name as Cloudbox apps are accessed via https://appna
  	 
 _Note: Free domain name providers, such as Freenom, do not support wildcard DNS settings, and paid domain names can be had for less than a dollar per year (see promo deals on various sites)._
 
-## Basic Setup:
+## Basic Setup
 
 1. Get a domain name from any domain name registry (e.g. Namecheap.com, Godaddy.com, Namesilo.com, etc).
 
@@ -33,7 +33,7 @@ _Note: Free domain name providers, such as Freenom, do not support wildcard DNS 
 
 - For Cloudflare users, you can leave it as wildcard like the table in [Basic Setup](#basic-setup). 
 
-## Examples: 
+## Examples
 
 
 ### Namecheap 
