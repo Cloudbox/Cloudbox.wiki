@@ -16,11 +16,9 @@ Listed below are some scenarios and steps to follow for them.
 
 1. Point the DNS to the new server. This step is not needed if you are using Cloudflare with Cloudbox.
 
-1. Run the Cloudbox [[Installer| First Time Install: Installing Cloudbox]].
+1. Run the Cloudbox [[Installer|First Time Install: Installing Cloudbox]].
 
-1. Misc Tips:
-
-   - Update Plex Autoscan URL in Sonarr and Radarr (if the Plex Autoscan URL had the IP address in it).
+1. Update [Plex Autoscan URL](First Time Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url) in Sonarr and Radarr.
 
 
 
@@ -48,11 +46,10 @@ Listed below are some scenarios and steps to follow for them.
    rm -rf /opt/nginx-proxy
    ```
 
-1. Run the Cloudbox [[Installer| First Time Install: Installing Cloudbox]].
+1. Run the Cloudbox [[Installer|First Time Install: Installing Cloudbox]].
 
-1. Misc Tips:
+1. Update [Plex Autoscan URL](First Time Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url) in Sonarr and Radarr.
 
-   - Update Plex Autoscan URL in Sonarr and Radarr.
 
 ## Keep Cloudbox on the Same Server but Change the Domain Name
 
@@ -70,11 +67,10 @@ Listed below are some scenarios and steps to follow for them.
    rm -rf /opt/nginx-proxy
    ```
 
-1. Run the Cloudbox [[Installer| First Time Install: Installing Cloudbox]].
+1. Run the Cloudbox [[Installer|First Time Install: Installing Cloudbox]].
 
-1. Misc Tips:
+1. Update [Plex Autoscan URL](First Time Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url) in Sonarr and Radarr.
 
-   - Update Plex Autoscan URL in Sonarr and Radarr (if the Plex Autoscan URL had the IP address in it).
 
 
 
