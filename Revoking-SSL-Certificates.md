@@ -12,7 +12,7 @@ Note: This is not required if you are simply [[Migrating Cloudbox]] to another s
    /opt/scripts/nginx/revoke_certs.sh
    ```
 
-   Chose `y` to delete the cert(s)"
+   If asked, chose `y` to delete the certificates.
 
    ```
    -------------------------------------------------------------------------------
