@@ -106,15 +106,15 @@
 
 - "Use Hardlinks instead of Copy": `No`.
 
-- "Import Extra Files": `Yes` (your preference).
+- "Import Extra Files": `Yes` (_your preference_).
 
 - "Extra File Extensions": `srt, sub, idx, rar`
 
 ### File Management
 
-- "Ignore Deleted Episodes": `No` (your preference).
+- "Ignore Deleted Episodes": `No` (_your preference_).
 
-- "Download Propers": `Yes` (your preference).
+- "Download Propers": `Yes` (_your preference_).
 
 - "Analyse video files": `No`.
 
