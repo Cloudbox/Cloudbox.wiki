@@ -18,7 +18,7 @@ _Note 4: If using Ubuntu Desktop, make sure SSH is pre-installed._
 
 ## Tips
 
-### Ubuntu Install:
+### Ubuntu Install
 - When installing the server yourself, select `Install Ubuntu Server with the HWE kernel`. You can then skip the [[Kernel updating page](#First Time Install: Kernel) in the wiki.
 
      ![](https://i.imgur.com/nBCsD9E.png) 
@@ -30,7 +30,7 @@ _Note 4: If using Ubuntu Desktop, make sure SSH is pre-installed._
 
 - Leave ample space in `/boot` (e.g. 2GB).
 
-- Examples: 
+- Examples
 
    - Online.net
      
