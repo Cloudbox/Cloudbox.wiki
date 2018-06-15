@@ -15,7 +15,7 @@ This page will show you how to enable Hardlinking in Cloudbox so that it downloa
    /mnt/unionfs/downloads/nzbget
    ```
 
-   _Note: This assumes your NZBGet downloads folder was set to `/mnt/local/downloads/nzbget/` in the initial [setup][First Time Install: Configuring Settings], if it is located elsewhere (e.g. `~/downloads/nzbget/`), then you will need to move the download folder to `/mnt/local/downloads/nzbget/`, beforehand._ 
+   _Note: This assumes your NZBGet downloads folder was set to `/mnt/local/downloads/nzbget/` during the initial [[setup|First Time Install: Configuring Settings]]. If it is located elsewhere (e.g. `~/downloads/nzbget/`), then you will need to move the download folder to `/mnt/local/downloads/nzbget/` beforehand._ 
 
 
 ### ruTorrent
@@ -28,7 +28,7 @@ This page will show you how to enable Hardlinking in Cloudbox so that it downloa
    directory = /mnt/unionfs/downloads/rutorrent
    ```
 
-   _Note: This assumes your ruTorrent downloads folder was set to`/mnt/local/downloads/rutorrent/` in the initial [setup][First Time Install: Configuring Settings], if it is located elsewhere (e.g. `~/downloads/rutorrent/`), then you will need to move the download folder to `/mnt/local/downloads/rutorrent/`, beforehand._ 
+   _Note: This assumes your ruTorrent downloads folder was set to`/mnt/local/downloads/rutorrent/` during the initial [[setup|First Time Install: Configuring Settings]]. If it is located elsewhere (e.g. `~/downloads/rutorrent/`), then you will need to move the download folder to `/mnt/local/downloads/rutorrent/` beforehand._ 
 
 ### Sonarr
 
