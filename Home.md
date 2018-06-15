@@ -26,7 +26,7 @@ Other pages are being made or edited as well.
 ### Full Cloudbox ###
 1. [[User Account Setup | First-Time-Install:-User-Account-Setup]]
 1. [[Downloading Cloudbox | First Time Install: Downloading Cloudbox]]
-1. [[Updating Kernel | First Time Install: Updating Kernel]]
+1. [[Updating The Kernel | First Time Install: Updating The Kernel]]
 1. [[Configuring Settings | First Time Install: Configuring Settings]]
 1. [[Installing Cloudbox | First Time Install: Installing Cloudbox]]
 1. Application Setup
