@@ -62,8 +62,6 @@ You can do this by:
 
 1. Under "Status", click the gray cloud icon ("DNS Only") to switch to an orange one ("DNS and HTTP proxy (CDN)").
 
-   ![](https://i.imgur.com/3ni5DMr.png)
-
    ![](https://i.imgur.com/vKlKOSL.png)
 
 
