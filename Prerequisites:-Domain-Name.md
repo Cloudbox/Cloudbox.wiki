@@ -1,6 +1,6 @@
 You will need a paid domain name as Cloudbox apps are accessed via https://appname._yourdomain.com_ (see [[Basics: Accessing Cloudbox Apps]]).
-
-_Note: Free domain name providers, such as Freenom, do not support wildcard DNS settings. Also paid domain names can be had for less than a dollar (see promo deals on various sites)._
+ 	 
+-_Note: Free domain name providers, such as Freenom, do not support wildcard DNS settings. Also paid domain names can be had for less than a dollar (see promo deals on various sites)._	+_Note: Free domain name providers, such as Freenom, do not support wildcard DNS settings. Also, paid domain name are not that expensive; some can be had for less than a dollar per year (see promo deals on various sites)._
 
 **Setup:**
 
