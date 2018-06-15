@@ -43,14 +43,14 @@
 
 
 
-## 3. Media Management
+## Media Management
 
 1. Go to "Settings" -> "Media Management".
 
 1. Set "Advanced Settings": `Shown`.
 
 
-### 1. Episode Naming
+### Episode Naming
 
 - "Rename Episodes": `Yes`.
 
@@ -93,14 +93,14 @@
    </details>
 
 
-### 2. Folders
+### Folders
 
 - "Create empty series folders": `No`.
 
 - "Delete empty folders": `No`.
 
 
-### 3. Importing
+### Importing
 
 - "Skip Free Space Check": `No`.
 
@@ -110,7 +110,7 @@
 
 - "Extra File Extensions": `srt, sub, idx, rar`
 
-### 4. File Management
+### File Management
 
 - "Ignore Deleted Episodes": `No` (your preference).
 
@@ -123,11 +123,11 @@
 - "Recycle Bin": _blank_ (Rclone deletes are sent to Gdrive trash folder).
 
 
-### 4. Permissions
+### Permissions
 
 - Set Permissions: `No`
 
-### 5. Save
+### Save
 
 - Click "Save".
 
