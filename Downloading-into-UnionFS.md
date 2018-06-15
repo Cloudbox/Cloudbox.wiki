@@ -34,6 +34,21 @@ This page will show you how setup Cloudbox so that it downloads into UnionFS and
 
 ## Sonarr
 
+### Settings
+
+1. Go to "Settings" -> "General".
+
+1. Set "Advanced Settings": `Shown`.
+
+1. Scroll down to "Importing".
+
+1. Set "Use Hardlinks instead of Copy" to `No`.
+
+   **Note**: Having this option enabled will prevent actively seeded/open files from being uploaded during UFSC/CP upload tasks.
+
+
+### Series
+
 1. Go to "Series" -> "Series Editor" -> Select your TV Shows -> "Root Folder" -> "Add a different path".
 
 1. On the popup window:
@@ -52,6 +67,22 @@ This page will show you how setup Cloudbox so that it downloads into UnionFS and
 
 
 ## Radarr
+
+### Settings
+
+1. Go to "Settings" -> "General".
+
+1. Set "Advanced Settings": `Shown`.
+
+1. Scroll down to "Importing".
+
+1. Set "Use Hardlinks instead of Copy" to `No`.
+
+   **Note**: Having this option enabled will prevent actively seeded/open files from being uploaded during UFSC/CP upload tasks.
+
+
+
+### Movies
 
 1. Go to "Movies" -> "Movies Editor" -> Select your movies -> "Root Folder" -> "Add a different path".
 
