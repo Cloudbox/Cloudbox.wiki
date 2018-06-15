@@ -63,7 +63,13 @@ Listed below are some scenarios and their migration steps.
 
 1. Point the new domain's [[DNS|Prerequisites: Domain Name]] to your current server. 
 
-1. Edit the [[settings.yml|First Time Install: Configuring Settings]] file, and type in your new domain name.
+1. Add in your new domain name into [[settings|First Time Install: Configuring Settings]].
+
+1. If you are using Cloudflare: 
+
+   1. Register your domain with [[Cloudflare|Prerequisites: Cloudflare]].
+
+   2. Add Cloudflare API into [[settings|First Time Install: Configuring Settings]].
 
 1. Run the [[Cloudbox Installer|First Time Install: Installing Cloudbox]].
 
