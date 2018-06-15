@@ -42,7 +42,7 @@ This page will show you how to enable Hardlinking in Cloudbox so that it downloa
    /mnt/unionfs/Media/TV/
    ```
 
-   _Note: If you are using Customized paths, then select the proper TV shows path within `/mnt/unionfs/Media/`_
+   _Note: If you are using Customized paths, then select the proper TV shows path within `/mnt/unionfs/Media/`._
 
    1. Press the green check mark to close the window.
 
@@ -61,7 +61,7 @@ This page will show you how to enable Hardlinking in Cloudbox so that it downloa
       /mnt/unionfs/Media/Movies/
       ```
 
-      _Note: If you are using Customized paths, then select the proper movies path within `/mnt/unionfs/Media/`_
+      _Note: If you are using Customized paths, then select the proper movies path within `/mnt/unionfs/Media/`._
 
    1. Press the green check mark to close the window.
 
