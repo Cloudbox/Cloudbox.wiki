@@ -148,7 +148,9 @@ Copy the app (e.g.  `.app` in MacOS, `.exe` in Windows) to your desktop or the a
 
 # Docker
 
-You can also use the Docker image to create binaries for you and transfer the apps to your PC. 
+You can also use the Docker image to create binaries for you and transfer the apps to your PC.
+
+## Docker Run Command
 
 ```
 docker run  -v ~/:/target jiahaog/nativefier --name "APP NAME" --platform linux/windows/mac --arch x64 --disable-dev-tools --basic-auth-username USERNAME --basic-auth-password PASSWORD https://APP.domain.ltd /target/
