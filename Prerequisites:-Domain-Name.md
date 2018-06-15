@@ -31,7 +31,7 @@ _Note: Free domain name providers, such as Freenom, do not support wildcard DNS 
   | A Record | portainer    | _Feeder Box IP Address_ | Automatic |
 
 
-- For Cloudflare users, you can leave it as wildcard like the table in [Basic Setup](#basic-setup). 
+- For Cloudflare users, you can leave a single A Record with a wilcard, like the table in [Basic Setup](#basic-setup). 
 
 ## Examples
 
