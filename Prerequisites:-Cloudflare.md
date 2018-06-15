@@ -5,7 +5,7 @@ Although, Cloudflare is not required for Cloudbox, it is still recommended becau
 _Note: Cloudbox does not enable CDN/Proxy by default, but you may do so on your own after it Cloubox sets up your DNS settings._
 
 
-## Signing-Up
+## Sign Up
 
 1. Sign up for a free [Cloudflare](https://www.cloudflare.com/) account. 
 
