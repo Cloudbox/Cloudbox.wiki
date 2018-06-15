@@ -78,9 +78,7 @@
 
 ## Misc Guides ##
 - [[Nativefier]]
-- [[Setup Plex CDN with Cloudflare|Cloudflare]]
-  - [[Cloudflare via Script]]
-  - [[Cloudflare Manually]]
+
 
 ## Reference ##
 - [[Cloudbox Paths|Reference: Cloudbox Paths]]
