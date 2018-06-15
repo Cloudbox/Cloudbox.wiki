@@ -4,7 +4,7 @@ _Note: Free domain name providers, such as Freenom, do not support wildcard DNS 
 
 ## Basic Setup
 
-1. Get a domain name from any domain name registry (e.g. [Namecheap.com](Namecheap.com), [Godaddy.com\(Godaddy.com), [Namesilo.com](Namesilo.com), etc).
+1. Get a domain name from any domain name registry (e.g. [Namecheap.com](https://Namecheap.com), [Godaddy.com](https://Godaddy.com), [Namesilo.com](https://Namesilo.com), etc).
 
 2. Created an A Record for your subdomains with `*` for host and set the value to your server IP address.
 
