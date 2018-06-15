@@ -1,10 +1,69 @@
 WIP
 
-This guide will setup Cloudbox so that it downloads into UnionFS and allows for instant moves between download and media folders. 
+This page will show you how to enable Hardlinking in Cloudbox so that it downloads into UnionFS and allows for instant moves between downloads and media folders. 
 
 **Warning**: Downloading within UnionFS can cause a high disk IO, so much so that it could lead to slow loading of Sonarr/Radarr and Error 502s. 
 
 
 **Warning**: Even though this guide covers ruTorrent, it is advised that you dont do this, as the heavy load of torrents reading/writing to UnionFS can cause the mount point to crash.
+
+### NZBGet
+
+1. Go to "Settings" -> "Paths" -> "MainDir".
+
+2. Change path to:
+
+   ```
+   /mnt/unionfs/downloads/nzbget
+   ```
+
+### ruTorrent
+
+1. Edit `/opt/rutorrent/rtorrent/rtorrent.rc`
+
+2. Change `directory` to:
+
+   ```
+   directory = /mnt/unionfs/downloads/rutorrent
+   ```
+
+### Sonarr
+
+1. Go to "Series" -> "Series Editor" -> Select your TV Shows -> "Root Folder" -> "Add a different path".
+
+1. On the popup window:
+
+   1. Enter in:
+
+   ```
+   /mnt/unionfs/Media/TV/
+   ```
+
+   _Note: If you are using Customized paths, then select the proper TV shows path within `/mnt/unionfs/Media/`_
+
+   1. Press the green check mark to close the window.
+
+1.  Click the blue "Save" button.
+
+
+### Radarr
+
+1. Go to "Movies" -> "Movies Editor" -> Select your movies -> "Root Folder" -> "Add a different path".
+
+1. On the popup window:
+
+   1. Enter in:
+
+   ```
+   /mnt/unionfs/Media/Movies/
+   ```
+
+   _Note: If you are using Customized paths, then select the proper movies path within `/mnt/unionfs/Media/`_
+
+   1. Press the green check mark to close the window.
+
+1.  Click the blue "Save" button. 
+
+
 
 
