@@ -47,7 +47,7 @@
 
 ## Advanced Configuration ##
 - [[Customizing Plex Libraries]]
-
+- [[Hardlinking]]
 
 ## More Information ##
 - [[Plex Access Token]]
