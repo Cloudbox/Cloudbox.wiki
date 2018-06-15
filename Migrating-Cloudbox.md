@@ -5,13 +5,16 @@ Listed below are some scenarios and steps to follow for them.
 
 ### Move Cloudbox to Another Server and Keep the Same Domain Name
 
+#### Previous Server
+
 1. Create a [backup](Cloudbox-Backup-and-Restore#cloudbox-backup) of your Cloudbox server.
 
 1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip step #7).
 
-   - _Note: Next steps are done on the new server._
 
-1. Point the DNS to your new server.
+#### New Server
+
+1. Point the DNS to the new server. This step is not needed if you are using Cloudflare with Cloudbox.
 
 1. Run the Cloudbox [[Installer| First Time Install: Installing Cloudbox]].
 
@@ -24,13 +27,16 @@ Listed below are some scenarios and steps to follow for them.
 
 ### Move Cloudbox to Another Server and Change the Domain Name
 
+#### Previous Server
+
+
 1. Create a [backup](Cloudbox-Backup-and-Restore#cloudbox-backup) of your current Cloudbox server.
 
 1. [[Revoke|Revoking SSL Certificates]] your domain's SSL certificates.<sup name="a1">[\[1\]](#f1) </sup>
 
 1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip step #7).
 
-   - _Note: Next steps are done on the new server._
+#### New Server
 
 1. Register your new domain name (if you haven't already) and point the DNS to your new server.
 
