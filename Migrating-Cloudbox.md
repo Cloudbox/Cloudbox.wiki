@@ -36,9 +36,13 @@ Listed below are some scenarios and steps to follow for them.
 
 ### New Server
 
-1. Register your new domain name (if you haven't already) and point the DNS to your new server.
+1. Point the new domain's [[DNS|Prerequisites: Domain Name]] to your new server. 
 
-1. Edit the [[settings.yml|First Time Install: Configuring Settings]] file, and type in your new domain name.
+1. If you are using Cloudflare, register your domain with [[Cloudflare|Prerequisites: Cloudflare]].
+
+1. Add in your new domain name into [[settings|First Time Install: Configuring Settings]].
+
+1. If you are using Cloudflare, add in your Cloudflare API into [[settings|First Time Install: Configuring Settings]]
 
 1. Run the Cloudbox [[Installer|First Time Install: Installing Cloudbox]].
 
@@ -51,7 +55,7 @@ Listed below are some scenarios and steps to follow for them.
 
 1. [[Revoke|Revoking SSL Certificates]] your domain's SSL certificates.<sup name="a1">[\[1\]](#f1) </sup>
 
-1. Register your new domain name (if you haven't already) and point the DNS to your server.
+1. Point the new domain's [[DNS|Prerequisites: Domain Name]] to your current server. 
 
 1. Edit the [[settings.yml|First Time Install: Configuring Settings]] file, and type in your new domain name.
 
