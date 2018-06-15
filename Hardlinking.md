@@ -3,7 +3,7 @@ This page will show you how to enable Hardlinking in Cloudbox so that it downloa
 **Warning**: Downloading within UnionFS can cause a high disk IO, so much so that it could lead to slow loading of Sonarr/Radarr and Error 502s. 
 
 
-### NZBGet
+## NZBGet
 
 1. Go to "Settings" -> "Paths" -> "MainDir".
 
@@ -16,7 +16,7 @@ This page will show you how to enable Hardlinking in Cloudbox so that it downloa
    _Note: This assumes your NZBGet downloads folder was set to `/mnt/local/downloads/nzbget/` during the initial [[setup|First Time Install: Configuring Settings]]. If it is located elsewhere (e.g. `~/downloads/nzbget/`), then you will need to move the downloads folder to `/mnt/local/downloads/nzbget/` beforehand._ 
 
 
-### ruTorrent
+## ruTorrent
 
 **Warning**: Even though this section covers ruTorrent, it is advised that you don't do this, as the heavy load of torrents reading/writing to UnionFS could cause the mount point to crash, and leading to torrent downloading/seeding failures. 
 
@@ -30,7 +30,7 @@ This page will show you how to enable Hardlinking in Cloudbox so that it downloa
 
    _Note: This assumes your ruTorrent downloads folder was set to`/mnt/local/downloads/rutorrent/` during the initial [[setup|First Time Install: Configuring Settings]]. If it is located elsewhere (e.g. `~/downloads/rutorrent/`), then you will need to move the downloads folder to `/mnt/local/downloads/rutorrent/` beforehand._ 
 
-### Sonarr
+## Sonarr
 
 1. Go to "Series" -> "Series Editor" -> Select your TV Shows -> "Root Folder" -> "Add a different path".
 
@@ -49,7 +49,7 @@ This page will show you how to enable Hardlinking in Cloudbox so that it downloa
 1.  Click the blue "Save" button.
 
 
-### Radarr
+## Radarr
 
 1. Go to "Movies" -> "Movies Editor" -> Select your movies -> "Root Folder" -> "Add a different path".
 
@@ -68,11 +68,11 @@ This page will show you how to enable Hardlinking in Cloudbox so that it downloa
 1.  Click the blue "Save" button. 
 
 
-### Plex Autoscan
+## Plex Autoscan
 
 No changes required.
 
 
-### Plex
+## Plex
 
 No changes required. 
