@@ -26,8 +26,10 @@
 
 ## 2. General Settings
 
-1. Click "Settings" -> "General".
-1. Click "Show Advanced Settings".
+1. Go to "Settings" -> "General".
+
+1. Set "Advanced Settings": `Shown`.
+
 1. Set "Authentication" to `Forms`, then set a username and password.
 
 1. Under "Updates":
@@ -44,15 +46,20 @@
 
 ## 3. Media Management
 
-1. Click "Settings" -> "Media Management".
+1. Go to "Settings" -> "Media Management".
 
-1. Enable "Rename movies".
+1. Set "Advanced Settings": `Shown`.
 
-1. Enable "Replace Illegal Characters".
 
-1. Colon Replacement Format: `Replace with Space Dash`.
+### Movie Naming
 
-1. Set your preferred naming format (you can use the ones mentioned below). 
+- "Rename Movies": `Yes`.
+
+- "Replace Illegal Characters": `Yes`.
+
+- Colon Replacement Format: `Replace with Space Dash`.
+
+- Set your preferred naming format (you can use the ones mentioned below). 
 
    <details>
    <summary>Plex's Naming Preference</summary> <br />
@@ -80,9 +87,43 @@
    </details>
 
 
-1. Disable "Analyse video files".
+### Folders
 
-1. Click "Save".
+- "Create empty movie folders": `No`.
+
+- "Automatically Rename Folders": `No`.
+
+- "Movie Paths Default to Static": `No`.
+
+### Importing
+
+- "Skip Free Space Check": `No`.
+
+- "Use Hardlinks instead of Copy": `No`.
+
+- "Import Extra Files": `Yes` (_can your preference_).
+
+- "Extra File Extensions": `srt, sub, idx, rar`
+
+### File Management
+
+- "Ignore Deleted Movies": `No` (_can be your preference_).
+
+- "Download Propers": `No` (_can be your preference_).
+
+- "Analyse video files": `No`.
+
+- "Change File Date": `None`.
+
+- "Recycle Bin": _blank_ (Rclone deletes are sent to Gdrive trash folder, anyway).
+
+### Permissions
+
+- Set Permissions: `No`
+
+### Save
+
+- Click "Save".
 
 ## 4. Download Clients
 
