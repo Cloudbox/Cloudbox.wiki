@@ -47,7 +47,7 @@ Other pages are being made or edited as well.
 
 ## Advanced Configuration ##
 - [[Customizing Plex Libraries]]
-- [[Hardlinking]]
+- [[Downloading into UnionFS]]
 
 
 ## More Information ##
