@@ -16,7 +16,7 @@ Media will be stored in `Movies` and `TV` folders, all within a `Media` folder i
 
 If you have media in other folders, simply move them into these folders via the [Google Drive website](https://www.google.com/drive/).
 
-Note: All the paths/folders mentioned here, and elsewhere, are **CASE SENSITIVE** (see  [[Basics: Paths]]).
+Note: All the paths/folders mentioned here, and elsewhere, are **CASE SENSITIVE** (see  [[Cloudbox Paths|Basics:Cloudbox Paths]]).
 
 ---
  <sub> <a id="note1" href="#note1ref"><sup>1</sup></a> If you would like to customize your Plex libraries beyond what is listed above, see [[Customizing Plex Libraries]].</sub>
