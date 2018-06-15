@@ -4,7 +4,7 @@ Note: This is not required if you are simply [[Migrating Cloudbox]] to another s
 
 
 
-1. Revoking keys for the domain:
+Revoking keys for the domain:
 
    Run the following script:
 
