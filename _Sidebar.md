@@ -47,7 +47,7 @@
 
 ## Advanced Configuration ##
 - [[Customizing Plex Libraries]]
-- [[Hardlinking]]
+- [[Downloading Into UnionFS]]
 
 ## More Information ##
 - [[Plex Access Token]]
