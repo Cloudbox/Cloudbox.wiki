@@ -12,9 +12,7 @@ _Note: Free domain name providers, such as Freenom, do not support wildcard DNS 
    | -------- |:-------- | ------------------------ |:--------- |
    | A Record | *        | _Your server IP address_ | Automatic |
 
-
-   _Note 3: If you have a separate Plex and Feeder setup, you will need to create A Records for both IP addresses (Plex and Feeder boxes) and set them to their respective subdomains._
-
+   **Plex/Feeder Box Users:** You will need to create A Records for both IP addresses (Plex and Feeder box) and set them to their respective subdomains.
 
 ## Examples: 
 
