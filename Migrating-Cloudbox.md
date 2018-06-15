@@ -7,14 +7,14 @@ Listed below are some scenarios and their migration steps.
 
 ### Previous Server
 
-1. Create a [backup](Cloudbox-Backup-and-Restore#cloudbox-backup) of your Cloudbox server.
-
-1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip step #7).
+1. [Backup](Cloudbox-Backup-and-Restore#cloudbox-backup) your current Cloudbox server.
 
 
 ### New Server
 
 1. Point the DNS to the new server. This step is not needed if you are using Cloudflare with Cloudbox.
+
+1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip step #7).
 
 1. Run the [[Cloudbox Installer|First Time Install: Installing Cloudbox]].
 
