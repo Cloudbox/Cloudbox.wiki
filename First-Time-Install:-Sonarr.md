@@ -43,7 +43,7 @@
 
 
 
-## Media Management
+## 3. Media Management
 
 1. Go to "Settings" -> "Media Management".
 
@@ -106,21 +106,21 @@
 
 - "Use Hardlinks instead of Copy": `No`.
 
-- "Import Extra Files": `Yes` (_your preference_).
+- "Import Extra Files": `Yes` (_can be your preference_).
 
 - "Extra File Extensions": `srt, sub, idx, rar`
 
 ### File Management
 
-- "Ignore Deleted Episodes": `No` (_your preference_).
+- "Ignore Deleted Episodes": `No` (_can be your preference_).
 
-- "Download Propers": `Yes` (_your preference_).
+- "Download Propers": `Yes` (_can be your preference_).
 
 - "Analyse video files": `No`.
 
 - "Change File Date": `None`.
 
-- "Recycle Bin": _blank_ (Rclone deletes are sent to Gdrive trash folder).
+- "Recycle Bin": _blank_ (Rclone deletes are sent to Gdrive trash folder, anyway).
 
 
 ### Permissions
