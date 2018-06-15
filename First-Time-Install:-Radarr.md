@@ -30,19 +30,49 @@
 
 1. Set "Advanced Settings": `Shown`.
 
-1. Set "Authentication" to `Forms`, then set a username and password.
+### Start-Up
 
-1. Under "Updates":
-   
-   1. set "Branch" to `nightly` (type it in)
+- "Bind Address: `*`.
 
-      ![Radarr Branch](http://i.imgur.com/QA8aqip.png)
+- "Port Number": `7878`.
 
-   1. set "Automatic" to "off".  
+- "URL Base": _blank_.
 
-1. Click "Save".
+- "Enable SSL": `No` (_SSL is handled by Nginx-Proxy_).
 
+- "Open browser on start": `No`.
 
+### Security
+
+- "Authentication": `Forms (Login page)` (_can also be set to `Basic (Browser popup)`_)
+
+- "Username": _your Radarr username_
+
+- "Password": _your Radarr passsword_
+
+ 
+
+### Proxy Settings
+
+- "Use Proxy": `No`. 
+
+### Logging
+
+- "Log Level": `Debug`.
+
+### Analytics
+
+- "Enable": `No` (_your preference_).
+
+### Updates
+
+- "Branch": `nightly` 
+
+- "Automatic": `Off`.  
+
+### Save
+
+- Click "Save".
 
 ## 3. Media Management
 
@@ -64,26 +94,26 @@
    <details>
    <summary>Plex's Naming Preference</summary> <br />
    
-      Example: <br /> 
-      `/Guardians of the Galaxy (2014)/Guardians of the Galaxy (2014).mkv`
+    Example: <br /> 
+    `/Guardians of the Galaxy (2014)/Guardians of the Galaxy (2014).mkv`
    
-      Standard Movie Format: <br />
-      `{Movie Title} ({Release Year})`
+    Standard Movie Format: <br />
+    `{Movie Title} ({Release Year})`
    
-      Movie Folder Format: <br />
-      `{Movie Title} ({Release Year})`
+    Movie Folder Format: <br />
+    `{Movie Title} ({Release Year})`
    
-      Ref: https://support.plex.tv/articles/200381023-naming-movie-files/  <br />
+    Ref: https://support.plex.tv/articles/200381023-naming-movie-files/  <br />
    </details>
 
 
    <details>
    <summary>Desimaniac's Naming Preference</summary> <br />
    
-      Example:  <br />
-      `/Guardians of the Galaxy (2014)/Guardians.of.the.Galaxy.2014.1080p.BluRay.x264-SPARKS.mkv`
+    Example:  <br />
+    `/Guardians of the Galaxy (2014)/Guardians.of.the.Galaxy.2014.1080p.BluRay.x264-SPARKS.mkv`
    
-      ref: https://github.com/desimaniac/docs/blob/master/my_sonarr_and_radarr_naming_preferences.md
+    ref: https://github.com/desimaniac/docs/blob/master/my_sonarr_and_radarr_naming_preferences.md
    </details>
 
 
