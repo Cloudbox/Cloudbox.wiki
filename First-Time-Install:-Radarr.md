@@ -145,7 +145,7 @@
 
 - "Change File Date": `None`.
 
-- "Recycle Bin": _blank_ (Rclone deletes are sent to Gdrive trash folder, anyway).
+- "Recycle Bin": _blank_ (Rclone deletes are sent to Gdrive trash folder, instead).
 
 ### Permissions
 
