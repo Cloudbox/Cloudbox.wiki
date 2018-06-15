@@ -68,5 +68,11 @@ This page will show you how to enable Hardlinking in Cloudbox so that it downloa
 1.  Click the blue "Save" button. 
 
 
+### Plex Autoscan
+
+No changes required.
 
 
+### Plex
+
+No changes required. 
