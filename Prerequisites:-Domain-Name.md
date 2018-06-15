@@ -2,7 +2,7 @@ You will need a paid domain name as Cloudbox apps are accessed via https://appna
  	 
 -_Note: Free domain name providers, such as Freenom, do not support wildcard DNS settings. Also paid domain names can be had for less than a dollar (see promo deals on various sites)._	+_Note: Free domain name providers, such as Freenom, do not support wildcard DNS settings. Also, paid domain name are not that expensive; some can be had for less than a dollar per year (see promo deals on various sites)._
 
-**Setup:**
+## Setup:
 
 1. Get a domain name from any domain name registry (e.g. Namecheap.com, Godaddy.com, Namesilo.com, etc).
 
@@ -18,9 +18,12 @@ You will need a paid domain name as Cloudbox apps are accessed via https://appna
    _Note 3: If you have a separate Plex and Feeder setup, you will need to create A Records for both IP addresses (Plex and Feeder boxes) and set them to their respective subdomains._
 
 
-   Example: For Namecheap.com, go to Domain List > Manage > Advanced DNS > Add New Record > A Record > `*` for Host > Server IP for Value.
+## Examples: 
+
+
+### Namecheap 
+
+Domain List > Manage > Advanced DNS > Add New Record > A Record > `*` for Host > Server IP for Value.
 
    ![](http://i.imgur.com/I7h5jSs.png)
 
-
-4. Save Changes.
