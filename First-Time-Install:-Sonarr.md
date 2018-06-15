@@ -165,7 +165,7 @@
 
 ## 5. Indexers
 
-After adding in your favorite [[indexers| Basics: Prerequisites#6-preferred-downloading-method]], you may add the following ...
+After adding in your favorite [[indexers| Prerequisites: preferred-downloading-method]], you may add the following ...
 
 ### NZBHydra
 
