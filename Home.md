@@ -79,9 +79,6 @@ Other pages are being made or edited as well.
 
 ## Misc Guides ##
 - [[Nativefier]] (Create desktop apps for Cloudbox)
-- [[Setup Plex CDN with Cloudflare|Cloudflare]] (deprecated)
-  - [[Cloudflare via Script]]
-  - [[Cloudflare Manually]]
 
 ## Reference ##
 - [[Cloudbox Paths|Reference: Cloudbox Paths]]
