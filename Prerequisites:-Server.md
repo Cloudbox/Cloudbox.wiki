@@ -28,7 +28,7 @@ _Note 4: If using Ubuntu Desktop, make sure SSH is pre-installed._
 
 - Set all available space to `/` (remove `/home` and `/data` partitions).
 
-- Leave ample space in `/boot` (e.g. 2GB).
+- Leave ample space in `/boot` (e.g. 2+ GB).
 
 - Examples
 
