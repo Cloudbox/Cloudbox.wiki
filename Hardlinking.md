@@ -20,6 +20,8 @@ This page will show you how to enable Hardlinking in Cloudbox so that it downloa
 
 **Warning**: Even though this section covers ruTorrent, it is advised that you don't do this, as the heavy load of torrents reading/writing to UnionFS could cause the mount point to crash, and leading to torrent downloading/seeding failures. 
 
+**Note**: Files that are still being seeded by ruTorrent will be ignored during UFSC/CP upload tasks.
+
 1. Open `/opt/rutorrent/rtorrent/rtorrent.rc`.
 
 2. Change `directory` to:
@@ -28,7 +30,7 @@ This page will show you how to enable Hardlinking in Cloudbox so that it downloa
    directory = /mnt/unionfs/downloads/rutorrent
    ```
 
-   _Note: This assumes your ruTorrent downloads folder was set to`/mnt/local/downloads/rutorrent/` during the initial [[setup|First Time Install: Configuring Settings]]. If it is located elsewhere (e.g. `~/downloads/rutorrent/`), then you will need to move the downloads folder to `/mnt/local/downloads/rutorrent/` beforehand._ 
+   _**Note**: This assumes your ruTorrent downloads folder was set to`/mnt/local/downloads/rutorrent/` during the initial [[setup|First Time Install: Configuring Settings]]. If it is located elsewhere (e.g. `~/downloads/rutorrent/`), then you will need to move the downloads folder to `/mnt/local/downloads/rutorrent/` beforehand._ 
 
 ## Sonarr
 
@@ -42,7 +44,7 @@ This page will show you how to enable Hardlinking in Cloudbox so that it downloa
    /mnt/unionfs/Media/TV/
    ```
 
-   _Note: If you are using Customized paths, then select the proper TV shows path within `/mnt/unionfs/Media/`._
+   _**Note**: If you are using Customized paths, then select the proper TV shows path within `/mnt/unionfs/Media/`._
 
    1. Press the green check mark to close the window.
 
@@ -61,7 +63,7 @@ This page will show you how to enable Hardlinking in Cloudbox so that it downloa
       /mnt/unionfs/Media/Movies/
       ```
 
-      _Note: If you are using Customized paths, then select the proper movies path within `/mnt/unionfs/Media/`._
+      _**Note**: If you are using Customized paths, then select the proper movies path within `/mnt/unionfs/Media/`._
 
    1. Press the green check mark to close the window.
 
