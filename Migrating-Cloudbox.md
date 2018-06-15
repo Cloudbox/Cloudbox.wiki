@@ -38,11 +38,9 @@ Listed below are some scenarios and their migration steps.
 
 1. Point the new domain's [[DNS|Prerequisites: Domain Name]] to your new server. 
 
-1. If you are using Cloudflare, register your domain with [[Cloudflare|Prerequisites: Cloudflare]].
-
 1. Add in your new domain name into [[settings|First Time Install: Configuring Settings]].
 
-1. If you are using Cloudflare, add in your Cloudflare API into [[settings|First Time Install: Configuring Settings]]
+1. If you are using Cloudflare, register your domain with [[Cloudflare|Prerequisites: Cloudflare]] and add in your Cloudflare API into [[settings|First Time Install: Configuring Settings]].
 
 1. Run the [[Cloudbox Installer|First Time Install: Installing Cloudbox]].
 
