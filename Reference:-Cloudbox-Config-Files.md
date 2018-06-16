@@ -2,4 +2,4 @@ Find a list of default/sample config files so you can reference them in case you
 
 
 - [[UnionFS Cleaner|Config: UnionFS Cleaner]]
-- [[NZBHydra2|Config: NZBHydra]]
+- [[NZBHydra2|Config: NZBHydra2]]
