@@ -1009,7 +1009,7 @@ cat nextcloud_backup.sql | docker exec -i mariadb /usr/bin/mysql -u root --passw
 
 ## JSON Format Errors
 
-Any type of Python or script error that mentions an issue with the config or JSON, is usually due to an incorrect JSON format in your config file.  
+Python or script errors mentioning an issue with the config file is usually due to an invalid JSON format in the file. 
 
 Examples:
 
@@ -1049,7 +1049,7 @@ ValueError: No JSON object could be decoded
 
 Fixes:
 
-1. Take the JSON file and paste it at https://jsonformatter.curiousconcept.com/ and click `process`. This will tell you what the issue is and fix it for you.
+1. Paste the JSON file at https://jsonformatter.curiousconcept.com/ and click `process`. This will tell you what the issue is and fix it for you.
 
    or
 
@@ -1059,7 +1059,10 @@ Fixes:
    jq '.' config.json
    ```
 
-   If there are no issues, it will simply dump out the full json file. If there are issues, you will get a message like this: 
+   If there are no issues, it will simply print out the full JSON file. 
+
+
+   If there is an issue, a msg will display the location of the issue:
 
    ```
    parse error: Expected separator between values at line 7, column 10
