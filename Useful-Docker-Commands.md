@@ -204,9 +204,9 @@ docker run -d \
 
 # Misc 
 
-### Watchtower
+## Watchtower
 
-Tool to update Docker images and containers. 
+Tool to automaticaly update Docker images and containers. 
 
 Note: We recommend you manually update the docker images and containers via the [[update-tags|Updating Cloudbox Apps#rebuild-the-docker-containers]]. Updating Docker containers like this has been known to cause data corruption. So use at your own risk. 
 
@@ -223,7 +223,7 @@ docker stop watchtower
 If no updates, stop anyway.
 
 
-### Plex
+## Plex
 
 #### Make Plex scan a specific folder
 
