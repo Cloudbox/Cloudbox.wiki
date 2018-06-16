@@ -53,11 +53,11 @@ This page will show you how setup Cloudbox so that it downloads into UnionFS and
 
    1. Enter in:
 
-   ```
-   /mnt/unionfs/Media/TV/
-   ```
+      ```
+      /mnt/unionfs/Media/TV/
+      ```
 
-   _**Note**: If you are using Customized paths, then select the proper TV shows path within `/mnt/unionfs/Media/`._
+      _**Note**: If you are using Customized paths, then select the proper TV shows path within `/mnt/unionfs/Media/`._
 
    1. Press the green check mark to close the window.
 
