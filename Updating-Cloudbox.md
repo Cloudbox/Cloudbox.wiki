@@ -9,7 +9,7 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
 - Your `settings.yml` file will remain intact.
 
 
-### How to Update Cloudbox
+### Update Cloudbox
 
 1. Rerun the Dependency Installer script.
 
