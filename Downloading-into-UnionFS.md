@@ -61,7 +61,7 @@ This page will show you how setup Cloudbox so that it downloads into UnionFS and
 
    1. Press the green check mark to close the window.
 
-1.  Click the blue "Save" button.
+1.  Click the blue "Save" button to change the root paths. 
 
 
 ## Radarr
@@ -96,7 +96,7 @@ This page will show you how setup Cloudbox so that it downloads into UnionFS and
 
    1. Press the green check mark to close the window.
 
-1.  Click the blue "Save" button. 
+1.  Click the blue "Save" button to change the root paths.
 
 
 ## Plex Autoscan
