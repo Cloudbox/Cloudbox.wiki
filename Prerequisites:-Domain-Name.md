@@ -33,7 +33,7 @@ _Note: Free domain name providers, such as Freenom, do not support wildcard DNS 
 
 - For Cloudflare users, you can leave a single A Record with a wilcard, like the table in [Basic Setup](#basic-setup). 
 
-## Examples
+## Example(s)
 
 
 ### Namecheap 
