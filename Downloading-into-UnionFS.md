@@ -36,7 +36,7 @@ This page will show you how setup Cloudbox so that it downloads into UnionFS and
 
 1. Go to "Settings" -> "General".
 
-1. Set "Advanced Settings": `Shown`.
+1. Set "Advanced Settings" to `Shown`.
 
 1. Scroll down to "Importing".
 
@@ -70,7 +70,7 @@ This page will show you how setup Cloudbox so that it downloads into UnionFS and
 
 1. Go to "Settings" -> "General".
 
-1. Set "Advanced Settings": `Shown`.
+1. Set "Advanced Settings" to `Shown`.
 
 1. Scroll down to "Importing".
 
