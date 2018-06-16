@@ -2,7 +2,7 @@ Cloudbox makes setting up your domain a breeze by automating DNS settings via Cl
 
 Although, Cloudflare is not required for Cloudbox, it is still recommended because  1) It's free account, 2) The DNS updates are near instant, 3) Allows for easy setup of additional apps, and 4) Makes setting up Plex/Feeder boxes so much easier.
 
-_Note: Cloudbox does not enable CDN/Proxy by default, but you may do so on your own after it Cloubox sets up your DNS settings._
+_Note: Cloudbox does not enable CDN/Proxy by default, but you may do so yourself after Cloudbox install._
 
 
 ## Sign Up
