@@ -56,6 +56,8 @@ To update your entire Cloudbox, see [[Updating Cloudbox]].
 
 ## Cloudbox Update Tag
 
+If the App is a docker container, running the update tag will rebuild and update the container. 
+
 | Apps                        | Ansible Tags                                                |
 |:--------------------------- |:--------------------------------------------------------------- |
 | Plex                        | `update-plex`         |
