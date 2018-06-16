@@ -56,7 +56,6 @@ To update your entire Cloudbox, see [[Updating Cloudbox]].
 
 ## Cloudbox Update Tag
 
-If the App is a docker container, running the update tag will rebuild and update the container. 
 
 | Apps                        | Ansible Tags                                                |
 |:--------------------------- |:--------------------------------------------------------------- |
@@ -94,6 +93,8 @@ If the App is a docker container, running the update tag will rebuild and update
 
    You can also run multiple tags, by placing them next to each other, separated by a comma, without spaces (e.g. --tags TAG1,TAG2).
   
+   _Note: If the App is a docker container, running the update tag will rebuild and update the container._ 
+
 
 ---
 
