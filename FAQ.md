@@ -651,7 +651,7 @@ sudo chmod -R 0755 ~/.config/rclone/
 ### Make sure your files are in the correct Google Drive paths.
 
 
-See [[Basics: Paths]] and [[Basics: Prerequisites#4-google-drive-account]]. Remember folder names mentioned throughout the site are **CASE SENSITIVE**.
+See [[Basics: Cloudbox Paths]] and [[Prerequisites: Cloud Storage]]. Remember folder names mentioned throughout the site are **CASE SENSITIVE**.
 
 
 ### Check on status
