@@ -225,7 +225,7 @@ If no updates, stop anyway.
 
 ## Plex
 
-#### Make Plex scan a specific folder
+### Make Plex scan a specific folder
 
 You'll need to get the [[Plex Library Section IDs]]. 
 
