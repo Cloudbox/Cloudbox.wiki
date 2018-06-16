@@ -9,7 +9,6 @@
 	- [Change shell of user account to bash](#change-shell-of-user-account-to-bash)
 	- [How to fix permission issues](#how-to-fix-permission-issues)
 - [Domain Name](#domain-name)
-	- [Freenom email](#freenom-email)
 - [Cloud Storage](#cloud-storage)
 	- [Does Cloudbox support encryption data on Google Drive?](#does-cloudbox-support-encryption-data-on-google-drive)
 	- [Why does Cloudbox not supporgt encryption data on Google Drive?](#why-does-cloudbox-not-support-encryption-data-on-google-drive)
@@ -261,28 +260,6 @@ sudo reboot
 
 
 
-## Freenom email
-
-
-```Dear ------,
-
-The Freenom Review Team has visited your website today.
-Your domain: ------
-We found that the free domain name and/or the website address you used
-with your free domain name was not accessible or did not follow the
-guidelines set in our terms and conditions.
-
-It may well be that you are still working on the content of your website
-and/or using your domain for other means. We kindly request to start using
-your new domain soon according to the terms and conditions which can be found at:
-http://www.freenom.com/en/termsandconditions.html
-
-In a few days from now we will visit your website again. To prevent domain
-hijacking all domains that are not accessible or not follow the guidelines
-set in our terms and conditions will be cancelled.
-```
-
-If you get a domain from Freenom and don't actually set it up, you'll get this email. If you want to stop getting them, then you should look into getting a paid [[domain| Basics: Prerequisites#i-paid-domain-name-recommended]].
 
 
 
