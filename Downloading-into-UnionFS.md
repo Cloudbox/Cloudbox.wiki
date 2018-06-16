@@ -45,7 +45,7 @@ This page will show you how setup Cloudbox so that it downloads into UnionFS and
    **Note**: Having this option enabled will prevent actively seeded/open files from being uploaded during UFSC/CP upload tasks.
 
 
-### Series
+### Change Root Paths
 
 1. Go to "Series" -> "Series Editor" -> Select your TV Shows -> "Root Folder" -> "Add a different path".
 
@@ -80,7 +80,7 @@ This page will show you how setup Cloudbox so that it downloads into UnionFS and
 
 
 
-### Movies
+### Change Root Paths
 
 1. Go to "Movies" -> "Movies Editor" -> Select your movies -> "Root Folder" -> "Add a different path".
 
