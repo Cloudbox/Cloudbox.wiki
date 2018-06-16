@@ -42,7 +42,7 @@ This page will show you how setup Cloudbox so that it downloads into UnionFS and
 
 1. Set "Use Hardlinks instead of Copy" to `No`.
 
-   - **Note**: Having this option enabled will prevent actively seeded/open files from being uploaded during UFSC/CP upload tasks.
+   **Note**: Having this option enabled will prevent actively seeded/open files from being uploaded during UFSC/CP upload tasks.
 
 
 ### Series
