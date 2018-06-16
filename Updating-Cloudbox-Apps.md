@@ -35,8 +35,12 @@ To update your entire Cloudbox, see [[Updating Cloudbox]].
    ```
    docker stop <name> && docker start <name>
    ```
+   or
+   ```
+   docker restart <name>
+   ```
 
-   _Note: We prefer `docker stop/start <container>` vs `docker restart <container>`, to prevent corrupting data, especially on apps like ruTorrent._
+   _Note: It's recommended to use `docker stop/start <container>` vs `docker restart <container>`, to prevent corrupting data, especially on apps like ruTorrent._
 
 - **"Update within the app"**
 
