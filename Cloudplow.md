@@ -64,36 +64,41 @@ See [[Config: Cloudplow]]
 
 ### Modify Upload Threshold and Interval
 
+```json
+    "uploader": {
+        "google": {
+            "check_interval": 30,
+            "exclude_open_files": true,
+            "max_size_gb": 200,
+            "opened_excludes": [
+                "/downloads/"
+            ],
+            "size_excludes": [
+                "downloads/*"
+            ]
+        }
+```
 
-1. On the server's shell, run the following command:
 
-    ```
-    nano /opt/unionfs_cleaner/config.json
-    ```
+- `"check_interval":` how often (in min) **CP** should checks the size of `/mnt/local/Media`.
 
-1. Set `"local_folder_check_interval":` to specify the interval (in min) UnionFS Cleaner checks the size of local_folder (i.e. /mnt/local/Media).
+- `"max_size_gb":` to specify the max size (in GB, but not less than 2GB), **CP** will allow the `/mnt/local/Media` to get before initiating an upload/move to the cloud (e.g. Google Drive). 
 
-   - Note: Make sure there is a comma (`,`) at the end.
+- Restart Cloudplow after any changes to config.json: `sudo systemctl restart cloudplow`
 
-1. Set `"local_folder_size":` to specify the max size, in GB (but not less than 2GB), UnionFS Cleaner will allow the local_folder (i.e. /mnt/local/Media) to get before initiating an upload/move to Google Drive. 
 
-   - Note: Make sure there is a comma (`,`) at the end.
-
-1. `Ctrl-x`, `y`, and `enter` to save.
-
-1. UnionFS Cleaner will restart itself when it detects config.json has changed.
 
 
 ### Enable Pushover Notifications
 
 
-Notifications will be sent when UnionFS Cleaner..
+Notifications will be sent when **CP**..
 - begins an upload task.
 - skips an upload task due to files being accessed.
 - is put into a 25 hour ban sleep.
 - is restored after the ban sleep.
 
-To enable Pushover notifications, click [[here|Pushover#unionfs-cleaner]].
+To enable Pushover notifications, click [[here|Pushover#cloudplow]].
 
 
 <img src="https://i.imgur.com/hiriDUc.png">
