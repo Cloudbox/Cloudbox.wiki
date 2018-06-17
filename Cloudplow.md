@@ -49,7 +49,7 @@ To resolve this, on the next upload task (i.e. when size threshold is reached on
 
 ## Cloudplow Config
 
-### Path
+### Location
 
 ```
 /opt/cloudplow/config.json
