@@ -20,7 +20,7 @@
 	- [Error while fetching server API version](#error-while-fetching-server-api-version)
 	- [403 Client Error: Forbidden: endpoint with name \<container name\> already exists in network \<network name\>](#403-client-error-forbidden-endpoint-with-name-container-name-already-exists-in-network-network-name)
 	- [500 Server Error: Internal Server Error: driver failed programming external connectivity on endpoint \<container name\> bind for 0.0.0.0:\<port number\> failed: port is already allocated](#500-server-error-internal-server-error-driver-failed-programming-external-connectivity-on-endpoint-container-name-bind-for-0000port-number-failed-port-is-already-allocated)
-        - [Skip Tags](#skip-tags)
+   - [Skip Tags](#skip-tags)
 - [Updating Cloudbox](#updating-cloudbox)
    - [Errors during git pull](#errors-during-git-pull)
    - [Settings Updater](#settings-updater)
