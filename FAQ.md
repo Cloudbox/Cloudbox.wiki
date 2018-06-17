@@ -16,12 +16,12 @@
 	- [Why does Cloudbox not supporgt encryption data on Google Drive?](#why-does-cloudbox-not-support-encryption-data-on-google-drive)
 	- [Does Cloudbox support any other cloud storage provider other than Google Drive?](#does-cloudbox-support-any-other-cloud-storage-provider-other-than-google-drive)
 - [Cloudbox Install](#cloudbox-install)
+   - [Skip Tags](#skip-tags)
+   - ["A Backup task is currently in progress. Please wait for it to complete."](#a-backup-task-is-currently-in-progress-please-wait-for-it-to-complete)
 	- [If you cloned the script as USER1 but installed as USER2](#if-you-cloned-the-script-as-user1-but-installed-as-user2)
 	- [Error while fetching server API version](#error-while-fetching-server-api-version)
 	- [403 Client Error: Forbidden: endpoint with name \<container name\> already exists in network \<network name\>](#403-client-error-forbidden-endpoint-with-name-container-name-already-exists-in-network-network-name)
 	- [500 Server Error: Internal Server Error: driver failed programming external connectivity on endpoint \<container name\> bind for 0.0.0.0:\<port number\> failed: port is already allocated](#500-server-error-internal-server-error-driver-failed-programming-external-connectivity-on-endpoint-container-name-bind-for-0000port-number-failed-port-is-already-allocated)
-   - [Skip Tags](#skip-tags)
-   - ["A Backup task is currently in progress. Please wait for it to complete."](#a-backup-task-is-currently-in-progress-please-wait-for-it-to-complete)
 - [Updating Cloudbox](#updating-cloudbox)
    - [Errors during git pull](#errors-during-git-pull)
    - [Settings Updater](#settings-updater)
@@ -302,6 +302,56 @@ Not OOB. But you can use Rclone mount instead of Plexdrive, which is Google Driv
 # Cloudbox Install
 
 
+## Skip Tags
+
+Say you want to skip installing something, you can skip them with `--skip-tags TAG`. 
+
+For example, if you wanted to skip install MOTD, you could use:
+
+```
+sudo ansible-playblook cloudbox.yml --tags cloudbox --skip-tags motd
+```
+
+But be careful on what you skip, as some things are needed by Cloudbox to install/function properly. 
+
+
+
+
+
+## "A Backup task is currently in progress. Please wait for it to complete."
+
+
+If you try to run any CB task and get this message:
+
+```
+TASK [sanity_check : Fail when backup.lock exists] *******************************************************************************************************************************
+Sunday 03 June 2018  21:24:05 +0200 (0:00:00.337)       0:00:01.917 ***********
+fatal: [localhost]: FAILED! => {"changed": false, "msg": "A Backup task is currently in progress. Please wait for it to complete."}
+	to retry, use: --limit @/home/seed/cloudbox/cloudbox.retry
+
+PLAY RECAP ***********************************************************************************************************************************************************************
+localhost                  : ok=3    changed=0    unreachable=0    failed=1
+
+```
+
+This means that:
+ 
+  - A backup is taking place, so you will need to wait for it to complete, before running any other task.
+  <br /><br /> or
+  - A backup didnt complete properly (e.g. forced quit), and so backup task was unable to remove the backup.lock file. 
+
+    To fix this, run simply remove the backup.lock file:
+
+    ```
+    cd ~/cloudbox
+    rm backup.lock
+    ```
+
+
+
+
+
+
 ## If you cloned the script as USER1 but installed as USER2
 
 You must move the `cloudbox` folder to USER2's home folder after installation completes.
@@ -360,53 +410,6 @@ docker network disconnect -f <network name> <container name>
 sudo service docker stop
 sudo service docker start
 ```
-
-## Skip Tags
-
-Say you want to skip installing something, you can skip them with `--skip-tags TAG`. 
-
-For example, if you wanted to skip install MOTD, you could use:
-
-```
-sudo ansible-playblook cloudbox.yml --tags cloudbox --skip-tags motd
-```
-
-But be careful on what you skip, as some things are needed by Cloudbox to install/function properly. 
-
-
-
-
-
-## "A Backup task is currently in progress. Please wait for it to complete."
-
-
-If you try to run any CB task and get this message:
-
-```
-TASK [sanity_check : Fail when backup.lock exists] *******************************************************************************************************************************
-Sunday 03 June 2018  21:24:05 +0200 (0:00:00.337)       0:00:01.917 ***********
-fatal: [localhost]: FAILED! => {"changed": false, "msg": "A Backup task is currently in progress. Please wait for it to complete."}
-	to retry, use: --limit @/home/seed/cloudbox/cloudbox.retry
-
-PLAY RECAP ***********************************************************************************************************************************************************************
-localhost                  : ok=3    changed=0    unreachable=0    failed=1
-
-```
-
-This means that:
- 
-  - A backup is taking place, so you will need to wait for it to complete, before running any other task.
-  <br /><br /> or
-  - A backup didnt complete properly (e.g. forced quit), and so backup task was unable to remove the backup.lock file. 
-
-    To fix this, run simply remove the backup.lock file:
-
-    ```
-    cd ~/cloudbox
-    rm backup.lock
-    ```
-
-
 
 
 
