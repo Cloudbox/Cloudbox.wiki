@@ -3,7 +3,7 @@
 - [What is Pushover?](#what-is-pushover)
 - [Pushover Setup](#pushover-setup)
 - [Cloudbox Backup](#cloudbox-backup)
-- [UnionFS Cleaner](#unionfs-cleaner)
+- [Cloudplow](#cloudplow)
 - [Plex Requests](#plex-requests)
 - [PlexPy](#plexpy)
 - [Sonarr and Radarr](#sonarr-and-radarr)
@@ -109,22 +109,28 @@ Tip: If you have a Plexbox/Feederbox setup, you can create 2 different applicati
 
 To have Pushover send you alerts every time a UnionFS Cleaner task starts and finishes, follow to steps below. 
 
-1. Edit the Unionfs Cleaner config.json file:
+1. Edit the Cloudplow config.json file:
 
     ```
-    nano /opt/unionfs_cleaner/config.json
+    nano /opt/cloudplow/config.json
     ```
 
 1. Type in your Pushover User Key and the Application Token within the quotes ("").
 
    ```json
-    "pushover_app_token": "",
-    "pushover_user_token": "",
+    "notifications": {
+        "Pushover": {
+            "app_token": "XXXXXXXXXXX",
+            "service": "pushover",
+            "user_token": "XXXXXXXXXXXX",
+            "priority": 0
+        }
+    },
    ```
 
 1. `Ctrl-x`, `y`, and `enter` to save.
 
-1. UnionFS Cleaner will restart itself when it detects config.json has changed.
+1. Restart CP after changes: `sudo systemctl restart cloudplow`.
 
 
 ## Plex Requests
