@@ -17,7 +17,7 @@
 
 Backup and Restore is an integral part of Cloudbox, this is what makes it so great! Everything related to installed applications can be backed up. 
 
-_Note 1: Torrent seeding content, anything in `/mnt/`, `/home/`, or anywhere else other than the `/opt/` folder, will **NOT** be backed up (media files are moved to Google Drive via [[UnionFS Cleaner]], anyway)._
+_Note 1: Torrent seeding content, anything in `/mnt/`, `/home/`, or anywhere else other than the `/opt/` folder, will **NOT** be backed up (media files are moved to the cloud via [[Cloudplow]], anyway)._
 
 
 _Note 2: If you wish to move your Cloudbox to another server, see [[Migrating Cloudbox]]._
