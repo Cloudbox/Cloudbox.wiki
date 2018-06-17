@@ -1,6 +1,6 @@
 This page will show you how setup Cloudbox so that it downloads into UnionFS and allows for instant moves between downloads and media folders. 
 
-The reason this is not done by default, are due to the warnings mentioned on this page. 
+The reason this is not done by default, are due to stability issues with using UnionFS with such intensive tasks, such as, the warnings mentioned on this page. 
 
 **Warning**: Downloading within UnionFS can cause a high disk IO, so much so that it could lead to slow loading of Sonarr/Radarr, Error 502s, and even Sonarr/Radarr missing the downloads (items left in under "Success" Tab of NZBGet/completed folders).  
 
