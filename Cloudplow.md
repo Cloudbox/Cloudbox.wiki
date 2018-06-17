@@ -1,4 +1,4 @@
-## What is UnionFS Cleaner?
+## What is Cloudplow?
 
 **[Cloudplow](https://github.com/l3uddz/cloudplow)** (**CP**) is a script by [l3uddz](https://github.com/l3uddz) that has three main components. 
 
@@ -94,13 +94,12 @@ See [[Config: Cloudplow]]
 
 Notifications will be sent when **CP**..
 - begins an upload task.
-- skips an upload task due to files being accessed.
 - is put into a 25 hour ban sleep.
 - is restored after the ban sleep.
 
 To enable Pushover notifications, click [[here|Pushover#cloudplow]].
 
 
-<img src="https://i.imgur.com/hiriDUc.png">
+<img src="https://i.imgur.com/LeIt8BC.png">
 
 
