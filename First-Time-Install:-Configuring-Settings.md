@@ -29,19 +29,12 @@ cloudflare_api_token:
 nzbget:
   downloads: /mnt/local/downloads/nzbget
 rutorrent:
-  passwd: password321
   downloads: /mnt/local/downloads/rutorrent
 plex:
   tag: public
   transcodes: /home/{{user}}/transcodes
-plex_autoscan:
-  ip: 0.0.0.0
 rclone:
   version: latest
-unionfs_cleaner:
-  max_local_gigabytes: 200
-  size_check_mins: 30
-  rclone_remote: 'google:'
 backup:
   tar_dest: /home/{{user}}/Backups
   rsync_dest: rsync://somehost.com/Backups
@@ -87,10 +80,6 @@ To see the information below in a nice-looking table, click [[here|https://pste.
 
 - `rutorrent`:
 
-    - `passwd`: Password to be used for ruTorrent webgui
-
-      - Note: Password **must** be in alpha or alphanumeric characters (but not only numeric ones). No special characters. 
-
     - `downloads`: Path for ruTorrent downloads. Default is `/mnt/local/downloads/rutorrent`. 
 
 - `plex`:
@@ -106,14 +95,6 @@ To see the information below in a nice-looking table, click [[here|https://pste.
 - `rclone`:
 
   - `version`: Rclone version. Default listed version is the most currently, stable version. Default is `1.38`.
-
-- `unionfs_cleaner`:
-
-  - `max_local_gigabytes`: Max size in GB allowed for local media before is moved to the cloud. Default is `200`. 
-
-  - `size_check_mins`: How often in minutes local media size is checked. Default is `30`.
-
-  - `rclone_remote`: Remote path for Google Drive (see [[Prerequisites| Basics: Prerequisites#4-google-drive-account]]). Default is `"google:"`.
 
 - `backup`:
 
