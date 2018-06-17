@@ -8,6 +8,8 @@
 
   - Automatic remote syncer: Sync between two different Rclone remotes using 3rd party VM instances. With support for multiple remote/folder pairings. With support for multiple syncers (i.e. remote/remote pairings).
  
+_To learn more about Cloudplow and all the options available, visit [https://github.com/l3uddz/cloudplow](https://github.com/l3uddz/cloudplow)._
+
 
 ### Remote Uploader Function
 
@@ -39,7 +41,6 @@ To resolve this, on the next upload task (i.e. when size threshold is reached on
 
 
 
-_To learn more about UnionFS Cleaner and all the options available, see [https://github.com/l3uddz/unionfs_cleaner](https://github.com/l3uddz/unionfs_cleaner)._
 
 
 
