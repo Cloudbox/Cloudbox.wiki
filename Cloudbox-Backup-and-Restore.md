@@ -159,7 +159,7 @@ We will assume you are restoring to a new / clean server.
 
 1. [[Download Cloudbox|First Time Install: Downloading Cloudbox]] - Install dependencies and download Cloudbox project folder.
 
-1. [[Update the kernel|First Time Install: Updating-Kernel]] - update kernel.
+1. [[Update the kernel|First Time Install: Updating-the-Kernel]] - update kernel.
 
 1. Set the following in your [[settings.yml|First Time Install: Configuring Settings]] file (the bare minimum for a restore):
 
