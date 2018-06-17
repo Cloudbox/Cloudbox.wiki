@@ -84,7 +84,7 @@ See [[Config: Cloudplow]]
 
 - `"max_size_gb":` to specify the max size (in GB, but not less than 2GB), **CP** will allow the `/mnt/local/Media` to get before initiating an upload/move to the cloud (e.g. Google Drive). 
 
-- Restart Cloudplow after any changes to config.json: `sudo systemctl restart cloudplow`
+- Restart **CP** after any changes to config.json: `sudo systemctl restart cloudplow`
 
 
 
