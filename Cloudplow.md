@@ -13,7 +13,7 @@ _To learn more about Cloudplow and all the options available, visit [https://git
 
 ### Remote Uploader Function
 
-As setup for Cloudbox, **CP** uploads all the content in `/mnt/local/Media/` (see [[Paths|Basics: Cloudbox Paths#clouplow]]) to your cloud storage provider (e.g. Google Drive), after the folder reaches a `200GB` size threshold, when checked every `30` minutes.
+As setup for Cloudbox, **CP** uploads all the content in `/mnt/local/Media/` (see [[Paths|Basics: Cloudbox Paths#clouplow]]) to your cloud storage provider (e.g. Google Drive), after the folder reaches a `200` GB size threshold, when checked every `30` minutes.
 
 _Note: size threshold and interval can be changed via steps mentioned on this page._
 
