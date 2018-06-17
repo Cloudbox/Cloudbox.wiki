@@ -9,7 +9,8 @@ These are FAQs that are now obsolete to do some fixes/tweaks and are just here f
 - [Plex](#plex)
 	- [Missing Thumbnails in Plex (due to http/https redirect errors)](#missing-thumbnails-in-plex-due-to-httphttps-redirect-errors)
 	- [Update WebTools](#update-webtools)
-
+- [NZBHydra1](#nzbhydra1)
+  - [Error 502](#error-502)
 
 
 ---
@@ -184,3 +185,37 @@ If this occurs, simply rerun the backup again. You may need to start up the dock
    ```
    http://plex.yourdomain.com:33400 (or http://youripaddress:33400)
    ```
+
+# NZBHydra1
+
+## Error 502
+
+**Update:** The role takes care of this now - just reinstall NZBHydra.
+
+
+NZBHydra v1 Suitarr to NZBHydra v1 LSIO Transition:
+
+1. Stop NZBHydra: `docker stop nzbhydra`.
+
+2. Backup previous folder: `mv /opt/nzbhydra/ /opt/nzbhydrav1_bak/`
+
+3. `cd ~/cloudbox` + `git pull`
+
+4. `sudo ansible-playbook cloudbox.yml --tags nzbhydra`
+
+5.  After a minute: docker stop nzbhydra
+
+6.  `rm /opt/nzbhydra/hydra/*`
+
+7. Run these commands:
+
+```
+cp /opt/nzbhydrav1_bak/nzbhydra.db /opt/nzbhydra/hydra/
+cp /opt/nzbhydrav1_bak/nzbhydra.db-shm /opt/nzbhydra/hydra/
+cp /opt/nzbhydrav1_bak/nzbhydra.db-wal /opt/nzbhydra/hydra/
+cp /opt/nzbhydrav1_bak/nzbhydra.cfg /opt/nzbhydra/hydra/settings.cfg
+```
+
+8. start nzbhydra: `docker start nzbhydra`
+
+9. Enjoy!(edited)
