@@ -28,47 +28,47 @@
 
 1. Go to "Settings" -> "General".
 
-1. Set "Advanced Settings": `Shown`.
+1. Set "Advanced Settings": `Shown`
 
 ### Start-Up
 
-- "Bind Address: `*`.
+- "Bind Address: `*`
 
-- "Port Number": `8989`.
+- "Port Number": `8989`
 
-- "URL Base": _blank_.
+- "URL Base": _blank_
 
-- "Enable SSL": `No` (_SSL is handled by Nginx-Proxy_).
+- "Enable SSL": `No` (_SSL is handled by Nginx-Proxy_)
 
-- "Open browser on start": `No`.
+- "Open browser on start": `No`
 
 ### Security
 
-- "Authentication": `Forms (Login page)` (_can also be set to `Basic (Browser popup)`_).
+- "Authentication": `Forms (Login page)` (_can also be set to `Basic (Browser popup)`_)
 
-- "Username": _your Sonarr username_.
+- "Username": _your Sonarr username_
 
-- "Password": _your Sonarr password_.
+- "Password": _your Sonarr password_
 
 
 ### Proxy Settings
 
-- "Use Proxy": `No`. 
+- "Use Proxy": `No`
 
 ### Logging
 
-- "Log Level": `Debug`.
+- "Log Level": `Debug`
 
 
 ### Analytics
 
-- "Enable": `No` (_your preference_).
+- "Enable": `No` (_your preference_)
 
 ### Updates
 
 - "Branch": `develop` 
 
-- "Automatic": `Off`.  
+- "Automatic": `Off` 
 
 ### Save
 
@@ -80,14 +80,14 @@
 
 1. Go to "Settings" -> "Media Management".
 
-1. Set "Advanced Settings": `Shown`.
+1. Set "Advanced Settings": `Shown`
 
 
 ### Episode Naming
 
-- "Rename Episodes": `Yes`.
+- "Rename Episodes": `Yes`
 
-- "Replace Illegal Characters": `Yes`.
+- "Replace Illegal Characters": `Yes`
 
 - Set your preferred naming format (you can use the ones mentioned below). 
 
@@ -128,32 +128,32 @@
 
 ### Folders
 
-- "Create empty series folders": `No`.
+- "Create empty series folders": `No`
 
-- "Delete empty folders": `No`.
+- "Delete empty folders": `No`
 
 
 ### Importing
 
-- "Skip Free Space Check": `No`.
+- "Skip Free Space Check": `No`
 
-- "Use Hardlinks instead of Copy": `No`.
+- "Use Hardlinks instead of Copy": `No`
 
-- "Import Extra Files": `Yes` (_can be your preference_).
+- "Import Extra Files": `Yes` (_can be your preference_)
 
 - "Extra File Extensions": `srt, sub, idx, rar`
 
 ### File Management
 
-- "Ignore Deleted Episodes": `No` (_can be your preference_).
+- "Ignore Deleted Episodes": `No` (_can be your preference_)
 
-- "Download Propers": `Yes` (_can be your preference_).
+- "Download Propers": `Yes` (_can be your preference_)
 
-- "Analyse video files": `No`.
+- "Analyse video files": `No`
 
-- "Change File Date": `None`.
+- "Change File Date": `None`
 
-- "Recycle Bin": _blank_ (Rclone deletes are sent to Gdrive trash folder, instead).
+- "Recycle Bin": _blank_ (Rclone deletes are sent to Gdrive trash folder, anyway)
 
 
 ### Permissions
