@@ -49,6 +49,12 @@ To resolve this, on the next upload task (i.e. when size threshold is reached on
 
 ## Cloudplow Config
 
+### Path
+
+```
+/opt/cloudplow/config.json
+```
+
 ### Default config.json file
 
 See [[Config: Cloudplow]]
