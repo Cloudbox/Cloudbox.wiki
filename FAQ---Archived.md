@@ -218,4 +218,4 @@ cp /opt/nzbhydrav1_bak/nzbhydra.cfg /opt/nzbhydra/hydra/settings.cfg
 
 8. start nzbhydra: `docker start nzbhydra`
 
-9. Enjoy!(edited)
+9. Enjoy!
