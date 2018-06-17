@@ -62,7 +62,7 @@ To see the information below in a nice-looking table, click [[here|https://pste.
 
   - Note 1: Password **must** be in alphanumeric characters. No special characters. 
 
-- `domain`: Domain name for the Cloudbox server. If you don't have one, see [[Prerequisites| Basics: Prerequisites#3-domain-name]].
+- `domain`: Domain name for the Cloudbox server. If you don't have one, see [[Prerequisites| Prerequisites#3-domain-name]].
 
 - `email`: E-mail address.
 
