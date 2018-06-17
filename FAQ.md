@@ -21,6 +21,7 @@
 	- [403 Client Error: Forbidden: endpoint with name \<container name\> already exists in network \<network name\>](#403-client-error-forbidden-endpoint-with-name-container-name-already-exists-in-network-network-name)
 	- [500 Server Error: Internal Server Error: driver failed programming external connectivity on endpoint \<container name\> bind for 0.0.0.0:\<port number\> failed: port is already allocated](#500-server-error-internal-server-error-driver-failed-programming-external-connectivity-on-endpoint-container-name-bind-for-0000port-number-failed-port-is-already-allocated)
    - [Skip Tags](#skip-tags)
+   - ["A Backup task is currently in progress. Please wait for it to complete."](#a-backup-task-is-currently-in-progress-please-wait-for-it-to-complete)
 - [Updating Cloudbox](#updating-cloudbox)
    - [Errors during git pull](#errors-during-git-pull)
    - [Settings Updater](#settings-updater)
@@ -33,8 +34,6 @@
 	- [Too many certificates already issued for domain.com](#too-many-certificates-already-issued-for-domaincom)
 	- [CA marked some of the authorizations as invalid](#ca-marked-some-of-the-authorizations-as-invalid)
 	- [Error 502](#error-502)
-- [Cloudbox Backup](#cloudbox-backup)
-   - ["A Backup task is currently in progress. Please wait for it to complete."](#a-backup-task-is-currently-in-progress-please-wait-for-it-to-complete)
 - [Rclone](#rclone)
 	- [Rclone error: Failed to save config file: open /home/\<user\>/.config/rclone/rclone.conf: permission denied](#rclone-error-failed-to-save-config-file-open-homeuserconfigrclonercloneconf-permission-denied)
 - [Plexdrive](#plexdrive)
@@ -375,6 +374,43 @@ sudo ansible-playblook cloudbox.yml --tags cloudbox --skip-tags motd
 But be careful on what you skip, as some things are needed by Cloudbox to install/function properly. 
 
 
+
+
+
+## "A Backup task is currently in progress. Please wait for it to complete."
+
+
+If you try to run any CB task and get this message:
+
+```
+TASK [sanity_check : Fail when backup.lock exists] *******************************************************************************************************************************
+Sunday 03 June 2018  21:24:05 +0200 (0:00:00.337)       0:00:01.917 ***********
+fatal: [localhost]: FAILED! => {"changed": false, "msg": "A Backup task is currently in progress. Please wait for it to complete."}
+	to retry, use: --limit @/home/seed/cloudbox/cloudbox.retry
+
+PLAY RECAP ***********************************************************************************************************************************************************************
+localhost                  : ok=3    changed=0    unreachable=0    failed=1
+
+```
+
+This means that:
+ 
+  - A backup is taking place, so you will need to wait for it to complete, before running any other task.
+  <br /><br /> or
+  - A backup didnt complete properly (e.g. forced quit), and so backup task was unable to remove the backup.lock file. 
+
+    To fix this, run simply remove the backup.lock file:
+
+    ```
+    cd ~/cloudbox
+    rm backup.lock
+    ```
+
+
+
+
+
+
 # Updating Cloudbox
 
 ## Errors during git pull
@@ -618,38 +654,6 @@ If the Suitarr docker image has been updated (e.g. Cloudbox update) and now you 
 
    1. Radarr, Sonarr, and NZBGet in Organizr settings.
 
-
-# Cloudbox Backup
-
-
-## "A Backup task is currently in progress. Please wait for it to complete."
-
-
-If you try to run any CB task and get this message:
-
-```
-TASK [sanity_check : Fail when backup.lock exists] *******************************************************************************************************************************
-Sunday 03 June 2018  21:24:05 +0200 (0:00:00.337)       0:00:01.917 ***********
-fatal: [localhost]: FAILED! => {"changed": false, "msg": "A Backup task is currently in progress. Please wait for it to complete."}
-	to retry, use: --limit @/home/seed/cloudbox/cloudbox.retry
-
-PLAY RECAP ***********************************************************************************************************************************************************************
-localhost                  : ok=3    changed=0    unreachable=0    failed=1
-
-```
-
-This means that:
- 
-  - A backup is taking place, so you will need to wait for it to complete, before running any other task.
-  <br /><br /> or
-  - A backup didnt complete properly (e.g. forced quit), and so backup task was unable to remove the backup.lock file. 
-
-    To fix this, run simply remove the backup.lock file:
-
-    ```
-    cd ~/cloudbox
-    rm backup.lock
-    ```
 
 
 # Rclone
