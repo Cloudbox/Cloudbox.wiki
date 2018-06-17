@@ -9,6 +9,8 @@
 	- [Change shell of user account to bash](#change-shell-of-user-account-to-bash)
 	- [How to fix permission issues](#how-to-fix-permission-issues)
 - [Domain Name](#domain-name)
+- [Cloudflare](#cloudflare)
+   - [API request not authenticated](#API-request-not-authenticated)
 - [Cloud Storage](#cloud-storage)
 	- [Does Cloudbox support encryption data on Google Drive?](#does-cloudbox-support-encryption-data-on-google-drive)
 	- [Why does Cloudbox not supporgt encryption data on Google Drive?](#why-does-cloudbox-not-support-encryption-data-on-google-drive)
@@ -261,7 +263,18 @@ sudo reboot
 
 
 
+# Cloudflare
 
+## API request not authenticated
+
+If you get this error during CB Install: 
+
+```
+fatal: [localhost]: FAILED! => {"changed": false, "msg": "API request not authenticated; Status: 403; Method: GET: Call: /zones?name=; Error details: code: 9103, error: Unknown X-Auth-Key or X-Auth-Email; "}
+```
+
+
+Make sure the email in settings.yml matches the one you have listed for your Cloudflare.com account and that your API (i.e. Global API Key) matches the one for your domain.  
 
 
 
