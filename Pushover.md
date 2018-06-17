@@ -100,7 +100,7 @@ To have Pushover send you alerts every time a Cloudbox backup task starts and fi
        pushover_user_key:
    ```
 
-1. `Ctrl-x`, `y`, and `enter` to save.
+1. <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
 
 
 Tip: If you have a Plexbox/Feederbox setup, you can create 2 different applications within Pushover specify "Plexbox Backup" and "Feederbox Backup" as their names. 
@@ -128,7 +128,7 @@ To have Pushover send you alerts every time a UnionFS Cleaner task starts and fi
     },
    ```
 
-1. `Ctrl-x`, `y`, and `enter` to save.
+1. <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
 
 1. Restart CP after changes: `sudo systemctl restart cloudplow`.
 
