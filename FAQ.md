@@ -10,7 +10,7 @@
 	- [How to fix permission issues](#how-to-fix-permission-issues)
 - [Domain Name](#domain-name)
 - [Cloudflare](#cloudflare)
-   - [API request not authenticated](#API-request-not-authenticated)
+   - [API request not authenticated](#api-request-not-authenticated)
 - [Cloud Storage](#cloud-storage)
 	- [Does Cloudbox support encryption data on Google Drive?](#does-cloudbox-support-encryption-data-on-google-drive)
 	- [Why does Cloudbox not supporgt encryption data on Google Drive?](#why-does-cloudbox-not-support-encryption-data-on-google-drive)
