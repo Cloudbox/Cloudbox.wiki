@@ -84,9 +84,13 @@ To see the information below in a nice-looking table, click [[here|https://pste.
 
 - `plex`:
 
-  - `tag`: Options are `public` or `beta`. Default is `public`.
+  - `tag`: Options are `public`, `beta`, or `version tag`. Default is `public`.
+   
+    - Note 1: For list of version tags, visit https://hub.docker.com/r/plexinc/pms-docker/tags/. 
 
-    - Note: Use `beta` only if you have an active [Plex Pass](https://www.plex.tv/features/plex-pass/). If you decide to change this later, you will need to update Plex by running the Cloudbox install command with the "update-plex" tag (i.e. `sudo ansible-playbook cloudbox.yml --tags update-plex`).
+    - Note 2: Use `beta` only if you have an active [Plex Pass](https://www.plex.tv/features/plex-pass/). 
+
+    - Note 3: If you decide to change the tags later, you will need to update Plex by running the Cloudbox install command with the "plex" tag (i.e. `sudo ansible-playbook cloudbox.yml --tags plex`).
 
   - `transcodes`: Path of temporary transcoding files. Default is `"/home/{{user}}/transcodes"`. 
 
