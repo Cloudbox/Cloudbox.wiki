@@ -92,7 +92,7 @@ See [[Config: Cloudplow]]
 ### Enable Pushover Notifications
 
 
-Notifications will be sent when **CP**..
+Notifications will be sent when **CP**...
 - begins an upload task.
 - is put into a 25 hour ban sleep.
 - is restored after the ban sleep.
