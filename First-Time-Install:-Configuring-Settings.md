@@ -62,13 +62,13 @@ To see the information below in a nice-looking table, click [[here|https://pste.
 
   - Note 1: Password **must** be in alphanumeric characters. No special characters. 
 
-- `domain`: Domain name for the Cloudbox server. If you don't have one, see [[Prerequisites| Prerequisites#3-domain-name]].
+- `domain`: Domain name for the Cloudbox server. If you don't have one, see [[Prerequisites| Prerequisites: Domain Name]].
 
 - `email`: E-mail address.
 
   - This email will be used to register the Let's Encrypt SSL certificates and where you will receive certificate expiration notices.
 
-  - This email is also used for Cloudflare authentication (i.e. use this email for your Cloudflare account).
+  - This email must also be the same one used for your Cloudflare account (i.e. used for Cloudflare authentication along with the API token).
 
 - `cloudflare_api_token`: By filling this out, you will allow Cloudbox to register the subdomains to Cloudflare DNS on your behalf, automatically. By leaving it blank, all Cloudflare related functions will be ignored. 
 
