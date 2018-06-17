@@ -105,9 +105,9 @@ To have Pushover send you alerts every time a Cloudbox backup task starts and fi
 
 Tip: If you have a Plexbox/Feederbox setup, you can create 2 different applications within Pushover specify "Plexbox Backup" and "Feederbox Backup" as their names. 
 
-## UnionFS Cleaner
+## Cloudplow
 
-To have Pushover send you alerts every time a UnionFS Cleaner task starts and finishes, follow to steps below. 
+To have Pushover send you alerts every time a Cloudplow task starts and finishes, follow to steps below. 
 
 1. Edit the Cloudplow config.json file:
 
