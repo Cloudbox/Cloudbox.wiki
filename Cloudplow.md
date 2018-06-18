@@ -21,7 +21,7 @@
 
 ### Remote Uploader Function
 
-As setup for Cloudbox, **CP** uploads all the content in `/mnt/local/Media/` (see [[Paths|Basics: Cloudbox Paths#clouplow]]) to your cloud storage provider (e.g. Google Drive), after the folder reaches a `200` GB size threshold, when checked every `30` minutes.
+As setup for Cloudbox, **Cloudplow** uploads all the content in `/mnt/local/Media/` (see [[Paths|Basics: Cloudbox Paths#clouplow]]) to your cloud storage provider (e.g. Google Drive), after the folder reaches a `200` GB size threshold, when checked every `30` minutes.
 
 _Note: size threshold and interval can be changed via steps mentioned on this page._
 
@@ -29,7 +29,7 @@ _Note: size threshold and interval can be changed via steps mentioned on this pa
 <details>
 <summary>Google Drive Ban Sleep</summary><br />
 
-Recently, Google Drive has implemented a max upload of ~750GB per day. When this limit is reached, Google Drive will put you in a 24 hour soft ban. When **CP** encounters this (as "Failed to copy: googleapi: Error 403: User rate limit exceeded"), it will go into a 25 hour ban sleep, and upon waking up, will resume checking and uploading tasks. This is so much better than having a Rclone task running all day long with the bwlimit set at 8M. 
+Recently, Google Drive has implemented a max upload of ~750GB per day. When this limit is reached, Google Drive will put you in a 24 hour soft ban. When **Cloudplow** encounters this (as "Failed to copy: googleapi: Error 403: User rate limit exceeded"), it will go into a 25 hour ban sleep, and upon waking up, will resume checking and uploading tasks. This is so much better than having a Rclone task running all day long with the bwlimit set at 8M. 
 
 _Note: The keywords or phrases that are monitored during Rclone tasks (that will cause this remote's upload task to abort), and the sleep time that those Rclone tasks are suspended for, can be changed at any time by editing the `config.json` file._
 
@@ -39,7 +39,7 @@ _Note: The keywords or phrases that are monitored during Rclone tasks (that will
 
 ### UnionFS Cleaner Function
 
-On top of uploading your media files to the cloud storage, **CP** functions as a UnionFS whiteout cleaner (i.e. `*_HIDDEN~` files)  
+On top of uploading your media files to the cloud storage, **Cloudplow** functions as a UnionFS whiteout cleaner (i.e. `*_HIDDEN~` files)  
 
 <details>
 <summary>What are hidden files?</summary><br />
@@ -90,7 +90,7 @@ See [[Config: Cloudplow]]
 ```
 
 
-- `"check_interval":` how often (in min) **CP** should checks the size of `/mnt/local/Media`.
+- `"check_interval":` how often (in min) **Cloudplow** should checks the size of `/mnt/local/Media`.
 
 - `"max_size_gb":` to specify the max size (in GB, but not less than 2GB), **CP** will allow the `/mnt/local/Media` to get before initiating an upload/move to the cloud (e.g. Google Drive). 
 
@@ -102,7 +102,7 @@ See [[Config: Cloudplow]]
 ### Enable Pushover Notifications
 
 
-Notifications will be sent when **CP**...
+Notifications will be sent when **Cloudplow**...
 - begins an upload task.
 - is put into a 25 hour ban sleep.
 - is restored after the ban sleep.
@@ -117,7 +117,7 @@ To enable Pushover notifications, click [[here|Pushover#cloudplow]].
 ## CLI
 
 
-You can run a manual **CP** task from anywhere, just by using the `cloudplow` command. 
+You can run a manual **Cloudplow** task from anywhere, just by using the `cloudplow` command. 
 
 ### Manual Clean
 
