@@ -117,7 +117,7 @@ To enable Pushover notifications, click [[here|Pushover#cloudplow]].
 ## CLI
 
 
-You can run a manual Cloudplow task from anywhere, just by using the `cloudplow` command. 
+You can run a manual **CP** task from anywhere, just by using the `cloudplow` command. 
 
 ### Manual Clean
 
