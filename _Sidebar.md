@@ -3,7 +3,7 @@
 
 ## Basics ##
 1. [[Introduction|Basics: Introduction]]
-1. How to use the wiki / find information... (coming soon). 
+1. How to use the wiki / find information... (coming soon).
 1. [[Cloudbox Install Types|Basics: Cloudbox Install Types]]
 1. [[Cloudbox Paths|Basics: Cloudbox Paths]]
 1. [[Accessing Cloudbox Apps|Basics: Accessing Cloudbox Apps]]
@@ -19,30 +19,78 @@
 1. [[Preferred Downloading Method|Prerequisites: Preferred Downloading Method]]
 
 
-## First Time Install ##
+## Install ##
 
 
-### Full Cloudbox ###
-1. [[User Account Setup | First-Time-Install:-User-Account-Setup]]
-1. [[Downloading Cloudbox | First Time Install: Downloading Cloudbox]]
-1. [[Updating The Kernel | First Time Install: Updating The Kernel]]
-1. [[Configuring Settings | First Time Install: Configuring Settings]]
-1. [[Installing Cloudbox | First Time Install: Installing Cloudbox]]
+### Cloudbox ###
+
+1. [[Account|Install: Account]]
+1. [[Dependencies|Install: Dependencies]]
+1. [[Kernel|Install: Kernel]]
+1. [[Settings|Install: Settings]]
+1. [[Cloudbox|Install: Cloudbox]]
 1. Application Setup
-    1. [[Rclone | First-Time-Install: Rclone | First-Time-Install: Rclone]]
-    1. [[Plexdrive | First-Time-Install: Plexdrive]]
-    1. [[NZBGet | First-Time-Install: NZBGet]]
-    1. [[ruTorrent | First-Time-Install: ruTorrent]]
-    1. [[NZBHydra | First-Time-Install: NZBHydra]]
-    1. [[Jackett | First-Time-Install: Jackett]]
-    1. [[Plex Media Server | First-Time-Install: Plex Media Server]]
-    1. [[Plex Autoscan | First-Time-Install: Plex Autoscan]]
-    1. [[Sonarr | First-Time-Install: Sonarr]]
-    1. [[Radarr | First-Time-Install: Radarr]]
-    1. [[PlexPy (Tautulli) | First-Time-Install:-PlexPy-(Tautulli)]]
-    1. [[Plex Requests | First-Time-Install: Plex Requests]]
-    1. [[Portainer | First-Time-Install: Portainer]]
-    1. [[Organizr | First-Time-Install: Organizr]]
+    1. [[Rclone|Install: Rclone|Install: Rclone]]
+    1. [[Plexdrive|Install: Plexdrive]]
+    1. [[NZBGet|Install: NZBGet]]
+    1. [[ruTorrent|Install: ruTorrent]]
+    1. [[NZBHydra|Install: NZBHydra]]
+    1. [[Jackett|Install: Jackett]]
+    1. [[Plex Media Server|Install: Plex Media Server]]
+    1. [[Plex Autoscan|Install: Plex Autoscan]]
+    1. [[Sonarr|Install: Sonarr]]
+    1. [[Radarr|Install: Radarr]]
+    1. [[PlexPy (Tautulli)|Install: PlexPy (Tautulli)]]
+    1. [[Plex Requests|Install: Plex Requests]]
+    1. [[Portainer|Install: Portainer]]
+    1. [[Organizr|Install: Organizr]]
+
+
+<details>
+<summary>### Mediabox ###</summary>
+
+1. [[Account|Install: Account]]
+1. [[Dependencies|Install: Dependencies]]
+1. [[Kernel|Install: Kernel]]
+1. [[Settings|Install: Settings]]
+1. [[Cloudbox|Install: Cloudbox]]
+1. Application Setup
+    1. [[Rclone|Install: Rclone]]
+    1. [[Feeder Mount]]
+    1. [[Plexdrive|Install: Plexdrive]]
+    1. [[Plex Media Server|Install: Plex Media Server]]
+    1. [[Plex Autoscan|Install: Plex Autoscan]]
+    1. [[PlexPy (Tautulli)|Install: PlexPy (Tautulli)]]
+    1. [[Plex Requests|Install: Plex Requests]]
+
+</details>
+
+
+<details>
+<summary>### Feederbox ###</summary>
+
+1. [[Account|Install: Account]]
+1. [[Dependencies|Install: Dependencies]]
+1. [[Kernel|Install: Kernel]]
+1. [[Settings|Install: Settings]]
+1. [[Cloudbox|Install: Cloudbox]]
+1. Application Setup
+    1. [[Rclone|Install: Rclone|Install: Rclone]]
+    1. [[Plexdrive|Install: Plexdrive]]
+    1. [[NZBGet|Install: NZBGet]]
+    1. [[ruTorrent|Install: ruTorrent]]
+    1. [[NZBHydra|Install: NZBHydra]]
+    1. [[Jackett|Install: Jackett]]
+    1. [[Sonarr|Install: Sonarr]]
+    1. [[Radarr|Install: Radarr]]
+    1. [[Portainer|Install: Portainer]]
+    1. [[Organizr|Install: Organizr]]
+</details>
+
+
+
+
+
 
 
 ## Advanced Configuration ##
@@ -64,17 +112,17 @@
 - [[Feeder Mount]]
 
 ## Extras ##
-- [[Adding a Subdomain | Extras: Adding a Subdomain]]
-- [[Nextcloud | Extras: Nextcloud]]
-- [[Resilio Sync | Extras: Resilio Sync]]
-- [[Plex Dupefinder | Extras: Plex Dupefinder]]
-- [[Heimdall | Extras: Heimdall]]
-- [[Lidarr | Extras: Lidarr ]]
+- [[Adding a Subdomain|Extras: Adding a Subdomain]]
+- [[Nextcloud|Extras: Nextcloud]]
+- [[Resilio Sync|Extras: Resilio Sync]]
+- [[Plex Dupefinder|Extras: Plex Dupefinder]]
+- [[Heimdall|Extras: Heimdall]]
+- [[Lidarr|Extras: Lidarr]]
 
 #### Docs coming soon for ... ####
 - Ombi
 - [[Emby]]
-- Radarr4K 
+- Radarr4K
 
 
 ## Misc Guides ##
@@ -102,5 +150,4 @@
 
 
 ## External Links ##
-- [How to enable iGPU for Hetzner.com servers](https://github.com/desimaniac/docs/blob/master/enable_igpu_on_hetzner.md) 
-
+- [How to enable iGPU for Hetzner.com servers](https://github.com/desimaniac/docs/blob/master/enable_igpu_on_hetzner.md)

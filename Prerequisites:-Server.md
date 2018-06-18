@@ -2,7 +2,7 @@
 
 You will need a dedicated server, from a server provider (e.g. Hetzner, kimsufi, OVH, etc), that comes with Ubuntu Server [16.04](http://releases.ubuntu.com/16.04/) installed ([18.04](http://releases.ubuntu.com/18.04/) support coming soon).
 
-- Example from Hetzner: 
+- Example from Hetzner:
 
   ![](https://i.imgur.com/DcZAAWM.png)
 
@@ -19,11 +19,11 @@ _Note 4: If using Ubuntu Desktop, make sure SSH is pre-installed._
 ## Tips
 
 ### Ubuntu Install
-- When installing the server yourself, select `Install Ubuntu Server with the HWE kernel`. You can then skip the [[Kernel updating page](#First Time Install: Kernel) in the wiki.
+- When installing the server yourself, select `Install Ubuntu Server with the HWE kernel`. You can then skip the [[Kernel update page|Install: Kernel]] in the wiki.
 
-     ![](https://i.imgur.com/nBCsD9E.png) 
+     ![](https://i.imgur.com/nBCsD9E.png)
 
-### Partitioning: 
+### Partitioning:
 - If you have multiple hard drives on the server (eg. 2 x 4 TB), put them in RAID 0 to maximize space and speed (you don't need redundancy as you can schedule backups of Cloudbox).
 
 - Set all available space to `/` (remove `/home` and `/data` partitions).
@@ -33,13 +33,11 @@ _Note 4: If using Ubuntu Desktop, make sure SSH is pre-installed._
 - Examples
 
    - Online.net
-     
-     ![](https://i.imgur.com/1rDCs4z.png) 
+
+     ![](https://i.imgur.com/1rDCs4z.png)
 
    - OVH
-     
-     ![](https://i.imgur.com/GRTjQvt.png) 
 
-     ![](https://i.imgur.com/UqR2GCv.png) 
+     ![](https://i.imgur.com/GRTjQvt.png)
 
-
+     ![](https://i.imgur.com/UqR2GCv.png)

@@ -1,7 +1,7 @@
 ## What is UnionFS Cleaner?
 
 ### Uploader Function
-[UnionFS Cleaner](https://github.com/l3uddz/unionfs_cleaner) is a script by [l3uddz](https://github.com/l3uddz) that moves all the content in `/mnt/local/Media/` (see [[Paths| Basics: Paths#unionfs_cleaner]]) to cloud storage (e.g. Google Drive) after the folder reaches a size threshold. This was first set during initial install of Cloudbox via the [[settings.yml|First Time Install: Configuring Settings]] file, but can also be changed later (see below). 
+[UnionFS Cleaner](https://github.com/l3uddz/unionfs_cleaner) is a script by [l3uddz](https://github.com/l3uddz) that moves all the content in `/mnt/local/Media/` (see [[Paths|Basics: Paths#unionfs_cleaner]]) to cloud storage (e.g. Google Drive) after the folder reaches a size threshold. This was first set during initial install of Cloudbox via the [[settings.yml|Install: Settings]] file, but can also be changed later (see below). 
 
 
 _UnionFS Cleaner comes preset with default configuration as related to Cloudbox, and as such, requires no configuration out of the box, for most users. However, on this page mentions a couple configuration settings you may use to customize UnionFS Cleaner._
@@ -9,11 +9,11 @@ _UnionFS Cleaner comes preset with default configuration as related to Cloudbox,
 
 ### Cleaner Function
 
-On top of uploading your media files to the cloud storage, UnionFS Cleaner functions as a UnionFS whiteout file (i.e. `*_HIDDEN~`) cleaner. 
+On top of uploading your media files to the cloud storage, UnionFS Cleaner functions as a UnionFS whiteout file (i.e. `*_HIDDEN~`) cleaner.
 
-When Sonarr & Radarr upgrade your media files, they attempt delete the previous ones. When that data is still on the local server, it is deleted immediately, but when it has been moved to Google Drive, it is unable to do so because the Google Drive mount is set as read-only (via Plexdrive). Instead, UnionFS will create a whiteout file (a blank file in the format of `filename.ext_HIDDEN~`) that makes the file invisible to whatever tries to access it via the UnionFS mount (.e.g. `/mnt/unionfs/`) and, therefore, Sonarr & Radarr will consider the file deleted, however, the media file will still exist on the cloud. 
+When Sonarr & Radarr upgrade your media files, they attempt delete the previous ones. When that data is still on the local server, it is deleted immediately, but when it has been moved to Google Drive, it is unable to do so because the Google Drive mount is set as read-only (via Plexdrive). Instead, UnionFS will create a whiteout file (a blank file in the format of `filename.ext_HIDDEN~`) that makes the file invisible to whatever tries to access it via the UnionFS mount (.e.g. `/mnt/unionfs/`) and, therefore, Sonarr & Radarr will consider the file deleted, however, the media file will still exist on the cloud.
 
-To resolve this, on the next upload task (i.e. when size threshold is reached on the next interval check), UnionFS Cleaner will scan for the whiteout file(s), remove the corresponding media file from the cloud storage, then remove the whiteout file (since it isn't needed anymore), and as a result, keep your content free of duplicates. 
+To resolve this, on the next upload task (i.e. when size threshold is reached on the next interval check), UnionFS Cleaner will scan for the whiteout file(s), remove the corresponding media file from the cloud storage, then remove the whiteout file (since it isn't needed anymore), and as a result, keep your content free of duplicates.
 
 
 
@@ -86,7 +86,7 @@ _To learn more about UnionFS Cleaner and all the options available, see [https:/
 
    - Note: Make sure there is a comma (`,`) at the end.
 
-1. Set `"local_folder_size":` to specify the max size, in GB (but not less than 2GB), UnionFS Cleaner will allow the local_folder (i.e. /mnt/local/Media) to get before initiating an upload/move to Google Drive. 
+1. Set `"local_folder_size":` to specify the max size, in GB (but not less than 2GB), UnionFS Cleaner will allow the local_folder (i.e. /mnt/local/Media) to get before initiating an upload/move to Google Drive.
 
    - Note: Make sure there is a comma (`,`) at the end.
 
@@ -108,5 +108,3 @@ To enable Pushover notifications, click [[here|Pushover#unionfs-cleaner]].
 
 
 <img src="https://i.imgur.com/hiriDUc.png">
-
-

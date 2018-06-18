@@ -5,12 +5,12 @@
     cd ~/cloudbox
     ```
 
-2. Decide on what type of Cloudbox you want: `cloudbox`,`mediabox`, or `feederbox` (see [[here | Basics: Cloudbox Install Types]]). 
+2. Decide on what type of Cloudbox you want: `cloudbox`,`mediabox`, or `feederbox` (see [[here|Basics: Cloudbox Install Types]]). 
 
-   For most cases, this will be `cloudbox`. 
+   For most cases, this will be `cloudbox`.
 
 3. Run the following command, with the preferred option from #2 after `--tags` (quotes are optional).
-     
+
    ```bash
    sudo ansible-playbook cloudbox.yml --tags "cloudbox"
    ```

@@ -1,6 +1,6 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:0 -->
 
-1. [Accessing Radarr](#1-accessing-radarr)
+1. [Accessing Sonarr](#1-accessing-sonarr)
 2. [General Settings](#2-general-settings)
 3. [Media Management](#3-media-management)
 4. [Download Clients](#4-download-clients)
@@ -11,7 +11,7 @@
 	- [Jackett](#jackett)
 6. [Torrent Cleanup Script](#6-torrent-cleanup-script)
 7. [Plex Autoscan](#7-plex-autoscan)
-8. [Adding the Movies Path](#8-adding-the-movies-path)
+8. [Adding the TV Path](#8-adding-the-tv-path)
 9. [Retrieving the API Key](#9-retrieving-the-api-key)
 
 <!-- /TOC -->
@@ -19,9 +19,9 @@
 ---
 
 
-## 1. Accessing Radarr
+## 1. Accessing Sonarr
 
-- To access Radarr, visit https://radarr._yourdomain.com_
+- To access Sonarr, visit https://sonarr._yourdomain.com_
 
 
 ## 2. General Settings
@@ -34,7 +34,7 @@
 
 - "Bind Address: `*`
 
-- "Port Number": `7878`
+- "Port Number": `8989`
 
 - "URL Base": _blank_
 
@@ -46,11 +46,10 @@
 
 - "Authentication": `Forms (Login page)` (_can also be set to `Basic (Browser popup)`_)
 
-- "Username": _your Radarr username_
+- "Username": _your Sonarr username_
 
-- "Password": _your Radarr password_
+- "Password": _your Sonarr password_
 
- 
 
 ### Proxy Settings
 
@@ -60,19 +59,22 @@
 
 - "Log Level": `Debug`
 
+
 ### Analytics
 
 - "Enable": `No` (_your preference_)
 
 ### Updates
 
-- "Branch": `nightly` 
+- "Branch": `develop`
 
 - "Automatic": `Off`
 
 ### Save
 
 - Click "Save".
+
+
 
 ## 3. Media Management
 
@@ -81,49 +83,55 @@
 1. Set "Advanced Settings": `Shown`
 
 
-### Movie Naming
+### Episode Naming
 
-- "Rename Movies": `Yes`
+- "Rename Episodes": `Yes`
 
 - "Replace Illegal Characters": `Yes`
 
-- Colon Replacement Format: `Replace with Space Dash`
-
-- Set your preferred naming format (you can use the ones mentioned below). 
+- Set your preferred naming format (you can use the ones mentioned below).
 
    <details>
    <summary>Plex's Naming Preference</summary> <br />
-   
-    Example: <br /> 
-    `/Guardians of the Galaxy (2014)/Guardians of the Galaxy (2014).mkv`
-   
-    Standard Movie Format: <br />
-    `{Movie Title} ({Release Year})`
-   
-    Movie Folder Format: <br />
-    `{Movie Title} ({Release Year})`
-   
-    Reference: https://support.plex.tv/articles/200381023-naming-movie-files/  <br />
+
+    Example: <br />
+    `/Gotham/Season 01/Gotham - s01e01 - Pilot.mkv`
+
+    Standard Episode Format: <br />
+    `{Series Title} - s{season:00}e{episode:00} - {Episode Title}`
+
+    Anime Episode Format: <br />
+    `{Series Title} - s{season:00}e{episode:00} - {Episode Title}`
+
+    Daily Episode Format: <br />
+    `{Series Title} - {Air-Date} - {Episode Title}`
+
+    Season Folder Format: <br />
+    `Season {season:00}`
+
+    Multi-Episode Style: <br />
+    `Prefixed Range`
+
+    Reference: https://support.plex.tv/articles/200220687-naming-series-season-based-tv-shows/  <br />
    </details>
 
 
    <details>
    <summary>Desimaniac's Naming Preference</summary> <br />
-   
+
     Example:  <br />
-    `/Guardians of the Galaxy (2014)/Guardians.of.the.Galaxy.2014.1080p.BluRay.x264-SPARKS.mkv`
-   
+    `/Gotham/Season 01/Gotham.S01E01.1080p.BluRay.x264-DEMAND.mkv`
+
     Reference: https://github.com/desimaniac/docs/blob/master/my_sonarr_and_radarr_naming_preferences.md
    </details>
 
 
 ### Folders
 
-- "Create empty movie folders": `No`
+- "Create empty series folders": `No`
 
-- "Automatically Rename Folders": `No`
+- "Delete empty folders": `No`
 
-- "Movie Paths Default to Static": `No`
 
 ### Importing
 
@@ -131,21 +139,22 @@
 
 - "Use Hardlinks instead of Copy": `No`
 
-- "Import Extra Files": `Yes` (_can your preference_)
+- "Import Extra Files": `Yes` (_can be your preference_)
 
 - "Extra File Extensions": `srt, sub, idx, rar`
 
 ### File Management
 
-- "Ignore Deleted Movies": `No` (_can be your preference_)
+- "Ignore Deleted Episodes": `No` (_can be your preference_)
 
-- "Download Propers": `No` (_can be your preference_)
+- "Download Propers": `Yes` (_can be your preference_)
 
 - "Analyse video files": `No`
 
 - "Change File Date": `None`
 
 - "Recycle Bin": _blank_ (Rclone deletes are sent to Gdrive trash folder, anyway)
+
 
 ### Permissions
 
@@ -154,6 +163,7 @@
 ### Save
 
 - Click "Save".
+
 
 ## 4. Download Clients
 
@@ -175,19 +185,19 @@
 
    1. Port: `6789`
 
-   1. Username:  [[Your NZBGet Username|First-Time-Install: NZBGet]]
+   1. Username:  [[Your NZBGet Username|Install: NZBGet]]
 
-   1. Password:  [[Your NZBGet Password| First-Time-Install: NZBGet]]
+   1. Password:  [[Your NZBGet Password|Install: NZBGet]]
 
-   1. Category: `radarr`
+   1. Category: `sonarr`
 
    1. Use SSL: `No`
 
    1. Add Paused: `No`
 
-1. Your settings will look like this:
+1. Your settings will now look like this:
 
-    ![Radarr NZBGet Downloader](https://i.imgur.com/JbN4EcK.png)
+    ![Sonarr NZBGet Downloader](https://i.imgur.com/rvdkiV8.png)
 
 1. Click "Save" to add NZBGet.
 
@@ -210,17 +220,17 @@
 
    1. Use SSL: `No`
 
-   1. Username: [[Your ruTorrent Username|First Time Install: Configuring Settings]]
+   1. Username: [[Your ruTorrent Username|Install: Settings]]
 
-   1. Password: [[Your ruTorrent Password|First Time Install: Configuring Settings]]
+   1. Password: [[Your ruTorrent Password|Install: Settings]]
 
-   1. Category: `radarr`
+   1. Category: `sonarr`
 
    1. Directory: _Leave Blank_
 
-1. Your settings will now look like this:
+1. Your settings will look like this:
 
-    ![Radarr ruTorrent Downloader](http://i.imgur.com/XHB6NN2.png)
+   ![Sonarr ruTorrent Downloader](https://i.imgur.com/GBW7jRO.png)
 
 1. Click "Save" to add ruTorrent.
 
@@ -228,17 +238,17 @@
 
 ## 5. Indexers
 
-After adding in your favorite [[indexers| Basics: Prerequisites#6-preferred-downloading-method]], you may add the following ...
+After adding in your favorite [[indexers|Prerequisites: Preferred Downloading Method]], you may add the following ...
 
 ### NZBHydra
 
 1. Click "Settings" -> "Indexers".
 
-1. Click Add Indexer (`+`).
+2. Click Add Indexer (`+`).
 
-1. Select "Newznab".  
+3. Select "Newznab".
 
-1. Add the following:
+4. Add the following:
 
    1. Name: NZB Hydra
 
@@ -248,17 +258,19 @@ After adding in your favorite [[indexers| Basics: Prerequisites#6-preferred-down
 
    1. URL: `http://nzbhydra:5075`
 
-   1. API Key: [[Your NZB Hydra API Key|First-Time-Install: NZBHydra#api-key]]
+   1. API Path: `/api`
+
+   1. API Key: [[Your NZB Hydra API Key|Install: NZBHydra#api-key]]
 
    1. Additional Parameters: _Leave Blank_
 
-1. Your settings will look like this:
+5. Your settings will look like this:
 
-    ![Radarr NZB Hydra](https://i.imgur.com/ZWYqzCS.png)
+    ![Sonarr NZBHydra](https://i.imgur.com/lQeKy7w.png)
 
-1. Click "Save" to add NZB Hydra.
+6. Click "Save" to add NZBHydra.
 
-Note: The "Test" will keep failing until you add an indexer in [[NZBHydra|First-Time-Install: NZBHydra]].
+Note: The "Test" will keep failing until you add an indexer in [[NZBHydra|Install: NZBHydra]].
 
 ### Jackett
 
@@ -268,28 +280,30 @@ Note: Each Indexer will need to be added separately.
 
 1. Click Add Indexer (`+`)
 
-1. Select "Torznab".  
+1. Select "Torznab".
 
 1. Add the following:
 
-   1. Name: Indexer Name
+   1. Name: Indexer's Name
 
    1. Enable RSS Sync: _Your Preference_
 
    1. Enable Search: _Your Preference_
 
-   1. URL: [[Indexer's Torznab Feed|First-Time-Install: Jackett#3-adding-indexers-to-sonarrradarr]]
+   1. URL: [[Indexer's Torznab Feed|Install: Jackett#3-adding-indexers-to-sonarrradarr]]
 
-   1. API Key: [[Your Jackett API Key|First-Time-Install: Jackett#3-adding-indexers-to-sonarrradarr]]
+   1. API Path: `/api`
+
+   1. API Key: [[Your Jackett API Key|Install: Jackett#3-adding-indexers-to-sonarrradarr]]
 
    1. Additional Parameters: _Leave Blank_
 
 1. Your settings will look like this:
 
-    ![Radarr Jackett](https://i.imgur.com/T9vrrAW.png)
+    ![Sonarr Jackett](https://i.imgur.com/eDAwsaB.png)
+
 
 1. Click "Save" to add the indexer.
-
 
 
 
@@ -315,14 +329,11 @@ This custom script, will cleanup torrents from ruTorrent that were auto-extracte
 
    1. Path: `/scripts/torrent/TorrentCleanup.py`
 
-   1. Arguments:`radarr`
-
+   1. Arguments:`sonarr`
 
 1. The settings will look like this:
 
-    ![Radarr Torrent Cleanup Script CloudBox](http://i.imgur.com/PUNAGed.png)
-
-<!--  https://i.imgur.com/WL8Wym4.png -->
+   ![Sonarr Torrent Cleanup Script CloudBox](http://i.imgur.com/nNkMLdB.png)
 
 1. Click "Save" to add the Torrent Cleanup script.
 
@@ -345,7 +356,7 @@ This custom script, will cleanup torrents from ruTorrent that were auto-extracte
 
    1. On Rename: `Yes`
 
-   1. URL: [[Your Plex Autoscan URL|First-Time-Install: Plex-Autoscan#3-obtaining-the-plex-autoscan-url]]
+   1. URL: [[Your Plex Autoscan URL|Install: Plex-Autoscan#3-obtaining-the-plex-autoscan-url]]
 
    1. Method:`POST`
 
@@ -353,26 +364,28 @@ This custom script, will cleanup torrents from ruTorrent that were auto-extracte
 
    1. Password: _Leave Blank_
 
+
+
 1. The settings will look like this:
 
-    ![Radarr Plex Autoscan](https://i.imgur.com/jQJyvMA.png)
+    ![Sonarr Plex Autoscan](https://i.imgur.com/F8L8R3a.png)
 
 
 1. Click "Save" to add Plex Autoscan.
 
+## 8. Adding the TV Path
 
+1. When you are ready to add your first show to Sonarr, click the "Path" drop-down and select "Add a different path".
 
-## 8. Adding the Movies Path
-1. When you are ready to add your first movie to Radarr, click the "Path" drop-down and select "Add a different path".
-
-1. Click the blue "Browse" button, select the `movies` folder, scroll to the bottom, and select "OK".
+1. Click the blue "Browse" button, select the `tv` folder, scroll to the bottom, and select "OK".
 
 1. Click the green "check" button to add the path.
 
-1. All movies added now will have that path set.
+1. All TV shows added now will have that path set.
+
 
 ## 9. Retrieving the API Key
 
-This is used during the setup of [[Plex Requests | First-Time-Install: Plex Requests]] and [[Organizr | First-Time-Install: Organizr]]. 
+This is used during the setup of [[Plex Requests|Install: Plex Requests]] and [[Organizr|Install: Organizr]].
 
 * Go to "Settings" -> "General" -> "Security" -> "API Key".

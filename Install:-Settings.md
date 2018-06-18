@@ -16,7 +16,7 @@
 1. When done editing, save the file: <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
 
 
-##  Overview of Settings ## 
+##  Overview of Settings ##
 
 
 ```yaml
@@ -55,14 +55,16 @@ To see the information below in a nice-looking table, click [[here|https://pste.
 
 ---
 
+_Note: `{{user}}` tells Ansible to fill in the username automatically._
+
 
 - `user`: User account for the server. If user account with this name does not already exist, it will be created for you. Default is `seed`. This parameter is required.
 
 - `passwd`: Password for the user account. This parameter is required.
 
-  - Note 1: Password **must** be in alphanumeric characters. No special characters. 
+  - Note 1: Password **must** be in alphanumeric characters. No special characters.
 
-- `domain`: Domain name for the Cloudbox server. If you don't have one, see [[Prerequisites| Prerequisites: Domain Name]].
+- `domain`: Domain name for the Cloudbox server. If you don't have one, see [[Prerequisites|Prerequisites: Domain Name]].
 
 - `email`: E-mail address.
 
@@ -70,29 +72,29 @@ To see the information below in a nice-looking table, click [[here|https://pste.
 
   - This email must also be the same one used for your Cloudflare account (i.e. used for Cloudflare authentication along with the API token).
 
-- `cloudflare_api_token`: By filling this out, you will allow Cloudbox to register the subdomains to Cloudflare DNS on your behalf, automatically. By leaving it blank, all Cloudflare related functions will be ignored. 
+- `cloudflare_api_token`: By filling this out, you will allow Cloudbox to register the subdomains to Cloudflare DNS on your behalf, automatically. By leaving it blank, all Cloudflare related functions will be ignored.
 
-   - Note: CDN/Proxy will not be turned on by default. However, you may turn them on later. 
+   - Note: CDN/Proxy will not be turned on by default. However, you may turn them on later.
 
 - `nzbget`
 
-    - `downloads`: Path for NZBGet downloads. Default is `/mnt/local/downloads/nzbget`. 
+    - `downloads`: Path for NZBGet downloads. Default is `/mnt/local/downloads/nzbget`.
 
 - `rutorrent`:
 
-    - `downloads`: Path for ruTorrent downloads. Default is `/mnt/local/downloads/rutorrent`. 
+    - `downloads`: Path for ruTorrent downloads. Default is `/mnt/local/downloads/rutorrent`.
 
 - `plex`:
 
   - `tag`: Options are `public`, `beta`, or `version tag`. Default is `public`.
-   
-    - Note 1: For list of version tags, visit https://hub.docker.com/r/plexinc/pms-docker/tags/. 
 
-    - Note 2: Use `beta` only if you have an active [Plex Pass](https://www.plex.tv/features/plex-pass/). 
+    - Note 1: For list of version tags, visit https://hub.docker.com/r/plexinc/pms-docker/tags/.
+
+    - Note 2: Use `beta` only if you have an active [Plex Pass](https://www.plex.tv/features/plex-pass/).
 
     - Note 3: If you decide to change the tags later, you will need to update Plex by running the Cloudbox install command with the "plex" tag (i.e. `sudo ansible-playbook cloudbox.yml --tags plex`).
 
-  - `transcodes`: Path of temporary transcoding files. Default is `"/home/{{user}}/transcodes"`. 
+  - `transcodes`: Path of temporary transcoding files. Default is `"/home/{{user}}/transcodes"`.
 
     - Note: **DO NOT** use /tmp or /dev/shm as a transcode location. On reboots, /tmp and /dev/shm are cleared and this causes docker to recreate the folder as root, causing the plex transcoder to crash. See this comment from a Plex employee: [https://forums.plex.tv/discussion/comment/1502936/#Comment_1502936](https://forums.plex.tv/discussion/comment/1502936/#Comment_1502936).
 
@@ -114,30 +116,26 @@ To see the information below in a nice-looking table, click [[here|https://pste.
 
     - Note: Ensure the path does NOT have a trailing slash ( / ) or else backup "could" fail (i.e. `/sample/path`, not `/sample/path/`).
 
-  - `keep_local_copy`: Option to save local copies of the backup file in `tar_dest` after backup is complete. Default is `true`. 
+  - `keep_local_copy`: Option to save local copies of the backup file in `tar_dest` after backup is complete. Default is `true`.
 
   - `use_rsync`: Option to enable/disable rsync backups. Options are `true` or `false`. Default is `false`.
 
   - `use_rclone`: Option to enable/disable cloud (i.e Google Drive) backups. Options are `true` or `false`. Default is `false`.
 
-  - `cron_time`: How often to backup should run (only when `cron_state` is set to `present`). Options are `reboot`, `yearly`, `annually`, `weekly`, `daily`, or `hourly`. Default is `weekly`. 
+  - `cron_time`: How often to backup should run (only when `cron_state` is set to `present`). Options are `reboot`, `yearly`, `annually`, `weekly`, `daily`, or `hourly`. Default is `weekly`.
 
-    - Note: It is not recommended to schedule backups hourly as backing up may take a long time and cause future backup attempts to fail (the backup will not occur while another one is in progress, thanks to backup.lock file being created/removed during this process). 
+    - Note: It is not recommended to schedule backups hourly as backing up may take a long time and cause future backup attempts to fail (the backup will not occur while another one is in progress, thanks to backup.lock file being created/removed during this process).
 
   - `cron_state`: Option to enable/disable automatic backups. Options are `absent` or `present`. Default is `absent`.
 
-    - `absent` will remove any existing backup schedule. 
+    - `absent` will remove any existing backup schedule.
 
     - `present` will ensure it is always scheduled.
 
-    - Note 1: Whenever this option is changed (i.e. "`absent` -> `present`" or "`present` -> `absent`"), a manual backup (`sudo ansible-playbook cloudbox.yml --tags backup`) must be run once in order to enable or disable the backup schedule.  
+    - Note 1: Whenever this option is changed (i.e. "`absent` -> `present`" or "`present` -> `absent`"), a manual backup (`sudo ansible-playbook cloudbox.yml --tags backup`) must be run once in order to enable or disable the backup schedule.
 
-    - Note 2: This option just allows Cloudbox to schedule the backup for you. You can manually schedule cron (e.g. `sudo crontab -e`) to run backups with `/usr/local/bin/ansible-playbook /home/seed/cloudbox/cloudbox.yml --tags backup` called as root. 
+    - Note 2: This option just allows Cloudbox to schedule the backup for you. You can manually schedule cron (e.g. `sudo crontab -e`) to run backups with `/usr/local/bin/ansible-playbook /home/seed/cloudbox/cloudbox.yml --tags backup` called as root.
 
   - `pushover_app_token`: Pushover App Token. Enables notifications to be sent when a backup task starts and finishes (requires both the `Pushover App Token` and the `Pushover User Key`). Default is blank.
 
   - `pushover_user_key`: Pushover User Key. Enables notifications to be sent when a backup task starts and finishes (requires both the `Pushover App Token` and the `Pushover User Key`). Default is blank.
-
-
-
-

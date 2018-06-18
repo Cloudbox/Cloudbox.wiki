@@ -1,6 +1,6 @@
 [Rclone](https://rclone.org) (by Nick Craig-Wood) is "rsync for the cloud". Basically, it is used to transfer data to or from a variety of supported cloud storage providers (eg Google Drive).
 
-Rclone is used by [[Cloudplow]] and [[Backup|Cloudbox-Backup-and-Restore]] to upload media and backup Cloudbox, respectively.
+Rclone is used by [[Cloudplow]] and [[Backup|Cloudbox Backup and Restore]] to upload media and backup Cloudbox, respectively.
 
 If you have an rclone remote pointed to Google Drive with the remote name `google`, you may skip this step.
 
@@ -26,7 +26,7 @@ If you have an rclone remote pointed to Google Drive with the remote name `googl
    google
    ```
 
-    _Note: This is the same is specified under Rclone Renote under [[settings.yml|First Time Install: Configuring Settings]] (default is `google` in lowercase)._
+    _Note: This is the same is specified under Rclone Renote under [[settings.yml|Install: Settings]] (default is `google` in lowercase)._
 
 1. `Type of storage to configure:`
 
@@ -111,7 +111,7 @@ If you have an rclone remote pointed to Google Drive with the remote name `googl
 
 ## Rclone already setup with Google Drive
 
-Make sure your remote is named `google` or to whatever you specified in the [[settings|First Time Install: Configuring Settings]].
+Make sure your remote is named `google` or to whatever you specified in the [[settings|Install: Settings]].
 
 1. Find your Rclone configuration file.
 

@@ -94,7 +94,7 @@ ARM is not supported.
 
 1. Start the server.
 
-1. You can now skip [[updating the kernel|First Time Install: Updating The Kernel]].
+1. You can now skip [[Kernel|Install: Kernel]].
 
 Reference: https://www.scaleway.com/docs/bootscript-and-how-to-use-it/
 
@@ -589,7 +589,7 @@ Challenge validation has failed, see error log.
 
 - Make sure your [[domain registrar| Prerequisites: domain name]] is pointing to the correct server IP address. You can verify this by pinging it (`ping yourdomain.com`).
 
-- Make sure you used the correct domain address in [[settings.yml|First Time Install: Configuring Settings]].
+- Make sure you used the correct domain address in [[settings.yml|Install: Settings]].
 
 
 
@@ -822,7 +822,7 @@ _Note: If you have a separate Plex and Feeder setup, this will be done on the se
 
 - Test another download and run the following command:
   ```
-   tail -f /opt/plex_autoscan/*.log
+   tail -f /opt/plex_autoscan/plex_autoscan.log
   ```
 
 - If you see this...
@@ -866,7 +866,7 @@ _Note: If you have a separate Plex and Feeder setup, this will be done on the se
 ERROR - PLEX [10490]: Unexpected response status_code for empty trash request: 401
 ```
 
-You need to generate another token and re-add that back into the config. See [[Plex Autoscan | First-Time-Install: Plex Autoscan]].
+You need to generate another token and re-add that back into the config. See [[Plex Autoscan|Install: Plex Autoscan]].
 
 
 
@@ -969,7 +969,7 @@ You may do this 2 ways:
 
   * Remove the ruTorrent folder: `sudo rm -rf /opt/rutorrent`
 
-  * Edit the settings.yml file with the new password: see [[Configuring Settings | First Time Install: Configuring Settings]]
+  * Edit the settings.yml file with the new password: see [[Settings|Install: Settings]]
 
   * Install the new ruTorrent container: `cd ~/cloudbox && sudo ansible-playbook cloudbox.yml --tags rutorrent`
 

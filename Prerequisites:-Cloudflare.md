@@ -7,12 +7,12 @@ _Note: Cloudbox does not enable CDN/Proxy by default, but you may do so yourself
 
 ## Sign Up
 
-1. Sign up for a free [Cloudflare](https://www.cloudflare.com/) account. 
+1. Sign up for a free [Cloudflare](https://www.cloudflare.com/) account.
 
 1. On your Domain Registrar's website (e.g. GoDaddy, Namecheap, etc), set the Name Servers to what Cloudflare instructs you to.
 
    - Examples:
-     
+
      - Namecheap.com -> "Dashboard" -> _your domain.ltd_ -> "Manage" -> "Name Servers" -> "Custom DNS" -> add the nameservers in.
 
        ![](https://i.imgur.com/K4OI1XD.png)
@@ -23,13 +23,13 @@ _Note: Cloudbox does not enable CDN/Proxy by default, but you may do so yourself
 
 ## Setup
 
-1. Go to [Cloudflare.com](https://www.cloudflare.com/). 
+1. Go to [Cloudflare.com](https://www.cloudflare.com/).
 
-1. Your domain will have an "Active" status. 
+1. Your domain will have an "Active" status.
 
-   ![](https://i.imgur.com/p1hAy3a.png) 
+   ![](https://i.imgur.com/p1hAy3a.png)
 
-1. Click on your domain to continue. 
+1. Click on your domain to continue.
 
 1. Click the "Crypto" tab and set "SSL" to `Full (strict)`.
 
@@ -38,9 +38,9 @@ _Note: Cloudbox does not enable CDN/Proxy by default, but you may do so yourself
 
 ## Cloudflare API Key
 
-1. Go to [Cloudflare.com](https://www.cloudflare.com/). 
+1. Go to [Cloudflare.com](https://www.cloudflare.com/).
 
-1. Click the "Overview" tab, click "Get your API key",  
+1. Click the "Overview" tab, click "Get your API key",
 
    ![](https://i.imgur.com/bQiRBc9.png)
 
@@ -48,11 +48,11 @@ _Note: Cloudbox does not enable CDN/Proxy by default, but you may do so yourself
 
    ![](https://i.imgur.com/pCmp5dp.png)
 
-1. On the login popup, type in your password and click "View". 
+1. On the login popup, type in your password and click "View".
 
    ![](https://i.imgur.com/gTLXDH2.png)
 
-1. Save your API key as this will be used later in during [install](First-Time-Install%3A-Configuring-Settings). 
+1. Save your API key as this will be used later in during [[install|Install: Settings]].
 
    ![](https://i.imgur.com/ET91JKG.png)
 
@@ -64,7 +64,7 @@ _Note: Leave the subdomains `mediabox` and `feederbox` as "DNS Only", as that is
 
 You can do this by:
 
-1. Going to [Cloudflare.com](https://www.cloudflare.com/). 
+1. Going to [Cloudflare.com](https://www.cloudflare.com/).
 
 1. Clicking the "DNS" tab.
 
@@ -73,7 +73,3 @@ You can do this by:
 1. Under "Status", click the gray cloud icon ("DNS Only") to switch to an orange one ("DNS and HTTP proxy (CDN)").
 
    ![](https://i.imgur.com/vKlKOSL.png)
-
-
-
-

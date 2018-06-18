@@ -56,7 +56,7 @@ u'tmux', u'apache2-utils']) => {"changed": false, "item": ["unrar", "unzip",
 
 ## Misc SSL Errors during Install
 
-**Update: Fixed with [Dependencies Installer Script](First-Time-Install%3A-Downloading-Cloudbox#1-install-dependencies)**
+**Update: Fixed with [[Dependencies Installer Script|Install: Dependencies#1-install-dependencies]]**
 
 Example:
 ```
@@ -75,7 +75,7 @@ sudo easy_install pyOpenSSL
 
 ## apt-get Gets Stuck at 0% Because of IPv6
 
-**Update: Now taken care of by the [Dependencies Installer Script](First-Time-Install%3A-Downloading-Cloudbox#1-install-dependencies).**
+**Update: Now taken care of by the [[Dependencies Installer Script|Install: Dependencies#1-install-dependencies]].**
 
 ---
 

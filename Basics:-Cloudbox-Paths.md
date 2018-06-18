@@ -5,7 +5,7 @@ It is recommended to assign all your disk space to `/`, as all of your imported 
 
 Note 1: **ALL** folders/paths mentioned below, and elsewhere on the wiki, are **CASE SENSITIVE** (e.g. Google Drive: `Media` not `media`, `Movies` not `movies`, `TV` not `tv`; Plex Requests: `/logs` not `/Logs`, etc). This is important, or else apps like Plex, Sonarr, and Radarr will not be able find your media.
 
-Note 2: This wiki uses `~/` interchangeably with `/home/<username>/` (defined as `/home/{{user}}/` in [[settings.yml|First Time Install: Configuring-Settings]]}. So if your user name was `seed`, your `~/` path would be `/home/seed/`.
+Note 2: This wiki uses `~/` interchangeably with `/home/<username>/` (defined as `/home/{{user}}/` in [[settings.yml|Install: Settings]]}. So if your user name was `seed`, your `~/` path would be `/home/seed/`.
 
 ## Google Drive Paths
 
@@ -70,7 +70,7 @@ _Note: For more info, see the [[Cloudplow]] page._
 
 The Dockerized app (e.g. Plex) will "see" the **Docker Path**, but that path will actually be the **Host Path** on the server. 
 
-By default, NZBGet and ruTorrent downloads are stored in `/mnt/local/downloads/` on the server (i.e **Host Path**), however, this can be changed to point elsewhere (e.g. a second hard drive) by editing the [[settings.yml|First Time Install: Configuring-Settings]] file. But regardless of the download location chosen, the **Docker Path** will always be the same.
+By default, NZBGet and ruTorrent downloads are stored in `/mnt/local/downloads/` on the server (i.e **Host Path**), however, this can be changed to point elsewhere (e.g. a second hard drive) by editing the [[settings.yml|Install: Settings]] file. But regardless of the download location chosen, the **Docker Path** will always be the same.
 
 _Note: It is advised to leave at least 100GB free on `/opt` for the storage of Docker data_.
 

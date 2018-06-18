@@ -18,9 +18,9 @@ Listed below are some scenarios and their migration steps.
 
 1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip step #7).
 
-1. Run the [[Cloudbox Installer|First Time Install: Installing Cloudbox]].
+1. Run the [[Cloudbox Installer|Install: Cloudbox]].
 
-1. Update [[Plex Autoscan URL|First Time Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in Sonarr and Radarr.
+1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in Sonarr and Radarr.
 
 
 
@@ -42,17 +42,17 @@ Listed below are some scenarios and their migration steps.
 
 1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip step #7).
 
-1. Add in your new domain name into [[settings|First Time Install: Configuring Settings]].
+1. Add in your new domain name into [[settings|Install: Settings]].
 
 1. If you are using Cloudflare: 
 
    1. Register your domain with [[Cloudflare|Prerequisites: Cloudflare]].
 
-   2. Add Cloudflare API into [[settings|First Time Install: Configuring Settings]].
+   2. Add Cloudflare API into [[settings|Install: Settings]].
 
-1. Run the [[Cloudbox Installer|First Time Install: Installing Cloudbox]].
+1. Run the [[Cloudbox Installer|Install: Cloudbox]].
 
-1. Update [[Plex Autoscan URL|First Time Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in Sonarr and Radarr.
+1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in Sonarr and Radarr.
 
 
 ## Keep Cloudbox on the Same Server but Change the Domain Name
@@ -63,17 +63,17 @@ Listed below are some scenarios and their migration steps.
 
 1. Point the new domain's [[DNS|Prerequisites: Domain Name]] to your current server. 
 
-1. Add in your new domain name into [[settings|First Time Install: Configuring Settings]].
+1. Add in your new domain name into [[settings|Install: Settings]].
 
 1. If you are using Cloudflare: 
 
    1. Register your domain with [[Cloudflare|Prerequisites: Cloudflare]].
 
-   2. Add Cloudflare API into [[settings|First Time Install: Configuring Settings]].
+   2. Add Cloudflare API into [[settings|Install: Settings]].
 
-1. Run the [[Cloudbox Installer|First Time Install: Installing Cloudbox]].
+1. Run the [[Cloudbox Installer|Install: Cloudbox]].
 
-1. Update [[Plex Autoscan URL|First Time Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in Sonarr and Radarr.
+1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in Sonarr and Radarr.
 
 
 

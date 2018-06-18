@@ -42,23 +42,23 @@
 
 1. Enable "Replace Illegal Characters".
 
-1. Set your preferred naming format (you can use the ones mentioned below). 
+1. Set your preferred naming format (you can use the ones mentioned below).
 
    <details>
    <summary>Plex's Naming Preference</summary> <br />
-   
-      Example: <br /> 
+
+      Example: <br />
       `01 - Shine On You Crazy Diamond (Parts I-V).m4a`
-   
+
       Standard Track Format: <br />
       `{track:00} - {Track Title}`
-   
+
       Artist Folder Format: <br />
       `{Artist Name}`
-   
+
       Album Folder Format: <br />
       `{Artist Name} - {Album Title}`
-   
+
       Ref: https://support.plex.tv/articles/categories/media-preparation/naming-and-organizing-music-media/  <br />
    </details>
 
@@ -89,9 +89,9 @@
 
    1. Port: `6789`
 
-   1. Username:  [[Your NZBGet Username| First-Time-Install: NZBGet]]
+   1. Username:  [[Your NZBGet Username|Install: NZBGet]]
 
-   1. Password:  [[Your NZBGet Password| First-Time-Install: NZBGet]]
+   1. Password:  [[Your NZBGet Password|Install: NZBGet]]
 
    1. Category: `lidarr`
 
@@ -124,9 +124,9 @@
 
    1. Use SSL: `No`
 
-   1. Username: [[Your ruTorrent Username|First Time Install: Configuring Settings]]
+   1. Username: [[Your ruTorrent Username|Install: Settings]]
 
-   1. Password: [[Your ruTorrent Password|First Time Install: Configuring Settings]]
+   1. Password: [[Your ruTorrent Password|Install: Settings]]
 
    1. Category: `lidarr`
 
@@ -150,7 +150,7 @@ After adding in your favorite [[indexers| Basics: Prerequisites#6-preferred-down
 
 2. Click Add Indexer (`+`).
 
-3. Select "Newznab".  
+3. Select "Newznab".
 
 4. Add the following:
 
@@ -164,7 +164,7 @@ After adding in your favorite [[indexers| Basics: Prerequisites#6-preferred-down
 
    1. API Path: `/api`
 
-   1. API Key: [[Your NZB Hydra API Key|First-Time-Install: NZBHydra#api-key]]
+   1. API Key: [[Your NZB Hydra API Key|Install: NZBHydra#api-key]]
 
    1. Additional Parameters: _Leave Blank_
 
@@ -174,7 +174,7 @@ After adding in your favorite [[indexers| Basics: Prerequisites#6-preferred-down
 
 6. Click "Save" to add NZBHydra.
 
-Note: The "Test" will keep failing until you add an indexer in [[NZBHydra|First-Time-Install: NZBHydra]].
+Note: The "Test" will keep failing until you add an indexer in [[NZBHydra|Install: NZBHydra]].
 
 ### Jackett
 
@@ -184,7 +184,7 @@ Note: Each Indexer will need to be added separately.
 
 1. Click Add Indexer (`+`)
 
-1. Select "Torznab".  
+1. Select "Torznab".
 
 1. Add the following:
 
@@ -194,11 +194,11 @@ Note: Each Indexer will need to be added separately.
 
    1. Enable Search: _Your Preference_
 
-   1. URL: [[Indexer's Torznab Feed|First-Time-Install: Jackett#3-adding-indexers-to-lidarrradarr]]
+   1. URL: [[Indexer's Torznab Feed|Install: Jackett#3-adding-indexers-to-lidarrradarr]]
 
    1. API Path: `/api`
 
-   1. API Key: [[Your Jackett API Key|First-Time-Install: Jackett#3-adding-indexers-to-lidarrradarr]]
+   1. API Key: [[Your Jackett API Key|Install: Jackett#3-adding-indexers-to-lidarrradarr]]
 
    1. Additional Parameters: _Leave Blank_
 
@@ -260,7 +260,7 @@ This custom script, will cleanup torrents from ruTorrent that were auto-extracte
 
    1. On Rename: `Yes`
 
-   1. URL: [[Your Plex Autoscan URL|First-Time-Install: Plex-Autoscan#3-obtaining-the-plex-autoscan-url]]
+   1. URL: [[Your Plex Autoscan URL|Install: Plex-Autoscan#3-obtaining-the-plex-autoscan-url]]
 
    1. Method:`POST`
 
@@ -290,6 +290,6 @@ This custom script, will cleanup torrents from ruTorrent that were auto-extracte
 
 ## 9. Retrieving the API Key
 
-This is used during the setup of [[Organizr | First-Time-Install: Organizr]]. 
+This is used during the setup of [[Organizr|Install: Organizr]].
 
 * Go to "Settings" -> "General" -> "Security" -> "API Key".

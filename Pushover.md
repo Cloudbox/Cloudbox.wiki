@@ -28,9 +28,9 @@ Screenshots:
 
 
  - PC (Pullover client):
-  
+
    ![](https://i.imgur.com/2A12nIe.png)
-  
+
 
 
 
@@ -38,11 +38,11 @@ Screenshots:
 
 ## Pushover Setup
 
-Listed below are the things you'll need from Pushover's site. 
+Listed below are the things you'll need from Pushover's site.
 
 1. [Pushover](https://pushover.net/login) account
 
-1. Pushover license(s) 
+1. Pushover license(s)
 
    - Pushover has 3 separate licenses for the different device types: Android, iOS, or PC. The cost for the license is a one-time fee of $4.99. You'll need one for the type of device you want to receive notifications on.  See their [FAQ](https://pushover.net/faq#overview-fees) for more info.
 
@@ -52,13 +52,13 @@ Listed below are the things you'll need from Pushover's site.
 
    - [iOS](https://pushover.net/clients/ios)
 
-   - Desktop PC: 
-     
-     - [Pullover](https://github.com/cgrossde/Pullover) (free, open source, multi platform client, and my personal favorite). 
+   - Desktop PC:
+
+     - [Pullover](https://github.com/cgrossde/Pullover) (free, open source, multi platform client, and my personal favorite).
 
      - Browser Desktop Notifications (i.e. Chrome, Firefox, Safari).
 
-1. Your User Key 
+1. Your User Key
 
    - Once your signed in, click the Pushover logo at the top left to take you there.
 
@@ -66,7 +66,7 @@ Listed below are the things you'll need from Pushover's site.
 
    - Pushover -> Your Applications -> [Create an Application/API Token](https://pushover.net/apps/build)
 
-   - Fill in: 
+   - Fill in:
 
      - Name (app/task name)
 
@@ -83,9 +83,9 @@ Listed below are the things you'll need from Pushover's site.
 
 ## Cloudbox Backup
 
-To have Pushover send you alerts every time a Cloudbox backup task starts and finishes, follow to steps below. 
+To have Pushover send you alerts every time a Cloudbox backup task starts and finishes, follow to steps below.
 
-1. Edit the settings.yml file. 
+1. Edit the settings.yml file.
 
    ```bash
      nano ~/cloudbox/settings.yml
@@ -95,7 +95,7 @@ To have Pushover send you alerts every time a Cloudbox backup task starts and fi
 
    ```yaml
      backup:
-   
+
        pushover_app_token:
        pushover_user_key:
    ```
@@ -103,11 +103,11 @@ To have Pushover send you alerts every time a Cloudbox backup task starts and fi
 1. <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
 
 
-Tip: If you have a Mediabox/Feederbox setup, you can create 2 different applications within Pushover specify "Mediabox Backup" and "Feederbox Backup" as their names. 
+Tip: If you have a Mediabox/Feederbox setup, you can create 2 different applications within Pushover specify "Mediabox Backup" and "Feederbox Backup" as their names.
 
 ## Cloudplow
 
-To have Pushover send you alerts every time a Cloudplow task starts and finishes, follow to steps below. 
+To have Pushover send you alerts every time a Cloudplow task starts and finishes, follow to steps below.
 
 1. Edit the Cloudplow config.json file:
 
@@ -144,12 +144,12 @@ Pushover can send notifications whenever an event occurs in Plex Requests (e.g. 
 
 Pushover can send you notifications whenever an event occurs with Plex (e.g. someone starts watching something,  new media is added, etc)
 
-1. Enable notifications: [PlexPy](First-Time-Install:-PlexPy-(Tautulli)#1-accessing-plexpy) -> Settings -> Notification Agents -> Click the gray "bell" icon next to "Pushover" -> and select when you want to be alerted -> Click "close". The "bell" icon will turn yellow. 
+1. Enable notifications: [[PlexPy|Install: PlexPy (Tautulli)#1-accessing-plexpy]] -> Settings -> Notification Agents -> Click the gray "bell" icon next to "Pushover" -> and select when you want to be alerted -> Click "close". The "bell" icon will turn yellow. 
 
-1. Add in your Pushover info: Click the "gear" icon next to "Pushover" -> Type in your Pushover User Key and the Application Token (you can click the "Test Notification" to check if it's working ok) -> Click "Save". 
+1. Add in your Pushover info: Click the "gear" icon next to "Pushover" -> Type in your Pushover User Key and the Application Token (you can click the "Test Notification" to check if it's working ok) -> Click "Save".
 
 
 
 ## Sonarr and Radarr
 
-You can also have Sonarr and Radarr also send out alerts via Pushover when new media is added. 
+You can also have Sonarr and Radarr also send out alerts via Pushover when new media is added.

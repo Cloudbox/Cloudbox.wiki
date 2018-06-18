@@ -95,7 +95,7 @@
 
     - Set "Sonarr URL": `http://sonarr:8989`
 
-    - Set "Sonarr API Key": [[Your Sonarr API Key|First-Time-Install: Sonarr#9-retrieving-the-api-key]]
+    - Set "Sonarr API Key": [[Your Sonarr API Key|Install: Sonarr#9-retrieving-the-api-key]]
 
     - Click "SAVE".
 
@@ -105,7 +105,7 @@
 
     - Set "Radarr URL": `http://radarr:7878`
 
-    - Set "Radarr API Key": [[Your Radarr API Key|First-Time-Install: Radarr#9-retrieving-the-api-key]]
+    - Set "Radarr API Key": [[Your Radarr API Key|Install: Radarr#9-retrieving-the-api-key]]
 
     - Click "SAVE".
 
@@ -115,7 +115,7 @@
 
     - Set "NZBGet URL": `http://nzbget:6789`
 
-    - For "Username" / "Password": fill in your NZBGet login (see [[NZBGet|First-Time-Install: NZBGet#2-setup]])
+    - For "Username" / "Password": fill in your NZBGet login (see [[NZBGet|Install: NZBGet#2-setup]])
 
     - Click "SAVE".
 

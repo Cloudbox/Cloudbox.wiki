@@ -40,4 +40,4 @@ Enter setup by clicking on "Config" at the top.
 
 ## API Key
 
-To find the NZBHydra API Key, go to "Config" --> "Main". This will be used later in [[Sonarr|First-Time-Install: Sonarr#nzbhydra]] and [[Radarr|First-Time-Install: Radarr#nzbhydra]].
+To find the NZBHydra API Key, go to "Config" --> "Main". This will be used later in [[Sonarr|Install: Sonarr#nzbhydra]] and [[Radarr|Install: Radarr#nzbhydra]].

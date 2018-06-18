@@ -15,7 +15,7 @@ The reason this is not done by default, are due to stability issues with using U
    /mnt/unionfs/downloads/nzbget
    ```
 
-   _Note: This assumes your NZBGet downloads folder was set to `/mnt/local/downloads/nzbget/` during the initial [[setup|First Time Install: Configuring Settings]]. If it is located elsewhere (e.g. `~/downloads/nzbget/`), then you will need to move the downloads folder to `/mnt/local/downloads/nzbget/` beforehand._ 
+   _Note: This assumes your NZBGet downloads folder was set to `/mnt/local/downloads/nzbget/` during the initial [[setup|Install: Settings]]. If it is located elsewhere (e.g. `~/downloads/nzbget/`), then you will need to move the downloads folder to `/mnt/local/downloads/nzbget/` beforehand._ 
 
 
 ## ruTorrent
@@ -30,7 +30,7 @@ The reason this is not done by default, are due to stability issues with using U
    directory = /mnt/unionfs/downloads/rutorrent
    ```
 
-   _**Note**: This assumes your ruTorrent downloads folder was set to`/mnt/local/downloads/rutorrent/` during the initial [[setup|First Time Install: Configuring Settings]]. If it is located elsewhere (e.g. `~/downloads/rutorrent/`), then you will need to move the downloads folder to `/mnt/local/downloads/rutorrent/` beforehand._ 
+   _**Note**: This assumes your ruTorrent downloads folder was set to`/mnt/local/downloads/rutorrent/` during the initial [[setup|Install: Settings]]. If it is located elsewhere (e.g. `~/downloads/rutorrent/`), then you will need to move the downloads folder to `/mnt/local/downloads/rutorrent/` beforehand._ 
 
 ## Sonarr
 

@@ -93,7 +93,7 @@ In our example, we will create the following folders: `/Media/Movies/3D`, `/Medi
 
 ### 2. Add Libraries to Plex
 
-You will add each of these folders as separate libraries within Plex (see [[example|First-Time-Install: Plex-Media-Server#adding-the-movie-library]]). You may name these libraries as whatever you want. The folders will be located in the `/data/Movies` folder.
+You will add each of these folders as separate libraries within Plex (see [[example|Install: Plex-Media-Server#adding-the-movie-library]]). You may name these libraries as whatever you want. The folders will be located in the `/data/Movies` folder.
 
 In our example, this will be: `/data/Movies/3D`, `/data/Movies/4K`, `/data/Movies/Foreign`, `/data/Movies/Hollywood`, and `/data/Movies/Kids`.
 
@@ -184,11 +184,11 @@ _Note: If you have a separate Plex and Feeder setup, this will be done on the se
 
 ### 6. Change Root Paths in Radarr
 
-Set your Movie Paths in [[Radarr|First-Time-Install: Radarr#8-adding-the-movies-path]] to reflect the new sub-dirs (e.g. `/movies/3D`).
+Set your Movie Paths in [[Radarr|Install: Radarr#8-adding-the-movies-path]] to reflect the new sub-dirs (e.g. `/movies/3D`).
 
 ### 7. Change Root Paths in Plex Requests
 
-Set the default "Root save directory for movies" on the Radarr setup page of [[Plex Requests|First Time Install: Plex-Requests#3-settings"Root save directory for movies"]] (e.g. `/movies/3D`).
+Set the default "Root save directory for movies" on the Radarr setup page of [[Plex Requests|Install: Plex-Requests#3-settings"Root save directory for movies"]] (e.g. `/movies/3D`).
 
 ***
 
@@ -231,7 +231,7 @@ In our example, we will create the following folders: `/Media/Movies-3D`, `/Medi
 
 ### 2. Add Libraries to Plex
 
-You will add each of these folders as separate libraries within Plex (see [[example|First-Time-Install: Plex-Media-Server#adding-the-movie-library]]). You may name these libraries as whatever you want. The folders will be located in the `/data` folder.
+You will add each of these folders as separate libraries within Plex (see [[example|Install: Plex-Media-Server#adding-the-movie-library]]). You may name these libraries as whatever you want. The folders will be located in the `/data` folder.
 
 In our example, this will be: `/data/Movies-3D`, `/data/Movies-4K`, `/data/Movies-Foreign`, `/data/Movies-Hollywood`, and `/data/Movies-Kids`.
 
@@ -361,9 +361,9 @@ _Note: If you have a separate Plex and Feeder setup, this will be done on the se
 
 ### 6. Change Root Paths in Radarr
 
-Set your Movie Paths in [[Radarr|First-Time-Install: Radarr#8-adding-the-movies-path]] to reflect the new sub-dirs (e.g. `/mnt/unionfs/Media/Movies-3D`).
+Set your Movie Paths in [[Radarr|Install: Radarr#8-adding-the-movies-path]] to reflect the new sub-dirs (e.g. `/mnt/unionfs/Media/Movies-3D`).
 
 
 ### 7. Change Root Paths in Plex Requests
 
-Set the default "Root save directory for movies" on the Radarr setup page of [[Plex Requests|First Time Install: Plex-Requests#3-settings"Root save directory for movies"]] (e.g. `/mnt/unionfs/Media/Movies-3D`).
+Set the default "Root save directory for movies" on the Radarr setup page of [[Plex Requests|Install: Plex-Requests#3-settings"Root save directory for movies"]] (e.g. `/mnt/unionfs/Media/Movies-3D`).
