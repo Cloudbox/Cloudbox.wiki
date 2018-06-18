@@ -273,7 +273,9 @@ fatal: [localhost]: FAILED! => {"changed": false, "msg": "API request not authen
 ```
 
 
-Make sure the email in settings.yml matches the one you have listed for your Cloudflare.com account and that your API (i.e. Global API Key) matches the one for your domain.
+- Make sure the `email` in [[settings.yml|Install: Settings]] matches the one you have listed for your Cloudflare.com account.
+
+- Make sure `cloudflare_api_key` in  [[settings.yml|Install: Settings]] matches Cloudflare [[Global API Key|Prerequisites: Cloudflare#cloudflare-api-key]] for that `domain`.
 
 
 
