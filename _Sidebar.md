@@ -46,7 +46,7 @@
     1. [[Organizr|Install: Organizr]]
 
 
-<details><summary><h3>Mediabox</h3></summary>
+<details><summary><strong>Mediabox</strong></summary>
 
 1. [[Account|Install: Account]]
 1. [[Dependencies|Install: Dependencies]]
