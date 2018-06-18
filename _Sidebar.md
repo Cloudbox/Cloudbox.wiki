@@ -45,7 +45,9 @@
     1. [[Portainer|Install: Portainer]]
     1. [[Organizr|Install: Organizr]]
 </details>
-<br /><br />
+
+<br />
+
 <details><summary><strong>Mediabox</strong></summary>
 
 1. [[Account|Install: Account]]
@@ -64,9 +66,9 @@
 
 </details>
 
-<br /><br />
-<details><summary><strong>Feederbox</strong></summary>
+<br />
 
+<details><summary><strong>Feederbox</strong></summary>
 
 1. [[Account|Install: Account]]
 1. [[Dependencies|Install: Dependencies]]
@@ -84,6 +86,7 @@
     1. [[Radarr|Install: Radarr]]
     1. [[Portainer|Install: Portainer]]
     1. [[Organizr|Install: Organizr]]
+
 </details>
 
 
