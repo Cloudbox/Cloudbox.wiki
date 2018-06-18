@@ -48,7 +48,7 @@ When Sonarr & Radarr upgrade your media files, they attempt delete the previous 
 
 Instead, UnionFS will create a whiteout file (a blank file in the format of `filename.ext_HIDDEN~`) that makes the file invisible to whatever tries to access it via the UnionFS mount (.e.g. `/mnt/unionfs/`) and, therefore, Sonarr & Radarr will consider the file deleted, however, the media file will still exist on the cloud. 
 
-To resolve this, on the next upload task (i.e. when size threshold is reached on the next interval check), **CP** will scan for the whiteout file(s), remove the corresponding media file from the cloud storage, then remove the whiteout file (since it isn't needed anymore), and as a result, keep your content free of duplicates. 
+To resolve this, on the next upload task (i.e. when size threshold is reached on the next interval check), **Cloudplow** will scan for the whiteout file(s), remove the corresponding media file from the cloud storage, then remove the whiteout file (since it isn't needed anymore), and as a result, keep your content free of duplicates. 
 </details>
 
 
@@ -92,9 +92,9 @@ See [[Config: Cloudplow]]
 
 - `"check_interval":` how often (in min) **Cloudplow** should checks the size of `/mnt/local/Media`.
 
-- `"max_size_gb":` to specify the max size (in GB, but not less than 2GB), **CP** will allow the `/mnt/local/Media` to get before initiating an upload/move to the cloud (e.g. Google Drive). 
+- `"max_size_gb":` to specify the max size (in GB, but not less than 2GB), **Cloudplow** will allow the `/mnt/local/Media` to get before initiating an upload/move to the cloud (e.g. Google Drive). 
 
-- Restart **CP** after any changes to config.json: `sudo systemctl restart cloudplow`
+- Restart **Cloudplow** after any changes to config.json: `sudo systemctl restart cloudplow`
 
 
 
