@@ -94,7 +94,7 @@ See [[Config: Cloudplow]]
 
 - `"max_size_gb":` to specify the max size (in GB), **Cloudplow** will allow the `/mnt/local/Media` to get before initiating an upload/move to the cloud (e.g. Google Drive). 
 
-  _Note: `max_size_gb` must be no less than 2 GB._
+  _Note: Must not be less than 2 GB._
 
 - Restart **Cloudplow** after any changes to config.json: `sudo systemctl restart cloudplow`
 
