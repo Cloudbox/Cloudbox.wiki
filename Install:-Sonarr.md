@@ -268,7 +268,7 @@ After adding in your favorite [[indexers|Prerequisites: Preferred Downloading Me
 
     ![Sonarr NZBHydra2](https://i.imgur.com/lQeKy7w.png)
 
-6. Click "Save" to add NZBHydra.
+6. Click "Save" to add NZBHydra2.
 
 Note: The "Test" will keep failing until you add an indexer in [[NZBHydra2|Install: NZBHydra2]].
 
