@@ -1,4 +1,14 @@
-## What is Cloudplow?
+<!-- TOC depthFrom:1 depthTo:2 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Intro](#intro)
+- [Config](#config)
+- [CLI](#cli)
+
+
+<!-- /TOC -->
+
+
+## Intro
 
 **[Cloudplow](https://github.com/l3uddz/cloudplow)** (**CP**) is a script by [l3uddz](https://github.com/l3uddz) that has three main components. 
 
@@ -49,7 +59,7 @@ To resolve this, on the next upload task (i.e. when size threshold is reached on
 
 
 
-## Cloudplow Config
+## Config
 
 ### Location
 
@@ -106,12 +116,12 @@ To enable Pushover notifications, click [[here|Pushover#cloudplow]].
 
 
 
-## Cloudplow CLI
+## CLI
 
 
 You can run a manual Cloudplow task from anywhere, just by using the `cloudplow` command. 
 
-### Clean
+### Manual Clean
 
 To immediately clean the hidden files and remove deleted files from the cloud:
 
@@ -119,7 +129,7 @@ To immediately clean the hidden files and remove deleted files from the cloud:
 cloudplow clean
 ```
 
-### Upload
+### Manual Upload
 
 To start uploading right away, regardless of what the folder size is: 
 
