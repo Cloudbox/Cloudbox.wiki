@@ -10,9 +10,9 @@
 
 - Login settings are preset out of the box (`user` / `passwd` as set in [[settings.yml|Install: Settings]]).
 
-  - _Note: If you need to change the password after installing Cloudbox, see the [[FAQ#to-change-your-rutorrent-password-after-installation]]._
+  - _Note: If you need to change the password after installing Cloudbox, see the [[FAQ|FAQ#to-change-your-rutorrent-password-after-installation]]._
 
-The setup for Sonarr and Radarr are done on their respective wiki pages (i.e. [[Sonarr#ruTorrent|Install:-Sonarr#rutorrent]] and [[Radarr#ruTorrent|Install:-Radarr#rutorrent]]).
+The setup for [[Sonarr|Sonarr#ruTorrent|Install:-Sonarr#rutorrent]] and [[Radarr|Radarr#ruTorrent|Install:-Radarr#rutorrent]] are done on their respective wiki pages.
 
 ## 3. Enable AutoUnpack
 
