@@ -46,8 +46,7 @@
     1. [[Organizr|Install: Organizr]]
 
 
-<details>
-<h3> <summary>Mediabox </summary></h3>
+<details><summary><h3>Mediabox</h3></summary>
 
 1. [[Account|Install: Account]]
 1. [[Dependencies|Install: Dependencies]]
@@ -66,8 +65,8 @@
 </details>
 
 
-<details>
-<summary>### Feederbox ###</summary>
+
+<details><summary><h3>Feederbox</h3></summary>
 
 1. [[Account|Install: Account]]
 1. [[Dependencies|Install: Dependencies]]
