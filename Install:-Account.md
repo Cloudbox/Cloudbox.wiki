@@ -66,4 +66,4 @@ Example:
 ssh user@serveripaddress
 ```
 
-_Eventually, the server IP address can be replaced with cloudbox.domain.com._
+_Eventually, the server IP address can be replaced with cloudbox.domain.com (or mediabox.domain.com / feederbox.domain.com for Mediabox/Feederbox setups)._
