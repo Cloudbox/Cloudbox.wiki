@@ -39,7 +39,7 @@ _Note: The keywords or phrases that are monitored during Rclone tasks (that will
 
 ### UnionFS Cleaner Function
 
-On top of uploading your media files to the cloud storage, **Cloudplow** functions as a UnionFS whiteout cleaner (i.e. `*_HIDDEN~` files)  
+On top of uploading your media files to the cloud storage, **Cloudplow** also functions as a UnionFS whiteout cleaner (i.e. `*_HIDDEN~` files).
 
 <details>
 <summary>What are hidden files?</summary><br />
