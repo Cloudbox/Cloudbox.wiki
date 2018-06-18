@@ -10,7 +10,6 @@
 1. Create a settings from from the default one:
 
    ```bash
-   cd ~/cloudbox/
    cp settings.yml.default settings.yml
    ```
    _Note: Only do this if a settings.yml doesn't exist._
