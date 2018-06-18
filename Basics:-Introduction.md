@@ -48,7 +48,7 @@
 
 # How does Cloudbox function ?
 
-[Rclone](https://rclone.org/) or [Plexdrive](https://github.com/dweidenfeld/plexdrive) will mount your cloud storage provider (e.g. Google Drive) on to the server.
+[Plexdrive](https://github.com/dweidenfeld/plexdrive) (or [Rclone](https://rclone.org/)) will mount your cloud storage provider (e.g. Google Drive) on to the server.
 
 UnionFS will merge this mounted cloud storage path, with your server's local folder, and this will be accessible by the media server application (e.g. Plex).
 
