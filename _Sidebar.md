@@ -22,7 +22,7 @@
 ## Install ##
 
 
-### Cloudbox ###
+<details><summary><strong>Cloudbox</strong></summary>
 
 1. [[Account|Install: Account]]
 1. [[Dependencies|Install: Dependencies]]
@@ -44,7 +44,7 @@
     1. [[Plex Requests|Install: Plex Requests]]
     1. [[Portainer|Install: Portainer]]
     1. [[Organizr|Install: Organizr]]
-
+</details>
 
 <details><summary><strong>Mediabox</strong></summary>
 
