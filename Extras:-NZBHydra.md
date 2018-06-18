@@ -6,8 +6,8 @@
 - [URL](#url)
 - [Install](#install)
 - [Setup](#setup)
-- [Sonarr](#Sonarr)
-- [Radarr](#Radarr)
+- [Sonarr](#sonarr)
+- [Radarr](#radarr)
 - [API](#api-key)
 
 <!-- /TOC -->
