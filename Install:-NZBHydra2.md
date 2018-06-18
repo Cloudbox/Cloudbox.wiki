@@ -54,7 +54,7 @@ Enter setup by clicking on "Config" at the top.
 
 ### 1. Authorization:
 
-- Login settings are preset out of the box (`user` / `passwd` as set in [[settings.yml|Install: Settings])].
+- Login settings are preset out of the box (`user` / `passwd` as set in [[settings.yml|Install: Settings]]).
 
 ### 2. Migration
 
