@@ -42,7 +42,7 @@ To Setup NZBHydra2, follow the steps below.
 
 Enter setup by clicking on "Config" at the top.
 
-### 1. Authorization:
+### 1. Authorization
 
 - Login settings are preset out of the box (`user` / `passwd` as set in [[settings.yml|Install: Settings]]).
 
@@ -52,11 +52,11 @@ Enter setup by clicking on "Config" at the top.
 
   ![](https://i.imgur.com/CneRSWw.png)
 
-### 3. Indexers:
+### 3. Indexers
 
 - Add your indexers. Be sure to click "Save" when done.
 
-### 4. Downloaders:
+### 4. Downloaders
 
 - NZBGet settings are preset out of the box. 
 
