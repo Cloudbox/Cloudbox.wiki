@@ -22,7 +22,7 @@
 ## Install ##
 
 
-<details><summary><strong>Cloudbox</strong></summary>
+<details open><summary><strong>Cloudbox</strong></summary>
 
 1. [[Account|Install: Account]]
 1. [[Dependencies|Install: Dependencies]]
