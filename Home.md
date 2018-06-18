@@ -1,7 +1,7 @@
-_Last updated: Jun 15, 2018._
+_Last updated: Jun 18, 2018._
 
 Note: <br />
-Heavy editing of "Prerequisites" section is in progress. Some things are incomplete or need further explaining.
+Heavy editing of "Settings" section is in progress. Some things are incomplete or need further explaining.
 Other pages are being made or edited as well.
 
 
