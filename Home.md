@@ -37,7 +37,7 @@ Other pages are being made or edited as well.
     1. [[Plexdrive|Install: Plexdrive]]
     1. [[NZBGet|Install: NZBGet]]
     1. [[ruTorrent|Install: ruTorrent]]
-    1. [[NZBHydra|Install: NZBHydra]]
+    1. [[NZBHydra2|Install: NZBHydra2]]
     1. [[Jackett|Install: Jackett]]
     1. [[Plex Media Server|Install: Plex Media Server]]
     1. [[Plex Autoscan|Install: Plex Autoscan]]
@@ -83,7 +83,7 @@ Other pages are being made or edited as well.
     1. [[Plexdrive|Install: Plexdrive]]
     1. [[NZBGet|Install: NZBGet]]
     1. [[ruTorrent|Install: ruTorrent]]
-    1. [[NZBHydra|Install: NZBHydra]]
+    1. [[NZBHydra2|Install: NZBHydra2]]
     1. [[Jackett|Install: Jackett]]
     1. [[Sonarr|Install: Sonarr]]
     1. [[Radarr|Install: Radarr]]
@@ -122,6 +122,7 @@ Other pages are being made or edited as well.
 - [[Plex Dupefinder|Extras: Plex Dupefinder]]
 - [[Heimdall|Extras: Heimdall]]
 - [[Lidarr|Extras: Lidarr]]
+- [[NZBHydra|Extras: NZBHydra]]
 
 #### Docs coming soon for ... ####
 - Ombi
