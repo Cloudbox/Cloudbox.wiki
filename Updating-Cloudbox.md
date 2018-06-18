@@ -30,7 +30,7 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
 
 
    ```bash
-   sudo ansible-playbook cloudbox.yml --tags full
+   sudo ansible-playbook cloudbox.yml --tags cloudbox
    ```
 
    Note: Install may quit if new changes were added into the `settings.yml` file via the _Settings Updater_. For more info, see [this](FAQ#settings-updater).
