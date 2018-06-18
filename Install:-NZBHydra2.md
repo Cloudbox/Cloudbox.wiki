@@ -21,11 +21,11 @@
 
 3 Ways to utilize NZBHydra2: 
 
-1) Setup your NZB indexers here and then just add NZBHydra2 into Sonarr/Radarr (benefit of having to enter them in only once).
+1) Setup your NZB indexers here and then just add NZBHydra2 into Sonarr and Radarr (benefit of having to enter them in only once).
 
-2) Skip this page and setup all your NZB Indexers directly into Sonarr/Radarr (benefit of seeing indexer sources during manual lookups in Sonarr/Radarr. 
+2) Skip this page and setup all your NZB Indexers directly into Sonarr and Radarr (benefit of seeing indexer sources during manual lookups in Sonarr and Radarr). 
 
-3) Setup your indexers in Sonarr/Radarr, directly. But also, setup your indexers in NZBHydra2 to use as a separate tool for manual downloads, by sending NZBs directly to NZBGet. 
+3) Setup your indexers in Sonarr and Radarr, directly. But also, setup your indexers in NZBHydra2 to use as a separate tool for manual downloads, by sending NZBs directly to NZBGet. 
 
 
 ---
