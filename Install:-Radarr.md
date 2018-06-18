@@ -248,7 +248,7 @@ After adding in your favorite [[indexers|Basics: Prerequisites#6-preferred-downl
 
    1. URL: `http://nzbhydra2:5076`
 
-   1. API Key: [[Your NZB Hydra API Key|Install: NZBHydra2#api-key]]
+   1. API Key: [[Your NZBHydra2 API Key|Install: NZBHydra2#api-key]]
 
    1. Additional Parameters: _Leave Blank_
 
