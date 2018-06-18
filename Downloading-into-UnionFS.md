@@ -30,7 +30,7 @@ The reason this is not done by default, are due to stability issues with using U
    directory = /mnt/unionfs/downloads/rutorrent
    ```
 
-   _**Note**: This assumes your ruTorrent downloads folder was set to`/mnt/local/downloads/rutorrent/` during the initial [[setup|Install: Settings]]. If it is located elsewhere (e.g. `~/downloads/rutorrent/`), then you will need to move the downloads folder to `/mnt/local/downloads/rutorrent/` beforehand._ 
+   _**Note**: This assumes your ruTorrent downloads folder was set to `/mnt/local/downloads/rutorrent/` during the initial [[setup|Install: Settings]]. If it is located elsewhere (e.g. `~/downloads/rutorrent/`), then you will need to move the downloads folder to `/mnt/local/downloads/rutorrent/` beforehand._ 
 
 ## Sonarr
 
@@ -59,7 +59,7 @@ The reason this is not done by default, are due to stability issues with using U
       /mnt/unionfs/Media/TV/
       ```
 
-      _**Note**: If you are using Customized paths, then select the proper TV shows path within `/mnt/unionfs/Media/`._
+      _**Note**: If you are using [[customized paths|Customizing Plex Libraries]], then select the proper TV shows path within `/mnt/unionfs/Media/`._
 
    1. Press the green check mark to close the window.
 
@@ -93,7 +93,7 @@ The reason this is not done by default, are due to stability issues with using U
       /mnt/unionfs/Media/Movies/
       ```
 
-      _**Note**: If you are using Customized paths, then select the proper movies path within `/mnt/unionfs/Media/`._
+      _**Note**: If you are using [[customized paths|Customizing Plex Libraries]], then select the proper movies path within `/mnt/unionfs/Media/`._
 
    1. Press the green check mark to close the window.
 
