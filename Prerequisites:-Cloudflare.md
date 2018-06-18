@@ -1,3 +1,16 @@
+
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Intro](#intro)
+- [Sign Up](#sign-up)
+- [Setup](#setup)
+- [Cloudflare API Key](#cloudflare-api-key)
+- [Post-Setup](#post-setup)
+
+<!-- /TOC -->
+
+## Intro
+
 Cloudbox makes setting up your domain a breeze by automating DNS settings via Cloudflare.
 
 Although, Cloudflare is not required for Cloudbox, it is still recommended because  1) It's free account, 2) The DNS updates are near instant, 3) Allows for easy setup of additional apps, and 4) Makes setting up Plex/Feeder boxes so much easier.
@@ -6,15 +19,6 @@ Although, Cloudflare is not required for Cloudbox, it is still recommended becau
 
 _Note: Cloudbox does not enable CDN/Proxy by default, but you may do so yourself after Cloudbox install._
 
-
-<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
-
-- [Sign Up](#sign-up)
-- [Setup](#setup)
-- [Cloudflare API Key](#cloudflare-api-key)
-- [Post-Setup](#post-setup)
-
-<!-- /TOC -->
 
 
 ## Sign Up
