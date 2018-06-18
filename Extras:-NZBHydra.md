@@ -133,7 +133,7 @@ To find the NZBHydra API Key, go to "Config" --> "Main". This will be used later
 
    1. URL: `http://nzbhydra:5075`
 
-   1. API Key: _Your NZB Hydra API Key_.
+   1. API Key: _Your NZBHydra API Key_.
 
    1. Additional Parameters: _Leave Blank_
 
@@ -167,7 +167,7 @@ Note: The "Test" will keep failing until you add an indexer in NZBHydra.
 
    1. URL: `http://nzbhydra:5075`
 
-   1. API Key: _Your NZB Hydra API Key_.
+   1. API Key: _Your NZBHydra API Key_.
 
    1. Additional Parameters: _Leave Blank_
 
