@@ -11,14 +11,14 @@
 | Organizr          |                                              |                                                                                                                                            |
 | Plex (TCP)        | 3005, 8324, 32469                            | Probably non essential. See [here](https://support.plex.tv/articles/201543147-what-network-ports-do-i-need-to-allow-through-my-firewall/). |
 | Plex (UDP)        | 1900, 5353, 8324, 32410, 32412, 32413, 32414 | Probably non essential. See [here](https://support.plex.tv/articles/201543147-what-network-ports-do-i-need-to-allow-through-my-firewall/). |
-| Plex Autoscan     | 3468                                         | Only needs to be open in the FW if you are accessing it from another machine (eg. feederbox/plexbox setup).                                |
+| Plex Autoscan     | 3468                                         | Only needs to be open in the FW if you are accessing it from another machine (eg. Mediabox/Feederbox setup).                                |
 | Plexpy (Tautulli) |                                              |                                                                                                                                            |
 | PlexRequests      |                                              |                                                                                                                                            |
 | Portainer         |                                              |                                                                                                                                            |
 | Radarr            |                                              |                                                                                                                                            |
 | Resilio Sync      | 55555                                        |                                                                                                                                            |
 | ruTorrent         | 6881 (UDP), 51413                            |                                                                                                                                            |
-| Sonarr            |                                              |                                                                                                                                            | 
+| Sonarr            |                                              |                                                                                                                                            |
 | Cloudplow         |                                              |                                                                                                                                            |
 | Watchtower        |                                              |                                                                                                                                            |
 | WebTools for Plex | 33400                                        |                                                                                                                                            |

@@ -1,6 +1,6 @@
-[Plex Autoscan](https://github.com/l3uddz/plex_autoscan/) (by [l3uddz](https://github.com/l3uddz/)) is a script that assists Plex with the adding media files, that were imported by Sonarr / Radarr, by only scanning the folder that has been imported (vs the entire section library folder), thereby preventing Google API bans. 
+[Plex Autoscan](https://github.com/l3uddz/plex_autoscan/) (by [l3uddz](https://github.com/l3uddz/)) is a script that assists Plex with the adding media files, that were imported by Sonarr / Radarr, by only scanning the folder that has been imported (vs the entire section library folder), thereby preventing Google API bans.
 
-Plex Autoscan comes configured out of the box (as related to Cloudbox). However, there a few things that need to be set by you. 
+Plex Autoscan comes configured out of the box (as related to Cloudbox). However, there a few things that need to be set by you.
 
 If you would like to learn more about what Plex Autoscan does and all the options available, visit https://github.com/l3uddz/plex_autoscan.
 
@@ -55,7 +55,7 @@ _Note 1: The url will not use _plex.domain.com_ if the IP address it points to d
 
 
 
-_Note 2: For Plexbox/Feederbox setups, this will be done on the server where Plex is installed. Also make sure that the port is open in the Plexbox's Firewall._
+_Note 2: For Mediabox/Feederbox setups, this will be done on the server where Plex is installed. Also make sure that the port is open in the Mediabox's Firewall._
 
 
 

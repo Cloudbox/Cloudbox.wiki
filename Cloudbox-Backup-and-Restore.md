@@ -15,7 +15,7 @@
 
 # Intro
 
-Backup and Restore is an integral part of Cloudbox, this is what makes it so great! Everything related to installed applications can be backed up. 
+Backup and Restore is an integral part of Cloudbox, this is what makes it so great! Everything related to installed applications can be backed up.
 
 _Note 1: Torrent seeding content, anything in `/mnt/`, `/home/`, or anywhere else other than the `/opt/` folder, will **NOT** be backed up (media files are moved to the cloud via [[Cloudplow]], anyway)._
 
@@ -29,7 +29,7 @@ _Note 2: If you wish to move your Cloudbox to another server, see [[Migrating Cl
 |:------------------------- |:------------------------- |:------------------------ |
 | Apps                      | `/opt/<apps>/`             | `/opt/<apps>/`          |
 | Cloudbox settings         | `~/cloudbox/settings.yml` |                          |
-| Rclone config             | `~/.config/rclone/rclone.conf`  | `~/.config/rclone/rclone.conf`| 
+| Rclone config             | `~/.config/rclone/rclone.conf`  | `~/.config/rclone/rclone.conf`|
 
 
 # Cloudbox Backup
@@ -39,29 +39,29 @@ _Note 2: If you wish to move your Cloudbox to another server, see [[Migrating Cl
 
 ## Manual Backup
 
-This is handy for times when you just need to make an immediate backup of your server, regardless of whether you have backup scheduler enabled or not. 
+This is handy for times when you just need to make an immediate backup of your server, regardless of whether you have backup scheduler enabled or not.
 
-1. Go into your Cloudbox folder 
- 
+1. Go into your Cloudbox folder
+
    ```shell
-   cd ~/cloudbox 
+   cd ~/cloudbox
    ```
 
 2. Set the following in your [[settings.yml|First Time Install: Configuring Settings]] file:
 
    - `tar_dest` (default: `/home/{{user}}/Backups`)
 
-   - Decide on Rclone or Rsync as your backup method. 
+   - Decide on Rclone or Rsync as your backup method.
 
-     - If you prefer to use Rclone, set `use_rclone` to `true` and define an `rclone_dest` (default: `google:/Backups`). 
+     - If you prefer to use Rclone, set `use_rclone` to `true` and define an `rclone_dest` (default: `google:/Backups`).
 
-       - _Note: If you have a separate Plex and Feeder setup, you may want to separate your backups into different folders (e.g. `google:/Backups/Plexbox` for your Plexbox and `google:/Backups/Feederbox` for your Feederbox)_
+       - _Note: If you have a Mediabox/Feederbox setup, you may want to separate your backups into different folders (e.g. `google:/Backups/Mediabox` for your Mediabox and `google:/Backups/Feederbox` for your Feederbox)_
 
-     - If you prefer to use Rsync, set `use_rsync` to `true` and define an `rsync_dest` (default: `rsync://somehost.com/Backups`; you can use the Rsync protocol or a folder path). 
+     - If you prefer to use Rsync, set `use_rsync` to `true` and define an `rsync_dest` (default: `rsync://somehost.com/Backups`; you can use the Rsync protocol or a folder path).
 
      - Note: If both `use_rclone` and `use_rsync`are set to `true`, backups will be made to both locations, but only Rclone will be used to retrieve the backup file during restore (i.e. Rclone will take priority over Rsync during restores).
 
-   Note: See the [[Configuring Settings | First Time Install: Configuring Settings]] wiki page for further details on all the settings listed above. 
+   Note: See the [[Configuring Settings | First Time Install: Configuring Settings]] wiki page for further details on all the settings listed above.
 
 
 3. Run the backup command
@@ -72,9 +72,9 @@ This is handy for times when you just need to make an immediate backup of your s
 
 ## Scheduled Backup
 
-This will schedule Cloudbox backups to run periodically. This is set Cron. 
+This will schedule Cloudbox backups to run periodically. This is set Cron.
 
-There are 2 ways to set this up: 
+There are 2 ways to set this up:
 
 1. [Have Cloudbox setup it up for you](#scheduling-backup-via-cloudbox), or
 
@@ -86,13 +86,13 @@ There are 2 ways to set this up:
 
    - `tar_dest` (default: `/home/{{user}}/Backups`)
 
-   - Decide on Rclone or Rsync as your backup method. 
+   - Decide on Rclone or Rsync as your backup method.
 
-     - If you prefer to use Rclone, set `use_rclone` to `true` and define an `rclone_dest` (default: `google:/Backups`). 
+     - If you prefer to use Rclone, set `use_rclone` to `true` and define an `rclone_dest` (default: `google:/Backups`).
 
-       - _Note: If you have a separate Plex and Feeder setup, you may want to separate your backups into different folders (e.g. `google:/Backups/Plexbox` for your Plexbox and `google:/Backups/Feederbox` for your Feederbox)_
+       - _Note: If you have a Mediabox/Feederbox setup, you may want to separate your backups into different folders (e.g. `google:/Backups/Mediabox` for your Mediabox and `google:/Backups/Feederbox` for your Feederbox)_
 
-     - If you prefer to use Rsync, set `use_rsync` to `true` and define an `rsync_dest` (default: `rsync://somehost.com/Backups`; you can use the Rsync protocol or a folder path). 
+     - If you prefer to use Rsync, set `use_rsync` to `true` and define an `rsync_dest` (default: `rsync://somehost.com/Backups`; you can use the Rsync protocol or a folder path).
 
      - Note: If both `use_rclone` and `use_rsync`are set to `true`, backups will be made to both locations, but only Rclone will be used to retrieve the backup file during restore (i.e. Rclone will take priority over Rsync during restores).
 
@@ -103,7 +103,7 @@ There are 2 ways to set this up:
    - `pushover_app_token` and `pushover_user_key` if you wish to receive [[Pushover]] notifications during backup tasks.
 
 
-   Note: See the [[Configuring Settings | First Time Install: Configuring Settings]] wiki page for further details on all the settings listed above. 
+   Note: See the [[Configuring Settings | First Time Install: Configuring Settings]] wiki page for further details on all the settings listed above.
 
 
 1. Run a Manual Backup Once
@@ -112,9 +112,9 @@ There are 2 ways to set this up:
 
 
    1. Go into your Cloudbox folder.
- 
+
       ```shell
-      cd ~/cloudbox 
+      cd ~/cloudbox
       ```
 
    2. Run the backup command.
@@ -132,7 +132,7 @@ There are 2 ways to set this up:
    sudo crontab -e
    ```
 
-2. To add in your cron task, you must use specify PATH variable and the full Ansible path (eg. 
+2. To add in your cron task, you must use specify PATH variable and the full Ansible path (eg.
    `PATH='/usr/bin:/bin:/usr/local/bin' /usr/local/bin/ansible-playbook /home/seed/cloudbox/cloudbox.yml --tags backup`).
 
    Examples:
@@ -146,16 +146,16 @@ There are 2 ways to set this up:
    ```
 
 
-   **Note**: If you modify the one that Ansible creates, you must remove the comment header (`#Ansible: Backup Cloudbox`), or else Ansible will reset it back to what `settings.yml` is set to. 
+   **Note**: If you modify the one that Ansible creates, you must remove the comment header (`#Ansible: Backup Cloudbox`), or else Ansible will reset it back to what `settings.yml` is set to.
 
 
 # Cloudbox Restore
 
-**Cloudbox Restore** downloads the backup .tar file and and restores it to the `/opt` folder. This can be done on the same server or brand new one, with everything exactly as you left it at the time of backup. 
+**Cloudbox Restore** downloads the backup .tar file and and restores it to the `/opt` folder. This can be done on the same server or brand new one, with everything exactly as you left it at the time of backup.
 
-We will assume you are restoring to a new / clean server. 
+We will assume you are restoring to a new / clean server.
 
-1. [[User Account Setup]|First Time Install: User Account Setup]] - Create a user account and login as that user. 
+1. [[User Account Setup]|First Time Install: User Account Setup]] - Create a user account and login as that user.
 
 1. [[Download Cloudbox|First Time Install: Downloading Cloudbox]] - Install dependencies and download Cloudbox project folder.
 
@@ -167,21 +167,21 @@ We will assume you are restoring to a new / clean server.
 
    - `tar_dest` (default: `/home/{{user}}/Backups`)
 
-   - Decide on Rclone or Rsync as your backup method. 
+   - Decide on Rclone or Rsync as your backup method.
 
-     - If you prefer to use Rclone, set `use_rclone` to `true` and define an `rclone_dest` (default: `google:/Backups`). 
+     - If you prefer to use Rclone, set `use_rclone` to `true` and define an `rclone_dest` (default: `google:/Backups`).
 
-       - _Note: If you have a separate Plex and Feeder setup, you may want to separate your backups into different folders (e.g. `google:/Backups/Plexbox` for your Plexbox and `google:/Backups/Feederbox` for your Feederbox)_
+       - _Note: If you have a Mediabox/Feederbox setup, you may want to separate your backups into different folders (e.g. `google:/Backups/Mediabox` for your Mediabox and `google:/Backups/Feederbox` for your Feederbox)_
 
-     - If you prefer to use Rsync, set `use_rsync` to `true` and define an `rsync_dest` (default: `rsync://somehost.com/Backups`; you can use the Rsync protocol or a folder path). 
+     - If you prefer to use Rsync, set `use_rsync` to `true` and define an `rsync_dest` (default: `rsync://somehost.com/Backups`; you can use the Rsync protocol or a folder path).
 
      - Note: If both `use_rclone` and `use_rsync`are set to `true`, backups will be made to both locations, but only Rclone will be used to retrieve the backup file during restore (i.e. Rclone will take priority over Rsync during restores).
 
-   Note: See the [[Configuring Settings | First Time Install: Configuring Settings]] wiki page for further details on all the settings listed above. 
+   Note: See the [[Configuring Settings | First Time Install: Configuring Settings]] wiki page for further details on all the settings listed above.
 
-1. Upload a copy of your rclone.conf file into `~/cloudbox/`. 
+1. Upload a copy of your rclone.conf file into `~/cloudbox/`.
 
-   - You can do this via sftp/scp or by running `nano ~/cloudbox/rclone.conf` and pasting the contents of your rclone.conf. 
+   - You can do this via sftp/scp or by running `nano ~/cloudbox/rclone.conf` and pasting the contents of your rclone.conf.
 
 1. Run the restore command (in `~/cloudbox`).
 
@@ -189,7 +189,7 @@ We will assume you are restoring to a new / clean server.
    sudo ansible-playbook cloudbox.yml --tags restore
    ```
 
-1. Configure the rest of your [[settings.yml|First Time Install: Configuring Settings]]. 
+1. Configure the rest of your [[settings.yml|First Time Install: Configuring Settings]].
 
    Note: You may use your previous settings.yml file (`/opt/settings.yml`) as a point of reference to update your new one. However, if all the variables are the same (i.e. no new or modified variables), you may just replace it with your previous one (`cp /opt/settings.yml ~/cloudbox/`).
 

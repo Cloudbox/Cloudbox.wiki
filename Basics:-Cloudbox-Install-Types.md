@@ -1,9 +1,9 @@
 
-| What's Installed                                                |    `cloudbox`   |   `feederbox`  |    `mediabox`   |
+| What's Installed                                                | `cloudbox`  | `feederbox` | `mediabox`  |
 |:--------------------------------------------------------------- |:-----------:|:-----------:|:-----------:|
 | [Docker][627bd283]                                              | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
 | [Plex][10952c53] ([docker][d369f92b])                           | ![Yes][yes] |             | ![Yes][yes] |
-| [PlexPy (Tautulli)][363c0adc] ([docker][cda70c13])                         | ![Yes][yes] |             | ![Yes][yes] |
+| [PlexPy (Tautulli)][363c0adc] ([docker][cda70c13])              | ![Yes][yes] |             | ![Yes][yes] |
 | [Plex AutoScan][96e27fd1]                                       | ![Yes][yes] |             | ![Yes][yes] |
 | [Sonarr][8ae81bb6] ([docker][a9b9645e])                         | ![Yes][yes] | ![Yes][yes] |             |
 | [Radarr][8211f62c] ([docker][a9b9645e])                         | ![Yes][yes] | ![Yes][yes] |             |
@@ -19,8 +19,7 @@
 | [Organizr][d328b256] ([docker][1e468891])                       | ![Yes][yes] | ![Yes][yes] |             |
 | [Portainer][726e0b6f]                                           | ![Yes][yes] | ![Yes][yes] |             |
 | [UnionFS][6e8f308f]                                             | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
-| [Cloudplow][f20acc3e]                                     | ![Yes][yes] | ![Yes][yes] |             |
-| [Watchtower][a98faaaf]                                          | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
+| [Cloudplow][f20acc3e]                                           | ![Yes][yes] | ![Yes][yes] |             |
 | Misc tools and server tweaks (e.g. kernel, motd, mc, ngrok)     | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
 
   [yes]:https://github.com/Cloudbox/Assets/blob/master/images/wiki/check-mark.png
@@ -44,7 +43,6 @@
   [0367302f]: https://github.com/dweidenfeld/plexdrive "Plexdrive"
   [6e8f308f]: http://manpages.ubuntu.com/manpages/zesty/man8/unionfs.8.html "UnionFS-Fuse"
   [f20acc3e]: https://github.com/l3uddz/cloudplow "Cloudplow"
-  [a98faaaf]: https://github.com/v2tec/watchtower "Watchtower"
   [458fc748]: https://github.com/lokenx/plexrequests-meteor "PlexRequests"
   [0044f8e1]: https://github.com/linuxserver/docker-plexrequests "linuxserver/plexrequests"
   [d328b256]: https://github.com/causefx/Organizr "Organizr"

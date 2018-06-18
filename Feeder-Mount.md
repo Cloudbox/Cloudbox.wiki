@@ -1,29 +1,29 @@
 # Intro
-For setups with separate Feeder and Plex boxes, you will have newly downloaded media that will not be instantly available on cloud storage (e.g. Google Drive) and, therefore, inaccessible to Plex when Sonarr/Radarr sends a media scan request. 
+For setups with separate Feeder and Plex boxes, you will have newly downloaded media that will not be instantly available on cloud storage (e.g. Google Drive) and, therefore, inaccessible to Plex when Sonarr/Radarr sends a media scan request.
 
-To remedy this issue, you can use Cloudbox's Feeder Mounter to mount your Feederbox's `/mnt/local` path, onto your Plexbox's `/mnt/feeder`, so that you are able to play those newly downloaded media files even if they haven't been uploaded to the cloud. 
+To remedy this issue, you can use Cloudbox's Feeder Mounter to mount your Feederbox's `/mnt/local` path, onto your Mediabox's `/mnt/feeder`, so that you are able to play those newly downloaded media files even if they haven't been uploaded to the cloud.
 
-_Note: Running the below commands will replace your unionfs.service file. If you have any custom paths in there (e.g. `/mnt/rclone`), make sure you back that up and add them back in once you mount/dismount the feederbox._
+_Note: Running the below commands will replace your unionfs.service file. If you have any custom paths in there (e.g. `/mnt/rclone`), make sure you back that up and add them back in once you mount/dismount the Feederbox._
 
 
 # Mount Feeder
-The following steps will be done on the Plexbox.
+The following steps will be done on the Mediabox.
 
-1. In rclone config, create an sftp remote to your feederbox called `feeder` ([asciicast](https://asciinema.org/a/184084?t=0&speed=1&size=medium&cols=75&rows=25)).
+1. In rclone config, create an sftp remote to your Feederbox called `feeder` ([asciicast](https://asciinema.org/a/184084?t=0&speed=1&size=medium&cols=75&rows=25)).
 
-2. In your Cloudbox folder, run the following command: 
+2. In your Cloudbox folder, run the following command:
 
    ```
    sudo ansible-playbook cloudbox.yml --tags feeder-mount
    ```
-3. Your docker containers will restart and media on feederbox will be available in the UnionFS mount. 
+3. Your docker containers will restart and media on Feederbox will be available in the UnionFS mount.
 
 
 # Dismount Feeder
 
-1. In your Cloudbox folder, run the following command: 
+1. In your Cloudbox folder, run the following command:
 
    ```
    sudo ansible-playbook cloudbox.yml --tags feeder-dismount
    ```
-2. Your docker containers will restart and media on local drive will be available in the UnionFS mount. 
+2. Your docker containers will restart and media on local drive will be available in the UnionFS mount.

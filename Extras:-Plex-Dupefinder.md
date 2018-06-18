@@ -3,7 +3,7 @@
 ![](https://i.imgur.com/d1sDNlE.png)
 
 
-_Note: For Feederbox/Plexbox setups, this can be install in either system._
+_Note: For Mediabox/Feederbox setups, this can be install in either system._
 
 
 The scoring is based on: non-configurable and configurable parameters.

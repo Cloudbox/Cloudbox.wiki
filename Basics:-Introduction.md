@@ -35,7 +35,11 @@
 
 ### Custom Server Deployment
 
-- You can make your Cloudbox a Fullbox (i.e. both a downloading and sharing machine), or if you want to have a dual server solution, a Feederbox (i.e. downloading only) and Plexbox/Embybox (i.e. sharing media).
+- You can deploy Cloudbox on an all-in-one server, for downloading and streaming.
+
+  or
+
+- You can deploy Cloudbox between two servers: a Mediabox, as streaming server, and a Feederbox, as a downloading server.
 
 ### Secure
 

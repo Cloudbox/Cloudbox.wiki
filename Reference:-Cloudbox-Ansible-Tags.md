@@ -1,11 +1,19 @@
+# Major Tags
+
+| Ansible Tags | Function                     |
+|:------------ |:---------------------------- |
+| `cloudbox`   | Install/Update Full Cloudbox |
+| `feederbox`  | Install/Update Feederbox     |
+| `mediabox`   | Install/Update Mediabox      |
+| `backup`     | Backup Cloudbox              |
+| `restore`    | Restore Cloudbox Backup      |
+| `kernel`     | Update the Kernel            |
+
+
+# Default Apps
+
 | Ansible Tags    | Function                                |
 |:--------------- |:--------------------------------------- |
-| `kernel`        | Update Kernel                           |
-| `full`          | Install/Update Full Cloudbox            |
-| `feeder`        | Install/Update Feederbox                |
-| `plex`          | Install/Update Plexbox                  |
-| `backup`        | Backup Cloudbox                         |
-| `restore`       | Restore Cloudbox Backup                 |
 | `ctop`          | Reinstall/Update Ctop                   |
 | `hostess`       | Reinstall/Update Hostess                |
 | `jackett`       | Reinstall/Update Jackett                |
@@ -16,7 +24,7 @@
 | `nzbhydra`      | Reinstall/Update NZBHydra               |
 | `nzbhydra2`     | Reinstall/Update NZBHydra2              |
 | `ombi`          | Install/Update Ombi                     |
-| `organizr`      | Reinstall/Update Organizr v1            |
+| `organizr`      | Reinstall/Update Organizr               |
 | `plex`          | Reinstall/Update Plex                   |
 | `plex_autoscan` | Reinstall/Update Plex Autoscan          |
 | `plexpy`        | Reinstall/Update PlexPy (Tautulli)      |
@@ -32,15 +40,10 @@
 | `zsh`           | Install/Update ZSH & Oh-My-ZSH          |
 
 
+# Addon Apps
 
 | Ansible Tags      | Function                       |
 |:----------------- |:------------------------------ |
-| `kernel`          | Update Kernel                  |
-| `full`            | Install/Update Full Cloudbox   |
-| `feeder`          | Install/Update Feederbox       |
-| `plex`            | Install/Update Plexbox         |
-| `backup`          | Backup Cloudbox                |
-| `restore`         | Restore Cloudbox Backup        |
 | `emby`            | Install/Update Emby            |
 | `heimdall`        | Install/Update Heimdall        |
 | `lidarr`          | Install/Update Lidarr          |
