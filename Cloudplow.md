@@ -105,3 +105,24 @@ To enable Pushover notifications, click [[here|Pushover#cloudplow]].
 <img src="https://i.imgur.com/LeIt8BC.png">
 
 
+
+## Cloudplow CLI
+
+
+You can run a manual Cloudplow task from anywhere, just by using the `cloudplow` command. 
+
+### Clean
+
+To immediately clean the hidden files and remove deleted files from the cloud:
+
+```
+cloudplow clean
+```
+
+### Upload
+
+To start uploading right away, regardless of what the folder size is: 
+
+```
+cloudplow upload
+```
