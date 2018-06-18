@@ -110,14 +110,14 @@ Retry install.
 
 ## Error: File changed as we read it
 
-When backup occurs, it shut's down all running Docker containers and apps. If you were to start them before backup completed and something was modified within the /opt folder, you'd get a message like this: 
+When backup occurs, it shut's down all running Docker containers and apps. If you were to start them before backup completed and something was modified within the /opt folder, you'd get a message like this:
 
 ```
 fatal: [localhost]: FAILED! => {"changed": true, "cmd": "tar --exclude='./plex/Library/Application Support/Plex Media Server/Cache/PhotoTranscoder' --ignore-failed-read -cf '/home/seed/Backups/Cloudbox/Feeder/cloudbox.tar' -C /opt .", "delta": "0:06:15.552758", "end": "2018-05-22 13:06:43.735333", "msg": "non-zero return code", "rc": 1, "start": "2018-05-22 13:00:28.182575", "stderr": "tar: ./radarr: file changed as we read it", "stderr_lines": ["tar: ./radarr: file changed as we read it"], "stdout": "", "stdout_lines": []}
 
 ```
 
-If this occurs, simply rerun the backup again. You may need to start up the docker containers manually after it completes (run `docker ps -a` to see what containers are still stopped).  
+If this occurs, simply rerun the backup again. You may need to start up the docker containers manually after it completes (run `docker ps -a` to see what containers are still stopped).
 
 
 
@@ -158,7 +158,7 @@ If this occurs, simply rerun the backup again. You may need to start up the dock
 ~~1. Recreate the nginx-proxy container~~
 
    ```
-   sudo ansible-playbook cloudbox.yml --tags update-nginx
+   sudo ansible-playbook cloudbox.yml --tags nginx-proxy
    ```
 
 
@@ -177,7 +177,7 @@ If this occurs, simply rerun the backup again. You may need to start up the dock
 
    ```
    cd ~/cloudbox
-   sudo ansible-playbook cloudbox.yml --tags update-plex
+   sudo ansible-playbook cloudbox.yml --tags plex
    ```
 
 3. Access Webtools

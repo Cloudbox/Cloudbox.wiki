@@ -14,11 +14,11 @@
 
 ### 2. Install Resilio Sync
 
-- Run the following commands: 
+- Run the following commands:
 
   ```bash
   cd ~/cloudbox/
-  sudo ansible-playbook cloudbox.yml --tags install-resilio
+  sudo ansible-playbook cloudbox.yml --tags resilio
   ```
 
 ### 3. Setup Wizard
@@ -29,17 +29,17 @@
 
 1. Fill in the following:
 
-   - User name: fill in your preferred admin username. 
+   - User name: fill in your preferred admin username.
 
-   - Password: fill in your preferred admin password. 
-   
-   - Confirm password: retype the password. 
+   - Password: fill in your preferred admin password.
+
+   - Confirm password: retype the password.
 
 1. Click "Continue".
 
    ![](https://i.imgur.com/klEIhGQ.png)
 
-1. Next screen will ask to choose a product. This will be "Sync Home" for most users. Click the product that applies to you. 
+1. Next screen will ask to choose a product. This will be "Sync Home" for most users. Click the product that applies to you.
 
    _For this guide, we will select "Sync Home"._
 
@@ -49,7 +49,7 @@
 
    ![](https://i.imgur.com/glH7nL1.png)
 
-1. You will be asked to login with the username and password you setup earlier. 
+1. You will be asked to login with the username and password you setup earlier.
 
    ![](https://i.imgur.com/SRFQNEP.png)
 
@@ -62,7 +62,7 @@
 
    ![](https://i.imgur.com/HS3ENBc.png)
 
-1. On the next screen, click `mounted_folders` to expand it 
+1. On the next screen, click `mounted_folders` to expand it
 
    _Note: Do not use the `sync` folder (`/mnt/sync/` path) as this folder will only be used to save config files._
 
@@ -70,23 +70,23 @@
 
    ![](https://i.imgur.com/ewuZ31k.png)
 
-1. The `home` and `mnt` folders under `mounted_folders` represent the folders `home` and `mnt` on your server's `/` path. 
+1. The `home` and `mnt` folders under `mounted_folders` represent the folders `home` and `mnt` on your server's `/` path.
 
    So..
-  
+
    - Resilio Sync: `/mnt/mounted_folders/home/` = Server: `/home/`
 
-   - Resilio Sync: `/mnt/mounted_folders/mnt/` = Server: `/mnt/` 
+   - Resilio Sync: `/mnt/mounted_folders/mnt/` = Server: `/mnt/`
 
 1. You can either choose an existing folder to share or you can create a new folder. When you are ready to share, click "Open".
 
    _For this guide, we will created the following folder on our server: `/home/seed/test/` (`/mnt/mounted_folders/home/seed/test/` within Resilio Sync)._
 
 
-1. On the next screen, select the sharing options (e.g. "Read Only" or "Read & Write", link expiration, etc). You can share this folder via a Link, Key, and/or QR Code. When you're done, click the `x` at the top right. 
+1. On the next screen, select the sharing options (e.g. "Read Only" or "Read & Write", link expiration, etc). You can share this folder via a Link, Key, and/or QR Code. When you're done, click the `x` at the top right.
 
    ![](https://i.imgur.com/nIP6HoJ.png)
 
-1. You will now see the folder being shared. 
+1. You will now see the folder being shared.
 
    ![](https://i.imgur.com/t5lrVP4.png)

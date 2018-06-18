@@ -18,7 +18,7 @@
 | Radarr            |                                              |                                                                                                                                            |
 | Resilio Sync      | 55555                                        |                                                                                                                                            |
 | ruTorrent         | 6881 (UDP), 51413                            |                                                                                                                                            |
-| Sonarr            |                                              |                                                                                                                                            |
-| UnionFS Cleaner   |                                              |                                                                                                                                            |
+| Sonarr            |                                              |                                                                                                                                            | 
+| Cloudplow         |                                              |                                                                                                                                            |
 | Watchtower        |                                              |                                                                                                                                            |
 | WebTools for Plex | 33400                                        |                                                                                                                                            |

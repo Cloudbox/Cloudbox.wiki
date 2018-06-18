@@ -48,7 +48,6 @@
 	- [Plex Autoscan log shows error during empty trash request](#plex-autoscan-log-shows-error-during-empty-trash-request)
 	- [Plex Autoscan error with metadata item id](#plex-autoscan-error-with-metadata-item-id)
 	- [Purpose of a Control File in Plex Autoscan](#purpose-of-a-control-file-in-plex-autoscan)
-- [UnionFS Cleaner](#unionfs-cleaner)
 - [Cloudplow](#cloudplow)
 	- [Stuck on "Waiting for running upload to finish before proceeding..."](#stuck-on-waiting-for-running-upload-to-finish-before-proceeding)
 - [Sonarr / Radarr](#sonarr-radarr)
@@ -84,7 +83,7 @@ ARM is not supported.
 
 1. Under "ADVANCED OPTIONS", click "SHOW".
 
-1. Set "ENABLE LOCAL BOOT" to `off`. 
+1. Set "ENABLE LOCAL BOOT" to `off`.
 
    ![](https://i.imgur.com/3U3G8eP.png)
 
@@ -267,14 +266,14 @@ sudo reboot
 
 ## API request not authenticated
 
-If you get this error during CB Install: 
+If you get this error during CB Install:
 
 ```
 fatal: [localhost]: FAILED! => {"changed": false, "msg": "API request not authenticated; Status: 403; Method: GET: Call: /zones?name=; Error details: code: 9103, error: Unknown X-Auth-Key or X-Auth-Email; "}
 ```
 
 
-Make sure the email in settings.yml matches the one you have listed for your Cloudflare.com account and that your API (i.e. Global API Key) matches the one for your domain.  
+Make sure the email in settings.yml matches the one you have listed for your Cloudflare.com account and that your API (i.e. Global API Key) matches the one for your domain.
 
 
 
@@ -304,7 +303,7 @@ Not OOB. But you can use Rclone mount instead of Plexdrive, which is Google Driv
 
 ## Skip Tags
 
-Say you want to skip installing something, you can skip them with `--skip-tags TAG`. 
+Say you want to skip installing something, you can skip them with `--skip-tags TAG`.
 
 For example, if you wanted to skip install MOTD, you could use:
 
@@ -312,7 +311,7 @@ For example, if you wanted to skip install MOTD, you could use:
 sudo ansible-playblook cloudbox.yml --tags cloudbox --skip-tags motd
 ```
 
-But be careful on what you skip, as some things are needed by Cloudbox to install/function properly. 
+But be careful on what you skip, as some things are needed by Cloudbox to install/function properly.
 
 
 
@@ -335,10 +334,10 @@ localhost                  : ok=3    changed=0    unreachable=0    failed=1
 ```
 
 This means that:
- 
+
   - A backup is taking place, so you will need to wait for it to complete, before running any other task.
   <br /><br /> or
-  - A backup didnt complete properly (e.g. forced quit), and so backup task was unable to remove the backup.lock file. 
+  - A backup didnt complete properly (e.g. forced quit), and so backup task was unable to remove the backup.lock file.
 
     To fix this, run simply remove the backup.lock file:
 
@@ -448,10 +447,10 @@ Few points regarding this:
 - Cloudbox will now come with a `settings.yml.default` file, in lieu of `settings.yml`.
 
 - Doing a git pull/hard reset will no longer wipe out a one's `settings.yml` file.
-    
+
 - When the cloudbox install/update command is run, any new additions to `settings.yml.default` (e.g. new variables) will be added into the user's `settings.yml`, automatically. The install/update will then immediately exit and show this message:
 
-     
+
       TASK [settings : Check 'settings-updater.py' run status for new settings] **********************************************************************************************************************************************************
       Tuesday 01 May 2018  14:54:42 +0200 (0:00:00.019)       0:00:03.900 ***********
       fatal: [localhost]: FAILED! => {"changed": false, "failed": true, "msg": "The script 'settings_updater.py' added new settings. Check `settings-updater.log` for details of new setting names added."}
@@ -459,11 +458,11 @@ Few points regarding this:
 
       PLAY RECAP *************************************************************************************************************************************************************************************************************************
       localhost                  : ok=8    changed=1    unreachable=0    failed=1
-     
+
 
 
 - User can then take a look at `settings.yml` or the `settings_updater.log` file to see what was added.
- 
+
 - After making any necessary changes to the `settings.yml` file, user can re-run the Cloudbox install/update.
 
 
@@ -598,7 +597,7 @@ Challenge validation has failed, see error log.
 
 Due to a recent change with the Suitarr image, the ports for the five Suitarr containers (i.e. Sonarr, Radarr, Jackett, NZBGet, and NZBHydra) have also changed.
 
-If your docker images haven't been updated yet, you can preemptively avoid any Error 502 issues by going in to each of these apps settings pages and changing the ports to 8989, 7878, 9117, 6789, 5075, respectively, and then update all five of these docker containers with the --tags update-xxxxx command (see [here](Updating-Cloudbox-Apps#rebuild-the-docker-containers)).
+If your docker images haven't been updated yet, you can preemptively avoid any Error 502 issues by going in to each of these apps settings pages and changing the ports to 8989, 7878, 9117, 6789, 5075, respectively, and then update all five of these docker containers with the --tags xxxxx command (see [here](Updating-Cloudbox-Apps#rebuild-the-docker-containers)).
 
 If the Suitarr docker image has been updated (e.g. Cloudbox update) and now you are getting Error 502s, you will need to edit the config files in the /opt/ folder and manually put in these ports.
 
@@ -754,7 +753,7 @@ You may resolve this by either
    - Reinstall the Plex container by running the following command in `~/cloudbox`:
 
      ```
-     sudo ansible-playbook cloudbox.yml --tags update-plex
+     sudo ansible-playbook cloudbox.yml --tags plex
      ```
 
 
@@ -920,9 +919,6 @@ To learn more about Plex Autoscan, visit https://github.com/l3uddz/plex_autoscan
 
 TLDR: Plex Autoscan will not remove deleted media out of Plex without it.
 
-# UnionFS Cleaner
-
-See [[UnionFS Cleaner]].
 
 # Cloudplow
 
@@ -975,7 +971,7 @@ You may do this 2 ways:
 
   * Edit the settings.yml file with the new password: see [[Configuring Settings | First Time Install: Configuring Settings]]
 
-  * Install the new ruTorrent container: `cd ~/cloudbox && sudo ansible-playbook cloudbox.yml --tags update-rutorrent`
+  * Install the new ruTorrent container: `cd ~/cloudbox && sudo ansible-playbook cloudbox.yml --tags rutorrent`
 
 - Change the password for the current ruTorrent container
 
@@ -1020,7 +1016,7 @@ cat nextcloud_backup.sql | docker exec -i mariadb /usr/bin/mysql -u root --passw
 
 ## JSON Format Errors
 
-Python or script errors mentioning an issue with the config file is usually due to an invalid JSON format in the file. 
+Python or script errors mentioning an issue with the config file is usually due to an invalid JSON format in the file.
 
 Examples:
 
@@ -1064,13 +1060,13 @@ Fixes:
 
    or
 
-2. Run:  
+2. Run:
 
    ```
    jq '.' config.json
    ```
 
-   If there are no issues, it will simply print out the full JSON file. 
+   If there are no issues, it will simply print out the full JSON file.
 
 
    If there is an issue, a msg will display the location of the issue:
@@ -1078,4 +1074,3 @@ Fixes:
    ```
    parse error: Expected separator between values at line 7, column 10
    ```
-

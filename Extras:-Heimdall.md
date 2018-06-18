@@ -1,6 +1,6 @@
 _Guide submitted by Captain-NaCl._
 
-[Heimdall](https://heimdall.site/) is a dashboard for all your web applications and any other links you like to add. It can be set as your browser's start page, with the ability to include a search bar using either Google, Bing or DuckDuckGo. 
+[Heimdall](https://heimdall.site/) is a dashboard for all your web applications and any other links you like to add. It can be set as your browser's start page, with the ability to include a search bar using either Google, Bing, or DuckDuckGo.
 
 
 ![alt text](https://i.imgur.com/MrC4QpN.gif)
@@ -22,16 +22,16 @@ See [[Adding a Subdomain | Extras: Adding a Subdomain]] on how to add the subdom
 
 ### 2. Install Heimdall
 
-Run the following commands: 
+Run the following commands:
 
  ```bash
  cd ~/cloudbox/
- sudo ansible-playbook cloudbox.yml --tags install-heimdall  
+ sudo ansible-playbook cloudbox.yml --tags heimdall
  ```
 
 ### 3. Setup a Login
 
-By default, Heimdall is installed without a password. 
+By default, Heimdall is installed without a password.
 
 To set up a login, run the following command:
 
@@ -39,7 +39,7 @@ To set up a login, run the following command:
 htpasswd -c /opt/nginx-proxy/htpasswd/heimdall.yourdomain.com USERNAME
 ```
 
-Replacing _USERNAME_ with your desired username. You will then be prompted for a password. 
+Replacing _USERNAME_ with your desired username. You will then be prompted for a password.
 
 ## 3. Customizing
 
@@ -79,14 +79,14 @@ You are not limited to just the applications on your server with Heimdall. You c
 
 ### 4. Tags
 
-Have a lot of stuff? Want to organize each service? The _tags_ work much like a folder, where you can place items inside. You can even stack them on top of each other. 
+Have a lot of stuff? Want to organize each service? The _tags_ work much like a folder, where you can place items inside. You can even stack them on top of each other.
 
 
 1. Just add a tag like you would a normal application. Then you can assign applications to the tag when setting up or editing them.
 
    ![](https://i.imgur.com/hsLOlXk.png)
 
-2. The tag is seen with a tag symbol on the right. 
+2. The tag is seen with a tag symbol on the right.
 
    ![](https://i.imgur.com/gxtblyb.png)
 

@@ -10,7 +10,7 @@ sudo systemctl status plex_autoscan.service
 ### Previous Activity:
 
 ```
-cat /opt/unionfs_cleaner/activity.log
+cat /opt/plex_autoscan/plex_autoscan.log
 ```
 
 Older logs are named as plex_autoscan.log.1, plex_autoscan.log.2, etc.
@@ -24,29 +24,29 @@ or
 sudo journalctl -fu plex_autoscan.service
 ```
 
-## UnionFS Cleaner
+## Cloudplow
 
 
 ### Check Status:
 ```
-sudo systemctl status unionfs_cleaner.service
+sudo systemctl status cloudplow.service
 ```
 
 ### Previous Activity:
 
 ```
-cat /opt/unionfs_cleaner/activity.log
+cat /opt/cloudplow/cloudplow.log
 ```
 
-Older logs are named as activity.log.1, activity.log.2, etc.
+Older logs are named as cloudplow.log.1, cloudplow.log.2, etc.
 
 ### Live Log:
 ```
-tail -f /opt/unionfs_cleaner/activity.log
+tail -f /opt/cloudplow/cloudplow.log
 ```
 or
 ```
-sudo journalctl -fu unionfs_cleaner.service
+sudo journalctl -fu cloudplow.service
 ```
 
 ## Plexdrive
@@ -76,7 +76,7 @@ sudo journalctl -fu unionfs.service
 
 ## Backups
 
-Logs are stored in `~/logs`. 
+Logs are stored in `~/logs`.
 
 ### Previous Backups:
 
@@ -116,6 +116,3 @@ docker logs -f letsencrypt
 ```
 
 Note: `--follow` = `-f`
-
-
-

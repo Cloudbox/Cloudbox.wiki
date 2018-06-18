@@ -1,4 +1,4 @@
-The info below will show you how to update your Cloudbox apps, individually. 
+The info below will show you how to update your Cloudbox apps, individually.
 
 To update your entire Cloudbox, see [[Updating Cloudbox]].
 
@@ -7,30 +7,30 @@ To update your entire Cloudbox, see [[Updating Cloudbox]].
 
 
 
-| Cloudbox Apps                                      | How to update         |
-|:-------------------------------------------------- |:--------------------- |
-| Plex                                               | Container restart     |
-| PlexPy                                             | Update within the app |
-| Plex AutoScan                                      | Cloudbox update tag   |
-| Sonarr                                             | Container restart     |
-| Radarr                                             | Container restart     |
-| NZBGet                                             | Container restart     |
-| ruTorrent                                          | Cloudbox update tag   |
-| Jackett                                            | Container restart     |
-| NZBHydra                                           | Container restart     |
-| PlexRequests                                       | Update within the app |
-| Organizr                                           | Update within the app |
-| Portainer                                          | Cloudbox update tag   |
-| UnionFS Cleaner <sup name="a1">[\[1\]](#f1) </sup> | Cloudbox update tag   |
-| Emby                                               | Cloudbox update tag   |
+| Cloudbox Apps                                     | How to update         |
+|:------------------------------------------------- |:--------------------- |
+| Plex                                              | Container restart     |
+| PlexPy                                            | Update within the app |
+| Plex AutoScan  <sup name="a1">[\[1\]](#f1) </sup> | Cloudbox update tag   |
+| Sonarr                                            | Container restart     |
+| Radarr                                            | Container restart     |
+| NZBGet                                            | Container restart     |
+| ruTorrent                                         | Cloudbox update tag   |
+| Jackett                                           | Container restart     |
+| NZBHydra                                          | Container restart     |
+| PlexRequests                                      | Update within the app |
+| Organizr                                          | Update within the app |
+| Portainer                                         | Cloudbox update tag   |
+| Cloudplow <sup name="a1">[\[1\]](#f1) </sup>      | Cloudbox update tag   |
+| Emby                                              | Cloudbox update tag   |
 <br />
 
 
 **"How to update" options:**
 
 - **"Container restart"**
-   
-   This means that the Docker container will auto-update the app on container restart. 
+
+   This means that the Docker container will auto-update the app on container restart.
 
    ```
    docker stop <name> && docker start <name>
@@ -44,11 +44,11 @@ To update your entire Cloudbox, see [[Updating Cloudbox]].
 
 - **"Update within the app"**
 
-   You can simply update within the app itself. Changes will persist after docker restarts. 
+   You can simply update within the app itself. Changes will persist after docker restarts.
 
 - **"Cloudbox update tag"**
 
-   See the next section on how to update Cloudbox apps via the update-tag. 
+   See the next section on how to update Cloudbox apps via their Ansible tag.
 
 
 <br />
@@ -57,21 +57,21 @@ To update your entire Cloudbox, see [[Updating Cloudbox]].
 ## Cloudbox Update Tag
 
 
-| Apps                        | Ansible Tags                                                |
-|:--------------------------- |:--------------------------------------------------------------- |
-| Plex                        | `update-plex`         |
-| PlexPy                      | `update-plexpy`       |
-| Sonarr                      | `update-sonarr`       |
-| Radarr                      | `update-radarr`       |
-| NZBGet                      | `update-nzbget`       |
-| ruTorrent                   | `update-rutorrent`    | 
-| Jackett                     | `update-jackett`      |
-| NZB Hydra                   | `update-nzbhydra`     |
-| Plex Requests - Meteor      | `update-plexrequests` |
-| Organizr                    | `update-organizr`     |
-| Portainer                   | `update-portainer`    |
-| Watchtower                  | `update-watchtower`   |
-| Nginx-Proxy and Letsencrypt | `update-nginx`        |
+| Apps                        | Ansible Tags   |
+|:--------------------------- |:-------------- |
+| Plex                        | `plex`         |
+| PlexPy                      | `plexpy`       |
+| Sonarr                      | `sonarr`       |
+| Radarr                      | `radarr`       |
+| NZBGet                      | `nzbget`       |
+| ruTorrent                   | `rutorrent`    |
+| Jackett                     | `jackett`      |
+| NZB Hydra                   | `nzbhydra`     |
+| Plex Requests - Meteor      | `plexrequests` |
+| Organizr                    | `organizr`     |
+| Portainer                   | `portainer`    |
+| Watchtower                  | `watchtower`   |
+| Nginx-Proxy and Letsencrypt | `nginx-proxy`  |
 
 
 
@@ -89,14 +89,14 @@ To update your entire Cloudbox, see [[Updating Cloudbox]].
    ```
    sudo ansible-playbook cloudbox.yml --tags TAG
    ```
-   Replace `TAG` with the one below. 
+   Replace `TAG` with the one below.
 
    You can also run multiple tags, by placing them next to each other, separated by a comma, without spaces (e.g. --tags TAG1,TAG2).
-  
-   _Note: If the App is a docker container, running the update tag will rebuild and update the container._ 
+
+   _Note: If the App is a docker container, running the update tag will rebuild and update the container._
 
 
 ---
 
 
-<sup><b name="f1">[1](#a1)</b></sup> UnionFS Cleaner can also auto-update itself. To enable this, edit `/opt/unionfs_cleaner/config.json` and set `"use_git_autoupdater"` to `true`. 
+<sup><b name="f1">[1](#a1)</b></sup> You can also go into the /opt/appname folder and `git pull` the latest updates. Be sure to restart the service as well.

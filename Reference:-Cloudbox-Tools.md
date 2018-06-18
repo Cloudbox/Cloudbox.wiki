@@ -13,7 +13,7 @@
 
 # Overview
 
-Cloudox comes with some useful command line tools and scripts. Some are meant to be utilized by Cloudbox, automatically (e.g. fail2ban, torrentcleanup.py, etc), and some are for your usage. 
+Cloudox comes with some useful command line tools and scripts. Some are meant to be utilized by Cloudbox, automatically (e.g. fail2ban, torrentcleanup.py, etc), and some are for your usage.
 
 |  <pre>                          </pre>  Name                 | <pre>     </pre>  Type       | <pre>                                                                    </pre> Description                                                                                    |    <pre>                                     </pre> Invoked by                        |  <pre>                                                                  </pre> Homepage                                                           |
 |:---------------------- |:----------- |:---------------------------------------------------------------------------------------------- |:------------------------------------ |:------------------------------------------------------------------- |
@@ -46,10 +46,10 @@ Cloudox comes with some useful command line tools and scripts. Some are meant to
 
 ## Torrent Cleanup Script
 
-TorrentCLeanup.py has been explained in the Sonarr section, but in a nutshell, sonarr/radarr launches this script if you set it up, and it will scan the folder of the file that was imported, if rars exist, delete the file that was imported. this is useful for torrent sites that allow rars, as it will only leave you with the imported file (before its uploaded to google) and just the rars for seeding, instead of also leaving the extracted file. 
+TorrentCLeanup.py has been explained in the Sonarr section, but in a nutshell, sonarr/radarr launches this script if you set it up, and it will scan the folder of the file that was imported, if rars exist, delete the file that was imported. this is useful for torrent sites that allow rars, as it will only leave you with the imported file (before its uploaded to google) and just the rars for seeding, instead of also leaving the extracted file.
 
 
-## NCDU 
+## NCDU
 
 ( ```cd / && sudo ncdu -x```)
 
@@ -108,18 +108,24 @@ pkill -f frontail
 frontail --port 9001 --ui-highlight --ui-highlight-preset /opt/scripts/frontail/frontail_custom_preset.json --theme dark --user seed --password seed /opt/plex_autoscan/plex_autoscan.log &
 ```
 
-or via alias..
+or via alias...
 
 ```
 ftail --port 9001 /opt/plex_autoscan/plex_autoscan.log &
 ```
 
-Log: http://serveripaddress:9001
-
-#### UnionFS Cleaner log
+or via docker...
 
 ```
-frontail --ui-highlight --port 9002 --ui-highlight-preset /opt/scripts/frontail/frontail_custom_preset.json --theme dark --user seed --password seed /opt/unionfs_cleaner/activity.log &
+docker run --restart=always --name "frontail_plex_autoscan" -d -p 9001:9001 -v /opt/plex_autoscan:/logs -v /opt/scripts/frontail/frontail_custom_preset.json:/preset/custom.json mthenw/frontail --ui-highlight  --ui-highlight-preset /preset/custom.json --theme dark --user <user> --password <pass> /logs/plex_autoscan.log
+```
+
+Log: http://serveripaddress:9001
+
+#### Cloudplow log
+
+```
+frontail --ui-highlight --port 9002 --ui-highlight-preset /opt/scripts/frontail/frontail_custom_preset.json --theme dark --user seed --password seed /opt/cloudplow/cloudplow.log &
 ```
 
 Log: http://serveripaddress:9002
@@ -128,8 +134,15 @@ Log: http://serveripaddress:9002
 or via alias...
 
 ```
-ftail --port 9002  /opt/unionfs_cleaner/activity.log &
+ftail --port 9002  /opt/cloudplow/cloudplow.log &
 ```
+
+or via docker...
+
+```
+docker run --restart=always --name "frontail_cloudplow" -d -p 9002:9001 -v /opt/cloudplow:/logs -v /opt/scripts/frontail/frontail_custom_preset.json:/preset/custom.json mthenw/frontail --ui-highlight  --ui-highlight-preset /preset/custom.json --theme dark --user <user> --password <pass> /logs/cloudplow.log
+```
+
 
 Log: http://serveripaddress:9002
 
@@ -147,5 +160,3 @@ It will show you something like this...
 ![](https://i.imgur.com/74nNEdG.png)
 
 You can now use the `http://XXXXXXXX.ngrok.io` address to share your log. This will be active as long as ngrok is running. To cancel, `ctrl-c`.
-
-

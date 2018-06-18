@@ -28,13 +28,13 @@ Default Paths:
 
 
 
-If you would like to have custom libraries in Plex, you may do so with this guide. But regardless of what scenario you choose below, the content will always be located within `/Media` folder in Google Drive (i.e. `/mnt/unionfs/Media` on the server). 
+If you would like to have custom libraries in Plex, you may do so with this guide. But regardless of what scenario you choose below, the content will always be located within `/Media` folder in Google Drive (i.e. `/mnt/unionfs/Media` on the server).
 
 <br />
 
 
 
-> For those that that are interested, here is a generalized version of my library setup, which is based on Scenario 1.  
+> For those that that are interested, here is a generalized version of my library setup, which is based on Scenario 1.
 >
 > ```
 > Media
@@ -50,7 +50,7 @@ If you would like to have custom libraries in Plex, you may do so with this guid
 > ```
 >
 > "Movies/Movies" is my main movies folder (mostly Hollywood films and a few misc foreign ones). <br />
-> "Movies/Movies-Kids" folder is for family rated, animated films. 
+> "Movies/Movies-Kids" folder is for family rated, animated films.
 
 <br />
 
@@ -83,7 +83,7 @@ _Note: You could do the same to TV shows (i.e. have multiple sub-dirs within `TV
 ### 1. Create Folders in Google Drive
 
 
-Let's say you wanted to have separate movie libraries for: 3D, 4K, Foreign, Hollywood, and Kids. You would first have to create these folders within the `/Media/Movies` path in Google Drive. `/Media/Movies` folder will contain nothing but these folders. 
+Let's say you wanted to have separate movie libraries for: 3D, 4K, Foreign, Hollywood, and Kids. You would first have to create these folders within the `/Media/Movies` path in Google Drive. `/Media/Movies` folder will contain nothing but these folders.
 
 _Note: Remember, folders are case sensitive in Google Drive and in Linux (e.g. `4K` and `4k` are 2 different folders)._
 
@@ -114,7 +114,7 @@ _Note: If you have a separate Plex and Feeder setup, this will be done on the se
 
 1. Scroll down to the `PLEX_SECTION_PATH_MAPPINGS` section.
 
-    1. Under this section, you will need to add your section IDs and the library paths (as located within the `/Media` folder in Google Drive). 
+    1. Under this section, you will need to add your section IDs and the library paths (as located within the `/Media` folder in Google Drive).
 
        The format will look like:
 
@@ -161,36 +161,25 @@ _Note: If you have a separate Plex and Feeder setup, this will be done on the se
 
 _Note: Do not modify `SERVER_PATH_MAPPINGS` as this does not require any changes._
 
-### 5. Modify UnionFS Cleaner Config
+### 5. Modify Cloudplow Config
 
 _Note: If you have a separate Plex and Feeder setup, this will be done on the server where Feederbox is setup._
 
 1. On the server's shell, run the following command:
 
     ```
-    nano /opt/unionfs_cleaner/config.json
+    nano /opt/cloudplow/config.json
     ```
 
-1. Scroll down to the `rclone_remove_empty_on_upload` section.
-
-1. Change `"/mnt/local/Media/Movies": 1` to `"/mnt/local/Media/Movies": 2`. 
-
-   1. This will tell UnionFS Cleaner to not remove empty folders directly under `/mnt/local/Media/Movies` during cleanup.  
-
-   1. Note: Make sure there is a comma (`,`) at the end of all `"path": #` lines - all except the last one (see example below).
-
-1. After the changes, the section will now look similar to this:
+1. Set the following for `rclone_empty_dir_depth`:
 
    ```json
-   "rclone_remove_empty_on_upload": {
-       "/mnt/local/Media/Movies": 2,
-       "/mnt/local/Media/TV": 1
-   },
+   "remove_empty_dir_depth": 2,
    ```
 
 1. <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
 
-1. UnionFS Cleaner will restart itself when it detects config.json has changed.
+1. Restart Cloudplow: `sudo systemctl restart cloudplow`.
 
 
 ### 6. Change Root Paths in Radarr
@@ -307,7 +296,7 @@ _Note: If you have a separate Plex and Feeder setup, this will be done on the se
 
 1. Scroll down to the `SERVER_PATH_MAPPINGS` section.
 
-    1. Under this section, you will need to add library paths (as seen from within Plex) with the corresponding `/mnt/unionfs/Media/` path. 
+    1. Under this section, you will need to add library paths (as seen from within Plex) with the corresponding `/mnt/unionfs/Media/` path.
 
         The format will look like:
 
@@ -320,7 +309,6 @@ _Note: If you have a separate Plex and Feeder setup, this will be done on the se
        Note: Make sure the folder paths are within quotes (e.g. `"/data/Movies-3D/"`) and there is a comma (`,`) after the close bracket (`]`) - all except the last one (see example below).
 
     1. After the changes, the section will now look similar to this:
-
 
         ```json
         "SERVER_PATH_MAPPINGS": {
@@ -345,48 +333,30 @@ _Note: If you have a separate Plex and Feeder setup, this will be done on the se
           ]
         },
         ```
-
-
 1. `Ctrl-x`, `y`, and `enter` to save.
-
 
 1. Restart Plex Autoscan: `sudo systemctl restart plex_autoscan`
 
 
-### 5. Modify UnionFS Cleaner Config
+### 5. Modify Cloudplow Config
 
 _Note: If you have a separate Plex and Feeder setup, this will be done on the server where Feederbox is setup._
 
 1. On the server's shell, run the following command:
 
     ```
-    nano /opt/unionfs_cleaner/config.json
+    nano /opt/cloudplow/config.json
     ```
 
-1. Scroll down to the `rclone_remove_empty_on_upload` section.
-
-1. Add the paths under it. (e.g. `"/mnt/local/Media/Movies-3D": 1`)
-
-   1. This will tell UnionFS Cleaner to not remove empty folders directly under `/mnt/local/Media/Movies` during cleanup.  
-
-   1. Note: Make sure there is a comma (`,`) at the end of all `"path": #` lines - all except the last one (see example below).
-
-1. After the changes, the section will now look similar to this:
+1. Set the following for `rclone_empty_dir_depth`:
 
    ```json
-   "rclone_remove_empty_on_upload": {
-       "/mnt/local/Media/Movies-3D": 1,
-       "/mnt/local/Media/Movies-4K": 1,
-       "/mnt/local/Media/Movies-Foreign": 1,
-       "/mnt/local/Media/Movies-Hollywood": 1,
-       "/mnt/local/Media/Movies-Kids": 1,
-       "/mnt/local/Media/TV": 1
-   },
+   "remove_empty_dir_depth": 1,
    ```
 
 1. <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
 
-1. UnionFS Cleaner will restart itself when it detects config.json has changed.
+1. Restart Cloudplow: `sudo systemctl restart cloudplow`.
 
 
 ### 6. Change Root Paths in Radarr

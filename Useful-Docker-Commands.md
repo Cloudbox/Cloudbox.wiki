@@ -63,7 +63,7 @@ Don't want a certain docker container? You can remove it with the follow steps.
 _Note: Certain docker containers are essential to Cloudbox  (e.g. nginx-proxy, letsencrypt)._
 
 Via Command line:
-- Get a list of docker container's installed: `docker ps -a`  
+- Get a list of docker container's installed: `docker ps -a`
 - Remove the one you don't want (where `<name>` is replaced with the docker container's name): `docker stop <name> && docker rm <name>`
 
 Via Portainer:
@@ -84,9 +84,9 @@ Add these into the docker run/create command:
 ## Details
 
 ```
-Notes: 
+Notes:
 - Replace all <tags> with your info.
-- All <container_*> items are specified by the Docker container. 
+- All <container_*> items are specified by the Docker container.
 - Ideally, you want all <name> items have the same name.
 - Pick docker images that allow you to specify PUID/PGID.
 - You can break a command into multiple lines with a backslash '\'
@@ -104,36 +104,36 @@ Notes:
     - Replace `<user>` and `<group>` to match yours' (see [here](FAQ#find-your-user-id-uid-and-group-id-gid)).
 - **Mount Paths:**
 
-  Mount paths are in the format of `path/on/host:path/within/container`. You may change the path on host (left side), but not the path set for the container, internally (right side). 
+  Mount paths are in the format of `path/on/host:path/within/container`. You may change the path on host (left side), but not the path set for the container, internally (right side).
 
-  - `-v /opt/<name>:<container_config_path>` 
+  - `-v /opt/<name>:<container_config_path>`
     - This is where your config files will go.
     - You will need to:
       - Create the folder: `mkdir /opt/<name>`
-      - Set ownership: `sudo chown -R <user>:<group> /opt/<name>` 
+      - Set ownership: `sudo chown -R <user>:<group> /opt/<name>`
         - Replace `<user>` and `<group>` to match yours' (see [here](FAQ#find-your-user-id-uid-and-group-id-gid))
       - Set permissions: `sudo chmod -R g+s /opt/<name>`
   - `-v /mnt/downloads/<name>:/mnt/downloads/<name>`
     - Only required if your Docker app needs a path for downloads.
-    - You will need to set `/mnt/downloads/<name>` as the downloads path in your app.  
-    - This path will be accessible to Sonarr and Radarr. 
-    - You will need to: 
+    - You will need to set `/mnt/downloads/<name>` as the downloads path in your app.
+    - This path will be accessible to Sonarr and Radarr.
+    - You will need to:
       - Create the folder: `mkdir /mnt/downloads/<name>`
       - Set ownership: `sudo chown -R <user>:<group> /mnt/downloads/<name>`
         - Replace `<user>` and `<group>` to match yours' (see [here](FAQ#find-your-user-id-uid-and-group-id-gid))
       - Set permissions: `sudo chmod -R g+s /mnt/downloads/<name>`
-- **Network (these are important):** 
+- **Network (these are important):**
   - `--network=cloudbox `
   - `--network-alias=<name> `   (aliases are shortcuts to communicate across dockers)
   - Note: Leave these out if your docker run command requires `--net=host`.
 - **Ports:**
 
-  Ports are in the format of `host_port:container_port`. 
+  Ports are in the format of `host_port:container_port`.
 
   Usually, you will want those two ports to match. However, since a host can only use one port number at a time, if you to create multiple containers of the same app (e.g. Radarr and Radarr4k), then you will need to change the host port (left side) to something else, but you will always leave the container port (right side) as is.
 
   - For the main port (i.e. the web admin page that nginx-proxy will redirect 80/443 to; example: 32400 for Plex):
-    - `-p 127.0.0.1:<host_port>:<container_webadmin_port>` 
+    - `-p 127.0.0.1:<host_port>:<container_webadmin_port>`
   - For all other ports:
     - `-p <host_port>:<container_other_ports>`
 
@@ -202,13 +202,13 @@ docker run -d \
     <docker-hub-user>/<repo-name>
 ```
 
-# Misc 
+# Misc
 
 ## Watchtower
 
-Tool to automaticaly update Docker images and containers. 
+Tool to automaticaly update Docker images and containers.
 
-Note: We recommend you manually update the docker images and containers via the [[update-tags|Updating Cloudbox Apps#rebuild-the-docker-containers]]. Updating Docker containers like this has been known to cause data corruption. So use at your own risk. 
+Note: We recommend you manually update the docker images and containers via the [[Ansible tags|Updating Cloudbox Apps]]. Updating Docker containers like this has been known to cause data corruption. So use at your own risk. 
 
 ```
 docker start watchtower && docker logs -f watchtower
@@ -227,7 +227,7 @@ If no updates, stop anyway.
 
 ### Make Plex scan a specific folder
 
-You'll need to get the [[Plex Library Section IDs]]. 
+You'll need to get the [[Plex Library Section IDs]].
 
 
 Replace `<section ID>` and `<movie or tv show path>` in the following command:

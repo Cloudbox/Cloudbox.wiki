@@ -1,9 +1,9 @@
-[Plex Dupefinder](https://github.com/l3uddz/plex_dupefinder/) (by [l3uddz](https://github.com/l3uddz/)) is a python app that finds duplicate versions of media (TV episodes and movies) in your Plex Library and tells Plex to remove the lowest quality versions (based on a scoring algorithm), either automatically or interactively (i.e. with a prompt on each find), leaving you with one high quality media file. 
+[Plex Dupefinder](https://github.com/l3uddz/plex_dupefinder/) (by [l3uddz](https://github.com/l3uddz/)) is a python app that finds duplicate versions of media (TV episodes and movies) in your Plex Library and tells Plex to remove the lowest quality versions (based on a scoring algorithm), either automatically or interactively (i.e. with a prompt on each find), leaving you with one high quality media file.
 
 ![](https://i.imgur.com/d1sDNlE.png)
 
 
-_Note: For Feederbox/Plexbox setups, this can be install in either system._ 
+_Note: For Feederbox/Plexbox setups, this can be install in either system._
 
 
 The scoring is based on: non-configurable and configurable parameters.
@@ -15,7 +15,7 @@ The scoring is based on: non-configurable and configurable parameters.
   - Note: bitrate, duration, height, width, audio channel, audio and video codecs, video resolutions (e.g. SD, 480p, 720p, 1080p, 4K, etc), and file sizes are all taken from the metadata Plex retrieves during media analysis.
 
 ---
-# Demo 
+# Demo
 
 [![asciicast](https://asciinema.org/a/180157.png)](https://asciinema.org/a/180157)
 
@@ -25,11 +25,11 @@ The scoring is based on: non-configurable and configurable parameters.
 
 ## 1. Install Plex Dupefinder
 
-Run the following commands: 
+Run the following commands:
 
   ```bash
   cd ~/cloudbox/
-  sudo ansible-playbook cloudbox.yml --tags install-plex_dupefinder
+  sudo ansible-playbook cloudbox.yml --tags plex_dupefinder
   ```
 
 ## 2. Plex Dupefinder Config
@@ -111,7 +111,7 @@ Run the following commands:
 
 ### 1. Edit config.json
 
-- Run the following command: 
+- Run the following command:
 
    ```bash
    nano /opt/plex_dupefinder/config.json
@@ -121,7 +121,7 @@ Run the following commands:
 
 ### 2. Audio Codec Scores (Optional)
 
-- You can set `AUDIO_CODEC_SCORES` to your preference. However, default settings should be sufficient for most. 
+- You can set `AUDIO_CODEC_SCORES` to your preference. However, default settings should be sufficient for most.
 
 
 ### 3. Auto Delete
@@ -132,20 +132,20 @@ Run the following commands:
 
   - `"AUTO_DELETE": false,` -  Plex Dupefinder will run in interactive mode. (Default)
 
-    - Options: 
+    - Options:
 
       - Skip (i.e. keep both): `0`
 
       - Choose the best one (and delete the rest): `b`
 
       - Select the item to keep (and delete the rest): `#` (i.e. `1`, `2`, `3`, etc).
- 
+
 
 
 
 ### 4. Filename Scores (Optional)
 
-- You can set `FILENAME_SCORES` to your preference. However, default settings should be sufficient for most. 
+- You can set `FILENAME_SCORES` to your preference. However, default settings should be sufficient for most.
 
 
 ### 5. Plex Library Sections
@@ -153,12 +153,12 @@ Run the following commands:
 1. Go to Plex and get all the names of your Plex Libraries you want to find duplicates in.
 
    - Example Library:
-   
+
      ![](https://i.imgur.com/JFRTD1m.png)
 
-1. Under `PLEX_SECTIONS`, type in the Plex *Library Name* (exactly) and specify the *Library Type* (_not the Section ID_): `1` for movies or `2` for TV shows. 
+1. Under `PLEX_SECTIONS`, type in the Plex *Library Name* (exactly) and specify the *Library Type* (_not the Section ID_): `1` for movies or `2` for TV shows.
 
-   - Format: 
+   - Format:
 
      ```
      "PLEX_SECTIONS": {
@@ -168,7 +168,7 @@ Run the following commands:
      ```
      \# = Library Type: `1` or `2`
 
-   - For basic libraries, this will look like: 
+   - For basic libraries, this will look like:
 
      ```json
      "PLEX_SECTIONS": {
@@ -177,7 +177,7 @@ Run the following commands:
      },
      ```
 
-   - For more advanced libraries (e.g. [[Customizing Plex Libraries]]), this will look like: 
+   - For more advanced libraries (e.g. [[Customizing Plex Libraries]]), this will look like:
 
      ```json
      "PLEX_SECTIONS": {
@@ -192,7 +192,7 @@ Run the following commands:
 
 ### 6. Plex Server URL
 
-- Pre-filled with your Plex server's URL. 
+- Pre-filled with your Plex server's URL.
 
 ### 7. Plex Token
 
@@ -206,7 +206,7 @@ Run the following commands:
 
 - `"SCORE_FILESIZE": true` will add more points to the overall score based on the actual file size. ]
 
--  Note: In some situations (e.g. a bad encode resulting in a large size), this may be something you want to turn it off (`false`). However, the default settings (i.e. `true`) should be sufficient for most. 
+-  Note: In some situations (e.g. a bad encode resulting in a large size), this may be something you want to turn it off (`false`). However, the default settings (i.e. `true`) should be sufficient for most.
 
 
 ### 9. Skip List (Optional)
@@ -221,11 +221,11 @@ Run the following commands:
 
 ### 10. Video Codec Scores (Optional)
 
-- You can set `VIDEO_CODEC_SCORES` to your preference. However, default settings should be sufficient for most. 
+- You can set `VIDEO_CODEC_SCORES` to your preference. However, default settings should be sufficient for most.
 
 ### 11. Video Resolution Scoring (Optional)
 
-- You can set `VIDEO_RESOLUTION_SCORES` to your preference. However, default settings should be sufficient for most. 
+- You can set `VIDEO_RESOLUTION_SCORES` to your preference. However, default settings should be sufficient for most.
 
 
 ### 12. Save config.json
@@ -246,7 +246,7 @@ Run the following commands:
 
 ## 4. Run Plex Dupefinder
 
-- Simply run the following command: 
+- Simply run the following command:
 
   ```
   plexdupes
