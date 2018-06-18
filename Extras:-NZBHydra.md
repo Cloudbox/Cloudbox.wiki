@@ -6,6 +6,8 @@
 - [URL](#url)
 - [Install](#install)
 - [Setup](#setup)
+- [Sonarr](#Sonarr)
+- [Radarr](#Radarr)
 - [API](#api-key)
 
 <!-- /TOC -->
@@ -100,6 +102,79 @@ Enter setup by clicking on "Config" at the top.
 
    ![](https://i.imgur.com/n3ZV0Ki.png)
 
+
+
+
+
 ## API Key
 
-To find the NZBHydra API Key, go to "Config" --> "Main". This will be used later in [[Sonarr|Install: Sonarr#nzbhydra]] and [[Radarr|Install: Radarr#nzbhydra]].
+To find the NZBHydra API Key, go to "Config" --> "Main". This will be used later.
+
+
+## Sonarr
+
+
+
+1. Open Sonarr: https://sonarr._yourdomain.com_
+
+1. Go to "Settings" -> "Indexers".
+
+1. Click Add Indexer (`+`).
+
+1. Select "Newznab".
+
+1. Add the following:
+
+   1. Name: NZBHydra
+
+   1. Enable RSS Sync: _Your Preference_
+
+   1. Enable Search: _Your Preference_
+
+   1. URL: `http://nzbhydra:5075`
+
+   1. API Key: _Your NZB Hydra API Key_.
+
+   1. Additional Parameters: _Leave Blank_
+
+1. Your settings will look like this:
+
+    ![Sonarr NZBHydra2](https://i.imgur.com/lQeKy7w.png)
+
+1. Click "Save" to add NZBHydra.
+
+Note: The "Test" will keep failing until you add an indexer in NZBHydra.
+
+
+## Radarr
+
+
+1. Open Radarr: https://radarr._yourdomain.com_
+
+1. Go to "Settings" -> "Indexers".
+
+1. Click Add Indexer (`+`).
+
+1. Select "Newznab".
+
+1. Add the following:
+
+   1. Name: NZBHydra
+
+   1. Enable RSS Sync: _Your Preference_
+
+   1. Enable Search: _Your Preference_
+
+   1. URL: `http://nzbhydra:5075`
+
+   1. API Key: _Your NZB Hydra API Key_.
+
+   1. Additional Parameters: _Leave Blank_
+
+1. Your settings will look like this:
+
+    ![Radarr NZBHydra](https://i.imgur.com/ZWYqzCS.png)
+
+1. Click "Save" to add NZBHydra.
+
+Note: The "Test" will keep failing until you add an indexer in NZBHydra.
