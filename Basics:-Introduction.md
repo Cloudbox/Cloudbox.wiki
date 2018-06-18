@@ -43,7 +43,7 @@
 
 ### Secure
 
-- Cloudbox uses secure HTTPS powered by Let's Encrypt SSL certificates.
+- Cloudbox uses secure HTTPS provided by Let's Encrypt SSL certificates.
 
 
 # How does Cloudbox function ?
