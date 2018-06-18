@@ -29,7 +29,7 @@
 
       Enter your Plex username and password and click the `Request Token` button.
 
-       ![](https://i.imgur.com/KLrjDTU.png)
+      ![](https://i.imgur.com/KLrjDTU.png)
 
    1. **Emby:**
 
