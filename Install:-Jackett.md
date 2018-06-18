@@ -3,6 +3,9 @@
 
 ![](https://i.imgur.com/g9v0AN1.png)
 
+
+_Note: If you don't use torrents, you may just skip this page._
+
 ## 1. Accessing Jackett
 
  - To access Jackett, visit http://jackett._yourdomain.com_
