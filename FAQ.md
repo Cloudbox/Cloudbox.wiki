@@ -961,19 +961,7 @@ Cloudbox uses Sonarr's develop branch and Radarr's nightly branch during install
 ## To change your ruTorrent password after installation
 
 
-You may do this 2 ways:
-
-- Reinstall the ruTorrent container
-
-  * Stop and remove the container: `docker stop rutorrent && docker rm rutorrent`
-
-  * Remove the ruTorrent folder: `sudo rm -rf /opt/rutorrent`
-
-  * Edit the settings.yml file with the new password: see [[Settings|Install: Settings]]
-
-  * Install the new ruTorrent container: `cd ~/cloudbox && sudo ansible-playbook cloudbox.yml --tags rutorrent`
-
-- Change the password for the current ruTorrent container
+- To change the password for the current ruTorrent container:
 
   * Stop the container: `docker stop rutorrent`
 
