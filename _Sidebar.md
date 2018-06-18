@@ -65,8 +65,8 @@
 </details>
 
 
+<details><summary><strong>Feederbox</strong></summary>
 
-<details><summary><h3>Feederbox</h3></summary>
 
 1. [[Account|Install: Account]]
 1. [[Dependencies|Install: Dependencies]]
