@@ -50,6 +50,28 @@ To Setup NZBHydra2, follow the steps below.
 
 
 
+Enter setup by clicking on "Config" at the top.
+
+### 1. Authorization:
+
+- Login settings are preset out of the box. User the `user` / `passwd` set in [[settings.yml|Install: Settings]].
+
+### 2. Migration
+
+- You can migrate your previous NZBHydra v1 config by entering in the following:
+
+  ![](https://i.imgur.com/CneRSWw.png)
+
+### 3. Indexers:
+
+- Add your indexers. Be sure to click "Save" when done.
+
+### 4. Downloaders:
+
+- NZBGet settings are preset out of the box. 
+
+
+
 
 ## API Key
 
