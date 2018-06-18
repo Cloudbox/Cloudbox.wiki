@@ -63,7 +63,7 @@ Sonarr / Radarr will move these downloads to your server's `/mnt/local/Media/` f
 
 
 
-![](http://i.imgur.com/xVR28pn.png)
+![](https://i.imgur.com/pr6sKtr.png)
 
 
 
