@@ -19,7 +19,7 @@
 
 ---
 
-3 Ways to utilize NZBHydra2: 
+Three Ways to setup NZB indexers: 
 
 1) Setup your NZB indexers here and then just add NZBHydra2 into Sonarr and Radarr (benefit of having to enter them in only once).
 
