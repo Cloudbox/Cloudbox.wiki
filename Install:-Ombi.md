@@ -58,11 +58,12 @@
 
 
 ## 4. Plex Settings
+
 Find the Media Server menu and select `Plex`.  Enter your Plex username and password, then his the `Load Servers` button.  This will scan for all of the Plex servers associated with the credentials you entered. Use the `Servers` button to hightlight the server you wish to configure Ombi with. While doing this will fill in the local hostname or IP section, it's best practice to use the dynamic name of `plex` in the Hostname field as seen in the image:
 
-    ![](https://i.imgur.com/RUZW88d.png)
+- ![](https://i.imgur.com/RUZW88d.png)
 
-1.  Hit the `Submit` button and then `Test Connectivity` button to verify Ombi is able to connect to your Plex instance.
+- Hit the `Submit` button and then `Test Connectivity` button to verify Ombi is able to connect to your Plex instance.
 
 
 ## 5. Radarr Settings
