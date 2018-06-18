@@ -149,7 +149,7 @@
 ## Community ##
 - [Website](https://cloudbox.rocks)
 - [Reddit](https://reddit.com/r/Cloudbox)
-- [Discord](https://discord.gg/xmNYmSJ)
+- [Discord](https://discord.io/cloudbox)
 
 
 ## External Links ##
