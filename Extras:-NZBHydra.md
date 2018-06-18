@@ -68,37 +68,37 @@ To Setup NZBHydra, follow the steps below.
 
 Enter setup by clicking on "Config" at the top.
 
-1. "Authorization":
+### Authorization:
 
-    1. Change "Auth type" to `Login form`.
+1. Change "Auth type" to `Login form`.
 
-    1. Set all the options below to `ON`.
-    1. Click "Add new user".
-    1. Fill in your username and password.
-    1. Click "Save" (top right).
+1. Set all the options below to `ON`.
+1. Click "Add new user".
+1. Fill in your username and password.
+1. Click "Save" (top right).
 
-    ![](https://i.imgur.com/IAxSk4P.png)
+ ![](https://i.imgur.com/IAxSk4P.png)
 
- 1. Indexers:
+### Indexers:
 
-    - Add your indexers. Be sure to click "Save" when done.
+- Add your indexers. Be sure to click "Save" when done.
 
- 1. Downloaders:
+### Downloaders:
 
-    1. "Add new downloader" -> "NZBGet".
+1. "Add new downloader" -> "NZBGet".
 
-    1. Fill in the following:
-       - Name: NZBGet
-       - Host: `nzbget`
-       - Port: `6789`
-       - Use SSL: `OFF`
-       - Username: [[Your NZBGet Username|Install: NZBGet]]
-       - Password: [[Your NZBGet Password|Install: NZBGet]]
-       - Default category: _Leave Blank_ (`No category` doesn't work too well)
-       - NZB access type: `Redirect to indexer`
-       - NZB adding type: `Upload NZB` (works better than `Send link`)
+1. Fill in the following:
+   - Name: NZBGet
+   - Host: `nzbget`
+   - Port: `6789`
+   - Use SSL: `OFF`
+   - Username: [[Your NZBGet Username|Install: NZBGet]]
+   - Password: [[Your NZBGet Password|Install: NZBGet]]
+   - Default category: _Leave Blank_ (`No category` doesn't work too well)
+   - NZB access type: `Redirect to indexer`
+   - NZB adding type: `Upload NZB` (works better than `Send link`)
 
-       ![](https://i.imgur.com/n3ZV0Ki.png)
+   ![](https://i.imgur.com/n3ZV0Ki.png)
 
 ## API Key
 
