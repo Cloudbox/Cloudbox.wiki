@@ -8,7 +8,7 @@
 
 ## 2. Basics
 
-ruTorrent comes setup out of the box with the login settings you set (from [[settings.yml|Install: Settings]]).
+- Login settings are preset out of the box (`user` / `passwd` as set in [[settings.yml|Install: Settings]]).
 
   - _Note: If you need to change the password after installing Cloudbox, see the [[FAQ#to-change-your-rutorrent-password-after-installation]]._
 
