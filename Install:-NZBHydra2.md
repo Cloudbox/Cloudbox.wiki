@@ -49,10 +49,11 @@ Enter setup by clicking on "Config" at the top.
 ### 2. Migration
 
  <details>
- <summary> You can migrate your previous NZBHydra 1 config by entering in the following:</summary>  <br />
-  ![](https://i.imgur.com/CneRSWw.png)
+ <summary> You can migrate your previous NZBHydra 1 config by entering in the following:</summary>
+  
+ ![](https://i.imgur.com/CneRSWw.png)
 
-  </details>
+ </details>
 
 ### 3. Indexers
 
