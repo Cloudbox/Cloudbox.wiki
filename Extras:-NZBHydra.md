@@ -4,6 +4,7 @@
 
 - [Intro](#intro)
 - [URL](#url)
+- [Install](#install)
 - [Setup](#setup)
 - [API](#api-key)
 
@@ -38,9 +39,30 @@ To Setup NZBHydra, follow the steps below.
 
 
 
+
+
+
+
 ## URL
 
-- URL to access NZBHydra: https://nzbhydra._yourdomain.com_
+- To access NZBHydra: https://nzbhydra._yourdomain.com_
+
+## Install
+
+### 1. Add Subdomain for NZBHydra
+
+ - See [[Adding a Subdomain | Extras: Adding a Subdomain]] on how to add the subdomain `nzbhydra` to your DNS provider.
+
+
+### 2. Install NZBHydra
+
+- Run the following commands:
+
+  ```bash
+  cd ~/cloudbox/
+  sudo ansible-playbook cloudbox.yml --tags nzbhydra
+  ```
+
 
 ## Setup
 
