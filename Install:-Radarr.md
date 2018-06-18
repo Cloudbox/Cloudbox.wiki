@@ -254,7 +254,7 @@ After adding in your favorite [[indexers|Basics: Prerequisites#6-preferred-downl
 
 1. Your settings will look like this:
 
-    ![Radarr NZBHydra2](https://i.imgur.com/ZWYqzCS.png)
+    ![Radarr NZBHydra2](https://i.imgur.com/LRANTOU.png)
 
 1. Click "Save" to add NZBHydra2.
 
