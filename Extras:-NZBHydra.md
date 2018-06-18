@@ -70,7 +70,7 @@ To Setup NZBHydra, follow the steps below.
 
 Enter setup by clicking on "Config" at the top.
 
-### 1. Authorization:
+### 1. Authorization
 
 1. Change "Auth type" to `Login form`.
 
@@ -81,11 +81,11 @@ Enter setup by clicking on "Config" at the top.
 
  ![](https://i.imgur.com/IAxSk4P.png)
 
-### 2. Indexers:
+### 2. Indexers
 
 - Add your indexers. Be sure to click "Save" when done.
 
-### 3. Downloaders:
+### 3. Downloaders
 
 1. "Add new downloader" -> "NZBGet".
 
