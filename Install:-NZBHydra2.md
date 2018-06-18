@@ -17,7 +17,18 @@
 
 ![](https://i.imgur.com/gjciEYd.png)
 
-You can either 1) Setup your NZB indexers here and then just add NZBHydra2 into Sonarr/Radarr (benefit of having to enter them in only once), 2) Skip this page and setup all your NZB Indexers directly into Sonarr/Radarr (benefit of seeing indexer sources during manual lookups in Sonarr/Radarr, or 3) Setup your indexers in Sonarr/Radarr, directly. But also, setup your indexers in NZBHydra2 to use as a separate tool for manual downloads, by sending NZBs directly to NZBGet. 
+---
+
+3 Ways to utilize NZBHydra2: 
+
+1) Setup your NZB indexers here and then just add NZBHydra2 into Sonarr/Radarr (benefit of having to enter them in only once).
+
+2) Skip this page and setup all your NZB Indexers directly into Sonarr/Radarr (benefit of seeing indexer sources during manual lookups in Sonarr/Radarr. 
+
+3) Setup your indexers in Sonarr/Radarr, directly. But also, setup your indexers in NZBHydra2 to use as a separate tool for manual downloads, by sending NZBs directly to NZBGet. 
+
+
+---
 
 Login and NZBGet settings are preset out of the box. You will need to fill in your NZB indexers or [migrate](https://i.imgur.com/CneRSWw.png) them from NZBHydrav1. 
 
