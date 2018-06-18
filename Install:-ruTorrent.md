@@ -1,4 +1,4 @@
-[ruTorrent](https://github.com/Novik/ruTorrent) (by Novik) is a front-end for the popular, lightweight, and extensible BitTorrent client [rtorrent](https://github.com/rakshasa/rtorrent) (by Jari Sundell aka rakshasa).
+[ruTorrent](https://github.com/Novik/ruTorrent) (by _Novik_) is a front-end for the popular, lightweight, and extensible BitTorrent client [rtorrent](https://github.com/rakshasa/rtorrent) (by Jari Sundell aka _rakshasa_).
 
 ![](https://i.imgur.com/30dxlTc.png)
 
