@@ -18,7 +18,7 @@
 
     1. Click "Save" and then "Reload".
 
-1. Add your [[news servers|Basics: Prerequisites#i-usenet]].
+1. Add your [[news servers|Prerequisites#i-usenet]].
 
 1. Download paths have already been specified, no need to change those.
 
