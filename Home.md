@@ -148,7 +148,7 @@ Other pages are being made or edited as well.
 ## Community ##
 - [Website](https://cloudbox.rocks)
 - [Reddit](https://reddit.com/r/Cloudbox)
-- [Discord](https://discord.gg/xmNYmSJ)
+- [Discord](https://discord.io/cloudbox)
 
 
 ## External Links ##
