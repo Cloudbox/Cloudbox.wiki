@@ -17,11 +17,25 @@
 
 ![](https://i.imgur.com/FZnV0Ru.png)
 
+---
 
 _Note: By default, Cloudbox will install NZBHydra2. But NZBHydra v1 is still available to users who want to continue to use it._
 
-> Personal tip: <br />
-I add all my indexers in to NZBHydra _and_ into Sonarr/Radarr, as well, but I do not connect up NZBHydra to Sonarr/Radarr. I do this because I like seeing the the indexer source during manual lookups vs a generic "NZBHydra. Instead, I use NZBHydra as a separate tool for manual downloads (to send directly to NZBGet).
+---
+
+3 Ways to utilize NZBHydra: 
+
+1) Setup your NZB indexers here and then just add NZBHydra2 into Sonarr/Radarr (benefit of having to enter them in only once).
+
+2) Skip this page and setup all your NZB Indexers directly into Sonarr/Radarr (benefit of seeing indexer sources during manual lookups in Sonarr/Radarr. 
+
+3) Setup your indexers in Sonarr/Radarr, directly. But also, setup your indexers in NZBHydra to use as a separate tool for manual downloads, by sending NZBs directly to NZBGet. 
+
+
+---
+
+To Setup NZBHydra, follow the steps below.
+
 
 
 ## URL
