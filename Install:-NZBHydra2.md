@@ -17,10 +17,9 @@
 
 ![](https://i.imgur.com/gjciEYd.png)
 
-Login and NZBGet settings are preset out of the box. You will need to fill in your NZB indexers or [migrate](https://i.imgur.com/CneRSWw.png) them from NZBHydrav1. 
+You can either 1) Setup your NZB indexers here and then just add NZBHydra2 into Sonarr/Radarr (benefit of having to enter them in only once), 2) Skip this page and setup all your NZB Indexers directly into Sonarr/Radarr (benefit of seeing indexer sources during manual lookups in Sonarr/Radarr, or 3) Setup your indexers in Sonarr/Radarr, directly. But also, setup your indexers in NZBHydra2 to use as a separate tool for manual downloads, by sending NZBs directly to NZBGet. 
 
-> Personal tip: <br />
-I add all my indexers in to NZBHydra AND separately into Sonarr/Radarr as well. However, I do not connect add NZBHydra into Sonarr/Radarr. I do this because I like seeing the the indexer source during manual lookups vs a generic "NZBHydra". Instead, I use NZBHydra as a separate tool for manual downloads by sending NZBs directly to NZBGet.
+Login and NZBGet settings are preset out of the box. You will need to fill in your NZB indexers or [migrate](https://i.imgur.com/CneRSWw.png) them from NZBHydrav1. 
 
 
 ## URL
