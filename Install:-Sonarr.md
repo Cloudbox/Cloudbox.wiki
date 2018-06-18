@@ -7,7 +7,7 @@
 	- [NZBGet](#nzbget)
 	- [ruTorrent](#rutorrent)
 5. [Indexers](#5-indexers)
-	- [NZBHydra](#nzbhydra)
+	- [NZBHydra2](#nzbhydra2)
 	- [Jackett](#jackett)
 6. [Torrent Cleanup Script](#6-torrent-cleanup-script)
 7. [Plex Autoscan](#7-plex-autoscan)
@@ -240,7 +240,7 @@
 
 After adding in your favorite [[indexers|Prerequisites: Preferred Downloading Method]], you may add the following ...
 
-### NZBHydra
+### NZBHydra2
 
 1. Click "Settings" -> "Indexers".
 
@@ -250,27 +250,27 @@ After adding in your favorite [[indexers|Prerequisites: Preferred Downloading Me
 
 4. Add the following:
 
-   1. Name: NZB Hydra
+   1. Name: NZBHydra2
 
    1. Enable RSS Sync: _Your Preference_
 
    1. Enable Search: _Your Preference_
 
-   1. URL: `http://nzbhydra:5075`
+   1. URL: `http://nzbhydra2:5076`
 
    1. API Path: `/api`
 
-   1. API Key: [[Your NZB Hydra API Key|Install: NZBHydra#api-key]]
+   1. API Key: [[Your NZB Hydra API Key|Install: NZBHydra2#api-key]]
 
    1. Additional Parameters: _Leave Blank_
 
 5. Your settings will look like this:
 
-    ![Sonarr NZBHydra](https://i.imgur.com/lQeKy7w.png)
+    ![Sonarr NZBHydra2](https://i.imgur.com/lQeKy7w.png)
 
 6. Click "Save" to add NZBHydra.
 
-Note: The "Test" will keep failing until you add an indexer in [[NZBHydra|Install: NZBHydra]].
+Note: The "Test" will keep failing until you add an indexer in [[NZBHydra2|Install: NZBHydra2]].
 
 ### Jackett
 
