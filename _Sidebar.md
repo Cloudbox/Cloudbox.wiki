@@ -45,7 +45,7 @@
     1. [[Portainer|Install: Portainer]]
     1. [[Organizr|Install: Organizr]]
 </details>
-
+<br /><br />
 <details><summary><strong>Mediabox</strong></summary>
 
 1. [[Account|Install: Account]]
@@ -64,7 +64,7 @@
 
 </details>
 
-
+<br /><br />
 <details><summary><strong>Feederbox</strong></summary>
 
 
