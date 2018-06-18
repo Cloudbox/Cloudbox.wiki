@@ -92,7 +92,7 @@ See [[Config: Cloudplow]]
 
 - `"check_interval":` how often (in min) **Cloudplow** should checks the size of `/mnt/local/Media`.
 
-- `"max_size_gb":` max size (in GB) **Cloudplow** will allow the `/mnt/local/Media` to get before initiating an upload/move to the cloud (e.g. Google Drive). 
+- `"max_size_gb":` max size (in GB) **Cloudplow** will allow `/mnt/local/Media` to get before initiating an upload/move to the cloud (e.g. Google Drive). 
 
   _Note: Must not be less than 2 GB._
 
