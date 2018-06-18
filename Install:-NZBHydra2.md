@@ -48,7 +48,7 @@ Enter setup by clicking on "Config" at the top.
 
 ### 2. Migration
 
-- You can migrate your previous NZBHydra v1 config by entering in the following:
+- You can migrate your previous NZBHydra 1 config by entering in the following:
 
   ![](https://i.imgur.com/CneRSWw.png)
 
