@@ -25,16 +25,17 @@ _Note 2: If you wish to move your Cloudbox to another server, see [[Migrating Cl
 <br />
 
 
-| Items Backed UP           | Backed Up From            | Restored To              |
-|:------------------------- |:------------------------- |:------------------------ |
-| Apps                      | `/opt/<apps>/`             | `/opt/<apps>/`          |
-| Cloudbox settings         | `~/cloudbox/settings.yml` |                          |
-| Rclone config             | `~/.config/rclone/rclone.conf`  | `~/.config/rclone/rclone.conf`|
+| Items Backed UP            | Backed Up From                 | Restored To    |
+|:-------------------------- |:------------------------------ |:-------------- |
+| Apps                       | `/opt/<apps>/`                 | `/opt/<apps>/` |
+| Cloudbox settings          | `~/cloudbox/settings.yml`      |                |
+| Cloudbox advanced settings | `~/cloudbox/adv_settings.yml`  |                |
+| Rclone config              | `~/.config/rclone/rclone.conf` |                |
 
 
 # Cloudbox Backup
 
-**Cloudbox Backup** creates a backup .tar file of the entire `/opt` folder, which includes all settings and configuration files for the Docker apps installed with Cloudbox, and uploads it to your Google Drive or Rsync remote. Backup can be ran manually for an immediate backup or scheduled to run periodically.
+**Cloudbox Backup** creates a backup .tar file of the entire `/opt` folder, which includes all settings and configuration files for the Docker apps installed with Cloudbox, and uploads it to your Rclone or Rsync remote. Backup can be ran manually for an immediate backup or scheduled to run periodically.
 
 
 ## Manual Backup
