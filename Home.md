@@ -24,14 +24,16 @@ Other pages are being made or edited as well.
 
 ## Install ##
 
-### Cloudbox ###
-1. [[Account|Install:-Account]]
+
+<details open><summary><strong>Cloudbox</strong></summary>
+
+1. [[Account|Install: Account]]
 1. [[Dependencies|Install: Dependencies]]
 1. [[Kernel|Install: Kernel]]
 1. [[Settings|Install: Settings]]
 1. [[Cloudbox|Install: Cloudbox]]
 1. Application Setup
-    1. [[Rclone|Install: Rclone]]
+    1. [[Rclone|Install: Rclone|Install: Rclone]]
     1. [[Plexdrive|Install: Plexdrive]]
     1. [[NZBGet|Install: NZBGet]]
     1. [[ruTorrent|Install: ruTorrent]]
@@ -45,10 +47,11 @@ Other pages are being made or edited as well.
     1. [[Plex Requests|Install: Plex Requests]]
     1. [[Portainer|Install: Portainer]]
     1. [[Organizr|Install: Organizr]]
+</details>
 
+<br />
 
-<details>
-<summary>### Mediabox ###</summary>
+<details><summary><strong>Mediabox</strong></summary>
 
 1. [[Account|Install: Account]]
 1. [[Dependencies|Install: Dependencies]]
@@ -56,7 +59,7 @@ Other pages are being made or edited as well.
 1. [[Settings|Install: Settings]]
 1. [[Cloudbox|Install: Cloudbox]]
 1. Application Setup
-    1. [[Rclone|Install: Rclone|Install: Rclone]]
+    1. [[Rclone|Install: Rclone]]
     1. [[Feeder Mount]]
     1. [[Plexdrive|Install: Plexdrive]]
     1. [[Plex Media Server|Install: Plex Media Server]]
@@ -66,11 +69,11 @@ Other pages are being made or edited as well.
 
 </details>
 
+<br />
 
-<details>
-<summary>### Feederbox ###</summary>
+<details><summary><strong>Feederbox</strong></summary>
 
-1. [[Account|Install:-Account]]
+1. [[Account|Install: Account]]
 1. [[Dependencies|Install: Dependencies]]
 1. [[Kernel|Install: Kernel]]
 1. [[Settings|Install: Settings]]
@@ -86,7 +89,10 @@ Other pages are being made or edited as well.
     1. [[Radarr|Install: Radarr]]
     1. [[Portainer|Install: Portainer]]
     1. [[Organizr|Install: Organizr]]
+
 </details>
+
+
 
 
 
