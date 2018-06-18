@@ -208,7 +208,7 @@ docker run -d \
 
 Tool to automaticaly update Docker images and containers.
 
-Note: We recommend you manually update the docker images and containers via the [[Ansible tags|Updating Cloudbox Apps]]. Updating Docker containers like this has been known to cause data corruption. So use at your own risk. 
+Note: We recommend you manually update the docker images and containers via their [[Ansible tags|Updating Cloudbox Apps]]. Updating Docker containers with Watchtower has been known to cause data corruption. So use at your own risk.
 
 ```
 docker start watchtower && docker logs -f watchtower
