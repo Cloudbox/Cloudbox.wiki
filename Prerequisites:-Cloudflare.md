@@ -9,10 +9,10 @@ _Note: Cloudbox does not enable CDN/Proxy by default, but you may do so yourself
 
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
-	- [Sign Up](#sign-up)
-	- [Setup](#setup)
-	- [Cloudflare API Key](#cloudflare-api-key)
-	- [Post-Setup](#post-setup)
+- [Sign Up](#sign-up)
+- [Setup](#setup)
+- [Cloudflare API Key](#cloudflare-api-key)
+- [Post-Setup](#post-setup)
 
 <!-- /TOC -->
 
