@@ -4,9 +4,11 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
 
  - You will not lose your existing data (e.g. Plex/Sonarr/Radarr libraries, configs, etc) as that is stored in `/opt`.
 
- - Since running a Cloudbox/Mediabox/Feederbox command will reinstall Docker, some non-Cloudbox docker containers may either get stopped or removed during this process, but their config data should remain intact. 
-
 - Your `settings.yml` and `adv_settings.yml` files will remain intact.
+
+- Since running a Cloudbox/Mediabox/Feederbox command will reinstall Docker, some non-Cloudbox docker containers may either get stopped or removed during this process, but their config data should remain intact. 
+
+
 
 
 ### Update Cloudbox
