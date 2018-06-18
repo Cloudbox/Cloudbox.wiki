@@ -120,6 +120,7 @@
 - [[Plex Dupefinder|Extras: Plex Dupefinder]]
 - [[Heimdall|Extras: Heimdall]]
 - [[Lidarr|Extras: Lidarr]]
+- [[NZBHydra|Extras: NZBHydra]]
 
 #### Docs coming soon for ... ####
 - Ombi
