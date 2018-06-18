@@ -40,7 +40,7 @@ To Setup NZBHydra2, follow the steps below.
 
 ## Setup
 
-- Login and NZBGet settings are preset out of the box. But you will still need to fill in your NZB indexers or [migrate](https://i.imgur.com/CneRSWw.png) them from NZBHydrav1. 
+- Login and NZBGet settings are preset out of the box. But you will still need to fill in your NZB indexers or [migrate](https://i.imgur.com/CneRSWw.png) them from NZBHydra v1. 
 
 - To add in NZB indexers, enter setup by clicking on "Config" at the top and selecting "Indexers".  
 
