@@ -43,7 +43,7 @@ Under "Jackett Configuration":
 
 Under "Configured Indexers":
 
-1. Click "Add Indexer" to add your favorite indexers (i.e. [[torrent trackers|Prerequisites: Preferred Downloading Method#ii-torrents]]). 
+1. Click "Add Indexer" to add your favorite indexers (i.e. [[torrent trackers|Prerequisites: Preferred Downloading Method#ii-bittorrents]]). 
 
 1. When adding indexers into [[Sonarr|Install: Sonarr#jackett]]/[[Radarr|Install: Radarr#jackett]], you will need: 
 
