@@ -47,7 +47,7 @@
 
 
 <details>
-<summary>### Mediabox ###</summary>
+<h3> <summary>Mediabox </summary></h3>
 
 1. [[Account|Install: Account]]
 1. [[Dependencies|Install: Dependencies]]
