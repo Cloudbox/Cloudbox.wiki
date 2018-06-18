@@ -272,10 +272,11 @@ If you get this error during CB Install:
 fatal: [localhost]: FAILED! => {"changed": false, "msg": "API request not authenticated; Status: 403; Method: GET: Call: /zones?name=; Error details: code: 9103, error: Unknown X-Auth-Key or X-Auth-Email; "}
 ```
 
+Make sure:
 
-- Make sure the `email` in [[settings.yml|Install: Settings]] matches the one you have listed for your Cloudflare.com account.
+- The `email` in [[settings.yml|Install: Settings]] matches the one you have listed for your Cloudflare.com account.
 
-- Make sure `cloudflare_api_key` in  [[settings.yml|Install: Settings]] matches Cloudflare [[Global API Key|Prerequisites: Cloudflare#cloudflare-api-key]] for that `domain`.
+- The `cloudflare_api_key` in  [[settings.yml|Install: Settings]] matches your `domain`'s Cloudflare [[Global API Key|Prerequisites: Cloudflare#cloudflare-api-key]].
 
 
 
