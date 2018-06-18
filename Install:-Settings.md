@@ -1,11 +1,19 @@
 ## Editing Settings ##
 
+
+1. Go to the Cloudbox folder:
+
+   ```bash
+   cd ~/cloudbox/
+   ```
+
 1. Create a settings from from the default one:
 
    ```bash
    cd ~/cloudbox/
    cp settings.yml.default settings.yml
    ```
+   _Note: Only do this if a settings.yml doesn't exist._
 
 1. Open the file in nano:
 
