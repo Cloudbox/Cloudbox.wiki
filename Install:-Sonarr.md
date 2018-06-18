@@ -260,13 +260,13 @@ After adding in your favorite [[indexers|Prerequisites: Preferred Downloading Me
 
    1. API Path: `/api`
 
-   1. API Key: [[Your NZB Hydra API Key|Install: NZBHydra2#api-key]]
+   1. API Key: [[Your NZBHydra2 API Key|Install: NZBHydra2#api-key]]
 
    1. Additional Parameters: _Leave Blank_
 
 5. Your settings will look like this:
 
-    ![Sonarr NZBHydra2](https://i.imgur.com/lQeKy7w.png)
+    ![Sonarr NZBHydra2](https://i.imgur.com/hZTHgqx.png)
 
 6. Click "Save" to add NZBHydra2.
 
