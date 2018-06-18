@@ -29,7 +29,7 @@ Other pages are being made or edited as well.
 1. [[Dependencies|Install: Dependencies]]
 1. [[Kernel|Install: Kernel]]
 1. [[Settings|Install: Settings]]
-1. [[Install Cloudbox|Install: Cloudbox]]
+1. [[Cloudbox|Install: Cloudbox]]
 1. Application Setup
     1. [[Rclone|Install: Rclone]]
     1. [[Plexdrive|Install: Plexdrive]]
