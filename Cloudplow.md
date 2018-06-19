@@ -102,7 +102,7 @@ See [[Config: Cloudplow]]
 
 ### Plex Integration
 
-
+Throttle Cloudplow uploads when there are active Plex streams.
 
 ```json
   "plex": {
@@ -116,6 +116,23 @@ See [[Config: Cloudplow]]
           "throttle_speed": "25M"
       }
 ```
+- `plex`
+
+  - `enabled` - Set to `true` to enable.
+
+  - `url` - Fill in your Plex URL.
+
+  - `token` - Fill in your [[Plex Access Token]].
+
+  - `poll_interval` - How often to check (in seconds).
+
+  - `max_streams_before_throttle` - How many streams are allowed before enabling throttling. 
+
+  - `rclone`
+ 
+    - `url` - Leave as default. 
+
+    - `throttle_speed` - What speed to throttle to. 
 
 
 ### Enable Pushover Notifications
