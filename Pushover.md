@@ -107,7 +107,18 @@ Tip: If you have a Mediabox/Feederbox setup, you can create 2 different applicat
 
 ## Cloudplow
 
-To have Pushover send you alerts every time a Cloudplow task starts and finishes, follow to steps below.
+
+<img src="https://i.imgur.com/LeIt8BC.png">
+
+Cloudplow can send notifications when it:
+
+- starts an upload task.
+- is put into a ban sleep.
+- is restored after a ban sleep.
+- completes an upload task.
+
+
+To setup notifications, follow the steps below:
 
 1. Edit the Cloudplow config.json file:
 
