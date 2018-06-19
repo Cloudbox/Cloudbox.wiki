@@ -142,7 +142,7 @@ Throttle **Cloudplow** uploads during active (playing) Plex streams.
 ## CLI
 
 
-You can run a manual **Cloudplow** task from anywhere, just by using the `cloudplow` command. 
+You can run a manual **Cloudplow** task from anywhere by just using the `cloudplow` command. 
 
 ### Manual Clean
 
