@@ -137,20 +137,6 @@ Throttle **Cloudplow** uploads during active (playing) Plex streams.
     - `throttle_speed` - What speed to throttle uploads to. Where `M` is MB/s. 
 
 
-### Enable Pushover Notifications
-
-
-Notifications will be sent when **Cloudplow**...
-- starts an upload task.
-- is put into a ban sleep.
-- is restored after a ban sleep.
-- completes an upload task.
-
-To enable Pushover notifications, click [[here|Pushover#cloudplow]].
-
-
-<img src="https://i.imgur.com/LeIt8BC.png">
-
 
 
 ## CLI
