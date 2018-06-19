@@ -118,7 +118,8 @@ Cloudplow can send notifications when it:
 
 <img src="https://i.imgur.com/LeIt8BC.png">
 
-<br />
+<br /><br />
+
 To setup notifications, follow the steps below:
 
 1. Edit the Cloudplow config.json file:
