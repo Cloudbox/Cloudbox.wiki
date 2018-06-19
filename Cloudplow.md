@@ -120,13 +120,13 @@ Throttle **Cloudplow** uploads during active Plex streams.
 ```
 - `plex`
 
-  - `enabled` - Set to `true` to enable.
+  - `enabled` - `true` to enable.
 
-  - `url` - Fill in your Plex URL.
+  - `url` - Your Plex URL.
 
-  - `token` - Fill in your [[Plex Access Token]].
+  - `token` - Your [[Plex Access Token]].
 
-  - `poll_interval` - How often to check (in seconds).
+  - `poll_interval` - How often (in seconds) to check Plex for streams.
 
   - `max_streams_before_throttle` - How many streams are allowed before enabling throttling. 
 
