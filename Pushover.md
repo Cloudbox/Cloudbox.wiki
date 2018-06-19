@@ -107,15 +107,16 @@ Tip: If you have a Mediabox/Feederbox setup, you can create 2 different applicat
 
 ## Cloudplow
 
-
-<img src="https://i.imgur.com/LeIt8BC.png">
-
 Cloudplow can send notifications when it:
 
 - starts an upload task.
 - is put into a ban sleep.
 - is restored after a ban sleep.
 - completes an upload task.
+
+
+
+<img src="https://i.imgur.com/LeIt8BC.png">
 
 
 To setup notifications, follow the steps below:
