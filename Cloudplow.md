@@ -16,7 +16,7 @@
 
   - UnionFS Cleaner functionality: Deletion of UnionFS-Fuse whiteout files (`*_HIDDEN~`) and their corresponding "whited-out" files on Rclone remotes. With support for multiple remotes (useful if you have multiple Rclone remotes mounted).
 
-  - Automatic remote syncer: Sync between two different Rclone remotes using 3rd party VM instances. With support for multiple remote/folder pairings. With support for multiple syncers (i.e. remote/remote pairings).
+  - Automatic remote syncer: Sync between two different Rclone remotes using Scaleway Instances (with support for other VM/server providers in the future). With support for multiple remote/folder pairings. With support for multiple syncers (i.e. remote/remote pairings).
 
 
 ### Remote Uploader Function
