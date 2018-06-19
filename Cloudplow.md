@@ -106,7 +106,7 @@ See [[Config: Cloudplow]]
 
 ```json
   "plex": {
-      "enabled": False,
+      "enabled": false,
       "url": "https://plex.domain.com",
       "token": "",
       "poll_interval": 60,
