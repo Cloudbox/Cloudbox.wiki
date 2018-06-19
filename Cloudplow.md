@@ -100,7 +100,7 @@ See [[Config: Cloudplow]]
 
 
 
-### Plex Integration
+### Plex Integration (Dev branch currently)
 
 Throttle **Cloudplow** uploads during active Plex streams.
 
