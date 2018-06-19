@@ -100,6 +100,23 @@ See [[Config: Cloudplow]]
 
 
 
+### Plex Integration
+
+
+
+```json
+  "plex": {
+      "enabled": False,
+      "url": "https://plex.domain.com",
+      "token": "",
+      "poll_interval": 60,
+      "max_streams_before_throttle": 1,
+      "rclone": {
+          "url": "http://localhost:7949",
+          "throttle_speed": "25M"
+      }
+```
+
 
 ### Enable Pushover Notifications
 
