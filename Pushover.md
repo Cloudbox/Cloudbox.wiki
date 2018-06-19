@@ -114,11 +114,9 @@ Cloudplow can send notifications when it:
 - is restored after a ban sleep.
 - completes an upload task.
 
-<br />
 
-<img src="https://i.imgur.com/LeIt8BC.png">
+![](https://i.imgur.com/LeIt8BC.png)
 
-<br /><br />
 
 To setup notifications, follow the steps below:
 
