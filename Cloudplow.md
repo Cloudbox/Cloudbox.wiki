@@ -126,7 +126,7 @@ Throttle **Cloudplow** uploads during active Plex streams.
 
   - `token` - Your [[Plex Access Token]].
 
-  - `poll_interval` - How often (in seconds) to check Plex for streams.
+  - `poll_interval` - How often (in seconds) Plex is checked for active streams.
 
   - `max_streams_before_throttle` - How many streams are allowed before enabling throttling. 
 
