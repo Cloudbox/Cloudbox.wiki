@@ -139,9 +139,10 @@ Throttle Cloudplow uploads when there are active Plex streams.
 
 
 Notifications will be sent when **Cloudplow**...
-- begins an upload task.
-- is put into a 25 hour ban sleep.
-- is restored after the ban sleep.
+- starts an upload task.
+- is put into a ban sleep.
+- is restored after a ban sleep.
+- completes an upload task.
 
 To enable Pushover notifications, click [[here|Pushover#cloudplow]].
 
