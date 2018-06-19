@@ -146,7 +146,7 @@ You can run a manual **Cloudplow** task from anywhere by just using the `cloudpl
 
 ### Manual Clean
 
-To immediately clean the hidden files and remove deleted files from the cloud:
+To clean the hidden files and remove deleted files from the cloud:
 
 ```
 cloudplow clean
