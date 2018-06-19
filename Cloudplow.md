@@ -115,6 +115,7 @@ Throttle Cloudplow uploads when there are active Plex streams.
           "url": "http://localhost:7949",
           "throttle_speed": "25M"
       }
+  }
 ```
 - `plex`
 
