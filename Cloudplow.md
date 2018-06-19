@@ -65,10 +65,11 @@ To resolve this, on the next upload task (i.e. when size threshold is reached on
 /opt/cloudplow/config.json
 ```
 
+Note: Config changes require a restart: `sudo systemctl restart cloudplow`.
+
 ### Default config.json file
 
 See [[Config: Cloudplow]]
-
 
 
 
@@ -96,7 +97,7 @@ See [[Config: Cloudplow]]
 
   _Note: Must not be less than 2 GB._
 
-- Restart **Cloudplow** after any changes to config.json: `sudo systemctl restart cloudplow`
+
 
 
 
