@@ -133,7 +133,7 @@ Throttle **Cloudplow** uploads during active Plex streams.
  
     - `url` - Leave as default. 
 
-    - `throttle_speed` - What speed to throttle to. 
+    - `throttle_speed` - What speed (in MB/s) to throttle uploads to. 
 
 
 ### Enable Pushover Notifications
