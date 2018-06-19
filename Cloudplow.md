@@ -10,7 +10,7 @@
 
 ## Intro
 
-**[Cloudplow](https://github.com/l3uddz/cloudplow)** (**CP**) is a script by [l3uddz](https://github.com/l3uddz) that has three main components. 
+[Cloudplow](https://github.com/l3uddz/cloudplow) (CP) is a script by [l3uddz](https://github.com/l3uddz) that has three main components. 
 
   - Uploader to Rclone remote: Files are moved off local storage. With support for multiple uploaders (i.e. remote/folder pairings).
 
@@ -21,7 +21,7 @@
 
 ### Remote Uploader Function
 
-As setup for Cloudbox, **Cloudplow** uploads all the content in `/mnt/local/Media/` (see [[Paths|Basics: Cloudbox Paths#clouplow]]) to your cloud storage provider (e.g. Google Drive), after the folder reaches a `200` GB size threshold, when checked every `30` minutes.
+As setup for Cloudbox, Cloudplow uploads all the content in `/mnt/local/Media/` (see [[Paths|Basics: Cloudbox Paths#clouplow]]) to your cloud storage provider (e.g. Google Drive), after the folder reaches a `200` GB size threshold, when checked every `30` minutes.
 
 _Note: size threshold and interval can be changed via steps mentioned on this page._
 
@@ -29,7 +29,7 @@ _Note: size threshold and interval can be changed via steps mentioned on this pa
 <details>
 <summary>Google Drive Ban Sleep</summary><br />
 
-Recently, Google Drive has implemented a max upload of ~750GB per day. When this limit is reached, Google Drive will put you in a 24 hour soft ban. When **Cloudplow** encounters this (as "Failed to copy: googleapi: Error 403: User rate limit exceeded"), it will go into a 25 hour ban sleep, and upon waking up, will resume checking and uploading tasks. This is so much better than having a Rclone task running all day long with the bwlimit set at 8M. 
+Recently, Google Drive has implemented a max upload of ~750GB per day. When this limit is reached, Google Drive will put you in a 24 hour soft ban. When Cloudplow encounters this (as "Failed to copy: googleapi: Error 403: User rate limit exceeded"), it will go into a 25 hour ban sleep, and upon waking up, will resume checking and uploading tasks. This is so much better than having a Rclone task running all day long with the bwlimit set at 8M. 
 
 _Note: The keywords or phrases that are monitored during Rclone tasks (that will cause this remote's upload task to abort), and the sleep time that those Rclone tasks are suspended for, can be changed at any time by editing the `config.json` file._
 
@@ -39,7 +39,7 @@ _Note: The keywords or phrases that are monitored during Rclone tasks (that will
 
 ### UnionFS Cleaner Function
 
-On top of uploading your media files to the cloud storage, **Cloudplow** also functions as a UnionFS whiteout cleaner (i.e. `*_HIDDEN~` files).
+On top of uploading your media files to the cloud storage, Cloudplow also functions as a UnionFS whiteout cleaner (i.e. `*_HIDDEN~` files).
 
 <details>
 <summary>What are hidden files?</summary><br />
@@ -48,7 +48,7 @@ When Sonarr & Radarr upgrade your media files, they attempt delete the previous 
 
 Instead, UnionFS will create a whiteout file (a blank file in the format of `filename.ext_HIDDEN~`) that makes the file invisible to whatever tries to access it via the UnionFS mount (.e.g. `/mnt/unionfs/`) and, therefore, Sonarr & Radarr will consider the file deleted, however, the media file will still exist on the cloud. 
 
-To resolve this, on the next upload task (i.e. when size threshold is reached on the next interval check), **Cloudplow** will scan for the whiteout file(s), remove the corresponding media file from the cloud storage, then remove the whiteout file (since it isn't needed anymore), and as a result, keep your content free of duplicates. 
+To resolve this, on the next upload task (i.e. when size threshold is reached on the next interval check), Cloudplow will scan for the whiteout file(s), remove the corresponding media file from the cloud storage, then remove the whiteout file (since it isn't needed anymore), and as a result, keep your content free of duplicates. 
 </details>
 
 
@@ -91,9 +91,9 @@ See [[Config: Cloudplow]]
 ```
 
 
-- `"check_interval":` How often (in minutes) **Cloudplow** checks the size of `/mnt/local/Media`.
+- `"check_interval":` How often (in minutes) Cloudplow checks the size of `/mnt/local/Media`.
 
-- `"max_size_gb":` Max size (in GB) **Cloudplow** allows `/mnt/local/Media` to get before starting an upload task.
+- `"max_size_gb":` Max size (in GB) Cloudplow allows `/mnt/local/Media` to get before starting an upload task.
 
   _Note: Must not be less than 2 GB._
 
@@ -103,7 +103,7 @@ See [[Config: Cloudplow]]
 
 ### Plex Integration (Dev branch currently)
 
-Throttle **Cloudplow** uploads during active (playing) Plex streams.
+Throttle Cloudplow uploads during active (playing) Plex streams.
 
 ```json
   "plex": {
@@ -142,7 +142,7 @@ Throttle **Cloudplow** uploads during active (playing) Plex streams.
 ## CLI
 
 
-You can run a manual **Cloudplow** task from anywhere by just using the `cloudplow` command. 
+You can run a manual Cloudplow task from anywhere by just using the `cloudplow` command. 
 
 ### Manual Clean
 
