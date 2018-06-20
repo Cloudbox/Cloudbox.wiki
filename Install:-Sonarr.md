@@ -235,9 +235,9 @@
 
    1. Use SSL: `No`
 
-   1. Username: [[Your ruTorrent Username|Install: Settings]]
+   1. Username: [[Your ruTorrent Username|Install: ruTorrent#login]]
 
-   1. Password: [[Your ruTorrent Password|Install: Settings]]
+   1. Password: [[Your ruTorrent Password|Install: ruTorrent#login]]
 
    1. Category: `sonarr`
 
