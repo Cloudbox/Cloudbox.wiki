@@ -113,7 +113,22 @@
     `Prefixed Range`
 
     Reference: https://support.plex.tv/articles/200220687-naming-series-season-based-tv-shows/  <br />
-   </details>
+   </details><br />
+
+
+   <details>
+   <summary>Radarr Wiki Example</summary> <br />
+
+    Example:  <br />
+    `The Series Title 2010 - S01E01 - [HDTV-720P PROPER][DTS 5.1][X264]-RLSGRP`
+
+    Standard Episode Format: <br />
+    `{Series Title} - S{season:00}E{episode:00} - {[QUALITY FULL]}{[MEDIAINFO AUDIOCODEC}{ MEDIAINFO AUDIOCHANNELS]}{[MEDIAINFO VIDEOCODEC]}{-RELEASE GROUP}`
+
+    Reference: https://github.com/Radarr/Radarr/wiki/Sorting-and-Renaming
+   </details><br />
+
+
 
 
    <details>
