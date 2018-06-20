@@ -48,7 +48,7 @@
 	- [Plex Autoscan log shows error during empty trash request](#plex-autoscan-log-shows-error-during-empty-trash-request)
 	- [Plex Autoscan error with metadata item id](#plex-autoscan-error-with-metadata-item-id)
 	- [Purpose of a Control File in Plex Autoscan](#purpose-of-a-control-file-in-plex-autoscan)
-	- [Plex Autoscan Localhost Setup](#plex-autoscan-localhost-setup])
+	- [Plex Autoscan Localhost Setup](#plex-autoscan-localhost-setup)
 - [Cloudplow](#cloudplow)
 	- [Stuck on "Waiting for running upload to finish before proceeding..."](#stuck-on-waiting-for-running-upload-to-finish-before-proceeding)
 - [Sonarr / Radarr](#sonarr-radarr)
