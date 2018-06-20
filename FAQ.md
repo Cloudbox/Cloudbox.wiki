@@ -929,6 +929,9 @@ TLDR: Plex Autoscan will not remove deleted media out of Plex without it.
 
 If you are using an all-in-one Cloudbox and don't want to have the Plex Autoscan port open, you may set it up so that it runs on the localhost only. 
 
+
+_Note: Make sure you still allow the port in localhost (`ufw allow from 127.0.0.1 to 127.0.0.1 port 3468 proto tcp`)._
+
 To do so, follow these steps:
 
 **Plex Autoscan:**
