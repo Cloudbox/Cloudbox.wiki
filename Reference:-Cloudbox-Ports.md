@@ -11,7 +11,7 @@
 | Organizr          |                                              |                                                                                                                                            |
 | Plex (TCP)        | 3005, 8324, 32469                            | Probably non essential. See [here](https://support.plex.tv/articles/201543147-what-network-ports-do-i-need-to-allow-through-my-firewall/). |
 | Plex (UDP)        | 1900, 5353, 8324, 32410, 32412, 32413, 32414 | Probably non essential. See [here](https://support.plex.tv/articles/201543147-what-network-ports-do-i-need-to-allow-through-my-firewall/). |
-| Plex Autoscan     | 3468                                         |                              |
+| Plex Autoscan     | 3468                                         | To disable this port in the FW and run it locally, see [[here|FAQ#plex-autoscan-localhost-setup]].                             |
 | Plexpy (Tautulli) |                                              |                                                                                                                                            |
 | PlexRequests      |                                              |                                                                                                                                            |
 | Portainer         |                                              |                                                                                                                                            |
