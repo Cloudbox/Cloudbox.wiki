@@ -8,9 +8,13 @@
 
 ## 2. Basics
 
+
+### Login
 - Login settings are preset out of the box (`user` / `passwd` as set in [[settings.yml|Install: Settings]]).
 
   - _Note: If you need to change the password after installing Cloudbox, see the [[FAQ|FAQ#to-change-your-rutorrent-password-after-installation]]._
+
+### Setup
 
 - The setup for [[Sonarr|Install: Sonarr#rutorrent]] and [[Radarr|Install: Radarr#rutorrent]] are done on their respective wiki pages.
 
