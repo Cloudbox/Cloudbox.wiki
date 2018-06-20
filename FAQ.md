@@ -48,6 +48,7 @@
 	- [Plex Autoscan log shows error during empty trash request](#plex-autoscan-log-shows-error-during-empty-trash-request)
 	- [Plex Autoscan error with metadata item id](#plex-autoscan-error-with-metadata-item-id)
 	- [Purpose of a Control File in Plex Autoscan](#purpose-of-a-control-file-in-plex-autoscan)
+	- [Plex Autoscan Localhost Setup](#plex-autoscan-localhost-setup])
 - [Cloudplow](#cloudplow)
 	- [Stuck on "Waiting for running upload to finish before proceeding..."](#stuck-on-waiting-for-running-upload-to-finish-before-proceeding)
 - [Sonarr / Radarr](#sonarr-radarr)
@@ -921,6 +922,31 @@ Once Google Drive is remounted, all the files marked unavailable in Plex will be
 To learn more about Plex Autoscan, visit https://github.com/l3uddz/plex_autoscan.
 
 TLDR: Plex Autoscan will not remove deleted media out of Plex without it.
+
+
+
+## Plex Autoscan Localhost Setup
+
+If you are using an all-in-one Cloudbox and don't want to have the Plex Autoscan port open, you may set it up so that it runs on the localhost only. 
+
+To do so, follow these steps:
+
+**Plex Autoscan:**
+
+1. Edit `/opt/plex_autoscan/config/config/json`.
+
+1. Change to the following:
+
+   ```
+   "SERVER_IP": "172.17.0.1",
+   ```
+
+   _Info: You can get this address by running `docker inspect -f '{{ .NetworkSettings.Networks.bridge.Gateway }}' sonarr`._
+
+
+**Radarr/Sonarr:**
+
+- Replace the Plex Autoscan URL with http://172.17.0.1:3468/yourserverpass.
 
 
 # Cloudplow
