@@ -22,3 +22,6 @@
 | Cloudplow         |                                              |                                                                                                                                            |
 | Watchtower        |                                              |                                                                                                                                            |
 | WebTools for Plex | 33400                                        |                                                                                                                                            |
+
+
+[[here|FAQ#plex-autoscan-localhost-setup]].
