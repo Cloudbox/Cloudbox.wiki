@@ -104,7 +104,20 @@
     `{Movie Title} ({Release Year})`
 
     Reference: https://support.plex.tv/articles/200381023-naming-movie-files/  <br />
-   </details>
+   </details><br />
+
+
+   <details>
+   <summary>Radarr's Wiki Example</summary> <br />
+
+    Example:  <br />
+    `The Movie Title (2010) - [ULTIMATE EXTENDED EDITION][BLURAY-1080P PROPER][DTS 5.1][X264]-EVOLVE`
+
+    Standard Movie Format: <br />
+    `{Movie Title} ({Release Year}) - {[EDITION TAGS]}{[QUALITY FULL]}{[MEDIAINFO AUDIOCODEC}{ MEDIAINFO AUDIOCHANNELS]}{[MEDIAINFO VIDEOCODEC]}{-RELEASE GROUP}`
+
+    Reference: https://github.com/Radarr/Radarr/wiki/Sorting-and-Renaming
+   </details><br />
 
 
    <details>
@@ -117,17 +130,7 @@
    </details>
 
 
-   <details>
-   <summary>Radarr Wiki Example</summary> <br />
 
-    Example:  <br />
-    `The Movie Title (2010) - [ULTIMATE EXTENDED EDITION][BLURAY-1080P PROPER][DTS 5.1][X264]-EVOLVE`
-
-    Standard Movie Format: <br />
-    `{Movie Title} ({Release Year}) - {[EDITION TAGS]}{[QUALITY FULL]}{[MEDIAINFO AUDIOCODEC}{ MEDIAINFO AUDIOCHANNELS]}{[MEDIAINFO VIDEOCODEC]}{-RELEASE GROUP}`
-
-    Reference: https://github.com/Radarr/Radarr/wiki/Sorting-and-Renaming
-   </details>
 
 
 ### Folders
