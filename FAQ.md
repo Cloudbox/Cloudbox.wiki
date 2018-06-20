@@ -938,13 +938,13 @@ To do so, follow these steps:
 
 1. Edit `/opt/plex_autoscan/config/config/json`.
 
-1. Change to the following:
+1. Make the following edit:
 
    ```
    "SERVER_IP": "172.17.0.1",
    ```
 
-   _Info: You can get this address by running `docker inspect -f '{{ .NetworkSettings.Networks.bridge.Gateway }}' sonarr`._
+   _Info: You can get this IP address by running `docker inspect -f '{{ .NetworkSettings.Networks.bridge.Gateway }}' sonarr`._
 
 
 **Radarr/Sonarr:**
