@@ -117,6 +117,19 @@
    </details>
 
 
+   <details>
+   <summary>Radarr Wiki Example</summary> <br />
+
+    Example:  <br />
+    `The Movie Title (2010) - [ULTIMATE EXTENDED EDITION][BLURAY-1080P PROPER][DTS 5.1][X264]-EVOLVE`
+
+    Standard Movie Format: <br />
+    `{Movie Title} ({Release Year}) - {[EDITION TAGS]}{[QUALITY FULL]}{[MEDIAINFO AUDIOCODEC}{ MEDIAINFO AUDIOCHANNELS]}{[MEDIAINFO VIDEOCODEC]}{-RELEASE GROUP}`
+
+    Reference: https://github.com/Radarr/Radarr/wiki/Sorting-and-Renaming
+   </details>
+
+
 ### Folders
 
 - "Create empty movie folders": `No`
@@ -228,7 +241,7 @@
 
 ## 5. Indexers
 
-After adding in your favorite [[indexers|Basics: Prerequisites#6-preferred-downloading-method]], you may add the following ...
+After adding in your favorite [[indexers|Prerequisites: Preferred Downloading Method]], you may add the following ...
 
 ### NZBHydra2
 
