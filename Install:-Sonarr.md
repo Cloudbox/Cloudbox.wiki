@@ -117,7 +117,7 @@
 
 
    <details>
-   <summary>Radarr Wiki Example</summary> <br />
+   <summary>Radarr's Wiki Example</summary> <br />
 
     Example:  <br />
     `The Series Title 2010 - S01E01 - [HDTV-720P PROPER][DTS 5.1][X264]-RLSGRP`
