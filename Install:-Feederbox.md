@@ -5,13 +5,13 @@
     cd ~/cloudbox
     ```
 
-1. Run the following command to start the install:
+1. To start the install, run the following command:
 
    ```bash
    sudo ansible-playbook cloudbox.yml --tags feederbox
    ```
 
-1. Reboot after install (this is important):
+1. Reboot after install completes (this is important):
 
     ```bash
     sudo reboot
