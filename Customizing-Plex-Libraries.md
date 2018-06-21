@@ -56,7 +56,7 @@ If you would like to have custom libraries in Plex, you may do so with this guid
 
 ## Scenario 1
 
-You want to place your libraries within the `/Media/Movies` folder.
+Movie libraries under `/Media/Movies`.
 
 
 Example:
@@ -194,8 +194,9 @@ Set the default "Root save directory for movies" on the Radarr setup page of [[P
 
 ## Scenario 2
 
-You want to place your libraries within the `/Media` folder.
+Movie libraries under `/Media`.
 
+This setup is not recommended as there are more chances of making mistakes and it not working as desired. It also requires a lot more customizing and changing of Sonarr/Radarr root paths. 
 
 Example:
 
