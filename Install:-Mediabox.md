@@ -19,7 +19,7 @@
 
     ![Plex Claim Token](https://i.imgur.com/HZJ2Oqo.png)
 
-1. The next screen will show you what claim token was submitted (it will be shown in lowercase) and will continue with the rest of the Cloudbox install.
+1. The next screen will show you what claim token was submitted (it will be shown in lowercase) and will continue with the rest of the Mediabox install.
 
     ![Plex Claim Token Shown](http://i.imgur.com/ubnNg3I.png)
 
