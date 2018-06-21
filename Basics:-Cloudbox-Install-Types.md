@@ -14,13 +14,13 @@
 | [Rclone][b4cef019]                                              | ![Yes][yes] | ![Yes][yes] |             |
 | [Plexdrive][0367302f]                                           | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
 | [Plex Requests - Meteor][458fc748] ([docker][0044f8e1])         | ![Yes][yes] |             | ![Yes][yes] |
-| [Nginx Proxy][08902ab1]                                         | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
-| [Let's Encrypt Companion for Nginx Proxy][bb8ae44f]             | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
+| [Jwilder's Nginx Proxy][08902ab1]                                         | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
+| [Let's Encrypt for Nginx Proxy][bb8ae44f]             | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
 | [Organizr][d328b256] ([docker][1e468891])                       | ![Yes][yes] | ![Yes][yes] |             |
 | [Portainer][726e0b6f]                                           | ![Yes][yes] | ![Yes][yes] |             |
 | [UnionFS][6e8f308f]                                             | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
 | [Cloudplow][f20acc3e]                                           | ![Yes][yes] | ![Yes][yes] |             |
-| Misc tools and server tweaks (e.g. kernel, motd, mc, ngrok)     | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
+| Various tools and server tweaks    | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
 
   [yes]:https://github.com/Cloudbox/Assets/blob/master/images/wiki/check-mark.png
   [no]:https://github.com/Cloudbox/Assets/blob/master/images/wiki/cross-mark.png
