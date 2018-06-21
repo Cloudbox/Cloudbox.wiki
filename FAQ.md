@@ -198,7 +198,7 @@ sudo reboot
 1. Change permission inheritance of /opt.
 
    ```
-   sudo chmod -R g+s /opt
+   sudo chmod -R ugo+X /opt
    ```
 
 1. Start all docker containers
@@ -235,7 +235,7 @@ sudo reboot
 1. Change permission inheritance of /mnt.
 
    ```
-   sudo chmod -R g+s /mnt
+   sudo chmod -R ugo+X /mnt
    ```
 
 
