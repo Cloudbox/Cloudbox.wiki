@@ -892,9 +892,11 @@ TypeError: 'NoneType' object has no attribute '__getitem__'
 ```
 
 
-Issue:
+Possible Issues:
 
-One of the mounts has changed (e.g. Plexdrive or UnionFS was restarted).
+- One of the mounts has changed (e.g. Plexdrive or UnionFS was restarted).
+
+- Permission issues (see here|FAQ#how-to-fix-permission-issues).
 
 Fix:
 
