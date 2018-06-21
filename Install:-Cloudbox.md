@@ -5,19 +5,13 @@
     cd ~/cloudbox
     ```
 
-2. Decide on what type of Cloudbox you want: `cloudbox`,`mediabox`, or `feederbox` (see [[here|Basics: Cloudbox Install Types]]). 
-
-   For most cases, this will be `cloudbox`.
-
-3. Run the following command, with the preferred option from #2 after `--tags` (quotes are optional).
+1. To start the install, run the following command:
 
    ```bash
-   sudo ansible-playbook cloudbox.yml --tags "cloudbox"
+   sudo ansible-playbook cloudbox.yml --tags cloudbox
    ```
 
-   This will start the Cloudbox install.
-
-4. When asked for a Plex Claim Token (_not the same as a Plex login token - a Plex Claim Token starts with `CLAIM_`_), go to https://plex.tv/claim, login to your Plex account if required, copy the claim token, and paste it at the prompt. When you paste it, you will see nothing; this is normal. Just press enter to continue.
+1. When asked for a Plex Claim Token (_not the same as a Plex login token - a Plex Claim Token starts with `CLAIM_`_), go to https://plex.tv/claim, login to your Plex account if required, copy the claim token, and paste it at the prompt. When you paste it, you will see nothing; this is normal. Just press enter to continue.
 
    _Note: If you make a mistake here, see the [[FAQ|FAQ#if-you-are-unable-to-find-your-plex-server]]._
 
@@ -25,13 +19,15 @@
 
     ![Plex Claim Token](https://i.imgur.com/HZJ2Oqo.png)
 
-5. The next screen will show you what claim token was submitted (it will be shown in lowercase) and will continue with the rest of the Cloudbox install.
+1. The next screen will show you what claim token was submitted (it will be shown in lowercase) and will continue with the rest of the Cloudbox install.
 
     ![Plex Claim Token Shown](http://i.imgur.com/ubnNg3I.png)
 
 
-6. You must now reboot (this is important):
+1. Reboot after install completes (this is important):
+
     ```bash
     sudo reboot
      ```
-7. If you do not see your Plex server after logging in (perhaps because the claim token was entered, incorrectly), see [[FAQ|FAQ#if-you-are-unable-to-find-your-plex-server]].
+
+1. If you do not see your Plex server after logging in (perhaps because the claim token was entered, incorrectly), see [[FAQ|FAQ#if-you-are-unable-to-find-your-plex-server]].
