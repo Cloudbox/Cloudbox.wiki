@@ -1,8 +1,8 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:0 -->
 
 - [Intro](#intro)
-- [Scenario 1](#scenario-1) (recommended; somewhat user-friendly)
-- [Scenario 2](#scenario-2) (not recommended; a bit more complicated; and requires modifying Radarr/Sonarr root paths)
+- [Scenario 1](#scenario-1) (recommended)
+- [Scenario 2](#scenario-2)
 
 <!-- /TOC -->
 
@@ -58,6 +58,7 @@ If you would like to have custom libraries in Plex, you may do so with this guid
 
 Movie libraries under `/Media/Movies`.
 
+This setup is recommended over Scenario 2 as it is somewhat user-friendly and requires a lot less setup.
 
 Example:
 
