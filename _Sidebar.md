@@ -54,7 +54,7 @@
 1. [[Dependencies|Install: Dependencies]]
 1. [[Kernel|Install: Kernel]]
 1. [[Settings|Install: Settings]]
-1. [[Cloudbox|Install: Cloudbox]]
+1. [[Cloudbox|Install: Mediabox]]
 1. Application Setup
     1. [[Rclone|Install: Rclone]]
     1. [[Feeder Mount]]
@@ -74,7 +74,7 @@
 1. [[Dependencies|Install: Dependencies]]
 1. [[Kernel|Install: Kernel]]
 1. [[Settings|Install: Settings]]
-1. [[Cloudbox|Install: Cloudbox]]
+1. [[Cloudbox|Install: Feederbox]]
 1. Application Setup
     1. [[Rclone|Install: Rclone|Install: Rclone]]
     1. [[Plexdrive|Install: Plexdrive]]
