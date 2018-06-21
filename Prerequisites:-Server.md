@@ -1,6 +1,6 @@
 ## Getting a Server
 
-You will need a dedicated server, from a server provider (e.g. Hetzner, kimsufi, OVH, etc), that comes with Ubuntu Server [16.04](http://releases.ubuntu.com/16.04/) installed ([18.04](http://releases.ubuntu.com/18.04/) support coming soon).
+You will need a dedicated server, from a server provider (e.g. Hetzner, kimsufi, OVH, etc), that comes with Ubuntu Server [16.04](http://releases.ubuntu.com/16.04/) or ([18.04](http://releases.ubuntu.com/18.04/) installed.
 
 - Example from Hetzner:
 
