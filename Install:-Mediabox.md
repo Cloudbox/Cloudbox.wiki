@@ -13,7 +13,7 @@
 
 1. When asked for a Plex Claim Token (_not the same as a Plex login token - a Plex Claim Token starts with `CLAIM_`_), go to https://plex.tv/claim, login to your Plex account if required, copy the claim token, and paste it at the prompt. When you paste it, you will see nothing; this is normal. Just press enter to continue.
 
-   _Note: If you make a mistake here, see the [[FAQ|FAQ#if-you-are-unable-to-find-your-plex-server]]._
+   _Note: If you make a mistake here, see [[here|FAQ#if-you-are-unable-to-find-your-plex-server]]._
 
     ![Plex Claim Token Prompt](http://i.imgur.com/SkRnay2.png)
 
@@ -30,4 +30,4 @@
     sudo reboot
      ```
 
-1. If you do not see your Plex server after logging in (perhaps because the claim token was entered, incorrectly), see [[FAQ|FAQ#if-you-are-unable-to-find-your-plex-server]].
+1. If you do not see your Plex server after logging in (perhaps because the claim token was entered, incorrectly), see [[here|FAQ#if-you-are-unable-to-find-your-plex-server]].
