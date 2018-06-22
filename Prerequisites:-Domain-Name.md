@@ -27,6 +27,7 @@ _Note: Free domain name providers, such as Freenom, do not support wildcard DNS 
 ### Feederbox
 
   | **Type** | **Host**     | **Value**               | **TTL**   |
+  |:-------- |:------------ |:----------------------- |:--------- |
   | A Record | jackett      | _Feederbox IP Address_ | 300 |
   | A Record | nzbhydra2    | _Feederbox IP Address_ | 300 |
   | A Record | radarr       | _Feederbox IP Address_ | 300 |
