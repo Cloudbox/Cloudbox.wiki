@@ -101,9 +101,9 @@ See [[Config: Cloudplow]]
 
 
 
-### Plex Integration (Dev branch currently)
+### Plex Integration 
 
-Throttle Cloudplow uploads during active (playing) Plex streams.
+Throttle Cloudplow uploads during playing Plex streams (paused streams are ignored).
 
 ```json
   "plex": {
@@ -128,13 +128,13 @@ Throttle Cloudplow uploads during active (playing) Plex streams.
 
   - `poll_interval` - How often (in seconds) Plex is checked for active streams.
 
-  - `max_streams_before_throttle` - How many streams are allowed before enabling throttling. 
+  - `max_streams_before_throttle` - How many playing streams are allowed before enabling throttling. 
 
   - `rclone`
  
     - `url` - Leave as default. 
 
-    - `throttle_speed` - What speed to throttle uploads to. Where `M` is MB/s. 
+    - `throttle_speed` - What speed to throttle uploads to. `M` is MB/s. 
 
 
 
