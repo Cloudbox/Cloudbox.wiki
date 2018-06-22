@@ -10,7 +10,7 @@ _Note: Free domain name providers, such as Freenom, do not support wildcard DNS 
 
    | **Type** | **Host** | **Value**           | **TTL**   |
    |:-------- |:-------- |:------------------- |:--------- |
-   | A Record | *        | _Server IP Address_ | Automatic |
+   | A Record | *        | _Server IP Address_ | 300       |
 
 ## Plex/Feeder Box Setup 
 
@@ -18,20 +18,20 @@ _Note: Free domain name providers, such as Freenom, do not support wildcard DNS 
 
   | **Type** | **Host**     | **Value**               | **TTL**   |
   |:-------- |:------------ |:----------------------- |:--------- |
-  | A Record | plex         | _Media Box IP Address_  | Automatic |
-  | A Record | plexpy       | _Media Box IP Address_  | Automatic |
-  | A Record | plexrequests | _Media Box IP Address_  | Automatic |
-  | A Record | jackett      | _Feeder Box IP Address_ | Automatic |
-  | A Record | nzbhydra2    | _Feeder Box IP Address_ | Automatic |
-  | A Record | radarr       | _Feeder Box IP Address_ | Automatic |
-  | A Record | sonarr       | _Feeder Box IP Address_ | Automatic |
-  | A Record | rutorrent    | _Feeder Box IP Address_ | Automatic |
-  | A Record | nzbget       | _Feeder Box IP Address_ | Automatic |
-  | A Record | organizr     | _Feeder Box IP Address_ | Automatic |
-  | A Record | portainer    | _Feeder Box IP Address_ | Automatic |
+  | A Record | plex         | _Media Box IP Address_  | 300 |
+  | A Record | plexpy       | _Media Box IP Address_  | 300 |
+  | A Record | plexrequests | _Media Box IP Address_  | 300 |
+  | A Record | jackett      | _Feeder Box IP Address_ | 300 |
+  | A Record | nzbhydra2    | _Feeder Box IP Address_ | 300 |
+  | A Record | radarr       | _Feeder Box IP Address_ | 300 |
+  | A Record | sonarr       | _Feeder Box IP Address_ | 300 |
+  | A Record | rutorrent    | _Feeder Box IP Address_ | 300 |
+  | A Record | nzbget       | _Feeder Box IP Address_ | 300 |
+  | A Record | organizr     | _Feeder Box IP Address_ | 300 |
+  | A Record | portainer    | _Feeder Box IP Address_ | 300 |
 
 
-- For Cloudflare users, you can leave a single A Record with a wilcard, like the table in [Basic Setup](#basic-setup). 
+- For Cloudflare users, you can leave a single A Record with a wildcard, like the table in [Basic Setup](#basic-setup). 
 
 ## Example(s)
 
