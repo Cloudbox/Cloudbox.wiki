@@ -16,7 +16,7 @@ _Note: Free domain name providers, such as Freenom, do not support wildcard DNS 
 
 - For non Cloudflare users, you will need to create A Records for both IP addresses (Plex and Feeder box) and set them to their respective subdomains. 
 
-### Mediabox
+  **Mediabox**
 
   | **Type** | **Host**     | **Value**               | **TTL**   |
   |:-------- |:------------ |:----------------------- |:--------- |
@@ -24,7 +24,7 @@ _Note: Free domain name providers, such as Freenom, do not support wildcard DNS 
   | A Record | plexpy       | _Mediabox IP Address_  | 300 |
   | A Record | plexrequests | _Mediabox IP Address_  | 300 |
 
-### Feederbox
+  **Feederbox**
 
   | **Type** | **Host**     | **Value**               | **TTL**   |
   |:-------- |:------------ |:----------------------- |:--------- |
