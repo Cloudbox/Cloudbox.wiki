@@ -12,23 +12,29 @@ _Note: Free domain name providers, such as Freenom, do not support wildcard DNS 
    |:-------- |:-------- |:------------------- |:--------- |
    | A Record | *        | _Server IP Address_ | 300       |
 
-## Plex/Feeder Box Setup 
+## Mediabox/Feederbox Box Setup 
 
 - For non Cloudflare users, you will need to create A Records for both IP addresses (Plex and Feeder box) and set them to their respective subdomains. 
 
+### Mediabox
+
   | **Type** | **Host**     | **Value**               | **TTL**   |
   |:-------- |:------------ |:----------------------- |:--------- |
-  | A Record | plex         | _Media Box IP Address_  | 300 |
-  | A Record | plexpy       | _Media Box IP Address_  | 300 |
-  | A Record | plexrequests | _Media Box IP Address_  | 300 |
-  | A Record | jackett      | _Feeder Box IP Address_ | 300 |
-  | A Record | nzbhydra2    | _Feeder Box IP Address_ | 300 |
-  | A Record | radarr       | _Feeder Box IP Address_ | 300 |
-  | A Record | sonarr       | _Feeder Box IP Address_ | 300 |
-  | A Record | rutorrent    | _Feeder Box IP Address_ | 300 |
-  | A Record | nzbget       | _Feeder Box IP Address_ | 300 |
-  | A Record | organizr     | _Feeder Box IP Address_ | 300 |
-  | A Record | portainer    | _Feeder Box IP Address_ | 300 |
+  | A Record | plex         | _Mediabox IP Address_  | 300 |
+  | A Record | plexpy       | _Mediabox IP Address_  | 300 |
+  | A Record | plexrequests | _Mediabox IP Address_  | 300 |
+
+### Feederbox
+
+  | **Type** | **Host**     | **Value**               | **TTL**   |
+  | A Record | jackett      | _Feederbox IP Address_ | 300 |
+  | A Record | nzbhydra2    | _Feederbox IP Address_ | 300 |
+  | A Record | radarr       | _Feederbox IP Address_ | 300 |
+  | A Record | sonarr       | _Feederbox IP Address_ | 300 |
+  | A Record | rutorrent    | _Feederbox IP Address_ | 300 |
+  | A Record | nzbget       | _Feederbox IP Address_ | 300 |
+  | A Record | organizr     | _Feederbox IP Address_ | 300 |
+  | A Record | portainer    | _Feederbox IP Address_ | 300 |
 
 
 - For Cloudflare users, you can leave a single A Record with a wildcard, like the table in [Basic Setup](#basic-setup). 
