@@ -6,9 +6,20 @@
 
 - To access NZBGet, visit https://nzbget._yourdomain.com_
 
-## 2. Setup
+## 2. Settings
 
-1. Go to "Settings" -> "Security".
+
+### PATHS
+
+- Download paths have already been specified, no need to change those.
+
+### NEWS-SERVERS
+
+- Add your [[news servers|Prerequisites: Preferred Downloading Method#i-usenet]].
+
+### SECURITY
+
+- To setup a login: 
 
     1. Set a "ControlUsername" and "ControlPassword".
 
@@ -18,9 +29,10 @@
 
     1. Click "Save" and then "Reload".
 
-1. Add your [[news servers|Prerequisites: Preferred Downloading Method#i-usenet]].
+### CHECK AND REPAIR
 
-1. Download paths have already been specified, no need to change those.
+- HealthCheck: `Delete`
+  - Will keep your intermediate folder from filling up with unrepairable downloads. 
 
 ## 3. Addons
 
