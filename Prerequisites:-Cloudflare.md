@@ -17,7 +17,7 @@ Although, Cloudflare is not required for Cloudbox, it is still recommended becau
 
 
 
-_Note: Cloudbox does not enable CDN/Proxy by default, but you may do so yourself after installing Cloudbox (see section [[below|#post-setup])._
+_Note: Cloudbox does not enable CDN/Proxy by default, but you may do so yourself after installing Cloudbox (see section [[below|#post-setup]])._
 
 
 
