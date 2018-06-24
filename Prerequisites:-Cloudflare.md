@@ -78,7 +78,7 @@ After Cloudbox has added in the subdomains, you may go back in and turn on CDN f
 
 _Note 1: Performance of your server may vary when CDN is enabled._
 
-_Note 2: Leave the subdomains `cloudbox`, `mediabox`, and `feederbox` as "DNS Only", as they were created to reach your servers directly and not behind a CDN proxy._
+_Note 2: Leave the subdomains `cloudbox`, `mediabox`, and `feederbox` as `DNS Only`, as they were created to reach your servers directly and not behind a CDN proxy._
 
 You can do this by:
 
@@ -88,6 +88,6 @@ You can do this by:
 
 1. Find the subdomain of interest.
 
-1. Under "Status", click the gray cloud icon ("DNS Only") to switch to an orange one ("DNS and HTTP proxy (CDN)").
+1. Under "Status", click the gray cloud icon (i.e. `DNS Only`) to switch to an orange one (i.e. `DNS and HTTP proxy (CDN)`).
 
    ![](https://i.imgur.com/vKlKOSL.png)
