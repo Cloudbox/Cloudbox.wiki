@@ -76,7 +76,7 @@ _Note: Cloudbox does not enable CDN/Proxy by default, but you may do so yourself
 
 After Cloudbox has added in the subdomains, you may go back in and turn on CDN for for them.
 
-_Note: Leave the subdomains `mediabox` and `feederbox` as "DNS Only", as that is used to reach your servers directly._
+_Note: Leave the subdomains `cloudbox`, `mediabox`, and `feederbox` as "DNS Only", as they were created to reach your servers directly and not behind a CDN proxy.._
 
 You can do this by:
 
