@@ -34,6 +34,8 @@
 - HealthCheck: `Delete`
   - Will keep your intermediate folder from filling up with unrepairable downloads. 
 
-## 3. Addons
+## 3. Extensions
 
-If you want to use scripts, place them in `/opt/scripts/nzb` on your server. This will be accessed from within NZBGet via `/scripts`.
+- Location on server: `/opt/scripts/nzb`. 
+
+- Location on in NZBGet: `/scripts/nzb`.
