@@ -38,4 +38,4 @@
 
 - Location on server: `/opt/scripts/nzb`. 
 
-- Location on in NZBGet: `/scripts/nzb`.
+- Location within NZBGet: `/scripts/nzb`.
