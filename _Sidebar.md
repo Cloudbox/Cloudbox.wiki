@@ -103,6 +103,7 @@
 - [[Plex Access Token]]
 - [[Plex Library Section IDs]]
 - [[Cloudplow]]
+- [[Plex Autoscan]]
 - [[Cloudbox Backup and Restore]]
 - [[Pushover]]
 - [[Updating Cloudbox]]
