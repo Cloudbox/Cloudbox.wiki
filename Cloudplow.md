@@ -91,11 +91,11 @@ See [[Config: Cloudplow]]
 ```
 
 
-- `"check_interval":` How often (in minutes) Cloudplow checks the size of `/mnt/local/Media`.
+`"check_interval":` How often (in minutes) Cloudplow checks the size of `/mnt/local/Media`.
 
-- `"max_size_gb":` Max size (in GB) Cloudplow allows `/mnt/local/Media` to get before starting an upload task.
+`"max_size_gb":` Max size (in GB) Cloudplow allows `/mnt/local/Media` to get before starting an upload task.
 
-  _Note: Must not be less than 2 GB._
+_Note: Must not be less than 2 GB._
 
 
 
@@ -103,7 +103,7 @@ See [[Config: Cloudplow]]
 
 ### Plex Integration 
 
-Throttle Cloudplow uploads during playing Plex streams (paused streams are ignored).
+Cloudplow can throttle Rclone uploads during active, playing Plex streams (paused streams are ignored).
 
 ```json
   "plex": {
@@ -113,30 +113,35 @@ Throttle Cloudplow uploads during playing Plex streams (paused streams are ignor
       "poll_interval": 60,
       "max_streams_before_throttle": 1,
       "rclone": {
-          "url": "http://localhost:7949",
-          "throttle_speed": "25M"
+          "throttle_speeds": {
+              "1": "50M",
+              "2": "40M",
+              "3": "30M",
+              "4": "20M",
+              "5": "10M"
+          },
+          "url": "http://localhost:7949"
       }
   }
 ```
-- `plex`
 
-  - `enabled` - `true` to enable.
+`enabled` - `true` to enable.
 
-  - `url` - Your Plex URL.
+`url` - Your Plex URL.
 
-  - `token` - Your [[Plex Access Token]].
+`token` - Your [[Plex Access Token]].
 
-  - `poll_interval` - How often (in seconds) Plex is checked for active streams.
+`poll_interval` - How often (in seconds) Plex is checked for active streams.
 
-  - `max_streams_before_throttle` - How many playing streams are allowed before enabling throttling. 
+`max_streams_before_throttle` - How many playing streams are allowed before enabling throttling.
 
-  - `rclone`
- 
-    - `url` - Leave as default. 
+`rclone`
 
-    - `throttle_speed` - What speed to throttle uploads to. `M` is MB/s. 
+  - `url` - Leave as default.
 
+  - `throttle_speed` - Categorized option to configure upload speeds for various stream counts (where `5` represents 5 streams or more). `M` is MB/s.
 
+  - Format: `"STREAM COUNT": "THROTTLED UPLOAD SPEED",`
 
 
 ## CLI
