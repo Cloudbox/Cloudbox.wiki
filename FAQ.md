@@ -427,7 +427,6 @@ If you get any errors during `git pull`, you will need to reset the Cloudbox git
 
    ```bash
    cd ~/cloudbox
-   git clean -f
    git reset --hard origin/master
    ```
 
@@ -435,7 +434,6 @@ If you get any errors during `git pull`, you will need to reset the Cloudbox git
 
    ```bash
    cd ~/cloudbox
-   git clean -f
    git reset --hard origin/develop
    ```
 
