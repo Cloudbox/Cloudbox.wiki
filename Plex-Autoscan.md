@@ -86,7 +86,7 @@ To set this up:
     }, 
     ```
 
-    Note: If you have [[customized your library|Customizing Plex Libraries]] to match Scenario 2, you will need to tweak this.
+    Note: If you had done the [[Scenario 2|Customizing Plex Libraries#scenario-2]] customized library setup, you will need to tweak this section config.
 
 1. Plex Autoscan will now start monitoring Google Drive Monitoring.
 
