@@ -64,30 +64,30 @@ To set this up:
    2018-06-24 05:57:58,511 -     INFO -  AUTOSCAN [140007964366656]: Access tokens were successfully retrieved!
    ```
 
-1. You will now need to add in your Google Drive paths into `SERVER_PATH_MAPPINGS`.
-
-    For example, if you store your files under My Drive's Media folder, it would look like this:
+1. Google Drive paths will be added into `SERVER_PATH_MAPPINGS`, under "My Drive".
 
     ```json
-    "SERVER_PATH_MAPPINGS": {
-      "/mnt/unionfs/Media/Movies/": [
-        "/home/seed/media/fused"
-        "My Drive/Media/Movies/"
-      ],
-    },
+     "SERVER_PATH_MAPPINGS": {
+       "/data/Movies/": [
+         "/movies/", 
+         "/mnt/unionfs/Media/Movies/", 
+         "My Drive/Media/Movies/"
+       ], 
+       "/data/Music/": [
+         "/music/", 
+         "/mnt/unionfs/Media/Music/", 
+         "My Drive/Media/Music/"
+       ], 
+       "/data/TV/": [
+         "/tv/", 
+         "/mnt/unionfs/Media/TV/", 
+         "My Drive/Media/TV/"
+       ]
+    }, 
     ```
 
-    For Plex in a docker container, this would look like this:
+    Note: If you have [[customized your library|Customizing Plex Libraries]] to match Scenario 2, you will need to tweak this.
 
-    ```json
-    "SERVER_PATH_MAPPINGS": {
-      "/data/Movies/": [
-        "/movies/",
-        "My Drive/Media/Movies/"
-      ]
-    }
-    ```
-
-1. Google Drive Monitoring is now setup.
+1. Plex Autoscan will now start monitoring Google Drive Monitoring.
 
 ---
