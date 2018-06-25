@@ -361,6 +361,8 @@ This custom script, will cleanup torrents from ruTorrent that were auto-extracte
 
    1. On Rename: `Yes`
 
+   1. Filter Movie Tags: _Leave Blank_
+
    1. URL: [[Your Plex Autoscan URL|Install: Plex-Autoscan#3-obtaining-the-plex-autoscan-url]]
 
    1. Method:`POST`
