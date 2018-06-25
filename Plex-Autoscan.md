@@ -72,16 +72,16 @@ To set this up:
          "/movies/", 
          "/mnt/unionfs/Media/Movies/", 
          "My Drive/Media/Movies/"
-       ], 
-       "/data/Music/": [
-         "/music/", 
-         "/mnt/unionfs/Media/Music/", 
-         "My Drive/Media/Music/"
-       ], 
+       ],
        "/data/TV/": [
          "/tv/", 
          "/mnt/unionfs/Media/TV/", 
          "My Drive/Media/TV/"
+       ],
+       "/data/Music/": [
+         "/music/", 
+         "/mnt/unionfs/Media/Music/", 
+         "My Drive/Media/Music/"
        ]
     }, 
     ```
