@@ -64,7 +64,7 @@ To set this up:
    2018-06-24 05:57:58,511 -     INFO -  AUTOSCAN [140007964366656]: Access tokens were successfully retrieved!
    ```
 
-1. Google Drive paths will be added into `SERVER_PATH_MAPPINGS`, under "My Drive".
+1. Google Drive paths in `SERVER_PATH_MAPPINGS` will look like this:
 
     ```json
      "SERVER_PATH_MAPPINGS": {
@@ -85,8 +85,9 @@ To set this up:
        ]
     }, 
     ```
-
+    
     Note: If you are using [[Scenario 2 Custom Library Setup|Customizing Plex Libraries#scenario-2]], you will need to tweak this section config.
+
 
 1. Plex Autoscan will now start monitoring Google Drive Monitoring.
 
