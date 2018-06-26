@@ -11,7 +11,7 @@
 
 ### Fast Deployment
 
-- Have a system running within minutes with minimal input.
+- Have a system running within minutes with minimal input (a full server setup from scratch in 10-15 minutes - see example [here](https://ci.appveyor.com/project/desimaniac/cloudbox)).
 
 ### Docker-Based Applications
 
