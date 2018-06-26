@@ -7,7 +7,7 @@
 
 ### Custom Domains
 
-- Have your server setup own your own domain (e.g. app.domain.com).
+- Have your server setup behind your own domain, securely (e.g. https://apps.yourdomain.com).
 
 ### Fast Deployment
 
