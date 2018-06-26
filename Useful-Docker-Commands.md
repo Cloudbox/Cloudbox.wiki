@@ -79,7 +79,25 @@ Via Portainer:
 
 Add these into the docker run/create command:
 
+## Format
 
+<pre>
+docker run -d  \
+	--name=<strong>APPNAME</strong>  \
+	--restart=always  \
+	-e PGID=<strong>1000</strong> -e PUID=<strong>1000</strong>  \
+	-v /opt/<strong>APPNAME</strong>:<strong>/CONFIG</strong>  \
+	-v /etc/localtime:/etc/localtime:ro  \
+	--network=cloudbox  \
+	--network-alias=<strong>thelounge</strong>  \
+	-p 127.0.0.1:<strong>PORT</strong>:<strong>PORT</strong>  \
+	-e VIRTUAL_HOST=<strong>APPNAME.yourdomain.com</strong>  \
+	-e VIRTUAL_PORT=<strong>PORT</strong>  \
+	-e LETSENCRYPT_HOST=<strong>APPNAME.yourdomain.com</strong>  \
+	-e LETSENCRYPT_EMAIL=<strong>your@email.com</strong>  \
+	<strong>docker/image</strong>
+
+</pre>
 
 ## Details
 
