@@ -89,7 +89,7 @@ docker run -d  \
 	-v /opt/<strong>APPNAME</strong>:<strong>/CONFIG</strong>  \
 	-v /etc/localtime:/etc/localtime:ro  \
 	--network=cloudbox  \
-	--network-alias=<strong>thelounge</strong>  \
+	--network-alias=<strong>APPNAME</strong>  \
 	-p 127.0.0.1:<strong>PORT</strong>:<strong>PORT</strong>  \
 	-e VIRTUAL_HOST=<strong>APPNAME.yourdomain.com</strong>  \
 	-e VIRTUAL_PORT=<strong>PORT</strong>  \
@@ -97,6 +97,29 @@ docker run -d  \
 	-e LETSENCRYPT_EMAIL=<strong>your@email.com</strong>  \
 	<strong>docker/image</strong>
 
+</pre>
+
+## Format (detailed)
+
+Note: containers will not always use `/config`.
+
+<pre>
+docker run -d \
+    --name <strong><name></strong> \
+    --restart=always \
+    -e PGID=1000 -e PUID=1000  \
+    --network=cloudbox \
+    --network-alias=<strong><name></strong> \
+    -p 127.0.0.1:<strong><host_port></strong>:<strong><container_webadmin_port></strong> \
+    -p <strong><host_port2>:<strong><container_misc_port1></strong> \
+    -p <strong><host_port3>:<strong><container_misc_port2></strong> \
+    -v /opt/<strong><name><strong>/:/config \
+    -v /mnt/:/mnt/ \
+    -e VIRTUAL_PORT=<strong><container_webadmin_port></strong> \
+    -e VIRTUAL_HOST=<strong><name>.yourdomain</strong> \
+    -e LETSENCRYPT_HOST=<strong><name>.yourdomain</strong> \
+    -e LETSENCRYPT_EMAIL=<strong><your@email.com></strong> \
+    <strong><docker-hub-user>/<repo-name></strong>
 </pre>
 
 
@@ -200,28 +223,7 @@ Notes:
 
 
 
-## Blank Template
 
-Here is a blanked template (containers will not always use `/config`).
-
-```
-docker run -d \
-    --name <name> \
-    --restart=always \
-    -e PGID=1000 -e PUID=1000  \
-    --network=cloudbox \
-    --network-alias=<name> \
-    -p 127.0.0.1:<host_port>:<container_webadmin_port> \
-    -p <host_port2>:<container_misc_port1> \
-    -p <host_port3>:<container_misc_port2> \
-    -v /opt/<name>/:/config \
-    -v /mnt/:/mnt/ \
-    -e VIRTUAL_PORT=<container_webadmin_port> \
-    -e VIRTUAL_HOST=<name>.yourdomain \
-    -e LETSENCRYPT_HOST=<name>.yourdomain \
-    -e LETSENCRYPT_EMAIL=<your@email.com> \
-    <docker-hub-user>/<repo-name>
-```
 
 # Misc
 
