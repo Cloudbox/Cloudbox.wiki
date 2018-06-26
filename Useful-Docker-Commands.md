@@ -107,7 +107,7 @@ Note: containers will not always use `/config`.
 docker run -d \
     --name <strong>APPNAME</strong> \
     --restart=always \
-    -e PGID=1000 -e PUID=1000  \
+    -e PGID=<strong>1000</strong> -e PUID=<strong>1000</strong>
     --network=cloudbox \
     --network-alias=<strong>APPNAME</strong> \
     -p 127.0.0.1:<strong>host_port</strong>:<strong>container_webadmin_port</strong> \
