@@ -99,6 +99,43 @@ docker run -d  \
 
 </pre>
 
+
+## Examples
+
+
+```
+docker run -d  \
+	--name=thelounge  \
+	--restart=always  \
+	-e PGID=1000 -e PUID=1000  \
+	-v /opt/thelounge:/home/lounge/data  \
+	-v /etc/localtime:/etc/localtime:ro  \
+	--network=cloudbox  \
+	--network-alias=thelounge  \
+	-p 127.0.0.1:9001:9000  \
+	-e VIRTUAL_HOST=thelounge.yourdomain.com  \
+	-e VIRTUAL_PORT=9000  \
+	-e LETSENCRYPT_HOST=thelounge.yourdomain.com  \
+	-e LETSENCRYPT_EMAIL=your@email.com  \
+	thelounge/lounge:latest
+```
+
+```
+docker run -d \
+	--name=nextcloud  \
+	--restart=always \
+	-v '/opt/nextcloud:/var/www'  \
+	--network=cloudbox  \
+	--network-alias=nextcloud  \
+	-p '127.0.0.1:4674:80'  \
+	-e 'VIRTUAL_HOST=nextcloud.yourdomain.com'  \
+	-e 'VIRTUAL_PORT=80'  \
+	-e 'LETSENCRYPT_HOST=nextcloud.yourdomain.com'  \
+	-e 'LETSENCRYPT_EMAIL=your@email.com'  \
+	nextcloud
+```
+
+
 ## Details
 
 ```
@@ -161,40 +198,6 @@ Notes:
   - `-e LETSENCRYPT_HOST=<name>.<yourdomain>`
   - `-e LETSENCRYPT_EMAIL=<your@email.com>`  #This should be a real email address.
 
-## Examples
-
-
-```
-docker run -d  \
-	--name=thelounge  \
-	--restart=always  \
-	-e PGID=1000 -e PUID=1000  \
-	-v /opt/thelounge:/home/lounge/data  \
-	-v /etc/localtime:/etc/localtime:ro  \
-	--network=cloudbox  \
-	--network-alias=thelounge  \
-	-p 127.0.0.1:9001:9000  \
-	-e VIRTUAL_HOST=thelounge.yourdomain.com  \
-	-e VIRTUAL_PORT=9000  \
-	-e LETSENCRYPT_HOST=thelounge.yourdomain.com  \
-	-e LETSENCRYPT_EMAIL=your@email.com  \
-	thelounge/lounge:latest
-```
-
-```
-docker run -d \
-	--name=nextcloud  \
-	--restart=always \
-	-v '/opt/nextcloud:/var/www'  \
-	--network=cloudbox  \
-	--network-alias=nextcloud  \
-	-p '127.0.0.1:4674:80'  \
-	-e 'VIRTUAL_HOST=nextcloud.yourdomain.com'  \
-	-e 'VIRTUAL_PORT=80'  \
-	-e 'LETSENCRYPT_HOST=nextcloud.yourdomain.com'  \
-	-e 'LETSENCRYPT_EMAIL=your@email.com'  \
-	nextcloud
-```
 
 
 ## Blank Template
