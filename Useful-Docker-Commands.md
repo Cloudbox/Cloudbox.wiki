@@ -105,21 +105,21 @@ Note: containers will not always use `/config`.
 
 <pre>
 docker run -d \
-    --name <strong><name></strong> \
+    --name <strong>APPNAME</strong> \
     --restart=always \
     -e PGID=1000 -e PUID=1000  \
     --network=cloudbox \
-    --network-alias=<strong><name></strong> \
-    -p 127.0.0.1:<strong><host_port></strong>:<strong><container_webadmin_port></strong> \
-    -p <strong><host_port2>:<strong><container_misc_port1></strong> \
-    -p <strong><host_port3>:<strong><container_misc_port2></strong> \
-    -v /opt/<strong><name><strong>/:/config \
+    --network-alias=<strong>APPNAME</strong> \
+    -p 127.0.0.1:<strong>host_port</strong>:<strong>container_webadmin_port</strong> \
+    -p <strong>host_port2</strong>:<strong>container_misc_port1</strong> \
+    -p <strong>host_port3</strong>:<strong>container_misc_port2</strong> \
+    -v /opt/<strong>APPNAME</strong>/:/config \
     -v /mnt/:/mnt/ \
-    -e VIRTUAL_PORT=<strong><container_webadmin_port></strong> \
-    -e VIRTUAL_HOST=<strong><name>.yourdomain</strong> \
-    -e LETSENCRYPT_HOST=<strong><name>.yourdomain</strong> \
-    -e LETSENCRYPT_EMAIL=<strong><your@email.com></strong> \
-    <strong><docker-hub-user>/<repo-name></strong>
+    -e VIRTUAL_PORT=<strong>container_webadmin_port</strong> \
+    -e VIRTUAL_HOST=<strong>APPNAME.yourdomain</strong> \
+    -e LETSENCRYPT_HOST=<strong>APPNAME.yourdomain</strong> \
+    -e LETSENCRYPT_EMAIL=<strong>your@email.com</strong> \
+    <strong>docker-hub-user/repo-name</strong>
 </pre>
 
 
