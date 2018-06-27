@@ -62,7 +62,7 @@ To see the information below in a nice-looking table, click [[here|https://pste.
 
 ---
 
-_Note: `{{user}}` tells Ansible to fill in the username automatically._
+_Note: `{{user}}` tells Ansible to fill in the username, automatically. You do not need to fill in your username._
 
 
 - `user`: User account for the server. If user account with this name does not already exist, it will be created for you. Default is `seed`. This parameter is required.
