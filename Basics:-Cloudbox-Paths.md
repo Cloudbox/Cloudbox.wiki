@@ -102,7 +102,7 @@ _Note: It is advised to leave at least 100GB free on `/opt` for the storage of D
 | <pre>/downloads/nzbget/</pre>    | <pre>/mnt/local/downloads/nzbget/ (default) </pre>   | <pre> NZBGet download folder as set in settings.yml </pre>                               |
 
 
-### PlexPy
+### PlexPy (Tautulli)
 
 
 | Docker Path | Host Path                                                      | Purpose                               |
