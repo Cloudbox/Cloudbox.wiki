@@ -186,15 +186,15 @@
 
 1. Completed Download Handling
 
-  - Enable: `Yes`
+   - Enable: `Yes`
 
-  - Remove: `Yes`
+   - Remove: `Yes`
 
 1. Failed Download Handling
 
-  - Redownload: `Yes`
+   - Redownload: `Yes`
 
-  - Remove: `Yes`
+   - Remove: `Yes`
 
 
 
