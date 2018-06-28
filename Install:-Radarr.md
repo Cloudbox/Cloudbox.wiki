@@ -173,9 +173,19 @@
 
 ## 4. Download Clients
 
-1. Click "Settings" -> "Download Client".
+1. Go to "Settings" -> "Download Client".
 
-1. Enable "Completed Download Handling" and "Remove" under it.
+1. Completed Download Handling
+
+   - Enable: `Yes`
+
+   - Remove: `Yes`
+
+1. Failed Download Handling
+
+   - Redownload: `Yes`
+
+   - Remove: `Yes`
 
 ### NZBGet
 
