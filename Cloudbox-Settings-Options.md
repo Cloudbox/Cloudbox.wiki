@@ -1,5 +1,5 @@
 
-Note: {{user}} tells Ansible to fill in the username, automatically. You do not need to fill in your username.
+**Note:** `{{user}}` tells Ansible to fill in the username, automatically. You do not need to fill in your username.
 
 ---
 
