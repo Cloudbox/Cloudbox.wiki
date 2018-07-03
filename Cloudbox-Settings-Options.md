@@ -17,9 +17,9 @@
 
   - This will be used to 1) Register the Let's Encrypt SSL certificates, and 2) Receive certificate expiration notices.
 
-  - This will also be used for Cloudflare authentication (i.e. must match the e-mail address you in your Cloudflare account profile).
+  - This will also be used for [[Cloudflare authentication|Prerequisites: Cloudflare]] (i.e. this must match the e-mail address you in your Cloudflare account profile).
 
-- `cloudflare_api_token`: Fill in the [[Cloudflare API Token|Prerequisites: Cloudflare]] to have Cloudbox add subdomains on Cloudflare, automatically. Leave it blank, to have all Cloudflare related functions disabled.
+- `cloudflare_api_token`: [[Cloudflare API Token|Prerequisites: Cloudflare]]. Fill this in to have Cloudbox add subdomains on Cloudflare, automatically; leave it blank, to have all Cloudflare related functions disabled. Default is blank.
 
    - Note: CDN/Proxy will not be turned on by default. However, you may turn them on later (see [[here|Prerequisites: Cloudflare#post-setup]]).
 
