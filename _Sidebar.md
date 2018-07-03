@@ -139,6 +139,7 @@
 - [[Cloudbox Tools|Reference: Cloudbox Tools]] (work in progress)
 - [[Cloudbox Ports|Reference: Cloudbox Ports]]
 - [[Cloudbox Config Files|Reference: Cloudbox Config Files]]
+- [[Cloudbox Settings: Reference: Cloudbox Settings]]
 
 ## Troubleshooting ##
 - [[FAQ]]
