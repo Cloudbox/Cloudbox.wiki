@@ -1,3 +1,5 @@
+_Note: Currently only Google Drive is supported out of the box (due to our preference for Plexdrive and lack of Rclone Cache Mount support)._
+
 
 ## Google Drive Account
 
