@@ -51,15 +51,15 @@
 
   - `tar_dest`: Path for local backups (.tar). Only the two of the most recent copies are kept. Default is `/home/{{user}}/Backups`.
 
-    - Note: Ensure the path does NOT have a trailing slash ( / ) or else backup will fail (i.e. `/sample/path`, not `/sample/path/`).
+    - Note: Ensure the path does NOT have a trailing slash ( / ) or else backup will fail (i.e. `/sample/path`, but not `/sample/path/`).
 
   - `rsync_dest`: Path for rsync backups (.tar). Only the two of the most recent copies are kept.
 
-    - Note: Ensure the path does NOT have a trailing slash ( / ) or else backup will fail (i.e. `/sample/path`, not `/sample/path/`).
+    - Note: Ensure the path does NOT have a trailing slash ( / ) or else backup will fail (i.e. `/sample/path`, but not `/sample/path/`).
 
   - `rclone_dest`: Path for cloud (i.e Google Drive) backups. Only the two most recent copies are kept. Default is `google:/Backups`.
 
-    - Note: Ensure the path does NOT have a trailing slash ( / ) or else backup "could" fail (i.e. `/sample/path`, not `/sample/path/`).
+    - Note: Ensure the path does NOT have a trailing slash ( / ) or else backup "could" fail (i.e. `/sample/path`, but not `/sample/path/`).
 
   - `keep_local_copy`: Option to save local copies of the backup file in `tar_dest` after backup is complete. Default is `true`.
 
