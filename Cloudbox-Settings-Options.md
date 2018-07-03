@@ -1,5 +1,5 @@
 
-**Note:** `{{user}}` tells Ansible to fill in the username, automatically. You do not need to fill in your username.
+**Note:** Having `{{user}}` in the path tells Ansible to fill in the username automatically. You do not need to fill in your actual username.
 
 ---
 
@@ -35,9 +35,11 @@
 
   - `tag`: Determines what version of Plex to install. Options are `public`, `beta`, or [[version tag|https://hub.docker.com/r/plexinc/pms-docker/tags/]] (e.g. `"1.12.3.4973-215c28d86"`). Default is `public`.
 
-    - Note 1: Use `beta` only if you have an active [Plex Pass](https://www.plex.tv/features/plex-pass/).
+    - Note 1: The `beta` tag (formerly `plexpass`) requires an active [Plex Pass](https://www.plex.tv/features/plex-pass/) account.
 
-    - Note 2: If you decide to change the tags later, you will need to update Plex by running the Cloudbox install command with the "plex" tag (i.e. `sudo ansible-playbook cloudbox.yml --tags plex`).
+    - Note 2: Hardware Transcoding requires an  active [Plex Pass](https://www.plex.tv/features/plex-pass/) account.  
+
+    - Note 3: If you decide to change the tags later, you will need to update Plex by running the Cloudbox install command with the "plex" tag (i.e. `sudo ansible-playbook cloudbox.yml --tags plex`).
 
   - `transcodes`: Path of temporary transcoding files. Default is `"/home/{{user}}/transcodes"`.
 
