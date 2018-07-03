@@ -27,10 +27,10 @@ _Note 2: If you wish to move your Cloudbox to another server, see [[Migrating Cl
 
 | Items Backed UP            | Backed Up From                 | Restored To    |
 |:-------------------------- |:------------------------------ |:-------------- |
-| Apps                       | `/opt/<apps>/`                 | `/opt/<apps>/` |
-| Cloudbox settings          | `~/cloudbox/settings.yml`      |                |
-| Cloudbox advanced settings | `~/cloudbox/adv_settings.yml`  |                |
-| Rclone config              | `~/.config/rclone/rclone.conf` |                |
+| App Configs                | `/opt/`                        | `/opt/` |
+| Cloudbox Settings          | `~/cloudbox/settings.yml`      |                |
+| Cloudbox Advanced Settings | `~/cloudbox/adv_settings.yml`  |                |
+| Rclone Config              | `~/.config/rclone/rclone.conf` |                |
 
 
 # Cloudbox Backup
