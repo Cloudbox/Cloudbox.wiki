@@ -336,7 +336,7 @@ Note: Each Indexer will need to be added separately.
 
 ## 6. Torrent Cleanup Script
 
-After Sonarr imports the media files from ruTorrent folder, Torrent Cleanup Script will also delete it from the downloads folder if it was extracted from zip/rar archives by the ruTorrent `unpack` plugin. 
+After Sonarr imports the media files from ruTorrent folder, Torrent Cleanup Script will also delete them from the downloads folder if it was extracted from zip/rar archives by the ruTorrent `unpack` plugin. 
 
 <!--
 If the script detects that .rar/.zip files are in the folder that Sonarr just imported from, it will delete the imported video file(s), leaving just the .rar/.zip files for seeding.
