@@ -32,6 +32,7 @@
 ### CHECK AND REPAIR
 
 - HealthCheck: `Delete`
+
   - Will keep your intermediate folder from filling up with unrepairable downloads. 
 
 ## 3. Extensions
