@@ -60,4 +60,6 @@ backup:
 To see the information below in a nice-looking table, click [[here|https://pste.eu/p/4Ycx.html]]. (not working right now)
 
 
+- [[Wiki Page|Cloudbox Settings Options]] 
+
 ---
