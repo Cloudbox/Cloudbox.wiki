@@ -1,0 +1,83 @@
+
+_Note: `{{user}}` tells Ansible to fill in the username, automatically. You do not need to fill in your username._
+
+
+- `user`: User account for the server. If user account with this name does not already exist, it will be created for you. Default is `seed`. This parameter is required.
+
+- `passwd`: Password for the user account. This parameter is required.
+
+  - Note 1: Password **must** be in alphanumeric characters. No special characters.
+
+- `domain`: Domain name for the Cloudbox server. If you don't have one, see [[Prerequisites|Prerequisites: Domain Name]].
+
+- `email`: E-mail address.
+
+  - This email will be used to register the Let's Encrypt SSL certificates and where you will receive certificate expiration notices.
+
+  - This email must also be the same one used for your Cloudflare account (i.e. used for Cloudflare authentication along with the API token).
+
+- `cloudflare_api_token`: By filling this out, you will allow Cloudbox to register the subdomains to Cloudflare DNS on your behalf, automatically. By leaving it blank, all Cloudflare related functions will be ignored.
+
+   - Note: CDN/Proxy will not be turned on by default. However, you may turn them on later (see [[here|Prerequisites: Cloudflare#post-setup]]).
+
+- `nzbget`
+
+    - `downloads`: Path for NZBGet downloads. Default is `/mnt/local/downloads/nzbget`.
+
+- `rutorrent`:
+
+    - `downloads`: Path for ruTorrent downloads. Default is `/mnt/local/downloads/rutorrent`.
+
+- `plex`:
+
+  - `tag`: Options are `public`, `beta`, or [[version tag|https://hub.docker.com/r/plexinc/pms-docker/tags/]]. Default is `public`.
+
+    - Note 1: Use `beta` only if you have an active [Plex Pass](https://www.plex.tv/features/plex-pass/).
+
+    - Note 2: If you decide to change the tags later, you will need to update Plex by running the Cloudbox install command with the "plex" tag (i.e. `sudo ansible-playbook cloudbox.yml --tags plex`).
+
+  - `transcodes`: Path of temporary transcoding files. Default is `"/home/{{user}}/transcodes"`.
+
+    - Note: It is **not** recommended to use `/tmp` or `/dev/shm` as a transcode location because the paths are cleared on reboots, causing docker to create the folder as root and Plex transcoder to crash. Another reason why not to: [https://forums.plex.tv/discussion/comment/1502936/#Comment_1502936](https://forums.plex.tv/discussion/comment/1502936/#Comment_1502936).
+
+- `rclone`:
+
+  - `version`: Rclone version. Choices are `latest` or version number (e.g. `1.42`). Default is `latest`.
+
+- `backup`:
+
+  - `tar_dest`: Path for local backups (.tar). Only the two of the most recent copies are kept. Default is `"/home/{{user}}/Backups"`.
+
+    - Note: Ensure the path does NOT have a trailing slash ( / ) or else backup will fail (i.e. `/sample/path`, not `/sample/path/`).
+
+  - `rsync_dest`: Path for rsync backups (.tar). Only the two of the most recent copies are kept.
+
+    - Note: Ensure the path does NOT have a trailing slash ( / ) or else backup will fail (i.e. `/sample/path`, not `/sample/path/`).
+
+  - `rclone_dest`: Path for cloud (i.e Google Drive) backups. Only the two most recent copies are kept. Default is `google:/Backups`.
+
+    - Note: Ensure the path does NOT have a trailing slash ( / ) or else backup "could" fail (i.e. `/sample/path`, not `/sample/path/`).
+
+  - `keep_local_copy`: Option to save local copies of the backup file in `tar_dest` after backup is complete. Default is `true`.
+
+  - `use_rsync`: Option to enable/disable rsync backups. Options are `true` or `false`. Default is `false`.
+
+  - `use_rclone`: Option to enable/disable cloud (i.e Google Drive) backups. Options are `true` or `false`. Default is `false`.
+
+  - `cron_time`: How often to backup should run (only when `cron_state` is set to `present`). Options are `reboot`, `yearly`, `annually`, `weekly`, `daily`, or `hourly`. Default is `weekly`.
+
+    - Note: It is not recommended to schedule backups hourly as backing up may take a long time and cause future backup attempts to fail (the backup will not occur while another one is in progress, thanks to backup.lock file being created/removed during this process).
+
+  - `cron_state`: Option to enable/disable automatic backups. Options are `absent` or `present`. Default is `absent`.
+
+    - `absent` will remove any existing backup schedule.
+
+    - `present` will ensure it is always scheduled.
+
+    - Note 1: Whenever this option is changed (i.e. "`absent` -> `present`" or "`present` -> `absent`"), a manual backup (`sudo ansible-playbook cloudbox.yml --tags backup`) must be run once in order to enable or disable the backup schedule.
+
+    - Note 2: This option just allows Cloudbox to schedule the backup for you. You can manually schedule cron (e.g. `sudo crontab -e`) to run backups with `/usr/local/bin/ansible-playbook /home/seed/cloudbox/cloudbox.yml --tags backup` called as root.
+
+  - `pushover_app_token`: Pushover App Token. Enables notifications to be sent when a backup task starts and finishes (requires both the `Pushover App Token` and the `Pushover User Key`). Default is blank.
+
+  - `pushover_user_key`: Pushover User Key. Enables notifications to be sent when a backup task starts and finishes (requires both the `Pushover App Token` and the `Pushover User Key`). Default is blank.
