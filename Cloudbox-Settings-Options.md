@@ -13,7 +13,7 @@
 
 - `domain`: Domain name for the Cloudbox server. If you don't have one, see [[Prerequisites|Prerequisites: Domain Name]].
 
-- `email`: E-mail address.
+- `email`: E-mail address. This parameter is required.
 
   - This will be used to 1) Register the Let's Encrypt SSL certificates, and 2) Receive certificate expiration notices.
 
