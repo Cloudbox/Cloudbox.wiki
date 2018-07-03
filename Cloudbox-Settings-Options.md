@@ -17,7 +17,7 @@
 
   - This email must also be the same one used for your Cloudflare account (i.e. used for Cloudflare authentication along with the API token).
 
-- `cloudflare_api_token`: By filling this out, you will allow Cloudbox to register the subdomains to Cloudflare DNS on your behalf, automatically. By leaving it blank, all Cloudflare related functions will be ignored.
+- `cloudflare_api_token`: Fill in the [[Cloudflare API Token|Prerequisites: Cloudflare]] to have Cloudbox add subdomains on Cloudflare, automatically. Leave it blank, to have all Cloudflare related functions disabled.
 
    - Note: CDN/Proxy will not be turned on by default. However, you may turn them on later (see [[here|Prerequisites: Cloudflare#post-setup]]).
 
