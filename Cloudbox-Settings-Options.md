@@ -57,7 +57,7 @@
 
     - Note: Ensure the path does NOT have a trailing slash (` / `) or else backup will fail (i.e. `/sample/path`, but not `/sample/path/`).
 
-  - `rclone_dest`: Path for cloud backups (e.g. Google Drive). Only the two most recent copies are kept. Default is `google:/Backups`.
+  - `rclone_dest`: Path for cloud backups (e.g. Google Drive). Older backups are stored in the `archived` folder. Default is `google:/Backups`.
 
     - Note: Ensure the path does NOT have a trailing slash (` / `) or else backup "could" fail (i.e. `/sample/path`, but not `/sample/path/`).
 
@@ -77,9 +77,9 @@
 
     - `present` will ensure it is always scheduled.
 
-    - Note 1: Whenever this option is changed (i.e. "`absent` -> `present`" or "`present` -> `absent`"), a manual backup (`sudo ansible-playbook cloudbox.yml --tags backup`) must be run once in order to enable or disable the backup schedule.
+    - Note 1: Whenever this option is changed (e.g. `absent` to `present`; `present` to `absent`), a manual backup (`sudo ansible-playbook cloudbox.yml --tags backup`) must be run once in order to enable or disable the backup schedule.
 
-    - Note 2: This option just allows Cloudbox to schedule the backup for you. You can manually schedule cron (e.g. `sudo crontab -e`) to run backups with `/usr/local/bin/ansible-playbook /home/seed/cloudbox/cloudbox.yml --tags backup` called as root.
+    - Note 2: This option just allows Cloudbox to schedule the backup for you. You can also setup scheduled backups by creating root cron tasks.
 
   - `pushover_app_token`: Pushover App Token. Enables notifications to be sent when a backup task starts and finishes (requires both the `Pushover App Token` and the `Pushover User Key`). Default is blank.
 
