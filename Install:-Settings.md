@@ -81,7 +81,7 @@ _Note: `{{user}}` tells Ansible to fill in the username, automatically. You do n
 
 - `cloudflare_api_token`: By filling this out, you will allow Cloudbox to register the subdomains to Cloudflare DNS on your behalf, automatically. By leaving it blank, all Cloudflare related functions will be ignored.
 
-   - Note: CDN/Proxy will not be turned on by default. However, you may turn them on later (see [here](Prerequisites: Cloudflare#post-setup)
+   - Note: CDN/Proxy will not be turned on by default. However, you may turn them on later (see [[here|Prerequisites: Cloudflare#post-setup]]).
 
 - `nzbget`
 
@@ -103,7 +103,7 @@ _Note: `{{user}}` tells Ansible to fill in the username, automatically. You do n
 
   - `transcodes`: Path of temporary transcoding files. Default is `"/home/{{user}}/transcodes"`.
 
-    - Note: **DO NOT** use /tmp or /dev/shm as a transcode location. On reboots, /tmp and /dev/shm are cleared and this causes docker to recreate the folder as root, causing the plex transcoder to crash. See this comment from a Plex employee: [https://forums.plex.tv/discussion/comment/1502936/#Comment_1502936](https://forums.plex.tv/discussion/comment/1502936/#Comment_1502936).
+    - Note: It is **not** recommended to use `/tmp` or `/dev/shm` as a transcode location because the paths are cleared on reboots, causing docker to create the folder as root and Plex transcoder to crash. Another reason why not to: [https://forums.plex.tv/discussion/comment/1502936/#Comment_1502936](https://forums.plex.tv/discussion/comment/1502936/#Comment_1502936).
 
 - `rclone`:
 
