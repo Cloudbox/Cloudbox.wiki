@@ -107,7 +107,7 @@ _Note: `{{user}}` tells Ansible to fill in the username, automatically. You do n
 
 - `rclone`:
 
-  - `version`: Rclone version. Default listed version is the most currently, stable version. Default is `1.38`.
+  - `version`: Rclone version. Choices are `latest` or version number (e.g. `1.42`). Default is `latest`.
 
 - `backup`:
 
