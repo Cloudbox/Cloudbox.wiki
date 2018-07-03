@@ -15,9 +15,9 @@
 
 - `email`: E-mail address.
 
-  - This email will be used to 1) Register the Let's Encrypt SSL certificates, and 2) Receive certificate expiration notices.
+  - This will be used to 1) Register the Let's Encrypt SSL certificates, and 2) Receive certificate expiration notices.
 
-  - This email must also be the same one used for your Cloudflare account (i.e. used for Cloudflare authentication along with the API token).
+  - This will also be used for Cloudflare authentication (i.e. must match the e-mail address you in your Cloudflare account profile).
 
 - `cloudflare_api_token`: Fill in the [[Cloudflare API Token|Prerequisites: Cloudflare]] to have Cloudbox add subdomains on Cloudflare, automatically. Leave it blank, to have all Cloudflare related functions disabled.
 
