@@ -9,7 +9,7 @@
 
   - Note 1: Password **must** be in alphanumeric characters. No special characters.
 
-  - Note 2: You can leave the password as empty quotes ("") if the account already exists.
+  - Note 2: You can leave the password as empty quotes (`""`) if the account already exists.
 
 - `domain`: Domain name for the Cloudbox server. If you don't have one, see [[Prerequisites|Prerequisites: Domain Name]].
 
@@ -41,7 +41,7 @@
 
   - `transcodes`: Path of temporary transcoding files. Default is `"/home/{{user}}/transcodes"`.
 
-    - Note: It is recommended to **not** use `/tmp` or `/dev/shm` as a transcode location because the paths are cleared on reboots, causing docker to create the folder as root and Plex transcoder to crash. Another reason why not to: [https://forums.plex.tv/discussion/comment/1502936/#Comment_1502936](https://forums.plex.tv/discussion/comment/1502936/#Comment_1502936).
+    - Note: It is recommended to **not** use `/tmp` or `/dev/shm` as a transcode location because the paths are cleared on reboots, causing Docker to create the folder as root and Plex transcoder to crash. Another reason why not to: [https://forums.plex.tv/discussion/comment/1502936/#Comment_1502936](https://forums.plex.tv/discussion/comment/1502936/#Comment_1502936).
 
 - `rclone`:
 
