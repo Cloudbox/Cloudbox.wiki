@@ -59,5 +59,5 @@ backup:
 
 Choose one of the following:
 
-- [[Wiki Page|Cloudbox Settings Options]] 
-
+- [[HTML Page|https://cloudbox.rocks/wiki/settings.html]] (better format)
+- [[Wiki Page|Cloudbox Settings Options]]
