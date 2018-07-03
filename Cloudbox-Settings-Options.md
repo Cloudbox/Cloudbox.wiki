@@ -7,7 +7,7 @@
 
 - `passwd`: Password for the user account. This parameter is required.
 
-  - Note 1: Password **must** be in alphanumeric characters. No special characters.
+  - Note 1: Password **must** be in alphanumeric characters. No special characters are allowed.
 
   - Note 2: You can leave the password as empty quotes (`""`) if the account already exists.
 
