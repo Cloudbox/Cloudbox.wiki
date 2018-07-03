@@ -45,19 +45,19 @@
 
 - `rclone`:
 
-  - `version`: Rclone version. Choices are `latest` or version number (e.g. `1.42`). Default is `latest`.
+  - `version`: Rclone version that is installed by Cloudbox. Choices are `latest` or version number (e.g. `1.42`). Default is `latest`.
 
 - `backup`:
 
-  - `tar_dest`: Path for local backups (.tar). Only the two of the most recent copies are kept. Default is `/home/{{user}}/Backups`.
+  - `tar_dest`: Path for local backups (.tar). Only the most recent backup is kept. Default is `/home/{{user}}/Backups`.
 
     - Note: Ensure the path does NOT have a trailing slash ( / ) or else backup will fail (i.e. `/sample/path`, but not `/sample/path/`).
 
-  - `rsync_dest`: Path for rsync backups (.tar). Only the two of the most recent copies are kept.
+  - `rsync_dest`: Path for rsync backups (.tar). Only the most recent backup is kept.
 
     - Note: Ensure the path does NOT have a trailing slash ( / ) or else backup will fail (i.e. `/sample/path`, but not `/sample/path/`).
 
-  - `rclone_dest`: Path for cloud (i.e Google Drive) backups. Only the two most recent copies are kept. Default is `google:/Backups`.
+  - `rclone_dest`: Path for cloud backups (e.g. Google Drive). Only the two most recent copies are kept. Default is `google:/Backups`.
 
     - Note: Ensure the path does NOT have a trailing slash ( / ) or else backup "could" fail (i.e. `/sample/path`, but not `/sample/path/`).
 
