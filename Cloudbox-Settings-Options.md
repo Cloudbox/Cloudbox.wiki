@@ -15,7 +15,7 @@
 
 - `email`: E-mail address.
 
-  - This email will be used to register the Let's Encrypt SSL certificates and where you will receive certificate expiration notices.
+  - This email will be used to 1) Register the Let's Encrypt SSL certificates, and 2) Receive certificate expiration notices.
 
   - This email must also be the same one used for your Cloudflare account (i.e. used for Cloudflare authentication along with the API token).
 
