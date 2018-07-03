@@ -1,8 +1,4 @@
-_Last updated: Jun 25, 2018._
-
-Note: <br />
-Heavy editing of "Settings" section is in progress. Some things are incomplete or need further explaining.
-Other pages are being made or edited as well.
+_Last updated: Jul 3, 2018._
 
 
 ## Basics ##
