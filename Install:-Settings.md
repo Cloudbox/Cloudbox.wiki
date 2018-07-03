@@ -1,27 +1,3 @@
-## Editing Settings ##
-
-
-1. Go to the Cloudbox folder:
-
-   ```bash
-   cd ~/cloudbox/
-   ```
-
-1. Create a settings from from the default one:
-
-   ```bash
-   cp settings.yml.default settings.yml
-   ```
-   _Note: Only do this if a settings.yml doesn't exist._
-
-1. Open the file in nano:
-
-   ```bash
-   nano settings.yml
-   ```
-
-1. When done editing, save the file: <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
-
 
 ##  Overview of Settings ##
 
@@ -61,3 +37,29 @@ Choose one of the following:
 
 - [[HTML Page|https://cloudbox.rocks/wiki/settings.html]] (better format)
 - [[Wiki Page|Cloudbox Settings Options]]
+
+
+## Editing Settings ##
+
+
+1. Go to the Cloudbox folder:
+
+   ```bash
+   cd ~/cloudbox/
+   ```
+
+1. Create a settings from from the default one:
+
+   ```bash
+   cp settings.yml.default settings.yml
+   ```
+   _Note: Only do this if a settings.yml doesn't exist._
+
+1. Open the file in nano:
+
+   ```bash
+   nano settings.yml
+   ```
+
+1. When done editing, save the file: <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
+
