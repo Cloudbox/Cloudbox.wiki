@@ -1,6 +1,7 @@
 
-_Note: `{{user}}` tells Ansible to fill in the username, automatically. You do not need to fill in your username._
+Note: {{user}} tells Ansible to fill in the username, automatically. You do not need to fill in your username.
 
+---
 
 - `user`: User account for the server. If user account with this name does not already exist, it will be created for you. Default is `seed`. This parameter is required.
 
@@ -30,7 +31,7 @@ _Note: `{{user}}` tells Ansible to fill in the username, automatically. You do n
 
 - `plex`:
 
-  - `tag`: Options are `public`, `beta`, or [[version tag|https://hub.docker.com/r/plexinc/pms-docker/tags/]]. Default is `public`.
+  - `tag`: Options are `public`, `beta`, or [[version tag|https://hub.docker.com/r/plexinc/pms-docker/tags/]](e.g. `"1.12.3.4973-215c28d86"`). Default is `public`.
 
     - Note 1: Use `beta` only if you have an active [Plex Pass](https://www.plex.tv/features/plex-pass/).
 
