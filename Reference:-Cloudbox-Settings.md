@@ -1,2 +1,2 @@
 
-- [[Wiki Page|Cloudbox Settings - Wiki]]
+- [[Wiki Page|Cloudbox Settings Options]] 
