@@ -33,7 +33,7 @@
 
 - `plex`:
 
-  - `tag`: Options are `public`, `beta`, or [[version tag|https://hub.docker.com/r/plexinc/pms-docker/tags/]] (e.g. `"1.12.3.4973-215c28d86"`). Default is `public`.
+  - `tag`: Determines what version of Plex to install. Options are `public`, `beta`, or [[version tag|https://hub.docker.com/r/plexinc/pms-docker/tags/]] (e.g. `"1.12.3.4973-215c28d86"`). Default is `public`.
 
     - Note 1: Use `beta` only if you have an active [Plex Pass](https://www.plex.tv/features/plex-pass/).
 
