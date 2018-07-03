@@ -11,7 +11,7 @@
 
   - Note 2: You can leave the password as empty quotes (`""`) if the account already exists.
 
-- `domain`: Domain name for the Cloudbox server. If you don't have one, see [[Prerequisites|Prerequisites: Domain Name]].
+- `domain`: Domain name for the Cloudbox server. If you don't have one, see [[here|Prerequisites: Domain Name]].
 
 - `email`: E-mail address. This parameter is required.
 
