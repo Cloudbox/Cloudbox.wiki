@@ -81,7 +81,7 @@ _Note: `{{user}}` tells Ansible to fill in the username, automatically. You do n
 
 - `cloudflare_api_token`: By filling this out, you will allow Cloudbox to register the subdomains to Cloudflare DNS on your behalf, automatically. By leaving it blank, all Cloudflare related functions will be ignored.
 
-   - Note: CDN/Proxy will not be turned on by default. However, you may turn them on later.
+   - Note: CDN/Proxy will not be turned on by default. However, you may turn them on later (see [here](Prerequisites: Cloudflare#post-setup)
 
 - `nzbget`
 
