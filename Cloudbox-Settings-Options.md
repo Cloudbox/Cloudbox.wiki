@@ -9,6 +9,8 @@
 
   - Note 1: Password **must** be in alphanumeric characters. No special characters.
 
+  - Note 2: You can leave the password as empty quotes ("") if the account already exists.
+
 - `domain`: Domain name for the Cloudbox server. If you don't have one, see [[Prerequisites|Prerequisites: Domain Name]].
 
 - `email`: E-mail address.
