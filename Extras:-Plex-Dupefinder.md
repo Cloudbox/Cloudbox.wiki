@@ -17,7 +17,7 @@ The scoring is based on: non-configurable and configurable parameters.
 ---
 # Demo
 
-[![asciicast](https://asciinema.org/a/180157.png)](https://asciinema.org/a/180157)
+[![asciicast](https://asciinema.org/a/180157.png)](https://asciinema.org/a/180157?cols=180&rows=50)
 
 
 # First Time Setup
