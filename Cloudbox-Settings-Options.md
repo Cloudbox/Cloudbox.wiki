@@ -49,7 +49,7 @@
 
 - `backup`:
 
-  - `tar_dest`: Path for local backups (.tar). Only the two of the most recent copies are kept. Default is `"/home/{{user}}/Backups"`.
+  - `tar_dest`: Path for local backups (.tar). Only the two of the most recent copies are kept. Default is `/home/{{user}}/Backups`.
 
     - Note: Ensure the path does NOT have a trailing slash ( / ) or else backup will fail (i.e. `/sample/path`, not `/sample/path/`).
 
