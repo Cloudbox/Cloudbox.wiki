@@ -57,8 +57,7 @@ backup:
 
 ##  Options in Settings
 
-To see the information below in a nice-looking table, click [[here|https://pste.eu/p/4Ycx.html]]. (not working right now)
-
+Choose one of the following:
 
 - [[Wiki Page|Cloudbox Settings Options]] 
 
