@@ -3,7 +3,7 @@
 
 ---
 
-- `user`: User account for the server. If user account with this name does not already exist, it will be created for you. Default is `seed`. This parameter is required.
+- `user`: User account for the server. If user account with this name does not already exist, it will be created during install. Default is `seed`. This parameter is required.
 
 - `passwd`: Password for the user account. This parameter is required.
 
