@@ -61,4 +61,3 @@ Choose one of the following:
 
 - [[Wiki Page|Cloudbox Settings Options]] 
 
----
