@@ -148,7 +148,7 @@ Copy the app (e.g.  `.app` in MacOS, `.exe` in Windows) to your desktop or the a
 
 # Docker
 
-You can also use the Docker image to create binaries for you and transfer the apps to your PC.
+You can also use the Docker image to create Nativefier binaries.
 
 ### Docker Run Command
 
