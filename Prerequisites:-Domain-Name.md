@@ -11,7 +11,7 @@ _Note: Free domain name providers, such as Freenom, do not support wildcard DNS 
 
 # 2. DNS Setup
 
-Pick one of the setups below. This will on whether you meet certain criteria, as listed under the "Notes".
+Pick one of the setups below. This will on whether you meet certain criteria, as listed under the "Notes" section.
 
 ## i. Wildcard DNS Setup
 
