@@ -12,7 +12,7 @@ _Note: Make sure the Cloudflare API Key is filled in [[settings.yml|Install: Set
 
 
 
-## Default CB Install
+## Cloudbox Install Type
 
 ### Allows Wildcards
 
@@ -22,7 +22,7 @@ You don't need to do anything.
 
 You will need to add the subdomain via your domain's DNS provider's website.
 
-## Mediabox/Feederbox
+## Mediabox / Feederbox Install Type
 
 You will need to add the subdomain via your domain's DNS provider's website.
 
