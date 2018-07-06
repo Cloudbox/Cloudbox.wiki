@@ -13,7 +13,7 @@ _Note: Free domain name providers, such as Freenom, do not support wildcard DNS 
 
 Pick one of the setups below. This will on whether you meet certain criteria, as listed under the "Notes".
 
-## A. Wildcard DNS Setup
+## i. Wildcard DNS Setup
 
 **Notes:**
 
@@ -41,7 +41,7 @@ Namecheap > Domain List > Manage > Advanced DNS > Add New Record > A Record > `*
 
 </details>
 
-## B. Non-Wildcard DNS Setup
+## ii. Non-Wildcard DNS Setup
 
 **Notes:**
 
