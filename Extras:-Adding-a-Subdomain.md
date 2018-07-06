@@ -26,4 +26,4 @@ You will need to add the subdomain via your domain's DNS provider's website.
 
 You will need to add the subdomain via your domain's DNS provider's website.
 
-Make sure you use the correct IP address (Mediabox or Feederbox).
+Make sure you use the correct IP address (Mediabox IP or Feederbox IP).
