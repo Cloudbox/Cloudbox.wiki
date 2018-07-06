@@ -203,6 +203,8 @@ If this occurs, simply rerun the backup again. You may need to start up the dock
 
 **Update:** The role takes care of this now - just reinstall NZBHydra.
 
+---
+
 
 NZBHydra v1 Suitarr to NZBHydra v1 LSIO Transition:
 
