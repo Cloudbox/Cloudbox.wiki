@@ -49,7 +49,7 @@ If you would like to have custom libraries in Plex, you may do so with this guid
 
 ### Example 
 
-Here is a simplified version of my library setup, which is based on Scenario 1.
+Here is a simplified version of my library setup, which is based on [Scenario 1](#scenario-1).
 
  ```
  Media
