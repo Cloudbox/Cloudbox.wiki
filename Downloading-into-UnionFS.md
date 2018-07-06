@@ -1,4 +1,4 @@
-This page will show you how setup Cloudbox so that it downloads into UnionFS and allows for instant moves between downloads and media folders. 
+This page will show you how setup Cloudbox so that it downloads into UnionFS and allows for instant moves from downloads to media folder. 
 
 The reason this is not done by default, are due to stability issues with using UnionFS with such intensive tasks, such as, the warnings mentioned on this page. 
 
