@@ -3,7 +3,6 @@
 
 ## Basics ##
 1. [[Introduction|Basics: Introduction]]
-1. How to use the wiki / find information... (coming soon).
 1. [[Cloudbox Install Types|Basics: Cloudbox Install Types]]
 1. [[Cloudbox Paths|Basics: Cloudbox Paths]]
 1. [[Accessing Cloudbox Apps|Basics: Accessing Cloudbox Apps]]
