@@ -21,7 +21,7 @@
 
 - `cloudflare_api_token`: [[Cloudflare API Token|Prerequisites: Cloudflare]]. Fill this in to have Cloudbox add subdomains on Cloudflare, automatically; leave it blank, to have all Cloudflare related functions disabled. Default is blank.
 
-   - Note: CDN/Proxy will not be turned on by default. However, you may turn them on later (see [[here|Prerequisites: Cloudflare#post-setup]]).
+   - Note: CDN (i.e. proxy) will not be turned on, by default, but you may turn them on later (see [[here|Prerequisites: Cloudflare#post-setup]]).
 
 - `nzbget`
 
