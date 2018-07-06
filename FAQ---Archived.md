@@ -110,6 +110,11 @@ Retry install.
 
 ## Error: File changed as we read it
 
+**Update: File changes are now ignored during the tar creation task.**
+
+---
+
+
 When backup occurs, it shut's down all running Docker containers and apps. If you were to start them before backup completed and something was modified within the /opt folder, you'd get a message like this:
 
 ```
