@@ -1,4 +1,4 @@
-Full list of paths.
+List of paths.
 
 | Apps               | Path                   |
 |:------------------ |:---------------------- |
