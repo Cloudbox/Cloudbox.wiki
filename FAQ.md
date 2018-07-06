@@ -679,6 +679,13 @@ docker logs -f nginx-proxy
 ```
 
 
+If nothing pops out, check the logs for the docker container:
+
+```
+docker logs -f nzbget
+```
+
+See if it failed to start, terminated with a kill command, or misc errors.
 
 
 # Rclone
