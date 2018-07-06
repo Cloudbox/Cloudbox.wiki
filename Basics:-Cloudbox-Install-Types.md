@@ -2,7 +2,7 @@
 |:---------------------------------------------------------------------------------------------------------- |:-----------:|:-----------:|:-----------:|:-----------:|
 | System Tweaks                                                                                              | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
 | [Cloudbox MOTD](https://github.com/Cloudbox/cloudbox_motd)                                                 | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
-| Common Tools                                                                                               | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
+| Common Tools and Tasks                                                                                     | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
 | [UnionFS](http://manpages.ubuntu.com/manpages/trusty/man8/unionfs-fuse.8.html)                             | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
 | [Docker](https://www.docker.com/community-edition)                                                         | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
 | [Plexdrive](https://github.com/dweidenfeld/plexdrive)                                                      | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
