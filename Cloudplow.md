@@ -8,7 +8,7 @@
 <!-- /TOC -->
 
 
-## Intro
+# Intro
 
 [Cloudplow](https://github.com/l3uddz/cloudplow) (CP) is a script by [l3uddz](https://github.com/l3uddz) that has three main components. 
 
@@ -19,7 +19,7 @@
   - Automatic remote syncer: Sync between two different Rclone remotes using Scaleway Instances (with support for other VM/server providers in the future). With support for multiple remote/folder pairings. With support for multiple syncers (i.e. remote/remote pairings).
 
 
-### Remote Uploader Function
+## Remote Uploader Function
 
 As setup for Cloudbox, Cloudplow uploads all the content in `/mnt/local/Media/` (see [[Paths|Basics: Cloudbox Paths#clouplow]]) to your cloud storage provider (e.g. Google Drive), after the folder reaches a `200` GB size threshold, when checked every `30` minutes.
 
@@ -37,7 +37,7 @@ _Note: The keywords or phrases that are monitored during Rclone tasks (that will
 
 
 
-### UnionFS Cleaner Function
+## UnionFS Cleaner Function
 
 On top of uploading your media files to the cloud storage, Cloudplow also functions as a UnionFS whiteout cleaner (i.e. `*_HIDDEN~` files).
 
@@ -57,9 +57,9 @@ To resolve this, on the next upload task (i.e. when size threshold is reached on
 
 
 
-## Config
+# Config
 
-### Location
+## Location
 
 ```
 /opt/cloudplow/config.json
@@ -73,7 +73,7 @@ See [[Config: Cloudplow]]
 
 
 
-### Modify Upload Threshold and Interval
+## Modify Upload Threshold and Interval
 
 ```json
     "uploader": {
@@ -101,7 +101,7 @@ _Note: Must not be less than 2 GB._
 
 
 
-### Plex Integration 
+## Plex Integration 
 
 Cloudplow can throttle Rclone uploads during active, playing Plex streams (paused streams are ignored).
 
@@ -144,16 +144,16 @@ Cloudplow can throttle Rclone uploads during active, playing Plex streams (pause
   - Format: `"STREAM COUNT": "THROTTLED UPLOAD SPEED",`
 
 
-### Pushover Notifications
+## Pushover Notifications
 
 See [[here|Pushover#cloudplow]].
 
-## CLI
+# CLI
 
 
 You can run a manual Cloudplow task from anywhere by just using the `cloudplow` command. 
 
-### Manual Clean
+## Manual Clean
 
 To clean the hidden files and remove deleted files from the cloud:
 
@@ -161,7 +161,7 @@ To clean the hidden files and remove deleted files from the cloud:
 cloudplow clean
 ```
 
-### Manual Upload
+## Manual Upload
 
 To start uploading right away, regardless of what the folder size is: 
 
