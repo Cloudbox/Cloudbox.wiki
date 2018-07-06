@@ -63,11 +63,11 @@ You will need to create A Records for all Cloudbox subdomains.
   | A Record | plexpy       | _Cloudbox IP Address_   | 300 |
   | A Record | plexrequests | _Cloudbox IP Address_   | 300 |
   | A Record | jackett      | _Cloudbox IP Address_   | 300 |
-  | A Record | nzbhydra2    | _Cloudbox IP Address_   | 300 |
   | A Record | radarr       | _Cloudbox IP Address_   | 300 |
   | A Record | sonarr       | _Cloudbox IP Address_   | 300 |
   | A Record | rutorrent    | _Cloudbox IP Address_   | 300 |
   | A Record | nzbget       | _Cloudbox IP Address_   | 300 |
+  | A Record | nzbhydra2    | _Cloudbox IP Address_   | 300 |
   | A Record | organizr     | _Cloudbox IP Address_   | 300 |
   | A Record | portainer    | _Cloudbox IP Address_   | 300 |
 
