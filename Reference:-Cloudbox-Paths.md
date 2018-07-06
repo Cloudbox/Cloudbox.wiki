@@ -9,7 +9,7 @@ Full list of paths.
 | Radarr             | `/opt/radarr/`         |
 | NZBGet             | `/opt/nzbget/`         |
 | Rutorrent/rTorrent | `/opt/rutorrent/`      |
-| NZB Hydra          | `/opt/nzbhydra/`       |
+| NZBHydra2          | `/opt/nzbhydra2/`      |
 | Jackett            | `/opt/jackett/`        |
 | Portainer          | `/opt/portainer/`      |
 | Organizr           | `/opt/organizr/`       |
