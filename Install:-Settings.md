@@ -48,7 +48,7 @@ Choose one of the following:
    cd ~/cloudbox/
    ```
 
-1. Create a settings from from the default one:
+1. Create a settings.yml from the default one:
 
    ```bash
    cp settings.yml.default settings.yml
