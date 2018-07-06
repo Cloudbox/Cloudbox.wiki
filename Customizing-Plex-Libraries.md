@@ -126,7 +126,7 @@ In our example, this will be: `/data/Movies/3D`, `/data/Movies/4K`, `/data/Movie
 
 ### 4. Modify Plex Autoscan Config
 
-_Note: If you have a separate Plex and Feeder setup, this will be done on the server where Plex is installed._
+_Note: If you have a Mediabox / Feederbox setup, this will be done on the Mediabox._
 
 1. On the server's shell, run the following command:
 
@@ -185,7 +185,7 @@ _Note: Do not modify `SERVER_PATH_MAPPINGS` as this does not require any changes
 
 ### 5. Modify Cloudplow Config
 
-_Note: If you have a separate Plex and Feeder setup, this will be done on the server where Feederbox is setup._
+_Note: If you have a Mediabox / Feederbox setup, this will be done on the Feederbox._
 
 1. On the server's shell, run the following command:
 
@@ -266,7 +266,7 @@ In our example, this will be: `/data/Movies-3D`, `/data/Movies-4K`, `/data/Movie
 
 ### 4. Modify Plex Autoscan Config
 
-_Note: If you have a separate Plex and Feeder setup, this will be done on the server where Plex is installed._
+_Note: If you have a Mediabox / Feederbox, this will be done on the Mediabox._
 
 1. On the server's shell, run the following command:
 
@@ -363,7 +363,7 @@ _Note: If you have a separate Plex and Feeder setup, this will be done on the se
 
 ### 5. Modify Cloudplow Config
 
-_Note: If you have a separate Plex and Feeder setup, this will be done on the server where Feederbox is setup._
+_Note: If you have a Mediabox / Feederbox, this will be done on the Feederbox._
 
 1. On the server's shell, run the following command:
 
