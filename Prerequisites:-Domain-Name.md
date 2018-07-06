@@ -1,22 +1,74 @@
-You will need a paid domain name as Cloudbox apps are accessed via https://appname._yourdomain.com_ (see [[Basics: Accessing Cloudbox Apps]]).
- 	 
+Cloudbox apps are accessed via https://appname._yourdomain.com_ (see [[Basics: Accessing Cloudbox Apps]]). The steps below will help you set up a domain and DNS settings for use with Cloudbox.
+
+# 1. Domain Provider
+
+Get a domain name from any domain name registry (e.g. [Namecheap](https://Namecheap.com), [Godaddy](https://Godaddy.com), [Namesilo](https://Namesilo.com), etc).
+
+If you already have one, you may skip this step.
+
 _Note: Free domain name providers, such as Freenom, do not support wildcard DNS settings, and paid domain names can be had for less than a dollar per year (see promo deals on various sites)._
 
-## Basic Setup
 
-1. Get a domain name from any domain name registry (e.g. [Namecheap](https://Namecheap.com), [Godaddy](https://Godaddy.com), [Namesilo](https://Namesilo.com), etc).
+# 2. DNS Setup
 
-2. Created an A Record for your subdomains with `*` for host and set the value to your server IP address.
+Pick one of the setups below. This will on whether you meet certain criteria, as listed under the "Notes".
+
+## A. Wildcard DNS Setup
+
+**Notes:**
+
+ - For DNS providers that allow wildcards.
+
+ - For [[Cloudbox install type|Basics: Cloudbox Install Types]].
+
+ - For [[Cloudflare|Prerequisites: Cloudflare]] users.
+
+**Steps:**
+
+
+- Created an A Record for your subdomains with `*` for host and set the value to your server IP address.
 
    | **Type** | **Host** | **Value**           | **TTL**   |
    |:-------- |:-------- |:------------------- |:--------- |
    | A Record | *        | _Server IP Address_ | 300       |
 
-## Mediabox/Feederbox Box Setup 
+## B. Non-Wildcard DNS Setup
 
-- For non Cloudflare users, you will need to create A Records for both IP addresses (Plex and Feeder box) and set them to their respective subdomains. 
+**Notes:**
 
-  **Mediabox**
+ - For DNS providers that do not allow wildcards.
+
+ - For [[Mediabox / Feederbox  install types|Basics: Cloudbox Install Types]].
+
+ - For non-[[Cloudflare|Prerequisites: Cloudflare]] users.
+
+
+### Cloudbox Install Type
+
+You will need to create A Records for all Cloudbox subdomains. 
+
+
+  | **Type** | **Host**     | **Value**               | **TTL**   |
+  |:-------- |:------------ |:----------------------- |:--------- |
+  | A Record | plex         | _Cloudbox IP Address_   | 300 |
+  | A Record | plexpy       | _Cloudbox IP Address_   | 300 |
+  | A Record | plexrequests | _Cloudbox IP Address_   | 300 |
+  | A Record | jackett      | _Cloudbox IP Address_   | 300 |
+  | A Record | nzbhydra2    | _Cloudbox IP Address_   | 300 |
+  | A Record | radarr       | _Cloudbox IP Address_   | 300 |
+  | A Record | sonarr       | _Cloudbox IP Address_   | 300 |
+  | A Record | rutorrent    | _Cloudbox IP Address_   | 300 |
+  | A Record | nzbget       | _Cloudbox IP Address_   | 300 |
+  | A Record | organizr     | _Cloudbox IP Address_   | 300 |
+  | A Record | portainer    | _Cloudbox IP Address_   | 300 |
+
+
+### Mediabox / Feederbox Install Type
+
+You will need to create A Records for both IP addresses (Media and Feeder boxes) and set them to their respective subdomains. 
+
+
+#### Mediabox
 
   | **Type** | **Host**     | **Value**               | **TTL**   |
   |:-------- |:------------ |:----------------------- |:--------- |
@@ -24,7 +76,7 @@ _Note: Free domain name providers, such as Freenom, do not support wildcard DNS 
   | A Record | plexpy       | _Mediabox IP Address_  | 300 |
   | A Record | plexrequests | _Mediabox IP Address_  | 300 |
 
-  **Feederbox**
+#### Feederbox
 
   | **Type** | **Host**     | **Value**               | **TTL**   |
   |:-------- |:------------ |:----------------------- |:--------- |
