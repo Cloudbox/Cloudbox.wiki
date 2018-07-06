@@ -690,6 +690,16 @@ If the Suitarr docker image has been updated (e.g. Cloudbox update) and now you 
   See if it failed to start, terminated with a kill command, or misc errors.
 
 
+- See if you can load it up via ngrok tunnelling, 
+
+  ```
+  ngrok http PORTNUMBER
+  ```
+
+  Visit the ngrok.io url it generates. 
+
+- Make sure you PC's DNS is updated.
+
 
 # Rclone
 
