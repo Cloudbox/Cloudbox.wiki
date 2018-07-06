@@ -30,7 +30,7 @@ Default Paths:
 
 
 
-If you would like to have custom libraries in Plex, you may do so with this guide. But regardless of what scenario you choose below, the media folders will always be located within the `Media/` folder (`/Media/` in Google Drive and `/mnt/unionfs/Media/` on the server).
+If you would like to have custom libraries in Plex, you may do so with this guide. But regardless of what scenario you choose below, the media folders will always be located within the `Media/` folder (`/Media/` on Google Drive and `/mnt/unionfs/Media/` on the server).
 
 
 
