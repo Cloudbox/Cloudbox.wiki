@@ -13,6 +13,8 @@
 
 ## Intro
 
+### Basics
+
 In the default Cloudbox install, there only two main Plex libraries: one for Movies and one for TV Shows. With the idea that all movies are to be placed within the `/Media/Movies` folder in Google Drive.
 
 
@@ -34,6 +36,10 @@ If you would like to have custom libraries in Plex, you may do so with this guid
 
 
 
+
+
+### Example 
+
 > For those that that are interested, here is a generalized version of my library setup, which is based on Scenario 1.
 >
 > ```
@@ -51,6 +57,17 @@ If you would like to have custom libraries in Plex, you may do so with this guid
 >
 > "Movies/Movies" is my main movies folder (mostly Hollywood films and a few misc foreign ones). <br />
 > "Movies/Movies-Kids" folder is for family rated, animated films.
+
+<br />
+
+
+### Picking the Scenarios:
+
+- Adding folders under the `Media/TV/` or `Media/Movies/` (i.e. the standard paths -> [Scenario 1](#scenario-1). 
+
+- Adding folders directly under the `Media` path -> [Scenario 2](#scenario-2). 
+
+
 
 <br />
 
