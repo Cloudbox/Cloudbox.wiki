@@ -49,8 +49,6 @@ Namecheap > Domain List > Manage > Advanced DNS > Add New Record > A Record > `*
 
  - For [[Mediabox / Feederbox  install types|Basics: Cloudbox Install Types]].
 
- - For non-[[Cloudflare|Prerequisites: Cloudflare]] users.
-
 
 ### Cloudbox Install Type
 
