@@ -32,44 +32,48 @@ Default Paths:
 
 If you would like to have custom libraries in Plex, you may do so with this guide. But regardless of what scenario you choose below, the content will always be located within `/Media` folder in Google Drive (i.e. `/mnt/unionfs/Media` on the server).
 
-<br />
 
 
 
 
 
-### Example 
-
-> For those that that are interested, here is a generalized version of my library setup, which is based on Scenario 1.
->
-> ```
-> Media
-> ├── Movies
-> │   ├── Movies
-> │   ├── Movies-4K
-> │   ├── Movies-Anime
-> │   └── Movies-Kids
-> ├── Music
-> └── TV
->     ├── TV
->     └── TV-4K
-> ```
->
-> "Movies/Movies" is my main movies folder (mostly Hollywood films and a few misc foreign ones). <br />
-> "Movies/Movies-Kids" folder is for family rated, animated films.
-
-<br />
 
 
-### Picking the Scenarios:
+### Scenarios
 
-- Adding folders under the `Media/TV/` or `Media/Movies/` (i.e. the standard paths -> [Scenario 1](#scenario-1). 
+- Adding folders under the `Media/TV/` or `Media/Movies/` (i.e. the standard paths) -> [Scenario 1](#scenario-1). 
 
 - Adding folders directly under the `Media` path -> [Scenario 2](#scenario-2). 
 
 
 
-<br />
+### Example 
+
+Here is a simplified version of my library setup, which is based on Scenario 1.
+
+ ```
+ Media
+ ├── Movies
+ │   ├── Movies
+ │   ├── Movies-4K
+ │   ├── Movies-Anime
+ │   └── Movies-Kids
+ ├── Music
+ └── TV
+     ├── TV
+     └── TV-4K
+ ```
+
+- "Movies/Movies" is my main movies folder (mostly Hollywood films and a few misc foreign ones). <br />
+- "Movies/Movies-Kids" folder is for family rated, animated films.
+- "Movies/Movies-Anime" folder is for Japanese, animated films.
+- Both Kids and Anime libraries are generated dynamically via PlexLibrary addon.
+
+
+
+
+
+
 
 ## Scenario 1
 
