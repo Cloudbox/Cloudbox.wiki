@@ -664,28 +664,31 @@ If the Suitarr docker image has been updated (e.g. Cloudbox update) and now you 
 
 ## Error 503
 
-Check letsencrypt logs:
+- Check letsencrypt logs:
 
-```
-docker logs -f letsencrypt
-```
-
-
-Check nginx-proxy logs:
+  ```
+  docker logs -f letsencrypt
+  ```
 
 
-```
-docker logs -f nginx-proxy
-```
+- Check nginx-proxy logs:
 
 
-If nothing pops out, check the logs for the docker container:
+  ```
+  docker logs -f nginx-proxy
+  ```
 
-```
-docker logs -f nzbget
-```
+- If you see `ERR_TOO_MANY_REDIRECTS`, disable Cloudflare CDN/Proxy.
 
-See if it failed to start, terminated with a kill command, or misc errors.
+
+- If nothing pops out, check the logs for the docker container:
+
+  ```
+  docker logs -f nzbget
+  ```
+
+  See if it failed to start, terminated with a kill command, or misc errors.
+
 
 
 # Rclone
