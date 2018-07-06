@@ -41,9 +41,9 @@ If you would like to have custom libraries in Plex, you may do so with this guid
 
 ### Scenarios
 
-- Adding libraries (i.e. folders) under `Media/Movies/` (or `Media/TV/`) (i.e. the standard paths) &rightarrow; [Scenario 1](#scenario-1). 
+- Adding folders (i.e. libraries) directly under `Media/Movies/` (or `Media/TV/`) (i.e. the standard paths) &rightarrow; [Scenario 1](#scenario-1). 
 
-- Adding libraries (i.e. folders) directly under `Media/` &rightarrow; [Scenario 2](#scenario-2). 
+- Adding folders (i.e. libraries) directly under `Media/` &rightarrow; [Scenario 2](#scenario-2). 
 
 
 
