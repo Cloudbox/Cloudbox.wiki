@@ -144,6 +144,10 @@ Cloudplow can throttle Rclone uploads during active, playing Plex streams (pause
   - Format: `"STREAM COUNT": "THROTTLED UPLOAD SPEED",`
 
 
+### Pushover Notifications
+
+See [[here|Pushover#cloudplow]].
+
 ## CLI
 
 
