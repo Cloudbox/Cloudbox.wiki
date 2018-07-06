@@ -74,7 +74,7 @@
 
 1. Click "SAVE CHANGES".
 
-    ![](https://i.imgur.com/gW5fH8G.png)
+    ![](https://i.imgur.com/g6RxFdF.jpg)
 
 
 ### Network
