@@ -9,7 +9,7 @@
 
 
 ## Prerequisites ##
-1. [[Assumptions|Prerequisites: Assumptions]]
+1. [[Presumptions|Prerequisites: Assumptions]]
 1. [[Server|Prerequisites: Server]]
 1. [[Domain Name|Prerequisites: Domain Name]]
 1. [[Cloudflare|Prerequisites: Cloudflare]] (optional, but recommended)
