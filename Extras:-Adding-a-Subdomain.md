@@ -3,7 +3,10 @@ Setup instructions are separated based on the DNS Provider you use.
 
 # Cloudflare
 
-Cloudbox will automatically set the subdomain in Cloudflare (as long as the e-mail address and Cloudflare API Key are filled in [[settings.yml|Install: Settings]]).
+Cloudbox will automatically set the subdomain on Cloudflare.
+
+
+_Note: Make sure the Cloudflare API Key is filled in [[settings.yml|Install: Settings]]) and the e-mail address matches the one you have in your account profile._ 
 
 # Other Domain Hosting Sites
 
