@@ -58,6 +58,8 @@ u'tmux', u'apache2-utils']) => {"changed": false, "item": ["unrar", "unzip",
 
 **Update: Fixed with [[Dependencies Installer Script|Install: Dependencies#1-install-dependencies]]**
 
+---
+
 Example:
 ```
 An exception occurred during task execution. To see the full traceback, use -vvv. The error was: AttributeError: 'module' object has no attribute 'Cryptography_HAS_SSL_ST'
@@ -132,6 +134,8 @@ If this occurs, simply rerun the backup again. You may need to start up the dock
 
 **Update: This has been added to Cloudbox as default config. Just [[update Cloudbox|Updating Cloudbox]] and [[reinstall nginx proxy|Updating Cloudbox Apps]]**
 
+---
+
 ~~_A recent update to Plex AND/OR nginx-proxy has resulted in an issue where Plex decides to try and load item posters from http via port 443. This behavior is limited to Android clients, as iOS and Web clients work perfectly fine. It is unsure which piece of software is at fault here, be it nginx-proxy or most likely Plex. However, a temporary fix is provided below._~~
 
 
@@ -170,6 +174,8 @@ If this occurs, simply rerun the backup again. You may need to start up the dock
 ## Update WebTools
 
 **Update: Now auto-updated with the Plex role.**
+
+---
 
 
 1. Remove your current WebTools.bundle folder.
