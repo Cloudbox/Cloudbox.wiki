@@ -1,4 +1,4 @@
-| What's Installed                                                                                           |   `core`    | `cloudbox`  | `mediabox`  | `feederbox` |
+|                                                                                            |   `core`    | `cloudbox`  | `mediabox`  | `feederbox` |
 |:---------------------------------------------------------------------------------------------------------- |:-----------:|:-----------:|:-----------:|:-----------:|
 | System Tweaks                                                                                              | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
 | [Cloudbox MOTD](https://github.com/Cloudbox/cloudbox_motd)                                                 | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
