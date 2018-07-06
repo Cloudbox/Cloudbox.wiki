@@ -54,7 +54,8 @@
 - [Sonarr / Radarr](#sonarr-radarr)
 	- [Importing your previous Sonarr and Radarr database.](#importing-your-previous-sonarr-or-radarr-database)
 - [ruTorrent](#rutorrent)
-	- [To change your ruTorrent password after installation](#to-change-your-rutorrent-password-after-installation)
+  - [Change ruTorrent password after installation](#change-rutorrent-password-after-installation)
+  - [Change ruTorrent download path after installation](#change-rutorrent-download-path-after-installation)
 - [Nextcloud](#nextcloud)
 	- [Backup/Restore DB](#backuprestore-db)
 - [Misc](#misc)
@@ -1034,7 +1035,7 @@ Cloudbox uses Sonarr's develop branch and Radarr's nightly branch during install
 
 
 
-## To change your ruTorrent password after installation
+## Change ruTorrent password after installation
 
 
 - To change the password for the current ruTorrent container:
@@ -1053,6 +1054,26 @@ Cloudbox uses Sonarr's develop branch and Radarr's nightly branch during install
 
   * Start the container: `docker start rutorrent`
 
+
+## Change ruTorrent download path after installation
+
+1. Edit the rtorrent.rc file:
+
+   ```
+   /opt/rutorrent/rtorrent/rtorrent.rc
+   ```
+
+2. Replace the following line:
+
+   ```
+   directory = /downloads/rutorrent
+   ```
+
+3. Restart ruTorrent Docker container:
+
+   ```
+   docker restart rutorrent
+   ```
 
 # Nextcloud
 
