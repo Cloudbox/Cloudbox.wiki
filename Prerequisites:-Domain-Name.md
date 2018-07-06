@@ -32,6 +32,15 @@ Pick one of the setups below. This will on whether you meet certain criteria, as
    |:-------- |:-------- |:------------------- |:--------- |
    | A Record | *        | _Server IP Address_ | 300       |
 
+
+<details><summary>Example</summary>
+
+Namecheap > Domain List > Manage > Advanced DNS > Add New Record > A Record > `*` for Host > Server IP for Value.
+
+   ![](http://i.imgur.com/I7h5jSs.png)
+
+</details>
+
 ## B. Non-Wildcard DNS Setup
 
 **Notes:**
@@ -90,14 +99,4 @@ You will need to create A Records for both IP addresses (Media and Feeder boxes)
   | A Record | portainer    | _Feederbox IP Address_ | 300 |
 
 
-- For Cloudflare users, you can leave a single A Record with a wildcard, like the table in [Basic Setup](#basic-setup). 
-
-## Example(s)
-
-
-### Namecheap 
-
-Domain List > Manage > Advanced DNS > Add New Record > A Record > `*` for Host > Server IP for Value.
-
-   ![](http://i.imgur.com/I7h5jSs.png)
 
