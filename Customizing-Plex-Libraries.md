@@ -193,7 +193,7 @@ _Note: If you have a separate Plex and Feeder setup, this will be done on the se
     nano /opt/cloudplow/config.json
     ```
 
-1. Set the following for `rclone_empty_dir_depth`:
+1. Set the following for `remove_empty_dir_depth`:
 
    ```json
    "remove_empty_dir_depth": 2,
@@ -371,7 +371,7 @@ _Note: If you have a separate Plex and Feeder setup, this will be done on the se
     nano /opt/cloudplow/config.json
     ```
 
-1. Set the following for `rclone_empty_dir_depth`:
+1. Set the following for `remove_empty_dir_depth`:
 
    ```json
    "remove_empty_dir_depth": 1,
