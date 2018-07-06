@@ -30,7 +30,7 @@ Default Paths:
 
 
 
-If you would like to have custom libraries in Plex, you may do so with this guide. But regardless of what scenario you choose below, the content will always be located within `/Media` folder in Google Drive (i.e. `/mnt/unionfs/Media` on the server).
+If you would like to have custom libraries in Plex, you may do so with this guide. But regardless of what scenario you choose below, the media folders will always be located within the `Media/` folder (`/Media/` in Google Drive and `/mnt/unionfs/Media/` on the server).
 
 
 
@@ -126,7 +126,7 @@ In our example, this will be: `/data/Movies/3D`, `/data/Movies/4K`, `/data/Movie
 
 ### 4. Modify Plex Autoscan Config
 
-_Note: If you have a Mediabox / Feederbox setup, this will be done on the Mediabox._
+_Note: For Mediabox / Feederbox setup, this will be done on the Mediabox._
 
 1. On the server's shell, run the following command:
 
@@ -185,7 +185,7 @@ _Note: Do not modify `SERVER_PATH_MAPPINGS` as this does not require any changes
 
 ### 5. Modify Cloudplow Config
 
-_Note: If you have a Mediabox / Feederbox setup, this will be done on the Feederbox._
+_Note: For Mediabox / Feederbox setup, this will be done on the Feederbox._
 
 1. On the server's shell, run the following command:
 
@@ -266,7 +266,7 @@ In our example, this will be: `/data/Movies-3D`, `/data/Movies-4K`, `/data/Movie
 
 ### 4. Modify Plex Autoscan Config
 
-_Note: If you have a Mediabox / Feederbox, this will be done on the Mediabox._
+_Note: For Mediabox / Feederbox, this will be done on the Mediabox._
 
 1. On the server's shell, run the following command:
 
@@ -363,7 +363,7 @@ _Note: If you have a Mediabox / Feederbox, this will be done on the Mediabox._
 
 ### 5. Modify Cloudplow Config
 
-_Note: If you have a Mediabox / Feederbox, this will be done on the Feederbox._
+_Note: For Mediabox / Feederbox, this will be done on the Feederbox._
 
 1. On the server's shell, run the following command:
 
