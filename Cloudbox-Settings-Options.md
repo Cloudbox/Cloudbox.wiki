@@ -9,7 +9,7 @@
 
   - Note 1: Password **must** be in alphanumeric characters. No special characters are allowed.
 
-  - Note 2: This password is also used for NZBGet and ruTorrent.
+  - Note 2: This password is also used for NZBGet, ruTorrent, and NZBHydra2.
 
 - `domain`: Domain name for the Cloudbox server. If you don't have one, see [[here|Prerequisites: Domain Name]].
 
