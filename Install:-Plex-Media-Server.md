@@ -87,6 +87,11 @@
 
    - "Enable local network discovery (GDM)": `disabled`.
 
+   - "Remote streams allowed per user": _your preference_.
+
+   - "Custom server access URLs": `http://plex.domain.com:80/,https://plex.domain.com:443/` (pre-filled)
+
+
 1. Click "SAVE CHANGES".
 
     ![](http://i.imgur.com/nQXDIUz.png)
@@ -173,7 +178,7 @@ _Note 2: If you would like to have custom Plex libraries (more than just a Movie
 
    - "Enable Cinema Trailers": `disabled` (optional)
    - "Enable video preview thumbnails": `disabled`
-   - "Find trailers and extras automatically (Plex Pass required)": `disabled` (optional)
+   - "Find trailers and extras automatically (Plex Pass required)": `disabled` (optional) 
 
 1. Click "ADD LIBRARY".
 
