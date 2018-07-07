@@ -135,7 +135,7 @@
 
 1. Click "SAVE CHANGES".
 
-    ![](http://i.imgur.com/CLGqMQx.png)
+    ![](https://i.imgur.com/8XiyMEk.png)
 
 
 
@@ -154,7 +154,7 @@
 
 3. Click "SAVE CHANGES".
 
-    ![](http://i.imgur.com/tjotG75.png)
+    ![](https://i.imgur.com/0SHIJCM.jpg)
 
 
 ## 4. Adding Your First libraries
