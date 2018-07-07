@@ -131,7 +131,7 @@ To view the contents of `settings.yml`, follow these steps.
    (END)
    ```
 
-1. When finished viewing, hit <kbd class="platform-all">q</kbd>.
+1. When finished viewing, hit <kbd class="platform-all">Q</kbd>.
 
 
 ## Editing the Settings File
