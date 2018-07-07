@@ -9,10 +9,11 @@
 	- [Transcoder](#transcoder)
 	- [DLNA](#dlna)
 	- [Scheduled Tasks](#scheduled-tasks)
-4. [Adding Your First libraries](#4-adding-your-first-libraries)
+4. [Adding Your Media Libraries](#4-adding-your-media-libraries)
 	- [Adding the Movie Library](#adding-the-movie-library)
 	- [Adding the TV Library](#adding-the-tv-library)
-5. [Webtools](#5-webtools)
+5. [Scanning Your Media Libraries](#5-scanning-your-media-libraries)
+6. [Webtools](#6-webtools)
 
 <!-- /TOC -->
 
@@ -57,8 +58,7 @@
 
 1. Click "SAVE CHANGES".
 
-    ![](http://i.imgur.com/tq7dzAa.png)
-
+    ![](https://i.imgur.com/Ghjpoon.png)
 
 
 ### Library
@@ -157,7 +157,7 @@
     ![](https://i.imgur.com/0SHIJCM.jpg)
 
 
-## 4. Adding Your First libraries
+## 4. Adding Your Media Libraries
 
 In this section, we will add two libraries: one for Movies and one for TV.
 
@@ -240,9 +240,12 @@ _Note 2: If you would like to have custom Plex libraries (more than just a Movie
     ![](https://i.imgur.com/JuZif0B.png)
 
 
+## 5. Scanning Your libraries
+
+As mentioned in the [[Introduction|Basics: Introduction#how-does-cloudbox-function-]] page, [[Plex Autoscan| Install: Plex Autoscan]] will automatically scan the media files into Plex as they are downloaded, but this will require the Plex database to not be completely empty. So for every new library that is added, a one-time, manual scan is required. 
 
 
-## 5. Webtools
+## 6. Webtools
 
 Webtools for Plex comes preinstalled. If you wish to setup Webtools and install 3rd party add-ons, you can go to http://plex._yourdomain.com_:33400 (http, not https) and login with your Plex account.
 
