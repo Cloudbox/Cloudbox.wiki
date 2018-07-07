@@ -9,10 +9,10 @@
 	- [Transcoder](#transcoder)
 	- [DLNA](#dlna)
 	- [Scheduled Tasks](#scheduled-tasks)
-4. [Adding Your Media Libraries](#4-adding-your-media-libraries)
-	- [Adding the Movie Library](#adding-the-movie-library)
-	- [Adding the TV Library](#adding-the-tv-library)
-5. [Scanning Your Media Libraries](#5-scanning-your-media-libraries)
+4. [Add Media Libraries](#4-add-media-libraries)
+	- [Add the Movie Library](#add-the-movie-library)
+	- [Add the TV Library](#add-the-tv-library)
+5. [Scan Media Libraries](#5-scan-media-libraries)
 6. [Webtools](#6-webtools)
 
 <!-- /TOC -->
@@ -157,7 +157,7 @@
     ![](https://i.imgur.com/0SHIJCM.jpg)
 
 
-## 4. Adding Your Media Libraries
+## 4. Add Media Libraries
 
 In this section, we will add two libraries: one for Movies and one for TV.
 
@@ -165,7 +165,7 @@ _Note 1: The order is important (i.e. Movies first, then TV); or else the config
 
 _Note 2: If you would like to have custom Plex libraries (more than just a Movies and TV one), see [[Customizing Plex Libraries]]._
 
-### Adding the Movie Library
+### Add the Movie Library
 
 1. In the main Plex screen (Home icon on the top left), click "+" next to "LIBRARIES".
 
@@ -203,7 +203,7 @@ _Note 2: If you would like to have custom Plex libraries (more than just a Movie
 
 
 
-### Adding the TV Library
+### Add the TV Library
 
 1. In the main Plex screen (Home icon on the top left), click "+" next to "LIBRARIES".
 
@@ -240,7 +240,7 @@ _Note 2: If you would like to have custom Plex libraries (more than just a Movie
     ![](https://i.imgur.com/JuZif0B.png)
 
 
-## 5. Scanning Your libraries
+## 5. Scan Media libraries
 
 As mentioned in the [[Introduction|Basics: Introduction#how-does-cloudbox-function-]] page, [[Plex Autoscan| Install: Plex Autoscan]] will automatically scan the media files into Plex as they are downloaded, but this will require the Plex database to not be completely empty. So for every new library that is added, a one-time, manual scan is required. 
 
