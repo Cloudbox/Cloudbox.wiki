@@ -175,7 +175,7 @@ _Note: For Mediabox / Feederbox setup, this will be done on the Mediabox._
        },
        ```
 
-1. <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
+1. <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
 
 
 1. Restart Plex Autoscan: `sudo systemctl restart plex_autoscan`
@@ -199,7 +199,7 @@ _Note: For Mediabox / Feederbox setup, this will be done on the Feederbox._
    "remove_empty_dir_depth": 2,
    ```
 
-1. <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
+1. <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
 
 1. Restart Cloudplow: `sudo systemctl restart cloudplow`.
 
@@ -356,7 +356,7 @@ _Note: For Mediabox / Feederbox, this will be done on the Mediabox._
           ]
         },
         ```
-1. <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
+1. <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
 
 1. Restart Plex Autoscan: `sudo systemctl restart plex_autoscan`
 
@@ -377,7 +377,7 @@ _Note: For Mediabox / Feederbox, this will be done on the Feederbox._
    "remove_empty_dir_depth": 1,
    ```
 
-1. <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
+1. <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
 
 1. Restart Cloudplow: `sudo systemctl restart cloudplow`.
 
