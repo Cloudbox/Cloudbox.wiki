@@ -1,4 +1,4 @@
-This guide will take you through encrypting your [[settings.yml|Install: Settings]] file.
+This page is a primer on Ansible Vault and will take you through encrypting your [[settings.yml|Install: Settings]] file as well.
 
 
 # Introduction
@@ -7,7 +7,7 @@ Ansible Vault is a feature of Ansible that allows users to encrypt data with AES
 
 When an Ansible Playbook is run the encrypted data is decrypted on the fly via a user-supplied password. This password is either provided via a password file or with a prompt.
 
-# Encrypting
+# Encrypting the Settings File
 
 To view the contents of `settings.yml`, follow these steps.
 
@@ -81,7 +81,7 @@ To view the contents of `settings.yml`, follow these steps.
    ```
 
 
-# Viewing
+# Viewing the Settings File
 
 To view the contents of `settings.yml`, follow these steps.
 
@@ -135,5 +135,34 @@ To view the contents of `settings.yml`, follow these steps.
    (END)
    ```
 
-
 1. When finished viewing, hit <kbd class="platform-all">q</kbd>.
+
+
+# Editing the Settings File
+
+To edit the contents of `settings.yml`, follow these steps.
+
+1. Go to the Cloudbox folder:
+
+   ```bash
+   cd ~/cloudbox/
+   ```
+
+1. Run the following command:
+
+   ```
+   ansible-vault edit settings.yml
+   ```
+
+1. Type in the password at the prompt:
+
+   ```
+   Vault password:
+   ```
+
+1. This will open the decrypted file in nano.
+
+
+1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
+
+
