@@ -39,10 +39,6 @@ To view the contents of `settings.yml`, follow these steps.
 1. `settings.yml` will now look like this:
 
    ```
-   cat settings.yml
-   ```
-
-   ```
    $ANSIBLE_VAULT;1.1;AES256
    37616161623331636231363062326436653335616262383066336364303535663864666432373463
    3761383937646235666464323037623737316632323135380a376632323465646133353564636362
@@ -166,3 +162,63 @@ To edit the contents of `settings.yml`, follow these steps.
 1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
 
 
+# Decrypting the Settings Files
+
+To undo the encryption of of `settings.yml`, follow these steps.
+
+1. Go to the Cloudbox folder:
+
+   ```bash
+   cd ~/cloudbox/
+   ```
+
+1. Run the following command:
+
+   ```
+   ansible-vault decrypt settings.yml
+   ```
+
+1. Type in the password at the prompt:
+
+   ```
+   Vault password:
+   ```
+
+1. When finished, you'll get this: 
+
+   ```
+   Decryption successful
+   ```
+
+
+1. `settings.yml` will now look like this:
+
+   ```
+   ---
+   user: seed
+   passwd: password123
+   domain: testcloudbox.ml
+   email: your@email.com
+   cloudflare_api_token:
+   nzbget:
+     downloads: /mnt/local/downloads/nzbget
+   rutorrent:
+     downloads: /mnt/local/downloads/rutorrent
+   plex:
+     tag: public
+     transcodes: /home/{{user}}/transcodes
+   rclone:
+     version: latest
+   backup:
+     tar_dest: /home/{{user}}/Backups
+     rsync_dest: rsync://somehost.com/Backups
+     rclone_dest: google:/Backups
+     keep_local_copy: true
+     use_rsync: false
+     use_rclone: false
+     cron_time: weekly
+     cron_state: absent
+     pushover_app_token:
+     pushover_user_key:
+   (END)
+   ```
