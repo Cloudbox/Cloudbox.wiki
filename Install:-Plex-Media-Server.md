@@ -66,10 +66,15 @@
 1. Click the Settings icon (top right) -> "Server" (top) -> "Library" (left).
 
 1. Set the following:
+
    - "Empty trash automatically after every scan": `disabled`
+
      - _Plex Autoscan will take care of this._
+
    - "Allow media deletion": `enabled`
+
    - "Generate video preview thumbnails": `never`
+
    - "Generate chapter thumbnails": `never`
 
 1. Click "SAVE CHANGES".
@@ -102,8 +107,11 @@
 1. Click the Settings icon (top right) -> "Server" (top) -> "Transcoder" (left).
 
 2. Set the following:
+
    - "Transcoder default duration": `150`
+
    - "Transcoder default throttle buffer": `150`
+
    - "Use hardware acceleration when available": `enabled`
 
 1. Click "SAVE CHANGES".
@@ -118,7 +126,9 @@
 
 
 1. Set the following:
+
     - "Enable the DLNA server": `disabled`
+
     - "DLNA server timeline reporting": `disabled`
 
 1. Click "SAVE CHANGES".
@@ -133,8 +143,11 @@
 
 
 2. Set the following:
+
     - "Update all libraries during maintenance": `disabled`
+
     - "Upgrade media analysis during maintenance": `disabled`
+
     - "Perform extensive media analysis during maintenance": `disabled`
 
 3. Click "SAVE CHANGES".
