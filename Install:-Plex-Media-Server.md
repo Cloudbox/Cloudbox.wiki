@@ -49,7 +49,7 @@
 
 ### Remote Access
 
-1. Click the Settings icon (top right) -> "Server" (top) -> "Remote Access" (left).
+1. Click the Settings icon (top right) &rightarrow; "Server" (top) &rightarrow;  "Remote Access" (left).
 
 1. Enable "Manually specify public port", type in `443`, and click the "Retry" button. 
 
@@ -63,7 +63,7 @@
 
 ### Library
 
-1. Click the Settings icon (top right) -> "Server" (top) -> "Library" (left).
+1. Click the Settings icon (top right) &rightarrow; "Server" (top) &rightarrow; "Library" (left).
 
 1. Set the following:
 
@@ -84,7 +84,7 @@
 
 ### Network
 
-1. Click the Settings icon (top right) -> "Server" (top) -> "Network" (left).
+1. Click the Settings icon (top right) &rightarrow; "Server" (top) &rightarrow; "Network" (left).
 
 1. Set the following:
 
@@ -104,7 +104,7 @@
 
 ### Transcoder
 
-1. Click the Settings icon (top right) -> "Server" (top) -> "Transcoder" (left).
+1. Click the Settings icon (top right) &rightarrow; "Server" (top) &rightarrow; "Transcoder" (left).
 
 2. Set the following:
 
@@ -124,7 +124,7 @@
 
 ### DLNA
 
-1. Click the Settings icon (top right) -> "Server" (top) -> "DLNA" (left).
+1. Click the Settings icon (top right) &rightarrow; "Server" (top) &rightarrow; "DLNA" (left).
 
 
 1. Set the following:
@@ -141,7 +141,7 @@
 
 ### Scheduled Tasks
 
-1. Click the Settings icon (top right) -> "Server" (top) -> "Scheduled Tasks" (left).
+1. Click the Settings icon (top right) &rightarrow; "Server" (top) &rightarrow; "Scheduled Tasks" (left).
 
 
 2. Set the following:
@@ -192,7 +192,9 @@ _Note 2: If you would like to have custom Plex libraries (more than just a Movie
 1. Set the following:
 
    - "Enable Cinema Trailers": `disabled` (optional)
+
    - "Enable video preview thumbnails": `disabled`
+
    - "Find trailers and extras automatically (Plex Pass required)": `disabled` (optional) 
 
 1. Click "ADD LIBRARY".
@@ -229,6 +231,7 @@ _Note 2: If you would like to have custom Plex libraries (more than just a Movie
 1. Set the following:
 
    - "Enable video preview thumbnails": `disabled`
+
    - "Find trailers and extras automatically (Plex Pass required)": `disabled` (optional)
 
 1. Click "ADD LIBRARY".
