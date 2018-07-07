@@ -118,7 +118,7 @@
 
 1. Click "SAVE CHANGES".
 
-    ![](https://i.imgur.com/d6KemJU.png)
+    ![](https://i.imgur.com/QH3R8FF.png)
 
 
 
