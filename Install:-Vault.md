@@ -9,7 +9,7 @@ When an Ansible Playbook is run the encrypted data is decrypted on the fly via a
 
 ## Encrypting the Settings File
 
-To view the contents of `settings.yml`, follow these steps.
+To encrypt `settings.yml`, follow these steps.
 
 1. Go to the Cloudbox folder:
 
@@ -164,7 +164,7 @@ To edit the contents of `settings.yml`, follow these steps.
 
 ## Decrypting the Settings Files
 
-To undo the encryption of of `settings.yml`, follow these steps.
+To decrypt `settings.yml`, follow these steps.
 
 1. Go to the Cloudbox folder:
 
