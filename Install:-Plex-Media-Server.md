@@ -108,15 +108,17 @@
 
 2. Set the following:
 
-   - "Transcoder default duration": `150`
+   - "Transcoder temporary directory": `/transcode`
 
    - "Transcoder default throttle buffer": `150`
 
    - "Use hardware acceleration when available": `enabled`
 
+   - "Maximum simultaneous video transcode": `enabled`
+
 1. Click "SAVE CHANGES".
 
-    ![](https://i.imgur.com/qvKbH9X.jpg)
+    ![](https://i.imgur.com/d6KemJU.png)
 
 
 
