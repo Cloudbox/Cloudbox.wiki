@@ -252,7 +252,7 @@ To do so:
 
    ![](https://i.imgur.com/38OCwU5.png)
 
-3. Repeat steps 1-2 for library you have. 
+3. Repeat steps 1-2 for each library. 
 
 
 ## 6. Webtools
