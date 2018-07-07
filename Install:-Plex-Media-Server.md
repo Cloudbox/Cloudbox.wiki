@@ -244,6 +244,17 @@ _Note 2: If you would like to have custom Plex libraries (more than just a Movie
 
 As mentioned in the [[Introduction|Basics: Introduction#how-does-cloudbox-function-]] page, [[Plex Autoscan| Install: Plex Autoscan]] will automatically scan the media files into Plex as they are downloaded, but this will require the Plex database to not be completely empty. So for every new library that is added, a one-time, manual scan is required. 
 
+To do so:
+
+1. Click the 3 dots next a Plex library.
+
+2. Select "Scan Library Files". 
+
+   ![](https://i.imgur.com/38OCwU5.png)
+
+3. Repeat this for each Library you add. 
+
+
 
 ## 6. Webtools
 
