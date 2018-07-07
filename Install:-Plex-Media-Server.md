@@ -246,14 +246,13 @@ As mentioned in the [[Introduction|Basics: Introduction#how-does-cloudbox-functi
 
 To do so:
 
-1. Click the 3 dots next a Plex library.
+1. Click the 3 dots next to a Plex library.
 
 2. Select "Scan Library Files". 
 
    ![](https://i.imgur.com/38OCwU5.png)
 
-3. Repeat this for each Library you add. 
-
+3. Repeat steps 1-2 for library you have. 
 
 
 ## 6. Webtools
