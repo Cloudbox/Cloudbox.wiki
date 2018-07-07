@@ -94,12 +94,12 @@
 
    - "Remote streams allowed per user": _your preference_.
 
-   - "Custom server access URLs": `http://plex.domain.com:80/,https://plex.domain.com:443/` (pre-filled)
+   - "Custom server access URLs": `http://plex.yourdomain.com:80/,https://plex.yourdomain.com:443/` (pre-filled)
 
 
 1. Click "SAVE CHANGES".
 
-    ![](http://i.imgur.com/nQXDIUz.png)
+    ![](https://i.imgur.com/Qx9TcHX.jpg)
 
 
 ### Transcoder
