@@ -1,4 +1,4 @@
-This guide will take you through encrypting your [[settings.yml|Install: Settings]] page.
+This guide will take you through encrypting your [[settings.yml|Install: Settings]] file.
 
 
 # Introduction
