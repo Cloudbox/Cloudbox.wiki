@@ -7,12 +7,14 @@ Ansible Vault is a feature of Ansible that allows users to encrypt data with AES
 
 When an Ansible Playbook is run the encrypted data is decrypted on the fly via a user-supplied password. This password is either provided via a password file or with a prompt.
 
-# Encrypting Settings
+# Encrypting
 
-1. Go into ~/cloudbox
+To view the contents of `settings.yml`, follow these steps.
 
-   ```
-   cd ~/cloudbox
+1. Go to the Cloudbox folder:
+
+   ```bash
+   cd ~/cloudbox/
    ```
 
 1. Run the following command:
@@ -21,7 +23,7 @@ When an Ansible Playbook is run the encrypted data is decrypted on the fly via a
    ansible-vault encrypt settings.yml
    ```
 
-1. Type in a password at the prompt and confirm:
+1. Set a new password at the prompt and confirm:
 
    ```
    New Vault password:
@@ -77,3 +79,28 @@ When an Ansible Playbook is run the encrypted data is decrypted on the fly via a
    63306636333264326666626535663265376233613932643432373136333036346434656366386632
    6135323534313634356266343332303934303766303138643232
    ```
+
+
+# Viewing
+
+To view the contents of `settings.yml`, follow these steps.
+
+1. Go to the Cloudbox folder:
+
+   ```bash
+   cd ~/cloudbox/
+   ```
+
+1. Run the following command:
+
+   ```
+   ansible-vault vew settings.yml
+   ```
+
+1. Type in the password at the prompt:
+
+   ```
+   Vault password:
+   ```
+
+1. When finished viewing, hit <kbd class="platform-all">q</kbd>.
