@@ -36,7 +36,7 @@ The reason this is not done by default, are due to stability issues with using U
 
 ### Settings
 
-1. Go to "Settings" -> "General".
+1. Go to "Settings" -> "Media Management".
 
 1. Set "Advanced Settings" to `Shown`.
 
@@ -70,7 +70,7 @@ The reason this is not done by default, are due to stability issues with using U
 
 ### Settings
 
-1. Go to "Settings" -> "General".
+1. Go to "Settings" -> "Media Management".
 
 1. Set "Advanced Settings" to `Shown`.
 
