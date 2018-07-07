@@ -222,7 +222,6 @@ To decrypt `settings.yml`, follow these steps.
      cron_state: absent
      pushover_app_token:
      pushover_user_key:
-   (END)
    ```
 
 
