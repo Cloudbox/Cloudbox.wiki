@@ -34,7 +34,7 @@ When an Ansible Playbook is run the encrypted data is decrypted on the fly via a
    Encryption successful
    ```
 
-1. Settings.yml should not be encrypted:
+1. `settings.yml` will now look like this:
 
    ```
    cat settings.yml
