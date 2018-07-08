@@ -59,9 +59,13 @@ _Note 2: For Mediabox/Feederbox setups, this will be done on the server where Pl
 
 
 
-## 4. Upload a Blank Control File to Google Drive
+## 4. Upload Control File to Google Drive
 
-The step below makes Plex Autoscan empty your trash when media is upgraded (i.e. old one is deleted and new one is added in). If you don't do this, you will be left with a unavailable media that doesn't play (ie trash icon posters).
+The following is important, so that Plex Autoscan can remove missing/replaced media files out of Plex (i.e. empty trash). Without it Plex will be left with "unavailable" media that can't play (i.e. media posters with trash icons on them).
+
+For more details on what the control file, see the [[FAQ|FAQ#purpose-of-a-control-file-in-plex-autoscan]].
+
+To upload the mounted.bin control file, run the following command:
 
 ```
 rclone touch google:/mounted.bin
@@ -71,7 +75,6 @@ _Note 1: If your Rclone remote config has a different name for Google Drive, rep
 
 _Note 2: Above command requires Rclone version 1.39 or higher._
 
-_Note 3: For explanation on the purpose of the control file, see the [[FAQ|FAQ#purpose-of-a-control-file-in-plex-autoscan]]. But the basic gist is that Plex Autoscan will not remove deleted media out of Plex without it._
 
 
 
