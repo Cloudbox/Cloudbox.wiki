@@ -1179,6 +1179,25 @@ Traceback (most recent call last):
 ValueError: No JSON object could be decoded
 ```
 
+```python
+cloudplow run
+Traceback (most recent call last):
+  File "/usr/local/bin/cloudplow", line 60, in <module>
+    conf.load()
+  File "/opt/cloudplow/utils/config.py", line 227, in load
+    cfg, upgraded = self.upgrade_settings(json.load(fp))
+  File "/usr/lib/python3.5/json/__init__.py", line 268, in load
+    parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "/usr/lib/python3.5/json/__init__.py", line 319, in loads
+    return _default_decoder.decode(s)
+  File "/usr/lib/python3.5/json/decoder.py", line 339, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+  File "/usr/lib/python3.5/json/decoder.py", line 355, in raw_decode
+    obj, end = self.scan_once(s, idx)
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 46 column 13 (char 1354)
+```
+
+
 Fixes:
 
 1. Paste the JSON file at https://jsonformatter.curiousconcept.com/ and click `process`. This will tell you what the issue is and fix it for you.
