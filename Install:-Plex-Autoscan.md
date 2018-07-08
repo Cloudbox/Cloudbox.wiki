@@ -22,7 +22,7 @@ If you would like to learn more about what Plex Autoscan does and all the option
 
    1. `Ctrl-x`, `y`, and `enter` to save.
 
-_Note: If you have a separate Plex and Feeder setup, this will be done on the server where Plex is installed._
+_Note: For Mediabox/Feederbox setups, do this on the Mediabox._
 
 
 ## 3. Obtaining the Plex Autoscan URL
@@ -55,7 +55,7 @@ _Note 1: The url will not use _plex.domain.com_ if the IP address it points to d
 
 
 
-_Note 2: For Mediabox/Feederbox setups, this will be done on the server where Plex is installed. Also make sure that the port is open in the Mediabox's firewall._
+_Note 2: For Mediabox/Feederbox setups, do this on the Mediabox. Also make sure that the port is open in the Mediabox's firewall._
 
 
 
