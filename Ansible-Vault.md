@@ -225,7 +225,16 @@ To decrypt `settings.yml`, follow these steps.
    ```
 
 
-# Ansible Playbook
+# Basic Password File
+
+Before running commands via Ansible Playbook, a password file will need to be created and it's location setup in `ansible.cfg`. 
+
+_Note: Prompted passwords (i.e. `--ask-vault-pass` or `--vault-id @prompt`) will not work with Cloudbox's Ansible playbook._
+
+
+
+
+
 
 
 
