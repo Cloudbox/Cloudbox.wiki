@@ -48,13 +48,6 @@ Choose one of the following:
    cd ~/cloudbox/
    ```
 
-1. Create a settings.yml from the default one:
-
-   ```bash
-   cp settings.yml.default settings.yml
-   ```
-   _Note: Only do this if a settings.yml doesn't exist._
-
 1. Open the file in nano:
 
    ```bash
