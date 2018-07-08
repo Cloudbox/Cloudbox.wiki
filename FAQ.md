@@ -1180,7 +1180,6 @@ ValueError: No JSON object could be decoded
 ```
 
 ```python
-cloudplow run
 Traceback (most recent call last):
   File "/usr/local/bin/cloudplow", line 60, in <module>
     conf.load()
