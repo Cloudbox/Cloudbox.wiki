@@ -88,11 +88,11 @@ You will need to create A Records for both IP addresses (Media and Feeder boxes)
   | **Type** | **Host**     | **Value**               | **TTL**   |
   |:-------- |:------------ |:----------------------- |:--------- |
   | A Record | jackett      | _Feederbox IP Address_ | 300 |
-  | A Record | nzbhydra2    | _Feederbox IP Address_ | 300 |
   | A Record | radarr       | _Feederbox IP Address_ | 300 |
   | A Record | sonarr       | _Feederbox IP Address_ | 300 |
   | A Record | rutorrent    | _Feederbox IP Address_ | 300 |
   | A Record | nzbget       | _Feederbox IP Address_ | 300 |
+  | A Record | nzbhydra2    | _Feederbox IP Address_ | 300 | 
   | A Record | organizr     | _Feederbox IP Address_ | 300 |
   | A Record | portainer    | _Feederbox IP Address_ | 300 |
 
