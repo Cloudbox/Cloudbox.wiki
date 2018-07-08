@@ -25,7 +25,7 @@ git clone http://github.com/cloudbox/cloudbox ~/cloudbox && cd ~/cloudbox
 ## 3. Prep Cloudbox folder
 
 ```bash
-cp ansible.cfg.default ansible.cfg
-cp settings.yml.default settings.yml
-cp adv_settings.yml.default adv_settings.yml
+cp -n ansible.cfg.default ansible.cfg
+cp -n settings.yml.default settings.yml
+cp -n adv_settings.yml.default adv_settings.yml
 ```
