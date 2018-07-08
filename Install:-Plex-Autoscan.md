@@ -61,7 +61,7 @@ _Note 2: For Mediabox/Feederbox setups, this will be done on the server where Pl
 
 ## 4. Upload Control File to Google Drive
 
-The following is important, so that Plex Autoscan can remove missing/replaced media files out of Plex (i.e. empty trash). Without it Plex will be left with "unavailable" media that can't play (i.e. media posters with trash icons on them).
+The following step is important so that Plex Autoscan can remove missing/replaced media files out of Plex (i.e. empty trash). Without it Plex will be left with "unavailable" media that can't play (i.e. media posters with trash icons on them).
 
 For more details on what the control file, see the [[FAQ|FAQ#purpose-of-a-control-file-in-plex-autoscan]].
 
