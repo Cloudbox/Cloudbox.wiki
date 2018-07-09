@@ -10,7 +10,7 @@
    4. [Indexers](#iv-indexers)
       - [NZBHydra2](#nzbhydra2)
       - [Jackett](#jackett)
-   5. [Connect](#5-connect)
+   5. [Connect](#v-connect)
       - [Torrent Cleanup Script](#torrent-cleanup-script)
       - [Plex Autoscan](#plex-autoscan)
 3. [TV Path](#3-tv-path)
