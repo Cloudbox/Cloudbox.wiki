@@ -7,23 +7,25 @@
 3. [Initial Setup](#3-initial-setup)
 	1. [Sub-Domain](#i-sub-domain)
 	2. [Install](#ii-install)
-4. [General Settings](#4-general-settings)
-5. [Media Management](#5-media-management)
-6. [Download Clients](#6-download-clients)
-	1. [NZBGet](#nzbget)
-	2. [ruTorrent](#rutorrent)
-7. [Indexers](#7-indexers)
-	1. [NZBHydra2](#nzbhydra2)
-	2. [Jackett](#jackett)
-8. [Torrent Cleanup Script](#8-torrent-cleanup-script)
-9. [Plex Autoscan](#9-plex-autoscan)
-10. [Adding the Music Path](#10-adding-the-music-path)
-11. [Retrieving the API Key](#11-retrieving-the-api-key)
+4. [Settings](#4-settings)
+   1. [General](#i-general)
+   2. [Media Management](#ii-media-management)
+   3. [Download Client](#iii-download-client)
+      - [NZBGet](#nzbget)
+      - [ruTorrent](#rutorrent)
+   4. [Indexers](#iv-indexers)
+      - [NZBHydra2](#nzbhydra2)
+      - [Jackett](#jackett)
+   5. [Connect](#v-connect)
+      - [Torrent Cleanup Script](#torrent-cleanup-script)
+      - [Plex Autoscan](#plex-autoscan)
+5. [Music Path](#10-music-path)
+6. [API Key](#11-api-key)
 
 <!-- /TOC -->
 
 ---
-## 1. Intro
+# 1. Intro
 
 [Lidarr](https://lidarr.audio) is basically Sonarr for music. 
 
@@ -32,20 +34,20 @@ It functions as a music collection manager for Usenet and BitTorrent users. It c
 
 ![](https://i.imgur.com/MZJEij2.png)
 
-## 2. URL
+# 2. URL
 
 - To access Lidarr, visit https://lidarr._yourdomain.com_
 
 
-## 3. Initial Setup
+# 4. Initial Setup
 
-### i. Sub-Domain
+## i. Sub-Domain
 
 See [[Adding a Sub-Domain|Adding a Sub-domain]] on how to add the subdomain `lidarr` to your DNS provider.
 
 _Note: You can skip this step if you are using [[Cloudflare|Prerequisites: Cloudflare]] with Cloudbox._
 
-### ii. Install
+## ii. Install
 
 Run the following commands:
 
@@ -53,9 +55,9 @@ Run the following commands:
  cd ~/cloudbox/
  sudo ansible-playbook cloudbox.yml --tags lidarr
  ```
+# 3. Settings
 
-
-## 4. General Settings
+## 1. General
 
 1. Click "Settings" -> "General".
 1. Click "Show Advanced Settings".
@@ -65,7 +67,7 @@ Run the following commands:
 
 
 
-## 5. Media Management
+## 2. Media Management
 
 1. Click "Settings" -> "Media Management".
 
@@ -100,7 +102,7 @@ Run the following commands:
 
 
 
-## 6. Download Clients
+## 3. Download Clients
 
 1. Click "Settings" -> "Download Client".
 
@@ -171,7 +173,7 @@ Run the following commands:
 
 
 
-## 7. Indexers
+## 4. Indexers
 
 After adding in your favorite [[indexers| Basics: Prerequisites#6-preferred-downloading-method]], you may add the following ...
 
@@ -241,8 +243,9 @@ Note: Each Indexer will need to be added separately.
 1. Click "Save" to add the indexer.
 
 
+## 5. Connect
 
-## 8. Torrent Cleanup Script
+### Torrent Cleanup Script
 
 This custom script, will cleanup torrents from ruTorrent that were auto-extracted, but still being seeded. So if the script detects that .rar/.zip files are in the folder that Lidarr just imported from, it will delete the imported video file(s), leaving just the .rar/.zip files for seeding.
 
@@ -273,7 +276,7 @@ This custom script, will cleanup torrents from ruTorrent that were auto-extracte
 1. Click "Save" to add the Torrent Cleanup script.
 
 
-## 9. Plex Autoscan
+### Plex Autoscan
 
 1. Click "Settings" -> "Connect".
 
@@ -308,7 +311,7 @@ This custom script, will cleanup torrents from ruTorrent that were auto-extracte
 
 1. Click "Save" to add Plex Autoscan.
 
-## 10. Adding the Music Path
+## 5. Music Path
 
 1. When you are ready to add your first artist to Lidarr, click the "Path" drop-down and select "Add a different path".
 
@@ -319,7 +322,7 @@ This custom script, will cleanup torrents from ruTorrent that were auto-extracte
 1. All artist added now will have that path set.
 
 
-## 11. Retrieving the API Key
+## 6. API Key
 
 This is used during the setup of [[Organizr|Install: Organizr]].
 
