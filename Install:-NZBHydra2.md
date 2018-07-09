@@ -2,14 +2,14 @@
 
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:1 -->
 
-- [Intro](#intro)
-- [URL](#url)
-- [Setup](#setup)
-- [API](#api-key)
+1. [Intro](#intro)
+2. [URL](#url)
+3. [Setup](#setup)
+4. [API](#api-key)
 
 <!-- /TOC -->
 
-## Intro
+## 1. Intro
 
 
 [NZBHydra2](https://github.com/theotherp/nzbhydra2), by _TheOtherP_, is a meta search tool for NZB indexers. It provides easy access to a number of NZB indexers. You can search all your indexers from one place and use it as indexer source for tools like Sonarr or CouchPotato.
@@ -34,19 +34,19 @@ To Setup NZBHydra2, follow the steps below.
 
 
 
-## URL
+## 2. URL
 
 - URL to access NZBHydra2, visit https://nzbhydra2._yourdomain.com_.
 
-## Setup
+## 3. Setup
 
 Enter setup by clicking on "Config" at the top.
 
-### 1. Authorization
+### Authorization
 
 - Login settings are preset out of the box (`user` / `passwd` as set in [[settings.yml|Install: Settings]]).
 
-### 2. Migration
+### Migration
 
  <details>
  <summary> You can migrate your previous NZBHydra 1 config by entering in the following:</summary>
@@ -54,17 +54,17 @@ Enter setup by clicking on "Config" at the top.
   <img src="https://i.imgur.com/CneRSWw.png" alt="NZBHydra1 Migration"> 
  </details>
 
-### 3. Indexers
+### Indexers
 
 - Add your indexers. Be sure to click "Save" when done.
 
-### 4. Downloaders
+### Downloaders
 
 - NZBGet settings are preset out of the box. 
 
 
 
 
-## API Key
+## 4. API Key
 
 To find the NZBHydra2 API Key, go to "Config" --> "Main". This will be used later in [[Sonarr|Install: Sonarr#nzbhydra2]] and [[Radarr|Install: Radarr#nzbhydra2]].
