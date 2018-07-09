@@ -4,7 +4,7 @@
 
 ![](https://i.imgur.com/viJzDV7.jpg)
 
-## 2. Accessing Portainer
+## 2. URL
 
 To access Portainer, visit  https://portainer._yourdomain.com_
 
