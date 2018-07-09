@@ -113,7 +113,7 @@ _Last updated: Jul 8, 2018._
 - [[Feeder Mount]]
 
 ## Extras ##
-- [[Adding a Subdomain|Extras: Adding a Subdomain]] (required for most containers)
+- [[Adding a Sub-domain|Extras: Adding a Sub-domain]]
 - [[Nextcloud|Extras: Nextcloud]]
 - [[Resilio Sync|Extras: Resilio Sync]]
 - [[Plex Dupefinder|Extras: Plex Dupefinder]]
