@@ -19,8 +19,8 @@
    5. [Connect](#v-connect)
       - [Torrent Cleanup Script](#torrent-cleanup-script)
       - [Plex Autoscan](#plex-autoscan)
-5. [Music Path](#10-music-path)
-6. [API Key](#11-api-key)
+5. [Music Path](#5-music-path)
+6. [API Key](#6-api-key)
 
 <!-- /TOC -->
 
