@@ -2,7 +2,7 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:1 -->
 
 1. [URL](#1-url)
-2. [Admin Account Setup](#2-admin-account-setup)
+2. [Initial Setup](#2-initial-setup)
 3. [Settings](#3-settings)
 
 <!-- /TOC -->
@@ -12,7 +12,7 @@
 - To access Plex Requests, visit https://plexrequests._yourdomain_.com
 
 
-## 2. Admin Account Setup
+## 2. Initial Setup
 
 1. First time you go to the Plex Requests page, you will be presented with the "Welcome to Plex Requests" screen. Click the orange-colored `admin page` link to be taken to the "Admin" page, then click the `Close` button.
 
