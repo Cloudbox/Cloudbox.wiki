@@ -1,7 +1,7 @@
 
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:1 -->
 
-1. [Accessing Ombi](#1-accessing-ombi)
+1. [URL](#1-url)
 2. [Initial Setup](#2-initial-setup)
 3. [Settings](#3-settings)
 4. [Plex Settings](#4-plex-settings)
@@ -10,7 +10,7 @@
 
 <!-- /TOC -->
 ---
-## 1. Accessing Ombi
+## 1. URL
 
  - To access Ombi, visit https://ombi._yourdomain_.com
 
