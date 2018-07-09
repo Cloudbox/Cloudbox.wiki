@@ -17,8 +17,9 @@ To access Heimdall, visit https://heimdall._yourdomain.com_
 
 ### 1. Add Subdomain for Heimdall
 
-See [[Adding a Subdomain | Extras: Adding a Subdomain]] on how to add the subdomain `heimdall` to your DNS provider.
+- See [[Adding a Sub-Domain|Adding a Sub-domain]] on how to add the subdomain `heimdall` to your DNS provider.
 
+- _Note: You can skip this step if you are using [[Cloudflare|Prerequisites: Cloudflare]] with Cloudbox._
 
 ### 2. Install Heimdall
 
