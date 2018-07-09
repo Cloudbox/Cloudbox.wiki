@@ -57,7 +57,7 @@ Run the following commands:
  ```
 # 4. Settings
 
-## 1. General
+## i. General
 
 1. Click "Settings" -> "General".
 1. Click "Show Advanced Settings".
@@ -67,7 +67,7 @@ Run the following commands:
 
 
 
-## 2. Media Management
+## ii. Media Management
 
 1. Click "Settings" -> "Media Management".
 
@@ -102,7 +102,7 @@ Run the following commands:
 
 
 
-## 3. Download Clients
+## iii. Download Clients
 
 1. Click "Settings" -> "Download Client".
 
@@ -173,7 +173,7 @@ Run the following commands:
 
 
 
-## 4. Indexers
+## iv. Indexers
 
 After adding in your favorite [[indexers| Basics: Prerequisites#6-preferred-downloading-method]], you may add the following ...
 
@@ -243,7 +243,7 @@ Note: Each Indexer will need to be added separately.
 1. Click "Save" to add the indexer.
 
 
-## 5. Connect
+## v. Connect
 
 ### Torrent Cleanup Script
 
