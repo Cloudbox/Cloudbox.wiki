@@ -111,7 +111,9 @@ _Last updated: Jul 8, 2018._
 - [[Migrating Cloudbox]]
 - [[Revoking SSL Certificates]]
 - [[Feeder Mount]]
-- [[Adding a Sub-domain|Extras: Adding a Sub-domain]]
+- [[Adding a Sub-Domain|Adding a Sub Domain]]
+- [[HTTP Auth Support|HTTP Auth Support]]
+
 
 ## Extras ##
 - [[Nextcloud|Extras: Nextcloud]]
