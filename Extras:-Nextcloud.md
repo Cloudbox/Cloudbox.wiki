@@ -1,18 +1,18 @@
 Nextcloud is a free, open-source, self-hosted file sharing solution, that functions similarly to Dropbox.
 
-## 1. Accessing Nextcloud
+## 1. URL
 
  - To access Nextcloud, visit https://nextcloud._yourdomain.com_
 
 ## 2. Initial Setup
 
-### 1. Add Sub-domain for Nextcloud
+### 1. Domain
 
 - See [[Adding a Sub-Domain|Adding a Sub-domain]] on how to add the subdomain `nextcloud` to your DNS provider.
 
 - _Note: You can skip this step if you are using [[Cloudflare|Prerequisites: Cloudflare]] with Cloudbox._
 
-### 2. Install Nextcloud and MariaDB
+### 2. Install
 
   - Run the following commands:
 
