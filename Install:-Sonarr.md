@@ -1,6 +1,6 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:0 -->
 
-1. [Accessing Sonarr](#1-accessing-sonarr)
+1. [URL](#1-url)
 2. [General Settings](#2-general-settings)
 3. [Media Management](#3-media-management)
 4. [Download Clients](#4-download-clients)
@@ -19,7 +19,7 @@
 ---
 
 
-## 1. Accessing Sonarr
+## 1. URL
 
 - To access Sonarr, visit https://sonarr._yourdomain.com_
 
@@ -287,7 +287,7 @@ After adding in your favorite [[indexers|Prerequisites: Preferred Downloading Me
 
    1. API Path: `/api`
 
-   1. API Key: [[Your NZBHydra2 API Key|Install: NZBHydra2#api-key]]
+   1. API Key: [[Your NZBHydra2 API Key|Install: NZBHydra2#4-api-key]]
 
    1. Additional Parameters: _Leave Blank_
 
