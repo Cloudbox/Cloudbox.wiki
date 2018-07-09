@@ -6,9 +6,9 @@ Nextcloud is a free, open-source, self-hosted file sharing solution, that functi
 
 ## 2. First Time Setup
 
-### 1. Add Subdomain for Nextcloud
+### 1. Add Sub-domain for Nextcloud
 
- - See [[Adding a Subdomain | Extras: Adding a Subdomain]] on how to add the subdomain `nextcloud` to your DNS provider.
+ - See [[Adding a Sub-domain | Extras: Adding a Subdomain]] on how to add the sub-domain `nextcloud` to your DNS provider.
 
 
 ### 2. Install Nextcloud and MariaDB
