@@ -6,7 +6,7 @@
 
 _Note: If you don't use torrents, you may just skip this page._
 
-## 1. Accessing Jackett
+## 1. URL
 
  - To access Jackett, visit http://jackett._yourdomain.com_
 
