@@ -16,7 +16,7 @@
 	1. [NZBHydra2](#nzbhydra2)
 	2. [Jackett](#jackett)
 8. [Torrent Cleanup Script](#8-torrent-cleanup-script)
-9. [lex Autoscan](#9-plex-autoscan)
+9. [Plex Autoscan](#9-plex-autoscan)
 10. [Adding the Music Path](#10-adding-the-music-path)
 11. [Retrieving the API Key](#11-retrieving-the-api-key)
 
