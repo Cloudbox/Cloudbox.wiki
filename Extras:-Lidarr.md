@@ -3,7 +3,7 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:0 -->
 
 1. [Intro](#1-intro)
-1. [Accessing Lidarr](#2-accessing-lidarr)
+1. [URL](#2-url)
 1. [General Settings](#3-general-settings)
 1. [Media Management](#4-media-management)
 1. [Download Clients](#5-download-clients)
@@ -29,7 +29,7 @@ It functions as a music collection manager for Usenet and BitTorrent users. It c
 
 ![](https://i.imgur.com/MZJEij2.png)
 
-## 2. Accessing Lidarr
+## 2. URL
 
 - To access Lidarr, visit https://lidarr._yourdomain.com_
 
