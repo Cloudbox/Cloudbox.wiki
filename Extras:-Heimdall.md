@@ -1,5 +1,26 @@
 _Guide submitted by Captain-NaCl._
 
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:1 -->
+
+1. [Intro](#1-intro)
+2. [Accessing Heimdall](#2-accessing-heimdall)
+3. [First Time Setup](#3-first-time-setup)
+	1. [Add Subdomain for Heimdall](#1-add-subdomain-for-heimdall)
+	2. [Install Heimdall](#2-install-heimdall)
+	3. [Login](#3-login)
+4. [Customizing](#4-customizing)
+	1. [Adding Items](#1-adding-items)
+	2. [Organizing](#2-organizing)
+	3. [Tags](#3-tags)
+	4. [Settings](#4-settings)
+5. [Supported Applications](#5-supported-applications)
+
+<!-- /TOC -->
+
+
+
+---
+
 
 ## 1. Intro
 
@@ -58,7 +79,7 @@ You are not limited to just the applications on your server with Heimdall. You c
 
    ![](https://i.imgur.com/1Mkwze1.png)
 
-### 5. Organizing
+### 2. Organizing
 
 1. Clicking this _switch_ allows you reorganize your tabs. This is very helpful after adding a whole bunch, in no certain order.
 
@@ -74,7 +95,7 @@ You are not limited to just the applications on your server with Heimdall. You c
 
    ![](https://i.imgur.com/Ctm2nyq.png)
 
-### 6. Tags
+### 3. Tags
 
 Have a lot of stuff? Want to organize each service? The _tags_ work much like a folder, where you can place items inside. You can even stack them on top of each other.
 
@@ -87,7 +108,7 @@ Have a lot of stuff? Want to organize each service? The _tags_ work much like a 
 
    ![](https://i.imgur.com/gxtblyb.png)
 
-### 7. Settings
+### 4. Settings
 
 In the _settings_ menu you can find the options to update, change the background, and even add a search engine to it.
 
@@ -95,7 +116,7 @@ In the _settings_ menu you can find the options to update, change the background
 
   ![](https://i.imgur.com/C7hLmrd.png)
 
-## 8. Supported Applications
+## 5. Supported Applications
 You can add your own applications to Heimdall, but below are the predefined ones. There are two different types. _Foundation_ apps are your basic applications without any api access. _Enhanced_ apps can have additional information to provide a quick glance at them.
 
 **Enhanced**
