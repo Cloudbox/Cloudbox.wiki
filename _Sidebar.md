@@ -112,7 +112,7 @@
 - [[Migrating Cloudbox]]
 - [[Revoking SSL Certificates]]
 - [[Feeder Mount]]
-- [[Adding a Subdomain|Adding a Sub Domain]]
+- [[Adding a Subdomain|Adding a Subdomain]]
 - [[HTTP Auth Support|HTTP Auth Support]]
 
 ## Extras ##
