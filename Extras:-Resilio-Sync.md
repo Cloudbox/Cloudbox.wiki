@@ -1,19 +1,19 @@
 > Resilio Sync (formerly BitTorrent Sync) by Resilio, Inc. is a proprietary peer-to-peer file synchronization tool available for Windows, Mac, Linux, Android, iOS, Windows Phone, Amazon Kindle Fire and BSD. It can sync files between devices on a local network, or between remote devices over the Internet via a modified version of the BitTorrent protocol. <br /><br /> _-Wikipedia_
 
 
-## 1. Accessing Resilio Sync
+## 1. URL
 
  - To access Resilio, visit http://resilio._yourdomain.com_
 
-## 2. First Time Setup
+## 2. Initial Setup
 
-### 1. Add Sub-domain for Resilio Sync
+### 1. Domain
 
 - See [[Adding a Sub-Domain|Adding a Sub-domain]] on how to add the subdomain `resilio` to your DNS provider.
 
 - _Note: You can skip this step if you are using [[Cloudflare|Prerequisites: Cloudflare]] with Cloudbox._
 
-### 2. Install Resilio Sync
+### 2. Install
 
 - Run the following commands:
 
