@@ -4,7 +4,7 @@ Nextcloud is a free, open-source, self-hosted file sharing solution, that functi
 
  - To access Nextcloud, visit https://nextcloud._yourdomain.com_
 
-## 2. First Time Setup
+## 2. Initial Setup
 
 ### 1. Add Sub-domain for Nextcloud
 
