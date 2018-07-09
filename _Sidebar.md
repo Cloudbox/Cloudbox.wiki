@@ -112,9 +112,9 @@
 - [[Migrating Cloudbox]]
 - [[Revoking SSL Certificates]]
 - [[Feeder Mount]]
+- [[Adding a Sub-domain|Extras: Adding a Sub-domain]]
 
 ## Extras ##
-- [[Adding a Sub-domain|Extras: Adding a Sub-domain]]
 - [[Nextcloud|Extras: Nextcloud]]
 - [[Resilio Sync|Extras: Resilio Sync]]
 - [[Plex Dupefinder|Extras: Plex Dupefinder]]
