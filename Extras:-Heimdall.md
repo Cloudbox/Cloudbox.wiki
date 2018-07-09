@@ -2,9 +2,9 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:1 -->
 
 1. [Intro](#1-intro)
-2. [Accessing Heimdall](#2-accessing-heimdall)
-3. [First Time Setup](#3-first-time-setup)
-	1. [Sub-Domain](#i-sub-domain)
+2. [URL](#2-url)
+3. [Initial Setup](#3-initial-setup)
+	1. [Domain](#i-domain)
 	2. [Install](#ii-install)
 	3. [Login](#iii-login)
 4. [Customizing](#4-customizing)
@@ -32,14 +32,14 @@
 
 
 
-## 2. Accessing Heimdall
+## 2. URL
 
 To access Heimdall, visit https://heimdall._yourdomain.com_
 
 
-## 3. First Time Setup
+## 3. Initial Setup
 
-### i. Sub-Domain
+### i. Domain
 
 See [[Adding a Sub-Domain|Adding a Sub-domain]] on how to add the subdomain `heimdall` to your DNS provider.
 
