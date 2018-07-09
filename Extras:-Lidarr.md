@@ -39,7 +39,7 @@ It functions as a music collection manager for Usenet and BitTorrent users. It c
 - To access Lidarr, visit https://lidarr._yourdomain.com_
 
 
-# 4. Initial Setup
+# 3. Initial Setup
 
 ## i. Sub-Domain
 
@@ -55,7 +55,7 @@ Run the following commands:
  cd ~/cloudbox/
  sudo ansible-playbook cloudbox.yml --tags lidarr
  ```
-# 3. Settings
+# 4. Settings
 
 ## 1. General
 
