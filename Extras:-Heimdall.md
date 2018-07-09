@@ -4,14 +4,14 @@
 1. [Intro](#1-intro)
 2. [Accessing Heimdall](#2-accessing-heimdall)
 3. [First Time Setup](#3-first-time-setup)
-	1. [Sub-Domain](#1-sub-domain)
-	2. [Install](#2-install)
-	3. [Login](#3-login)
+	1. [Sub-Domain](#i-sub-domain)
+	2. [Install](#ii-install)
+	3. [Login](#iii-login)
 4. [Customizing](#4-customizing)
-	1. [Adding Items](#1-adding-items)
-	2. [Organizing](#2-organizing)
-	3. [Tags](#3-tags)
-	4. [Settings](#4-settings)
+	1. [Adding Items](#i-adding-items)
+	2. [Organizing](#ii-organizing)
+	3. [Tags](#iii-tags)
+	4. [Settings](#iv-settings)
 5. [Supported Applications](#5-supported-applications)
 
 <!-- /TOC -->
@@ -39,13 +39,13 @@ To access Heimdall, visit https://heimdall._yourdomain.com_
 
 ## 3. First Time Setup
 
-### 1. Sub-Domain
+### i. Sub-Domain
 
 See [[Adding a Sub-Domain|Adding a Sub-domain]] on how to add the subdomain `heimdall` to your DNS provider.
 
 _Note: You can skip this step if you are using [[Cloudflare|Prerequisites: Cloudflare]] with Cloudbox._
 
-### 2. Install
+### ii. Install
 
 Run the following commands:
 
@@ -54,7 +54,7 @@ Run the following commands:
  sudo ansible-playbook cloudbox.yml --tags heimdall
  ```
 
-### 3. Login
+### iii. Login
 
 Login settings are preset out of the box (`user` / `passwd` as set in [[settings.yml|Install: Settings]]).
 
@@ -62,7 +62,7 @@ Login settings are preset out of the box (`user` / `passwd` as set in [[settings
 
 You are not limited to just the applications on your server with Heimdall. You can use it for anything, including  all your bookmarks and your favorite search engine.
 
-### 1. Adding Items
+### i. Adding Items
 
 1. You can add items to Heimdall by clicking the _items_ tab follow by the _add_ button.
 
@@ -78,7 +78,7 @@ You are not limited to just the applications on your server with Heimdall. You c
 
    ![](https://i.imgur.com/1Mkwze1.png)
 
-### 2. Organizing
+### ii. Organizing
 
 1. Clicking this _switch_ allows you reorganize your tabs. This is very helpful after adding a whole bunch, in no certain order.
 
@@ -94,7 +94,7 @@ You are not limited to just the applications on your server with Heimdall. You c
 
    ![](https://i.imgur.com/Ctm2nyq.png)
 
-### 3. Tags
+### iii. Tags
 
 Have a lot of stuff? Want to organize each service? The _tags_ work much like a folder, where you can place items inside. You can even stack them on top of each other.
 
@@ -107,7 +107,7 @@ Have a lot of stuff? Want to organize each service? The _tags_ work much like a 
 
    ![](https://i.imgur.com/gxtblyb.png)
 
-### 4. Settings
+### iv. Settings
 
 In the _settings_ menu you can find the options to update, change the background, and even add a search engine to it.
 
