@@ -11,7 +11,7 @@
       - [NZBHydra2](#nzbhydra2)
       - [Jackett](#jackett)
    5. [Connect](#v-connect)
-      - [Torrent Cleanup Script](#torrent-cleanup-script)
+      - [Torrent Cleanup](#torrent-cleanup)
       - [Plex Autoscan](#plex-autoscan)
 3. [TV Path](#3-tv-path)
 4. [API Key](#4-api-key)
@@ -343,7 +343,7 @@ Note: Each Indexer will need to be added separately.
 1. Set "Advanced Settings": `Shown`
 
 
-### Torrent Cleanup Script
+### Torrent Cleanup
 
 Torrent Cleanup Script is a custom script that will cleanup torrents from ruTorrent that were auto-extracted, but still being seeded. So if the script detects that .rar/.zip files are in the folder that Sonarr just imported from, it will delete the imported video file(s), leaving just the .rar/.zip files for seeding.
 
