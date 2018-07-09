@@ -274,7 +274,7 @@ After adding in your favorite [[indexers|Prerequisites: Preferred Downloading Me
 
    1. URL: `http://nzbhydra2:5076`
 
-   1. API Key: [[Your NZBHydra2 API Key|Install: NZBHydra2#api-key]]
+   1. API Key: [[Your NZBHydra2 API Key|Install: NZBHydra2#4-api-key]]
 
    1. Additional Parameters: _Leave Blank_
 
