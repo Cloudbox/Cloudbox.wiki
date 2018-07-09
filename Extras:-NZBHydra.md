@@ -46,7 +46,7 @@ Three Ways to setup NZB indexers:
 
 ## 3. Initial Setup
 
-### i. Sub-Domain
+### i. Domain
 
 See [[Adding a Sub-Domain|Adding a Sub-domain]] on how to add the subdomain `nzbhydra` to your DNS provider.
 
