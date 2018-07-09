@@ -2,7 +2,7 @@
 
 ![](https://i.imgur.com/30dxlTc.png)
 
-## 1. Accessing ruTorrent
+## 1. URL
 
 - To access ruTorrent, visit https://rutorrent._yourdomain.com_
 
