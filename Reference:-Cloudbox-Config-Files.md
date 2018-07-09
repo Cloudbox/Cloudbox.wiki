@@ -4,3 +4,4 @@ You can also find these on the Github Repo or in your Cloudbox project files.
 
 
 - [[Cloudplow|Config: Cloudplow]]
+- [[NZBGet|Config: NZBGet]]
