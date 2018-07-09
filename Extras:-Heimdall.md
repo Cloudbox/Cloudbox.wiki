@@ -4,8 +4,8 @@
 1. [Intro](#1-intro)
 2. [Accessing Heimdall](#2-accessing-heimdall)
 3. [First Time Setup](#3-first-time-setup)
-	1. [Add Subdomain for Heimdall](#1-add-subdomain-for-heimdall)
-	2. [Install Heimdall](#2-install-heimdall)
+	1. [Sub-Domain](#1-sub-domain)
+	2. [Install](#2-install)
 	3. [Login](#3-login)
 4. [Customizing](#4-customizing)
 	1. [Adding Items](#1-adding-items)
@@ -39,13 +39,13 @@ To access Heimdall, visit https://heimdall._yourdomain.com_
 
 ## 3. First Time Setup
 
-### 1. Add Subdomain for Heimdall
+### 1. Sub-Domain
 
 - See [[Adding a Sub-Domain|Adding a Sub-domain]] on how to add the subdomain `heimdall` to your DNS provider.
 
 - _Note: You can skip this step if you are using [[Cloudflare|Prerequisites: Cloudflare]] with Cloudbox._
 
-### 2. Install Heimdall
+### 2. Install
 
 Run the following commands:
 
