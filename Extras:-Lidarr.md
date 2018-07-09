@@ -1,21 +1,24 @@
 
 
-<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:0 -->
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:1 -->
 
 1. [Intro](#1-intro)
-1. [URL](#2-url)
-1. [General Settings](#3-general-settings)
-1. [Media Management](#4-media-management)
-1. [Download Clients](#5-download-clients)
-	- [NZBGet](#nzbget)
-	- [ruTorrent](#rutorrent)
-1. [Indexers](#6-indexers)
-	- [NZBHydra](#nzbhydra)
-	- [Jackett](#jackett)
-1. [Torrent Cleanup Script](#7-torrent-cleanup-script)
-1. [Plex Autoscan](#8-plex-autoscan)
-1. [Adding the Music Path](#9-adding-the-music-path)
-1. [Retrieving the API Key](#10-retrieving-the-api-key)
+2. [URL](#2-url)
+3. [Initial Setup](#3-initial-setup)
+	1. [Sub-Domain](#i-sub-domain)
+	2. [Install](#ii-install)
+4. [General Settings](#4-general-settings)
+5. [Media Management](#5-media-management)
+6. [Download Clients](#6-download-clients)
+	1. [NZBGet](#nzbget)
+	2. [ruTorrent](#rutorrent)
+7. [Indexers](#7-indexers)
+	1. [NZBHydra2](#nzbhydra2)
+	2. [Jackett](#jackett)
+8. [Torrent Cleanup Script](#8-torrent-cleanup-script)
+9. [lex Autoscan](#9-plex-autoscan)
+10. [Adding the Music Path](#10-adding-the-music-path)
+11. [Retrieving the API Key](#11-retrieving-the-api-key)
 
 <!-- /TOC -->
 
@@ -34,7 +37,25 @@ It functions as a music collection manager for Usenet and BitTorrent users. It c
 - To access Lidarr, visit https://lidarr._yourdomain.com_
 
 
-## 3. General Settings
+## 3. Initial Setup
+
+### i. Sub-Domain
+
+See [[Adding a Sub-Domain|Adding a Sub-domain]] on how to add the subdomain `lidarr` to your DNS provider.
+
+_Note: You can skip this step if you are using [[Cloudflare|Prerequisites: Cloudflare]] with Cloudbox._
+
+### ii. Install
+
+Run the following commands:
+
+ ```bash
+ cd ~/cloudbox/
+ sudo ansible-playbook cloudbox.yml --tags lidarr
+ ```
+
+
+## 4. General Settings
 
 1. Click "Settings" -> "General".
 1. Click "Show Advanced Settings".
@@ -44,7 +65,7 @@ It functions as a music collection manager for Usenet and BitTorrent users. It c
 
 
 
-## 4. Media Management
+## 5. Media Management
 
 1. Click "Settings" -> "Media Management".
 
@@ -79,7 +100,7 @@ It functions as a music collection manager for Usenet and BitTorrent users. It c
 
 
 
-## 5. Download Clients
+## 6. Download Clients
 
 1. Click "Settings" -> "Download Client".
 
@@ -150,7 +171,7 @@ It functions as a music collection manager for Usenet and BitTorrent users. It c
 
 
 
-## 6. Indexers
+## 7. Indexers
 
 After adding in your favorite [[indexers| Basics: Prerequisites#6-preferred-downloading-method]], you may add the following ...
 
@@ -174,7 +195,7 @@ After adding in your favorite [[indexers| Basics: Prerequisites#6-preferred-down
 
    1. API Path: `/api`
 
-   1. API Key: [[Your NZBHydra2 API Key|Install: NZBHydra2#api-key]]
+   1. API Key: [[Your NZBHydra2 API Key|Install: NZBHydra2#7-api-key]]
 
    1. Additional Parameters: _Leave Blank_
 
@@ -221,7 +242,7 @@ Note: Each Indexer will need to be added separately.
 
 
 
-## 7. Torrent Cleanup Script
+## 8. Torrent Cleanup Script
 
 This custom script, will cleanup torrents from ruTorrent that were auto-extracted, but still being seeded. So if the script detects that .rar/.zip files are in the folder that Lidarr just imported from, it will delete the imported video file(s), leaving just the .rar/.zip files for seeding.
 
@@ -252,7 +273,7 @@ This custom script, will cleanup torrents from ruTorrent that were auto-extracte
 1. Click "Save" to add the Torrent Cleanup script.
 
 
-## 8. Plex Autoscan
+## 9. Plex Autoscan
 
 1. Click "Settings" -> "Connect".
 
@@ -287,7 +308,7 @@ This custom script, will cleanup torrents from ruTorrent that were auto-extracte
 
 1. Click "Save" to add Plex Autoscan.
 
-## 9. Adding the Music Path
+## 10. Adding the Music Path
 
 1. When you are ready to add your first artist to Lidarr, click the "Path" drop-down and select "Add a different path".
 
@@ -298,7 +319,7 @@ This custom script, will cleanup torrents from ruTorrent that were auto-extracte
 1. All artist added now will have that path set.
 
 
-## 10. Retrieving the API Key
+## 11. Retrieving the API Key
 
 This is used during the setup of [[Organizr|Install: Organizr]].
 
