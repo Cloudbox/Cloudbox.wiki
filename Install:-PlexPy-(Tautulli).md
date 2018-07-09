@@ -1,9 +1,9 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:1 -->
 
-1. [Intro](#1-accessing-plexpy)
+1. [Intro](#1-intro)
 1. [Accessing PlexPy](#1-accessing-plexpy)
-2. [Setup Wizard](#2-setup-wizard)
-3. [Settings](#3-settings)
+1. [Setup Wizard](#2-setup-wizard)
+1. [Settings](#3-settings)
 
 <!-- /TOC -->
 ---
