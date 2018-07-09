@@ -1,7 +1,7 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:1 -->
 
 1. [Intro](#1-intro)
-1. [Accessing PlexPy](#1-accessing-plexpy)
+1. [URL](#1-url)
 1. [Setup Wizard](#2-setup-wizard)
 1. [Settings](#3-settings)
 
@@ -14,7 +14,7 @@
 ![](https://i.imgur.com/cyHtbaK.jpg)
 
 
-## 2. Accessing PlexPy
+## 2. URL
 
 To access PlexPy, visit https://plexpy._yourdomain_.com
 
