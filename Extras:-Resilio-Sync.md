@@ -7,9 +7,9 @@
 
 ## 2. First Time Setup
 
-### 1. Add Subdomain for Resilio Sync
+### 1. Add Sub-domain for Resilio Sync
 
- - See [[Adding a Subdomain | Extras: Adding a Subdomain]] on how to add the subdomain `resilio` to your DNS provider.
+ - See [[Adding a Sub-domain | Extras: Adding a Sub-domain]] on how to add the sub-domain `resilio` to your DNS provider.
 
 
 ### 2. Install Resilio Sync
