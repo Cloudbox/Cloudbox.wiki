@@ -19,7 +19,7 @@
 
 ---
 
-## 1. Accessing Plex
+## 1. URL
 
 1. To access Plex, visit https://plex._yourdomain.com_
 
