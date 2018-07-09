@@ -1,7 +1,7 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:1 -->
 
 1. [Intro](#1-intro)
-2. [Accessing Organizr](#2-accessing-organizr)
+2. [URL](#2-url)
 3. [Initial Setup](#3-initial-setup)
 4. [Settings](#4-settings)
 	- [Tabs](#tabs)
@@ -15,7 +15,7 @@
 
 ![](https://i.imgur.com/ztDFbxZ.jpg)
 
-## 2. Accessing Organizr
+## 2. URL
 
 - To access Organizr, visit https://organizr._yourdomain_.com
 
