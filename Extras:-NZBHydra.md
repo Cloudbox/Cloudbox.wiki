@@ -48,7 +48,7 @@ Three Ways to setup NZB indexers:
 
 ### i. Domain
 
-See [[Adding a Subdomain|Adding a Sub-domain]] on how to add the subdomain `nzbhydra` to your DNS provider.
+See [[Adding a Subdomain|Adding a Subdomain]] on how to add the subdomain `nzbhydra` to your DNS provider.
 
 _Note: You can skip this step if you are using [[Cloudflare|Prerequisites: Cloudflare]] with Cloudbox._
 

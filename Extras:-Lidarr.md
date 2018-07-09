@@ -43,7 +43,7 @@ It functions as a music collection manager for Usenet and BitTorrent users. It c
 
 ## i. Domain
 
-See [[Adding a Subdomain|Adding a Sub-domain]] on how to add the subdomain `lidarr` to your DNS provider.
+See [[Adding a Subdomain|Adding a Subdomain]] on how to add the subdomain `lidarr` to your DNS provider.
 
 _Note: You can skip this step if you are using [[Cloudflare|Prerequisites: Cloudflare]] with Cloudbox._
 
