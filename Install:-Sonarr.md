@@ -268,17 +268,20 @@
 
 ## iv. Indexers
 
-After adding in your favorite [[indexers|Prerequisites: Preferred Downloading Method]], you may add the following ...
+1. Go to "Settings" -> "Indexers".
+
+1. Set "Advanced Settings": `Shown`
+
+1. Add in your your favorite [[indexers|Prerequisites: Preferred Downloading Method]].
+
 
 ### NZBHydra2
 
-1. Click "Settings" -> "Indexers".
+1. Click Add Indexer (`+`).
 
-2. Click Add Indexer (`+`).
+1. Select "Newznab".
 
-3. Select "Newznab".
-
-4. Add the following:
+1. Add the following:
 
    1. Name: NZBHydra2
 
@@ -294,19 +297,17 @@ After adding in your favorite [[indexers|Prerequisites: Preferred Downloading Me
 
    1. Additional Parameters: _Leave Blank_
 
-5. Your settings will look like this:
+1. Your settings will look like this:
 
     ![Sonarr NZBHydra2](https://i.imgur.com/hZTHgqx.png)
 
-6. Click "Save" to add NZBHydra2.
+1. Click "Save" to add NZBHydra2.
 
 Note: The "Test" will keep failing until you add an indexer in [[NZBHydra2|Install: NZBHydra2]].
 
 ### Jackett
 
 Note: Each Indexer will need to be added separately.
-
-1. Click "Settings" -> "Indexers".
 
 1. Click Add Indexer (`+`)
 
@@ -337,6 +338,11 @@ Note: Each Indexer will need to be added separately.
 
 ## v. Connect
 
+1. Go to "Settings" -> "Connect".
+
+1. Set "Advanced Settings": `Shown`
+
+
 ### Torrent Cleanup Script
 
 After Sonarr imports the media files from ruTorrent folder, Torrent Cleanup Script will also delete them from the downloads folder if it was extracted from zip/rar archives by the ruTorrent `unpack` plugin. 
@@ -345,7 +351,6 @@ After Sonarr imports the media files from ruTorrent folder, Torrent Cleanup Scri
 If the script detects that .rar/.zip files are in the folder that Sonarr just imported from, it will delete the imported video file(s), leaving just the .rar/.zip files for seeding.
 -->
 
-1. Click "Settings" -> "Connect".
 
 1. Add a new "Custom Script".
 
@@ -373,8 +378,6 @@ If the script detects that .rar/.zip files are in the folder that Sonarr just im
 
 
 ### Plex Autoscan
-
-1. Click "Settings" -> "Connect".
 
 1. Add a new "Webhook".
 
