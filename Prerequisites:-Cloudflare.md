@@ -13,11 +13,20 @@
 
 Cloudbox makes setting up your domain a breeze by automating DNS settings via Cloudflare.
 
-Although, Cloudflare is not required for Cloudbox, it is still recommended because  1) It's free account, 2) The DNS updates are near instant, 3) Allows for easy setup of additional apps, and 4) Makes setting up Mediabox and Feederbox so much easier.
+Although, Cloudflare is not required for Cloudbox, it is still recommended because: 
+
+1) It's free.
+
+2) The DNS updates are near instant (a lot faster than a domain provider's DNS).
+
+3) Makes setting up Mediabox / Feederbox a lot quicker.
+
+4) Allows for automated setup of sub-domains for Cloudbox add-on apps.
+
+5) Can optionally enable CDN / Proxy for your sub-domains.
 
 
-
-_Note: Cloudbox does not enable CDN/Proxy by default, but you may do so yourself after installing Cloudbox (see section [[below|Prerequisites: Cloudflare#post-setup]])._
+_Note: Cloudbox does not enable CDN / Proxy by default, but you may do so yourself after installing Cloudbox (see section [[below|Prerequisites: Cloudflare#post-setup]])._
 
 
 
@@ -74,7 +83,7 @@ _Note: Cloudbox does not enable CDN/Proxy by default, but you may do so yourself
 
 ## Post-Setup
 
-After Cloudbox has added in the subdomains, you may go back in and turn on CDN for for them if you like. 
+After Cloudbox has added in the sub-domains, you may go back in and turn on CDN for for them if you like. 
 
 But do this AFTER all your certs have been assigned and you have confirmed that all the Cloudbox app sites are loading OK. 
 
@@ -88,7 +97,7 @@ You can do this by:
 
 1. Clicking the "DNS" tab.
 
-1. Find the subdomain of interest.
+1. Find the sub-domain of interest.
 
 1. Under "Status", click the gray cloud icon (i.e. `DNS Only`) to switch to an orange one (i.e. `DNS and HTTP proxy (CDN)`).
 
