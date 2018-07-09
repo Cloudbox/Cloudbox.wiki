@@ -67,4 +67,4 @@ Enter setup by clicking on "Config" at the top.
 
 ## API Key
 
-To find the NZBHydra2 API Key, go to "Config" --> "Main". This will be used later in [[Sonarr|Install: Sonarr#nzbhydra]] and [[Radarr|Install: Radarr#nzbhydra2]].
+To find the NZBHydra2 API Key, go to "Config" --> "Main". This will be used later in [[Sonarr|Install: Sonarr#nzbhydra2]] and [[Radarr|Install: Radarr#nzbhydra2]].
