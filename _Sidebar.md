@@ -113,6 +113,7 @@
 - [[Revoking SSL Certificates]]
 - [[Feeder Mount]]
 - [[Adding a Sub-domain|Extras: Adding a Sub-domain]]
+- [[HTTP Auth Support|HTTP Auth Support]]
 
 ## Extras ##
 - [[Nextcloud|Extras: Nextcloud]]
