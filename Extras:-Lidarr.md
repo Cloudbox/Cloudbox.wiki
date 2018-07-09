@@ -5,7 +5,7 @@
 1. [Intro](#1-intro)
 2. [URL](#2-url)
 3. [Initial Setup](#3-initial-setup)
-	1. [Sub-Domain](#i-sub-domain)
+	1. [Domain](#i-domain)
 	2. [Install](#ii-install)
 4. [Settings](#4-settings)
    1. [General](#i-general)
@@ -17,7 +17,7 @@
       - [NZBHydra2](#nzbhydra2)
       - [Jackett](#jackett)
    5. [Connect](#v-connect)
-      - [Torrent Cleanup Script](#torrent-cleanup-script)
+      - [Torrent Cleanup](#torrent-cleanup)
       - [Plex Autoscan](#plex-autoscan)
 5. [Music Path](#5-music-path)
 6. [API Key](#6-api-key)
@@ -41,7 +41,7 @@ It functions as a music collection manager for Usenet and BitTorrent users. It c
 
 # 3. Initial Setup
 
-## i. Sub-Domain
+## i. Domain
 
 See [[Adding a Sub-Domain|Adding a Sub-domain]] on how to add the subdomain `lidarr` to your DNS provider.
 
@@ -245,9 +245,9 @@ Note: Each Indexer will need to be added separately.
 
 ## v. Connect
 
-### Torrent Cleanup Script
+### Torrent Cleanup
 
-This custom script, will cleanup torrents from ruTorrent that were auto-extracted, but still being seeded. So if the script detects that .rar/.zip files are in the folder that Lidarr just imported from, it will delete the imported video file(s), leaving just the .rar/.zip files for seeding.
+Torrent Cleanup Script is a custom script that will cleanup torrents from ruTorrent that were auto-extracted, but still being seeded. So if the script detects that .rar/.zip files are in the folder that Lidarr just imported from, it will delete the imported video file(s), leaving just the .rar/.zip files for seeding.
 
 1. Click "Settings" -> "Connect".
 
