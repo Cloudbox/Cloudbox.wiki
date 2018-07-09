@@ -1,36 +1,40 @@
+
+
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:0 -->
+
+1. [Intro](#1-intro)
+1. [Accessing Lidarr](#2-accessing-lidarr)
+1. [General Settings](#3-general-settings)
+1. [Media Management](#4-media-management)
+1. [Download Clients](#5-download-clients)
+	- [NZBGet](#nzbget)
+	- [ruTorrent](#rutorrent)
+1. [Indexers](#6-indexers)
+	- [NZBHydra](#nzbhydra)
+	- [Jackett](#jackett)
+1. [Torrent Cleanup Script](#7-torrent-cleanup-script)
+1. [Plex Autoscan](#8-plex-autoscan)
+1. [Adding the Music Path](#9-adding-the-music-path)
+1. [Retrieving the API Key](#10-retrieving-the-api-key)
+
+<!-- /TOC -->
+
+---
+## 1. Intro
+
 [Lidarr](https://lidarr.audio) is basically Sonarr for music. 
 
 It functions as a music collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds from Bittorrent trackers and Usenet Indexers, looking for new tracks from your favorite artists and will grab, sort and rename them. It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.
 
 
+![](https://lidarr.audio/img/slider/artistdetails.png)
 
-<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:0 -->
-
-1. [Accessing Lidarr](#1-accessing-lidarr)
-2. [General Settings](#2-general-settings)
-3. [Media Management](#3-media-management)
-4. [Download Clients](#4-download-clients)
-	- [NZBGet](#nzbget)
-	- [ruTorrent](#rutorrent)
-5. [Indexers](#5-indexers)
-	- [NZBHydra](#nzbhydra)
-	- [Jackett](#jackett)
-6. [Torrent Cleanup Script](#6-torrent-cleanup-script)
-7. [Plex Autoscan](#7-plex-autoscan)
-8. [Adding the Music Path](#8-adding-the-music-path)
-9. [Retrieving the API Key](#9-retrieving-the-api-key)
-
-<!-- /TOC -->
-
----
-
-
-## 1. Accessing Lidarr
+## 2. Accessing Lidarr
 
 - To access Lidarr, visit https://lidarr._yourdomain.com_
 
 
-## 2. General Settings
+## 3. General Settings
 
 1. Click "Settings" -> "General".
 1. Click "Show Advanced Settings".
@@ -40,7 +44,7 @@ It functions as a music collection manager for Usenet and BitTorrent users. It c
 
 
 
-## 3. Media Management
+## 4. Media Management
 
 1. Click "Settings" -> "Media Management".
 
@@ -75,7 +79,7 @@ It functions as a music collection manager for Usenet and BitTorrent users. It c
 
 
 
-## 4. Download Clients
+## 5. Download Clients
 
 1. Click "Settings" -> "Download Client".
 
@@ -146,7 +150,7 @@ It functions as a music collection manager for Usenet and BitTorrent users. It c
 
 
 
-## 5. Indexers
+## 6. Indexers
 
 After adding in your favorite [[indexers| Basics: Prerequisites#6-preferred-downloading-method]], you may add the following ...
 
@@ -217,7 +221,7 @@ Note: Each Indexer will need to be added separately.
 
 
 
-## 6. Torrent Cleanup Script
+## 7. Torrent Cleanup Script
 
 This custom script, will cleanup torrents from ruTorrent that were auto-extracted, but still being seeded. So if the script detects that .rar/.zip files are in the folder that Lidarr just imported from, it will delete the imported video file(s), leaving just the .rar/.zip files for seeding.
 
@@ -248,7 +252,7 @@ This custom script, will cleanup torrents from ruTorrent that were auto-extracte
 1. Click "Save" to add the Torrent Cleanup script.
 
 
-## 7. Plex Autoscan
+## 8. Plex Autoscan
 
 1. Click "Settings" -> "Connect".
 
@@ -283,7 +287,7 @@ This custom script, will cleanup torrents from ruTorrent that were auto-extracte
 
 1. Click "Save" to add Plex Autoscan.
 
-## 8. Adding the Music Path
+## 9. Adding the Music Path
 
 1. When you are ready to add your first artist to Lidarr, click the "Path" drop-down and select "Add a different path".
 
@@ -294,7 +298,7 @@ This custom script, will cleanup torrents from ruTorrent that were auto-extracte
 1. All artist added now will have that path set.
 
 
-## 9. Retrieving the API Key
+## 10. Retrieving the API Key
 
 This is used during the setup of [[Organizr|Install: Organizr]].
 
