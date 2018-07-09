@@ -8,7 +8,7 @@ To setup HTTP auth for a sub-domain:
   htpasswd -c /opt/nginx-proxy/htpasswd/SUBDOMAIN.DOMAIN.COM USERNAME
   ```
 
-  - Replacing _SUBDOMAIN.DOMAIN.COM_ with the sub-domain and domain that you wish to secure with the given _USERNAME_  username. 
+  Replacing _SUBDOMAIN.DOMAIN.COM_ with the sub-domain and domain that you wish to secure with the given _USERNAME_  username. 
 
 - You will then be prompted for a password and asked to confirm.
 
