@@ -1,6 +1,6 @@
-The following guide allows setting up basic HTTP authentication for any sub-domain. You can use this to secure Docker web apps that don't have native login support.
+The following guide allows setting up basic HTTP authentication for any subdomain. You can use this to secure Docker web apps that don't have native login support.
 
-To setup HTTP auth for a sub-domain: 
+To setup HTTP auth for a subdomain: 
 
 - Run the following command:
 
@@ -8,7 +8,7 @@ To setup HTTP auth for a sub-domain:
   htpasswd -c /opt/nginx-proxy/htpasswd/SUBDOMAIN.DOMAIN.COM USERNAME
   ```
 
-  Replacing _SUBDOMAIN.DOMAIN.COM_ with the sub-domain and domain that you wish to secure with the given _USERNAME_. 
+  Replacing _SUBDOMAIN.DOMAIN.COM_ with the subdomain and domain that you wish to secure with the given _USERNAME_. 
 
 - You will then be prompted for a password and asked to confirm.
 
@@ -20,4 +20,4 @@ To setup HTTP auth for a sub-domain:
   docker restart APPNAME
   ```
 
-- To remove HTTP authentication for a sub-domain, simply remove the file from /opt/nginx-proxy/htpasswd/ and restart the relevant Docker container.
+- To remove HTTP authentication for a subdomain, simply remove the file from /opt/nginx-proxy/htpasswd/ and restart the relevant Docker container.

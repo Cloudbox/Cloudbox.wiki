@@ -27,7 +27,7 @@
 ---
 # 1. Intro
 
-[Lidarr](https://lidarr.audio) is basically Sonarr for music. 
+[Lidarr](https://lidarr.audio) is basically Sonarr for music.
 
 It functions as a music collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds from Bittorrent trackers and Usenet Indexers, looking for new tracks from your favorite artists and will grab, sort and rename them. It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.
 
@@ -43,7 +43,7 @@ It functions as a music collection manager for Usenet and BitTorrent users. It c
 
 ## i. Domain
 
-See [[Adding a Sub-Domain|Adding a Sub-domain]] on how to add the subdomain `lidarr` to your DNS provider.
+See [[Adding a Subdomain|Adding a Sub-domain]] on how to add the subdomain `lidarr` to your DNS provider.
 
 _Note: You can skip this step if you are using [[Cloudflare|Prerequisites: Cloudflare]] with Cloudbox._
 

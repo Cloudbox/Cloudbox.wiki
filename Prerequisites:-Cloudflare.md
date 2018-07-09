@@ -11,19 +11,19 @@
 
 ## Intro
 
-[Cloudflare](https://www.cloudflare.com) a service that, among other things, protects and accelerates a wide network of websites. By acting as a "man in the middle", it it can act like a free DNS provider. 
+[Cloudflare](https://www.cloudflare.com) a service that, among other things, protects and accelerates a wide network of websites. By acting as a "man in the middle", it it can act like a free DNS provider.
 
-Cloudbox makes adding sub-domains to Cloudflare's DNS settings a breeze via automation. All you need is the API key.
+Cloudbox makes adding subdomains to Cloudflare's DNS settings a breeze via automation. All you need is the API key.
 
-Although, Cloudflare is not required for Cloudbox, it is still recommended because: 
+Although, Cloudflare is not required for Cloudbox, it is still recommended because:
 
 1. DNS changes propagate almost instantly  (a lot faster than a domain provider's DNS service).
 
 1. Makes setting up Mediabox / Feederbox a lot quicker.
 
-1. Allows for automated setup of sub-domains for Cloudbox add-on apps.
+1. Allows for automated setup of subdomains for Cloudbox add-on apps.
 
-1. Can optionally enable CDN / Proxy for your sub-domains.
+1. Can optionally enable CDN / Proxy for your subdomains.
 
 1. And finally, because it's free.
 
@@ -84,9 +84,9 @@ _Note: Cloudbox does not enable CDN / Proxy by default, but you may do so yourse
 
 ## Post-Setup
 
-After Cloudbox has added in the sub-domains, you may go back in and turn on CDN for for them if you like. 
+After Cloudbox has added in the subdomains, you may go back in and turn on CDN for for them if you like.
 
-But do this AFTER all your certs have been assigned and you have confirmed that all the Cloudbox app sites are loading OK. 
+But do this AFTER all your certs have been assigned and you have confirmed that all the Cloudbox app sites are loading OK.
 
 _Note 1: Performance of your server may vary when CDN is enabled._
 
@@ -98,7 +98,7 @@ You can do this by:
 
 1. Clicking the "DNS" tab.
 
-1. Find the sub-domain of interest.
+1. Find the subdomain of interest.
 
 1. Under "Status", click the gray cloud icon (i.e. `DNS Only`) to switch to an orange one (i.e. `DNS and HTTP proxy (CDN)`).
 
