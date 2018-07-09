@@ -1,6 +1,6 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:0 -->
 
-1. [Accessing Plex](#1-accessing-plex)
+1. [URL](#1-url)
 2. [Setup Wizard](#2-setup-wizard)
 3. [Settings](#3-settings)
 	- [Remote Access](#remote-access)
