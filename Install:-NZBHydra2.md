@@ -2,10 +2,10 @@
 
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:1 -->
 
-1. [Intro](#intro)
-2. [URL](#url)
-3. [Setup](#setup)
-4. [API](#api-key)
+1. [Intro](#1-intro)
+2. [URL](#2-url)
+3. [Setup](#3-setup)
+4. [API](#4-api-key)
 
 <!-- /TOC -->
 
