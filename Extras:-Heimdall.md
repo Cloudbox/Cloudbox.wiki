@@ -30,19 +30,11 @@ Run the following commands:
  sudo ansible-playbook cloudbox.yml --tags heimdall
  ```
 
-### 3. Setup a Login
+### 3. Login
 
-By default, Heimdall is installed without a password.
+Login settings are preset out of the box (`user` / `passwd` as set in [[settings.yml|Install: Settings]]).
 
-To set up a login, run the following command:
-
-```
-htpasswd -c /opt/nginx-proxy/htpasswd/heimdall.yourdomain.com USERNAME
-```
-
-Replacing _USERNAME_ with your desired username. You will then be prompted for a password.
-
-## 3. Customizing
+## 4. Customizing
 
 You are not limited to just the applications on your server with Heimdall. You can use it for anything, including  all your bookmarks and your favorite search engine.
 
@@ -62,7 +54,7 @@ You are not limited to just the applications on your server with Heimdall. You c
 
    ![](https://i.imgur.com/1Mkwze1.png)
 
-### 2. Organizing
+### 5. Organizing
 
 1. Clicking this _switch_ allows you reorganize your tabs. This is very helpful after adding a whole bunch, in no certain order.
 
@@ -78,7 +70,7 @@ You are not limited to just the applications on your server with Heimdall. You c
 
    ![](https://i.imgur.com/Ctm2nyq.png)
 
-### 4. Tags
+### 6. Tags
 
 Have a lot of stuff? Want to organize each service? The _tags_ work much like a folder, where you can place items inside. You can even stack them on top of each other.
 
@@ -91,7 +83,7 @@ Have a lot of stuff? Want to organize each service? The _tags_ work much like a 
 
    ![](https://i.imgur.com/gxtblyb.png)
 
-### 5. Settings
+### 7. Settings
 
 In the _settings_ menu you can find the options to update, change the background, and even add a search engine to it.
 
@@ -99,7 +91,7 @@ In the _settings_ menu you can find the options to update, change the background
 
   ![](https://i.imgur.com/C7hLmrd.png)
 
-## 4. Supported Applications
+## 8. Supported Applications
 You can add your own applications to Heimdall, but below are the predefined ones. There are two different types. _Foundation_ apps are your basic applications without any api access. _Enhanced_ apps can have additional information to provide a quick glance at them.
 
 **Enhanced**
