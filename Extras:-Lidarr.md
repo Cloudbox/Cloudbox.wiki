@@ -154,7 +154,7 @@ It functions as a music collection manager for Usenet and BitTorrent users. It c
 
 After adding in your favorite [[indexers| Basics: Prerequisites#6-preferred-downloading-method]], you may add the following ...
 
-### NZBHydra
+### NZBHydra2
 
 1. Click "Settings" -> "Indexers".
 
@@ -164,7 +164,7 @@ After adding in your favorite [[indexers| Basics: Prerequisites#6-preferred-down
 
 4. Add the following:
 
-   1. Name: NZB Hydra
+   1. Name: NZBHydra2
 
    1. Enable RSS Sync: _Your Preference_
 
@@ -174,17 +174,17 @@ After adding in your favorite [[indexers| Basics: Prerequisites#6-preferred-down
 
    1. API Path: `/api`
 
-   1. API Key: [[Your NZB Hydra API Key|Install: NZBHydra#api-key]]
+   1. API Key: [[Your NZBHydra2 API Key|Install: NZBHydra2#api-key]]
 
    1. Additional Parameters: _Leave Blank_
 
 5. Your settings will look like this:
 
-    ![Lidarr NZBHydra](https://i.imgur.com/isxTYGV.png)
+    ![Lidarr NZBHydra2](https://i.imgur.com/isxTYGV.png)
 
-6. Click "Save" to add NZBHydra.
+6. Click "Save" to add NZBHydra2.
 
-Note: The "Test" will keep failing until you add an indexer in [[NZBHydra|Install: NZBHydra]].
+Note: The "Test" will keep failing until you add an indexer in [[NZBHydra2|Install: NZBHydra2]].
 
 ### Jackett
 
