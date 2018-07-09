@@ -324,7 +324,7 @@ Note: Each Indexer will need to be added separately.
 1. Click "Save" to add the indexer.
 
 
-## iv. Connect
+## v. Connect
 
 ###  Torrent Cleanup
 
