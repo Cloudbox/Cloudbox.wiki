@@ -2,17 +2,17 @@
 
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:1 -->
 
-- [Intro](#intro)
-- [URL](#url)
-- [Install](#install)
-- [Setup](#setup)
-- [Sonarr](#sonarr)
-- [Radarr](#radarr)
-- [API](#api-key)
+1. [Intro](#intro)
+2. [URL](#url)
+3. [Initial Setup](#initial-setup)
+4. [Settings](#settings)
+5. [Sonarr](#sonarr)
+6. [Radarr](#radarr)
+7. [API](#api-key)
 
 <!-- /TOC -->
 
-## Intro
+## 1. Intro
 
 
 [NZBHydra](https://github.com/theotherp/nzbhydra) (by TheOtherP) is a meta search tool for NZB indexers. It provides easy access to a number of NZB indexers. You can search all your indexers from one place and use it as indexer source for tools like Sonarr or CouchPotato.
@@ -37,42 +37,35 @@ Three Ways to setup NZB indexers:
 
 ---
 
-To Setup NZBHydra, follow the steps below.
 
 
-
-
-
-
-
-## URL
+## 2. URL
 
 - To access NZBHydra: https://nzbhydra._yourdomain.com_
 
-## Install
 
-### 1. Add Subdomain for NZBHydra
+## 3. Initial Setup
 
-- See [[Adding a Sub-Domain|Adding a Sub-domain]] on how to add the subdomain `nzbhydra` to your DNS provider.
+### i. Sub-Domain
 
-- _Note: You can skip this step if you are using [[Cloudflare|Prerequisites: Cloudflare]] with Cloudbox._
+See [[Adding a Sub-Domain|Adding a Sub-domain]] on how to add the subdomain `nzbhydra` to your DNS provider.
 
+_Note: You can skip this step if you are using [[Cloudflare|Prerequisites: Cloudflare]] with Cloudbox._
 
-### 2. Install NZBHydra
+### ii. Install
 
-- Run the following commands:
+Run the following commands:
 
-  ```bash
-  cd ~/cloudbox/
-  sudo ansible-playbook cloudbox.yml --tags nzbhydra
-  ```
+ ```bash
+ cd ~/cloudbox/
+ sudo ansible-playbook cloudbox.yml --tags nzbhydra
+ ```
 
-
-## Setup
+## 4. Settings
 
 Enter setup by clicking on "Config" at the top.
 
-### 1. Authorization
+### Authorization
 
 1. Change "Auth type" to `Login form`.
 
@@ -83,11 +76,11 @@ Enter setup by clicking on "Config" at the top.
 
  ![](https://i.imgur.com/IAxSk4P.png)
 
-### 2. Indexers
+### Indexers
 
 - Add your indexers. Be sure to click "Save" when done.
 
-### 3. Downloaders
+### Downloaders
 
 1. "Add new downloader" -> "NZBGet".
 
@@ -107,13 +100,7 @@ Enter setup by clicking on "Config" at the top.
 
 
 
-
-## API Key
-
-To find the NZBHydra API Key, go to "Config" --> "Main". This will be used later.
-
-
-## Sonarr
+## 5. Sonarr
 
 
 
@@ -148,7 +135,7 @@ To find the NZBHydra API Key, go to "Config" --> "Main". This will be used later
 Note: The "Test" will keep failing until you add an indexer in NZBHydra.
 
 
-## Radarr
+## 6. Radarr
 
 
 1. Open Radarr: https://radarr._yourdomain.com_
@@ -180,3 +167,9 @@ Note: The "Test" will keep failing until you add an indexer in NZBHydra.
 1. Click "Save" to add NZBHydra.
 
 Note: The "Test" will keep failing until you add an indexer in NZBHydra.
+
+
+## 7. API Key
+
+To find the NZBHydra API Key, go to "Config" --> "Main". This will be used later.
+
