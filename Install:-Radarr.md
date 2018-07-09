@@ -15,7 +15,7 @@
    5. [Connect](#v-connect)
       - [Torrent Cleanup Script](#torrent-cleanup-script)
       - [Plex Autoscan](#plex-autoscan)
-3. [Movies Path](#3-tv-path)
+3. [Movies Path](#3-movies-path)
 4. [API Key](#4-api-key)
 
 
