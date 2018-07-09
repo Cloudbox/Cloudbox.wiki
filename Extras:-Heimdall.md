@@ -1,5 +1,9 @@
 _Guide submitted by Captain-NaCl._
 
+
+## 1. Intro
+
+
 [Heimdall](https://heimdall.site/) is a dashboard for all your web applications and any other links you like to add. It can be set as your browser's start page, with the ability to include a search bar using either Google, Bing, or DuckDuckGo.
 
 
@@ -8,12 +12,12 @@ _Guide submitted by Captain-NaCl._
 
 
 
-## 1. Accessing Heimdall
+## 2. Accessing Heimdall
 
 To access Heimdall, visit https://heimdall._yourdomain.com_
 
 
-## 2. First Time Setup
+## 3. First Time Setup
 
 ### 1. Add Subdomain for Heimdall
 
