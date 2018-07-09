@@ -102,7 +102,7 @@ Run the following commands:
 
 
 
-## iii. Download Clients
+## iii. Download Client
 
 1. Click "Settings" -> "Download Client".
 
