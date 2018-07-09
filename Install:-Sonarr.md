@@ -1,30 +1,33 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:0 -->
 
 1. [URL](#1-url)
-2. [General Settings](#2-general-settings)
-3. [Media Management](#3-media-management)
-4. [Download Clients](#4-download-clients)
-	- [NZBGet](#nzbget)
-	- [ruTorrent](#rutorrent)
-5. [Indexers](#5-indexers)
-	- [NZBHydra2](#nzbhydra2)
-	- [Jackett](#jackett)
-6. [Torrent Cleanup Script](#6-torrent-cleanup-script)
-7. [Plex Autoscan](#7-plex-autoscan)
-8. [Adding the TV Path](#8-adding-the-tv-path)
-9. [Retrieving the API Key](#9-retrieving-the-api-key)
+2. [Settings](#2-settings)
+   1. [General](#i-general)
+   2. [Media Management](#ii-media-management)
+   3. [Download Client](#iii-download-client)
+      - [NZBGet](#nzbget)
+      - [ruTorrent](#rutorrent)
+   4. [Indexers](#iv-indexers)
+      - [NZBHydra2](#nzbhydra2)
+      - [Jackett](#jackett)
+   5. [Connect](#5-connect)
+      - [Torrent Cleanup Script](#torrent-cleanup-script)
+      - [Plex Autoscan](#plex-autoscan)
+3. [TV Path](#3-tv-path)
+4. [API Key](#4-api-key)
 
 <!-- /TOC -->
 
 ---
 
 
-## 1. URL
+# 1. URL
 
 - To access Sonarr, visit https://sonarr._yourdomain.com_
 
+# 2. Settings
 
-## 2. General Settings
+## i. General
 
 1. Go to "Settings" -> "General".
 
@@ -76,7 +79,7 @@
 
 
 
-## 3. Media Management
+## ii. Media Management
 
 1. Go to "Settings" -> "Media Management".
 
@@ -180,7 +183,7 @@
 - Click "Save".
 
 
-## 4. Download Clients
+## iii. Download Client
 
 1. Go to "Settings" -> "Download Client".
 
@@ -263,7 +266,7 @@
 
 
 
-## 5. Indexers
+## iv. Indexers
 
 After adding in your favorite [[indexers|Prerequisites: Preferred Downloading Method]], you may add the following ...
 
@@ -332,9 +335,9 @@ Note: Each Indexer will need to be added separately.
 
 1. Click "Save" to add the indexer.
 
+## v. Connect
 
-
-## 6. Torrent Cleanup Script
+### Torrent Cleanup Script
 
 After Sonarr imports the media files from ruTorrent folder, Torrent Cleanup Script will also delete them from the downloads folder if it was extracted from zip/rar archives by the ruTorrent `unpack` plugin. 
 
@@ -369,7 +372,7 @@ If the script detects that .rar/.zip files are in the folder that Sonarr just im
 1. Click "Save" to add the Torrent Cleanup script.
 
 
-## 7. Plex Autoscan
+### Plex Autoscan
 
 1. Click "Settings" -> "Connect".
 
@@ -406,7 +409,7 @@ If the script detects that .rar/.zip files are in the folder that Sonarr just im
 
 1. Click "Save" to add Plex Autoscan.
 
-## 8. Adding the TV Path
+## 3. TV Path
 
 1. When you are ready to add your first show to Sonarr, click the "Path" drop-down and select "Add a different path".
 
@@ -417,7 +420,7 @@ If the script detects that .rar/.zip files are in the folder that Sonarr just im
 1. All TV shows added now will have that path set.
 
 
-## 9. Retrieving the API Key
+## 4. API Key
 
 This is used during the setup of [[Plex Requests|Install: Plex Requests]] and [[Organizr|Install: Organizr]].
 
