@@ -27,7 +27,7 @@
 It functions as a music collection manager for Usenet and BitTorrent users. It can monitor multiple RSS feeds from Bittorrent trackers and Usenet Indexers, looking for new tracks from your favorite artists and will grab, sort and rename them. It can also be configured to automatically upgrade the quality of files already downloaded when a better quality format becomes available.
 
 
-![](https://lidarr.audio/img/slider/artistdetails.png)
+![](https://i.imgur.com/MZJEij2.png)
 
 ## 2. Accessing Lidarr
 
