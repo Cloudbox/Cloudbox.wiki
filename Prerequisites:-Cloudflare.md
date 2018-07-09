@@ -17,7 +17,7 @@ Although, Cloudflare is not required for Cloudbox, it is still recommended becau
 
 1) It's free.
 
-2) The DNS updates are near instant (a lot faster than a domain provider's DNS).
+2) DNS changes propagate almost instantly  (a lot faster than a domain provider's DNS service).
 
 3) Makes setting up Mediabox / Feederbox a lot quicker.
 
