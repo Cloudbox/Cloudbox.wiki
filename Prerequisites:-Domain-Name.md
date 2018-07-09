@@ -26,7 +26,7 @@ Pick one of the setups below. This will on whether you meet certain criteria, as
 **Steps:**
 
 
-- Created an A Record for your subdomains with `*` for host and set the value to your server IP address.
+- Created an A Record for your sub-domains with `*` for host and set the value to your server IP address.
 
    | **Type** | **Host** | **Value**           | **TTL**   |
    |:-------- |:-------- |:------------------- |:--------- |
@@ -52,7 +52,7 @@ Namecheap > Domain List > Manage > Advanced DNS > Add New Record > A Record > `*
 
 ### Cloudbox Install Type
 
-You will need to create A Records for all Cloudbox subdomains. 
+You will need to create A Records for all Cloudbox sub-domains. 
 
 
   | **Type** | **Host**     | **Value**               | **TTL**   |
@@ -72,7 +72,7 @@ You will need to create A Records for all Cloudbox subdomains.
 
 ### Mediabox / Feederbox Install Type
 
-You will need to create A Records for both IP addresses (Media and Feeder boxes) and set them to their respective subdomains. 
+You will need to create A Records for both IP addresses (Media and Feeder boxes) and set them to their respective sub-domains. 
 
 
 #### Mediabox
