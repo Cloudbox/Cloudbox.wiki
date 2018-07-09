@@ -1,4 +1,3 @@
-_Guide submitted by Captain-NaCl._
 
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:1 -->
 
@@ -161,3 +160,8 @@ You can add your own applications to Heimdall, but below are the predefined ones
 * Plexrequests
 * Traefik
 * Nextcloud
+
+
+---
+
+_Guide and the Ansible role was initially submitted by Captain-NaCl._
