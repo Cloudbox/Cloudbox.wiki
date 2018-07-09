@@ -2,13 +2,13 @@
 
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:1 -->
 
-1. [Intro](#intro)
-2. [URL](#url)
-3. [Initial Setup](#initial-setup)
-4. [Settings](#settings)
-5. [Sonarr](#sonarr)
-6. [Radarr](#radarr)
-7. [API](#api-key)
+1. [Intro](#1-intro)
+2. [URL](#2-url)
+3. [Initial Setup](#3-initial-setup)
+4. [Settings](#4-settings)
+5. [Sonarr](#5-sonarr)
+6. [Radarr](#6-radarr)
+7. [API](#7-api-key)
 
 <!-- /TOC -->
 
