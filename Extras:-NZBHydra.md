@@ -53,7 +53,9 @@ To Setup NZBHydra, follow the steps below.
 
 ### 1. Add Subdomain for NZBHydra
 
- - See [[Adding a Subdomain | Extras: Adding a Subdomain]] on how to add the subdomain `nzbhydra` to your DNS provider.
+- See [[Adding a Sub-Domain|Adding a Sub-domain]] on how to add the subdomain `nzbhydra` to your DNS provider.
+
+- _Note: You can skip this step if you are using [[Cloudflare|Prerequisites: Cloudflare]] with Cloudbox._
 
 
 ### 2. Install NZBHydra
