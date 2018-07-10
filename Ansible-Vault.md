@@ -292,6 +292,14 @@ Output:
 Encryption successful
 ```
 
+## Ansible Playbook
 
+Running `ansible-playbook` tasks, will no longer prompt you for a vault password.
+
+Example:
+
+```
+sudo ansible-playbook cloudbox.yml --tags cloudbox
+```
 
 
