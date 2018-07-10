@@ -66,6 +66,8 @@ To encrypt `accounts.yml`, follow these steps.
 
 To view the contents of `accounts.yml`, follow these steps.
 
+_Note: The decryption only lasts while it is open on the screen, and until you hit the <kbd class="platform-all">Q</kbd> key._
+
 1. Go to the Cloudbox folder:
 
    ```bash
@@ -164,6 +166,8 @@ To change the password of `accounts.yml`, follow these steps.
 ## Decrypting an Encrypted File
 
 To decrypt `accounts.yml`, follow these steps.
+
+_Note: The decryption here is permanent, until you re-encrypt the file again._
 
 1. Go to the Cloudbox folder:
 
@@ -286,7 +290,9 @@ Encryption successful
 
 ## Ansible Playbook
 
-Running `ansible-playbook` tasks, will no longer prompt you for a vault password.
+Running `ansible-playbook` tasks, will no longer prompt you for a vault password. 
+
+Each time a playbook is ran, the decryption will occur on-the-fly, and your file will remain decrypted after the playbook finishes. 
 
 Example:
 
