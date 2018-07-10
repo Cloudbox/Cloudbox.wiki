@@ -157,9 +157,9 @@ Run the following commands:
 
    1. Use SSL: `No`
 
-   1. Username: [[Your ruTorrent Username|Install: Settings]]
+   1. Username: [[Your ruTorrent Username|Install: ruTorrent#login]]
 
-   1. Password: [[Your ruTorrent Password|Install: Settings]]
+   1. Password: [[Your ruTorrent Password|Install: ruTorrent#login]]
 
    1. Category: `lidarr`
 
@@ -227,11 +227,11 @@ Note: Each Indexer will need to be added separately.
 
    1. Enable Search: _Your Preference_
 
-   1. URL: [[Indexer's Torznab Feed|Install: Jackett#3-adding-indexers-to-lidarrradarr]]
+   1. URL: [[Indexer's Torznab Feed|Install: Jackett#3-adding-indexers-to-sonarrradarr]]
 
    1. API Path: `/api`
 
-   1. API Key: [[Your Jackett API Key|Install: Jackett#3-adding-indexers-to-lidarrradarr]]
+   1. API Key: [[Your Jackett API Key|Install: Jackett#3-adding-indexers-to-sonarrradarr]]
 
    1. Additional Parameters: _Leave Blank_
 
