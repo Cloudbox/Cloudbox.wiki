@@ -56,40 +56,6 @@ To encrypt `accounts.yml`, follow these steps.
    32373634383839653665
    ```
 
-## Changing the Password of an Encrypted File
-
-To change the password of `accounts.yml`, follow these steps.
-
-1. Go to the Cloudbox folder:
-
-   ```bash
-   cd ~/cloudbox/
-   ```
-
-1. Run the following command:
-
-   ```
-   ansible-vault rekey accounts.yml
-   ```
-
-1. Type in the current password at the prompt:
-
-   ```
-   Vault password:
-   ```
-
-1. Type in and confirm a new vault password:
-
-   ```
-   New Vault password:
-   Confirm New Vault password:
-   ```
-
-1. After successful re-encryption, you'll see this:
-
-   ```
-   Rekey successful
-   ```
 
 ## Viewing an Encrypted File
 
@@ -155,6 +121,40 @@ To edit the contents of `accounts.yml`, follow these steps.
 
 1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
 
+## Changing the Password of an Encrypted File
+
+To change the password of `accounts.yml`, follow these steps.
+
+1. Go to the Cloudbox folder:
+
+   ```bash
+   cd ~/cloudbox/
+   ```
+
+1. Run the following command:
+
+   ```
+   ansible-vault rekey accounts.yml
+   ```
+
+1. Type in the current password at the prompt:
+
+   ```
+   Vault password:
+   ```
+
+1. Type in and confirm a new vault password:
+
+   ```
+   New Vault password:
+   Confirm New Vault password:
+   ```
+
+1. After successful re-encryption, you'll see this:
+
+   ```
+   Rekey successful
+   ```
 
 ## Decrypting an Encrypted File
 
