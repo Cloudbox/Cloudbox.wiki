@@ -75,7 +75,7 @@ To view the contents of `accounts.yml`, follow these steps.
 1. Run the following command:
 
    ```
-   ansible-vault vew accounts.yml
+   ansible-vault view accounts.yml
    ```
 
 1. Type in the password at the prompt:
