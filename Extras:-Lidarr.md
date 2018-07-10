@@ -175,7 +175,12 @@ Run the following commands:
 
 ## iv. Indexers
 
-After adding in your favorite [[indexers| Basics: Prerequisites#6-preferred-downloading-method]], you may add the following ...
+1. Go to "Settings" -> "Indexers".
+
+1. Set "Advanced Settings": `Shown`
+
+1. Add in your your favorite [[indexers|Prerequisites: Preferred Downloading Method]].
+
 
 ### NZBHydra2
 
