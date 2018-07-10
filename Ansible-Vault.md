@@ -1,6 +1,7 @@
 This page is a primer on Ansible Vault, and as an example, will take you through encrypting your `accounts.yml` file as well.
 
-<--
+<!--
+
 This page is a primer on Ansible Vault, and as an example, will take you through encrypting your [[accounts.yml|Install: Settings]] file as well.
 
 -->
