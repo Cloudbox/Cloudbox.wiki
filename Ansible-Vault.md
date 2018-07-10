@@ -9,7 +9,7 @@ When an Ansible Playbook is run the encrypted data is decrypted on the fly via a
 
 # Ansible Vault
 
-## Encrypting the Settings File
+## Encrypting a File
 
 To encrypt `settings.yml`, follow these steps.
 
@@ -78,8 +78,42 @@ To encrypt `settings.yml`, follow these steps.
    6135323534313634356266343332303934303766303138643232
    ```
 
+## Changing the Password of an Encrypted File
 
-## Viewing the Settings File
+To change the password of `settings.yml`, follow these steps.
+
+1. Go to the Cloudbox folder:
+
+   ```bash
+   cd ~/cloudbox/
+   ```
+
+1. Run the following command:
+
+   ```
+   ansible-vault rekey settings.yml
+   ```
+
+1. Type in the current password at the prompt:
+
+   ```
+   Vault password:
+   ```
+
+1. Type in and confirm a new vault password:
+
+   ```
+   New Vault password:
+   Confirm New Vault password:
+   ```
+
+1. After successful re-encryption, you'll see this:
+
+   ```
+   Rekey successful
+   ```
+
+## Viewing an Encrypted File
 
 To view the contents of `settings.yml`, follow these steps.
 
@@ -164,7 +198,7 @@ To edit the contents of `settings.yml`, follow these steps.
 1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
 
 
-## Decrypting the Settings Files
+## Decrypting an Encrypted File
 
 To decrypt `settings.yml`, follow these steps.
 
