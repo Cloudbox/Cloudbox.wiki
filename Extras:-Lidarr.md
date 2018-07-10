@@ -59,12 +59,53 @@ Run the following commands:
 
 ## i. General
 
-1. Click "Settings" -> "General".
-1. Click "Show Advanced Settings".
-1. Set "Authentication" to `Forms`, then set a username and password.
-1. Under "Updates":
-1. Click "Save".
+1. Go to "Settings" -> "General".
 
+1. Set "Advanced Settings": `Shown`
+
+### Host
+
+- "Bind Address: `*`
+
+- "Port Number": `8686`
+
+- "URL Base": _blank_
+
+- "Enable SSL": `No` (_SSL is handled by Nginx-Proxy_)
+
+- "Open browser on start": `No`
+
+### Security
+
+- "Authentication": `Forms (Login page)` (_can also be set to `Basic (Browser popup)`_)
+
+- "Username": _your Sonarr username_
+
+- "Password": _your Sonarr password_
+
+
+### Proxy Settings
+
+- "Use Proxy": `No`
+
+### Logging
+
+- "Log Level": `Debug`
+
+
+### Analytics
+
+- "Send Anonymous Usage Data": `No` (_your preference_)
+
+### Updates
+
+- "Branch": `develop`
+
+- "Automatic": `Off`
+
+### Save
+
+- Click "Save".
 
 
 ## ii. Media Management
