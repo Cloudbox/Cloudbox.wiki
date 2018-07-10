@@ -33,11 +33,11 @@
 
 1. Set "Advanced Settings": `Shown`
 
-### Start-Up
+### Host
 
 - "Bind Address: `*`
 
-- "Port Number": `8989`
+- "Port Number": `8686`
 
 - "URL Base": _blank_
 
@@ -65,7 +65,7 @@
 
 ### Analytics
 
-- "Enable": `No` (_your preference_)
+- "Send Anonymous Usage Data": `No` (_your preference_)
 
 ### Updates
 
