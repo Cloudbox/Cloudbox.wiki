@@ -1,4 +1,4 @@
-_Last updated: Jul 9, 2018._
+_Last updated: Jul 10, 2018._
 
 
 ## Basics ##
@@ -98,6 +98,7 @@ _Last updated: Jul 9, 2018._
 
 
 ## More Information ##
+- [[Ansible Vault]]
 - [[Plex Access Token]]
 - [[Plex Library Section IDs]]
 - [[Cloudplow]]
