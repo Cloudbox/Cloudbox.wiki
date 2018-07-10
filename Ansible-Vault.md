@@ -219,6 +219,20 @@ _Note: Prompted vault passwords (i.e. `--ask-vault-pass` or `--vault-id @prompt`
 
 1. Will use an example password of `password321`.
 
+  ```
+  nano ~/.ansible_vault
+  ```
+
+1. Type in your password
+
+  ```
+  password321
+  ```
+
+1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
+
+1. The password will look like this: 
+
   Command:
   ```
   cat ~/.ansible_vault
