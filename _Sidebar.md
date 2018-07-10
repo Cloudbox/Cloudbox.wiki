@@ -99,6 +99,7 @@
 - [[Downloading into UnionFS]]
 
 ## More Information ##
+- [[Ansible Vault]]
 - [[Plex Access Token]]
 - [[Plex Library Section IDs]]
 - [[Cloudplow]]
