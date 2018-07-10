@@ -215,9 +215,9 @@
 
    1. Port: `6789`
 
-   1. Username:  [[Your NZBGet Username|Install: NZBGet]]
+   1. Username:  [[Your NZBGet Username|Install: NZBGet#security]]
 
-   1. Password:  [[Your NZBGet Password|Install: NZBGet]]
+   1. Password:  [[Your NZBGet Password|Install: NZBGet#security]]
 
    1. Category: `sonarr`
 
