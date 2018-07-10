@@ -170,7 +170,7 @@ To view the contents of `settings.yml`, follow these steps.
 1. When finished viewing, hit <kbd class="platform-all">Q</kbd>.
 
 
-## Editing the Settings File
+## Editing an Encrypted File
 
 To edit the contents of `settings.yml`, follow these steps.
 
