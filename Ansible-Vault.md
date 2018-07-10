@@ -1,4 +1,4 @@
-This page is a primer on Ansible Vault and will take you through encrypting your [[settings.yml|Install: Settings]] file as well.
+This page is a primer on Ansible Vaul and, as an example, will take you through encrypting your [[settings.yml|Install: Settings]] file as well.
 
 
 # Introduction
