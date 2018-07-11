@@ -252,7 +252,7 @@ _Note: Prompted vault passwords (i.e. `--ask-vault-pass` or `--vault-id @prompt`
 We will now need to add the location of the password file into `ansible.cfg`, in the format of:
 
 ```
-vault_password_file=PATH/TO/PASSWORD/FILE
+vault_password_file = PATH/TO/PASSWORD/FILE
 ```
 
 Example:
@@ -270,7 +270,7 @@ inventory = inventories/local
 callback_whitelist = profile_tasks
 command_warnings = False
 retry_files_enabled = False
-vault_password_file=/home/seed/.ansible_vault
+vault_password_file = /home/seed/.ansible_vault
 ```
 
 
