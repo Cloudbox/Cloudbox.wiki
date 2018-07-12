@@ -19,11 +19,6 @@ wget -qO- https://cloudbox.rocks/install_dependencies.sh | sudo -H sh
 
 
 ```bash
-git clone http://github.com/cloudbox/cloudbox ~/cloudbox && cd ~/cloudbox
-```
+git clone http://github.com/cloudbox/cloudbox ~/cloudbox && cd ~/cloudbox && cp -n ansible.cfg.default ansible.cfg; cp -n settings.yml.default settings.yml; cp -n adv_settings.yml.default adv_settings.yml
 
-## 3. Prep Cloudbox folder
-
-```bash
-cp -n ansible.cfg.default ansible.cfg; cp -n settings.yml.default settings.yml; cp -n adv_settings.yml.default adv_settings.yml
 ```
