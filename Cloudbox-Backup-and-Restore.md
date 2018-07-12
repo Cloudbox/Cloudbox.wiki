@@ -140,12 +140,12 @@ There are 2 ways to set this up:
 
    Weekly (At Midnight Every Sunday):
    ```
-   @weekly PATH='/usr/bin:/bin:/usr/local/bin' /usr/local/bin/ansible-playbook /home/seed/cloudbox/cloudbox.yml --tags backup >> /home/seed/logs/cloudbox_backup-`date +\%Y-\%m-\%d_\%H-\%M-\%S`.log 2>&1
+   @weekly PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/cloudbox.yml' --tags backup >> '/home/seed/logs/cloudbox_backup-'`date +\%Y-\%m-\%d_\%H-\%M-\%S`.log 2>&1
    ```
 
    At 6:00 AM Every Night:
    ```
-   0 6 * * * PATH='/usr/bin:/bin:/usr/local/bin' /usr/local/bin/ansible-playbook /home/seed/cloudbox/cloudbox.yml --tags backup >> /home/seed/logs/cloudbox_backup-`date +\%Y-\%m-\%d_\%H-\%M-\%S`.log 2>&1
+   0 6 * * * PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/cloudbox.yml' --tags backup >> '/home/seed/logs/cloudbox_backup-'`date +\%Y-\%m-\%d_\%H-\%M-\%S`.log 2>&1
    ```
 
    Can find other examples at https://crontab.guru/ .
