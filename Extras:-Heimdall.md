@@ -164,4 +164,4 @@ You can add your own applications to Heimdall, but below are the predefined ones
 
 ---
 
-_Guide and the Ansible role was initially submitted by Captain-NaCl._
+_This guide and the Ansible role were initially submitted by Captain-NaCl._
