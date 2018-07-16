@@ -71,7 +71,7 @@ To upload the mounted.bin control file, run the following command:
 rclone touch google:/mounted.bin
 ```
 
-_Note 1: If your Rclone remote config has a different name for Google Drive, replace `google:` with yours._
+_Note 1: If your Rclone remote config has a different name for Google Drive, replace `google:` with yours'._
 
 _Note 2: Above command requires Rclone version 1.39+_
 
