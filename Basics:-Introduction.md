@@ -75,4 +75,4 @@ Sonarr / Radarr will move these downloads to your server's `/mnt/local/Media/` f
 
 <sup><b name="f1">[1](#a1)</b> Some of the applications above can be replaced with similar apps. </sup>
 
-<sup><b name="f2">[2](#a2)</b> If you want to use Torrents, it is recommended you be a member of a private tracker vs using public ones. If you want to to use Usenet, you will need to purchase Usenet provider service (or multiple services) and also be a member of a Usenet indexer site. </sup>
+<sup><b name="f2">[2](#a2)</b> If you want to use Torrents, it is recommended to be a member of a private tracker vs using public ones. If you want to to use Usenet, you will need to purchase Usenet provider service (or multiple services) and also be a member of a Usenet indexer site. </sup>
