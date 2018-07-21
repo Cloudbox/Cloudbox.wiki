@@ -90,6 +90,7 @@ Enter setup by clicking on "Config" at the top.
 1. Fill in the following:
 
    - Name: NZBGet
+
    - Host: `nzbget`
    - Port: `6789`
    - Use SSL: `OFF`
