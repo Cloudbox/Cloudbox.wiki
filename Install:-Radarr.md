@@ -31,7 +31,7 @@
 # 2. Settings
 
 
-## i. General Settings
+## i. General
 
 1. Go to "Settings" -> "General".
 
