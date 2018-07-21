@@ -81,7 +81,7 @@
 
     - Set "Plex URL": `http://plex:32400`
 
-      - _Note: For Feeder / Plex setups, you will use `https://plex.yourdomain.com:32400`._
+      - _Note: For Feederbox / Mediabox setups, you will use `https://plex.yourdomain.com:32400`._
 
     - Click "GET PLEX TOKEN", fill in your Plex login in the popup window, and click "Get PLEX Token".
 
