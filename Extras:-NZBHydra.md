@@ -127,7 +127,7 @@ Enter setup by clicking on "Config" at the top.
 
    1. URL: `http://nzbhydra:5075`
 
-   1. API Key: [Your NZBHydra API Key](Extras: NZBHydra#7-api-key).
+   1. API Key: [[Your NZBHydra API Key|Extras: NZBHydra#7-api-key]].
 
    1. Additional Parameters: _Leave Blank_
 
@@ -161,7 +161,7 @@ Note: The "Test" will keep failing until you add an indexer in NZBHydra.
 
    1. URL: `http://nzbhydra:5075`
 
-   1. API Key: [Your NZBHydra API Key](Extras: NZBHydra#7-api-key).
+   1. API Key: [[Your NZBHydra API Key|Extras: NZBHydra#7-api-key]].
 
    1. Additional Parameters: _Leave Blank_
 
