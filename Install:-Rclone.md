@@ -121,7 +121,7 @@ Make sure your remote is named `google` or to whatever you specified in the [[se
    rclone config file
    ```
 
-1. Edit your Rclone configuration file (e.g. `nano PATH`)
+1. Edit your Rclone configuration file (e.g. `nano /path/to/rclone.conf`)
 
 1. Rename the Google Drive drive remote to `google`.
 
