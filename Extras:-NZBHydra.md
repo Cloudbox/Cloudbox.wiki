@@ -70,8 +70,11 @@ Enter setup by clicking on "Config" at the top.
 1. Change "Auth type" to `Login form`.
 
 1. Set all the options below to `ON`.
+
 1. Click "Add new user".
+
 1. Fill in your username and password.
+
 1. Click "Save" (top right).
 
  ![](https://i.imgur.com/IAxSk4P.png)
@@ -85,6 +88,7 @@ Enter setup by clicking on "Config" at the top.
 1. "Add new downloader" -> "NZBGet".
 
 1. Fill in the following:
+
    - Name: NZBGet
    - Host: `nzbget`
    - Port: `6789`
