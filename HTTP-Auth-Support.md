@@ -12,7 +12,7 @@ To setup HTTP auth for a subdomain:
 
 - You will then be prompted for a password and asked to confirm.
 
-- This will create the following encrypted password file: `/opt/nginx-proxy/htpasswd/subdomain.yourdomain.com
+- This will create the following encrypted password file: `/opt/nginx-proxy/htpasswd/subdomain.yourdomain.com`.
 
 - Restart the relevant Docker container for the login to take effect
 
