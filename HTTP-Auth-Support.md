@@ -20,4 +20,4 @@ To setup HTTP auth for a subdomain:
   docker restart APPNAME
   ```
 
-- To remove HTTP authentication for a subdomain, simply remove the file from /opt/nginx-proxy/htpasswd/ and restart the relevant Docker container.
+- To remove HTTP authentication for a subdomain, simply remove the file from `/opt/nginx-proxy/htpasswd/` and restart the relevant Docker container.
