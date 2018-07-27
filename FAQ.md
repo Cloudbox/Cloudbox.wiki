@@ -932,16 +932,31 @@ sudo ufw allow proto tcp from  172.17.0.1/27 to 172.17.0.31 port 3468
    _Note: This is the default config._
 
 
+**Sonarr/Radarr:**
 
-**Radarr/Sonarr:**
+- Retrieve the 'Docker Gateway IP Address' by running the following: 
 
-- Replace the Plex Autoscan URL with http://172.18.0.254:3468/yourserverpass.
+  ```
+  docker inspect -f '{{ .NetworkSettings.Networks.cloudbox.Gateway }}' sonarr
+  ```
 
- _Info: You can get this IP address by running `docker inspect -f '{{ .NetworkSettings.Networks.cloudbox.Gateway }}' sonarr`._
+- Replace the Plex Autoscan URL with: 
+
+  ```
+  http://docker_gateway_ip_address:3468/yourserverpass
+  ```
+
+- You Plex Autoscan URL will now look like this: 
+
+  ```
+  http://172.18.0.1:3468/yourserverpass
+  ```
 
 ---
 
 Alternatively, you can set it up this way. 
+
+_Note: This method benefits from completely closing off Plex Autoscan to the outside._
 
 <!--
 
@@ -954,21 +969,39 @@ sudo ufw allow proto tcp from  172.17.0.1/27 to 172.17.0.31 port 3468
 
 **Plex Autoscan:**
 
+1. Retrieve the 'Docker Gateway IP Address' by running the following: 
+
+   ```
+   docker inspect -f '{{ .NetworkSettings.Networks.cloudbox.Gateway }}' sonarr
+   ```
 
 1. Edit `/opt/plex_autoscan/config/config/json`.
 
 1. Make the following edit:
 
    ```
-   "SERVER_IP": "172.17.0.1",
+   "SERVER_IP": "docker_network_gateway_ip_address",
    ```
 
-   _Info: You can get this IP address by running `docker inspect -f '{{ .NetworkSettings.Networks.bridge.Gateway }}' sonarr`._
+1. This will now look like this:
 
+   ```
+   "SERVER_IP": "172.18.0.1",
+   ```
 
-**Radarr/Sonarr:**
+**Sonarr/Radarr:**
 
-- Replace the Plex Autoscan URL with http://172.17.0.1:3468/yourserverpass.
+- Replace the Plex Autoscan URL with: 
+
+  ```
+  http://docker_gateway_ip_address:3468/yourserverpass
+  ```
+
+- You Plex Autoscan URL will now look like this: 
+
+  ```
+  http://172.18.0.1:3468/yourserverpass
+  ```
 
 
 # Cloudplow
