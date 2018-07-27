@@ -17,7 +17,7 @@ _Note: If your server has < 16GB of RAM, give [[this|FAQ#server-ram-is-being-max
 1. At "Enter your generated client secret:", paste in the Google API Client Secret and press `enter`.
 
 
-   ![](https://i.imgur.com/QSOXgLU.png)
+   [![](https://i.imgur.com/QSOXgLU.png)](https://i.imgur.com/QSOXgLU.png)
 
 1. Copy the link on the screen  and paste it in your host computer's internet browser. Login with your Google account, if asked, and click `Allow`. You will copy the `authorization code` from your browser, paste it at the prompt, and press `enter`.
 
@@ -32,14 +32,14 @@ _Note: If your server has < 16GB of RAM, give [[this|FAQ#server-ram-is-being-max
      ```
 
 
-   ![](https://i.imgur.com/CJzgkhn.png)
+   [![](https://i.imgur.com/CJzgkhn.png)](https://i.imgur.com/CJzgkhn.png)
 
 
-   ![](https://i.imgur.com/eN9pfqo.png)
+   [![](https://i.imgur.com/eN9pfqo.png)](https://i.imgur.com/eN9pfqo.png)
 
 1. When you see `First cache build process started...`, press `ctrl`+`c` on your keyboard to exit.
 
-   ![](http://i.imgur.com/bDTmXbT.png)
+   [![](http://i.imgur.com/bDTmXbT.png)](http://i.imgur.com/bDTmXbT.png)
 
     Note: Any errors, such as, `WARNING: Could not get object root from API` or `mount helper error`, means this failed somewhere and you need to figure out why.
 
@@ -57,7 +57,7 @@ _Note: If your server has < 16GB of RAM, give [[this|FAQ#server-ram-is-being-max
 
     You should see it as being `Active: active (running)`.
 
-   ![](https://i.imgur.com/HFihFVO.png)
+   [![](https://i.imgur.com/HFihFVO.png)](https://i.imgur.com/HFihFVO.png)
 
     ```bash
    plexdrive.service - Plexdrive
