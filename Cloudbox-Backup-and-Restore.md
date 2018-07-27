@@ -69,9 +69,9 @@ There are 2 ways to set this up:
 
 ### Scheduling Backup via Cloudbox
 
-2. Make sure settings are filled out, see the [[here|Cloudbox Backup and Restore - Settings]] and [[here|Install: Settings]].
+1. Make sure settings are filled out, see the [[here|Cloudbox Backup and Restore - Settings]] and [[here|Install: Settings]].
 
-1. Run a Manual Backup Once
+1. Run a manual backup once:
 
    Note: This step is required even if scheduled backup was enabled (i.e. `cron_state` set to `present`) when you first installed Cloudbox, since a manual backup has to be run once to create the cron job.
 
