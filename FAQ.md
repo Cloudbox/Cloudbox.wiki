@@ -87,12 +87,12 @@ ARM is not supported.
 
 1. Set "ENABLE LOCAL BOOT" to `off`.
 
-   ![](https://i.imgur.com/3U3G8eP.png)
+   [![](https://i.imgur.com/3U3G8eP.png)](https://i.imgur.com/3U3G8eP.png)
 
 
 1. Click the "BOOTSCRIPT" link and select one above > 4.10.
 
-   ![](https://i.imgur.com/xiI51LS.png)
+   [![](https://i.imgur.com/xiI51LS.png)](https://i.imgur.com/xiI51LS.png)
 
 1. Start the server.
 
