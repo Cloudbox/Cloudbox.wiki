@@ -1,7 +1,7 @@
-More details on Backup / Restore related settings. 
+More details on Backup / Restore related [[settings.yml|Install: Settings]]. 
 
 
-- Set the following in your [[settings.yml|Install: Settings]] file:
+- Set the following in your  file:
 
    - `tar_dest` (default: `/home/{{user}}/Backups`)
 
