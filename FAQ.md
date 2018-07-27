@@ -624,13 +624,13 @@ Challenge validation has failed, see error log.
   See if it failed to start, terminated with a kill command, or misc errors.
 
 
-- See if you can load it up via ngrok tunnelling, 
+- See if you can load it up via ngrok tunnelling,
 
   ```
   ngrok http PORTNUMBER
   ```
 
-  Visit the ngrok.io url it generates. 
+  Visit the ngrok.io url it generates.
 
 - Make sure you PC's DNS is updated.
 
@@ -902,7 +902,7 @@ To learn more about Plex Autoscan, visit https://github.com/l3uddz/plex_autoscan
 
 ## Plex Autoscan Localhost Setup
 
-If you are using an all-in-one Cloudbox and don't want to have the Plex Autoscan port open, you may set it up so that it runs on the localhost only. 
+If you are using an all-in-one Cloudbox and don't want to have the Plex Autoscan port open, you may set it up so that it runs on the localhost only.
 
 
 
@@ -921,7 +921,7 @@ sudo ufw allow proto tcp from  172.17.0.1/27 to 172.17.0.31 port 3468
 
 **Plex Autoscan:** (only if changed from default)
 
-1. Edit `/opt/plex_autoscan/config/config/json`.
+1. Edit `/opt/plex_autoscan/config/config.json`.
 
 1. Make the following edit:
 
@@ -934,19 +934,19 @@ sudo ufw allow proto tcp from  172.17.0.1/27 to 172.17.0.31 port 3468
 
 **Sonarr/Radarr:**
 
-- Retrieve the 'Docker Gateway IP Address' by running the following: 
+- Retrieve the 'Docker Gateway IP Address' by running the following:
 
   ```
   docker inspect -f '{{ .NetworkSettings.Networks.cloudbox.Gateway }}' sonarr
   ```
 
-- Replace the Plex Autoscan URL with: 
+- Replace the Plex Autoscan URL with:
 
   ```
   http://docker_gateway_ip_address:3468/yourserverpass
   ```
 
-- You Plex Autoscan URL will now look like this: 
+- You Plex Autoscan URL will now look like this:
 
   ```
   http://172.18.0.1:3468/yourserverpass
@@ -954,7 +954,7 @@ sudo ufw allow proto tcp from  172.17.0.1/27 to 172.17.0.31 port 3468
 
 ---
 
-Alternatively, you can set it up this way. 
+Alternatively, you can set it up this way.
 
 _Note: This method benefits from completely closing off Plex Autoscan to the outside._
 
@@ -969,13 +969,13 @@ sudo ufw allow proto tcp from  172.17.0.1/27 to 172.17.0.31 port 3468
 
 **Plex Autoscan:**
 
-1. Retrieve the 'Docker Gateway IP Address' by running the following: 
+1. Retrieve the 'Docker Gateway IP Address' by running the following:
 
    ```
    docker inspect -f '{{ .NetworkSettings.Networks.cloudbox.Gateway }}' sonarr
    ```
 
-1. Edit `/opt/plex_autoscan/config/config/json`.
+1. Edit `/opt/plex_autoscan/config/config.json`.
 
 1. Make the following edit:
 
@@ -991,13 +991,13 @@ sudo ufw allow proto tcp from  172.17.0.1/27 to 172.17.0.31 port 3468
 
 **Sonarr/Radarr:**
 
-- Replace the Plex Autoscan URL with: 
+- Replace the Plex Autoscan URL with:
 
   ```
   http://docker_gateway_ip_address:3468/yourserverpass
   ```
 
-- You Plex Autoscan URL will now look like this: 
+- You Plex Autoscan URL will now look like this:
 
   ```
   http://172.18.0.1:3468/yourserverpass
