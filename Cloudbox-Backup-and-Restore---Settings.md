@@ -1,4 +1,4 @@
-More details on Backup / Restore related [[settings.yml|Install: Settings]]. 
+More details on [[Backup / Restore|Cloudbox Backup and Restore]] related [[settings.yml|Install: Settings]]. 
 
 
 - Set the following in your  file:
