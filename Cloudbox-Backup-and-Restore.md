@@ -25,17 +25,18 @@ _Note 2: If you wish to move your Cloudbox to another server, see [[Migrating Cl
 <br />
 
 
-| Items Backed UP            | Backed Up From                 | Restored To    |
-|:-------------------------- |:------------------------------ |:-------------- |
-| App Configs                | `/opt/`                        | `/opt/` |
-| Cloudbox Settings          | `~/cloudbox/settings.yml`      |                |
-| Cloudbox Advanced Settings | `~/cloudbox/adv_settings.yml`  |                |
-| Rclone Config              | `~/.config/rclone/rclone.conf` |                |
-
+| Items Backed UP               | Backed Up From                   | Restored To |
+|:----------------------------- |:-------------------------------- |:----------- |
+| App Data                      | `/opt/`                          | `/opt/`     |
+| Account Settings              | `~/cloudbox/accounts.yml`        |             |
+| Cloudbox Settings             | `~/cloudbox/settings.yml`        |             |
+| Cloudbox Advanced Settings    | `~/cloudbox/adv_settings.yml`    |             |
+| Rclone Config                 | `~/.config/rclone/rclone.conf`   |             |
+| (Custom) Backup Excludes List | `~/cloudbox/backup_excludes.txt` |             |
 
 # Cloudbox Backup
 
-**Cloudbox Backup** creates a backup .tar file of the entire `/opt` folder, which includes all settings and configuration files for the Docker apps installed with Cloudbox, and uploads it to your Rclone or Rsync remote. Backup can be ran manually for an immediate backup or scheduled to run periodically.
+**Cloudbox Backup** creates a backup .tar file of the entire `/opt` folder, which includes all settings and configuration files for the Docker apps installed with Cloudbox, and uploads it to your Rclone or Rsync remote. Backup can be ran manually, for an immediate backup, or scheduled to run periodically.
 
 
 ## Manual Backup
@@ -48,22 +49,7 @@ This is handy for times when you just need to make an immediate backup of your s
    cd ~/cloudbox
    ```
 
-2. Set the following in your [[settings.yml|Install: Settings]] file:
-
-   - `tar_dest` (default: `/home/{{user}}/Backups`)
-
-   - Decide on Rclone or Rsync as your backup method.
-
-     - If you prefer to use Rclone, set `use_rclone` to `true` and define an `rclone_dest` (default: `google:/Backups`).
-
-       - _Note: If you have a Mediabox/Feederbox setup, you may want to separate your backups into different folders (e.g. `google:/Backups/Mediabox` for your Mediabox and `google:/Backups/Feederbox` for your Feederbox)_
-
-     - If you prefer to use Rsync, set `use_rsync` to `true` and define an `rsync_dest` (default: `rsync://somehost.com/Backups`; you can use the Rsync protocol or a folder path).
-
-     - Note: If both `use_rclone` and `use_rsync`are set to `true`, backups will be made to both locations, but only Rclone will be used to retrieve the backup file during restore (i.e. Rclone will take priority over Rsync during restores).
-
-   Note: See the [[Settings|Install: Settings]] wiki page for further details on all the settings listed above.
-
+2. Make sure settings are filled out, see the [[here|Cloudbox Backup and Restore - Settings]] and [[here|Install: Settings]].
 
 3. Run the backup command
 
@@ -79,33 +65,11 @@ There are 2 ways to set this up:
 
 1. [Have Cloudbox setup it up for you](#scheduling-backup-via-cloudbox), or
 
-2. [Create a Cron task, manually](#scheduling-backup-via-cron-manually).
+2. [Create a Cron task, manually](#scheduling-backup-manually-via-cron).
 
 ### Scheduling Backup via Cloudbox
 
-1. Set the following in your [[settings.yml|Install: Settings]] file:
-
-   - `tar_dest` (default: `/home/{{user}}/Backups`)
-
-   - Decide on Rclone or Rsync as your backup method.
-
-     - If you prefer to use Rclone, set `use_rclone` to `true` and define an `rclone_dest` (default: `google:/Backups`).
-
-       - _Note: If you have a Mediabox/Feederbox setup, you may want to separate your backups into different folders (e.g. `google:/Backups/Mediabox` for your Mediabox and `google:/Backups/Feederbox` for your Feederbox)_
-
-     - If you prefer to use Rsync, set `use_rsync` to `true` and define an `rsync_dest` (default: `rsync://somehost.com/Backups`; you can use the Rsync protocol or a folder path).
-
-     - Note: If both `use_rclone` and `use_rsync`are set to `true`, backups will be made to both locations, but only Rclone will be used to retrieve the backup file during restore (i.e. Rclone will take priority over Rsync during restores).
-
-   - `cron_time` (schedule to of your preference)
-
-   - `cron_state` to `present`
-
-   - `pushover_app_token` and `pushover_user_key` if you wish to receive [[Pushover]] notifications during backup tasks.
-
-
-   Note: See the [[Settings|Install: Settings]] wiki page for further details on all the settings listed above.
-
+2. Make sure settings are filled out, see the [[here|Cloudbox Backup and Restore - Settings]] and [[here|Install: Settings]].
 
 1. Run a Manual Backup Once
 
@@ -125,7 +89,7 @@ There are 2 ways to set this up:
       ```
 
 
-### Scheduling Backup via Cron, Manually
+### Scheduling Backup Manually via Cron
 
 1. Edit the crontab in root.
 
@@ -150,7 +114,7 @@ There are 2 ways to set this up:
 
    Can find other examples at https://crontab.guru/ .
 
-   **Note**: If you modify the one that Ansible creates, you must remove the comment header (`#Ansible: Backup Cloudbox`), or else Ansible will reset it back to what `settings.yml` is set to.
+   **Note**: If you modify the one that Ansible creates [automatically](#scheduling-backup-via-cloudbox), you must remove the comment header (`#Ansible: Backup Cloudbox`), or else Ansible will reset it back to what [[settings.yml|Install: Settings]] is set to.
 
    
 
@@ -165,40 +129,23 @@ We will assume you are restoring to a new / clean server.
 
 1. [[Download Cloudbox|Install: Dependencies]] - Install dependencies and download Cloudbox project folder.
 
-1. [[Update the kernel|Install: Kernel]] - update kernel.
+1. [[Update the kernel|Install: Kernel]] - Update kernel (if required).
 
-1. Set the following in your [[settings.yml|Install: Settings]] file (the bare minimum for a restore):
+1. Drop in your backed-up settings into the `~/cloudbox` folder
 
-   - `user` (based on the user account you created in step #1)
+   - `settings.yml`
+   
+   - `adv_settings.yml`
 
-   - `tar_dest` (default: `/home/{{user}}/Backups`)
+   - `rclone.conf`
 
-   - Decide on Rclone or Rsync as your backup method.
-
-     - If you prefer to use Rclone, set `use_rclone` to `true` and define an `rclone_dest` (default: `google:/Backups`).
-
-       - _Note: If you have a Mediabox/Feederbox setup, you may want to separate your backups into different folders (e.g. `google:/Backups/Mediabox` for your Mediabox and `google:/Backups/Feederbox` for your Feederbox)_
-
-     - If you prefer to use Rsync, set `use_rsync` to `true` and define an `rsync_dest` (default: `rsync://somehost.com/Backups`; you can use the Rsync protocol or a folder path).
-
-     - Note: If both `use_rclone` and `use_rsync`are set to `true`, backups will be made to both locations, but only Rclone will be used to retrieve the backup file during restore (i.e. Rclone will take priority over Rsync during restores).
-
-   Note: See the [[Settings | Install: Settings]] wiki page for further details on all the settings listed above.
-
-1. Upload a copy of your rclone.conf file into `~/cloudbox/`.
-
-   - You can do this via sftp/scp or by running `nano ~/cloudbox/rclone.conf` and pasting the contents of your rclone.conf.
+   - `backup_exludes.txt` (if you had a custom one)
 
 1. Run the restore command (in `~/cloudbox`).
 
    ```bash
    sudo ansible-playbook cloudbox.yml --tags restore
    ```
-
-1. Configure the rest of your [[settings.yml|Install: Settings]].
-
-   Note: You may use your previous settings.yml file (`/opt/settings.yml`) as a point of reference to update your new one. However, if all the variables are the same (i.e. no new or modified variables), you may just replace it with your previous one (`cp /opt/settings.yml ~/cloudbox/`).
-
 
 1. [[Install Cloudbox|Install: Cloudbox]].
 
