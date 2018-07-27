@@ -9,7 +9,7 @@ To set this up:
 1. Edit the config file:
 
    ```shell
-   /opt/config/config.json
+   /opt/plex_autoscan/config/config.json
    ```
 
 1. Enable the Google Drive monitoring and fill in your Google Drive API Client ID and Secret.
@@ -69,23 +69,23 @@ To set this up:
     ```json
      "SERVER_PATH_MAPPINGS": {
        "/data/Movies/": [
-         "/movies/", 
-         "/mnt/unionfs/Media/Movies/", 
+         "/movies/",
+         "/mnt/unionfs/Media/Movies/",
          "My Drive/Media/Movies/"
        ],
        "/data/TV/": [
-         "/tv/", 
-         "/mnt/unionfs/Media/TV/", 
+         "/tv/",
+         "/mnt/unionfs/Media/TV/",
          "My Drive/Media/TV/"
        ],
        "/data/Music/": [
-         "/music/", 
-         "/mnt/unionfs/Media/Music/", 
+         "/music/",
+         "/mnt/unionfs/Media/Music/",
          "My Drive/Media/Music/"
        ]
-    }, 
+    },
     ```
-    
+
     Note: If you are using [[Scenario 2 Custom Library Setup|Customizing Plex Libraries#scenario-2]], you will need to tweak this section config.
 
 
