@@ -15,5 +15,12 @@ More details on Backup / Restore related [[settings.yml|Install: Settings]].
 
      - Note: If both `use_rclone` and `use_rsync`are set to `true`, backups will be made to both locations, but only Rclone will be used to retrieve the backup file during restore (i.e. Rclone will take priority over Rsync during restores).
 
+
+   - `cron_time` (schedule to of your preference)
+
+   - `cron_state` to `present`
+
+   - `pushover_app_token` and `pushover_user_key` if you wish to receive [[Pushover]] notifications during backup tasks.
+
    Note: See the [[Settings|Install: Settings]] wiki page for further details on all the settings listed above.
 
