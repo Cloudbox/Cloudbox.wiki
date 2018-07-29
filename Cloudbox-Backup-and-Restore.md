@@ -149,4 +149,4 @@ We will assume you are restoring to a new / clean server.
 
 1. [[Install Cloudbox|Install: Cloudbox]].
 
-After install, everything will be as it was at the time of backup.
+After install, everything should like it was at the time of backup.
