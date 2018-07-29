@@ -48,7 +48,7 @@ mnt
 
 
 
-| <pre>                 </pre> Path                   | <pre>                                                                   </pre> Purpose                                                                                                                                                            |
+| <pre>                 </pre> Path                   | <pre>                                                                                                             </pre> Purpose                                                                                                                                                            |
 |:---------------------- |:------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `/mnt/local/Media/`     | Location of media stored on the server.  <br /><br />This is the local part of `/mnt/unionfs/Media/`.                                                                                                                        |
 | `/mnt/plexdrive/Media/` | Location of media stored on Google Drive (mounted by Plexdrive).                                                                                                  |
