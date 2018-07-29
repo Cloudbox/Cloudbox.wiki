@@ -27,7 +27,6 @@ _Note 2: If you wish to move your Cloudbox to another server, see [[Migrating Cl
 
 | <pre>     </pre> Items Backed UP              | <pre>     </pre> Backed Up From                   | <pre>     </pre> Restored To |
 |:----------------------------- |:-------------------------------- |:----------- |
-
 | App Data                      | `/opt/`                          | `/opt/`     |
 | Account Settings              | `~/cloudbox/accounts.yml`        |             |
 | Cloudbox Settings             | `~/cloudbox/settings.yml`        |             |
