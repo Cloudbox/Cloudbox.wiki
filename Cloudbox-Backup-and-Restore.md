@@ -31,8 +31,8 @@ _Note 2: If you wish to move your Cloudbox to another server, see [[Migrating Cl
 | Account Settings              | `~/cloudbox/accounts.yml`        |             |
 | Cloudbox Settings             | `~/cloudbox/settings.yml`        |             |
 | Cloudbox Advanced Settings    | `~/cloudbox/adv_settings.yml`    |             |
-| Rclone Config                 | `~/.config/rclone/rclone.conf`   | `~/.config/rclone/rclone.conf`            |
 | (Custom) Backup Excludes List | `~/cloudbox/backup_excludes.txt` |             |
+| Rclone Config                 | `~/.config/rclone/rclone.conf`   | `~/.config/rclone/rclone.conf`            |
 
 # Cloudbox Backup
 
