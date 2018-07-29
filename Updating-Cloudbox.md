@@ -34,7 +34,7 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
    sudo ansible-playbook cloudbox.yml --tags cloudbox
    ```
 
-   Note: Install may quit if new changes were added into the `settings.yml` file via the _[[Settings Updater|FAQ#settings-updater]]_.
+   Note: Install may quit if new changes were added into the `settings.yml` file via the _[[Settings Updater]]_.
 
 
 1. Reboot when the install completes.
