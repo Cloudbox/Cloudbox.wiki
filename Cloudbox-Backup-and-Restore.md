@@ -127,7 +127,7 @@ We will assume you are restoring to a new / clean server.
 
 1. [[Create a user account|Install: Account]] and login as that user.
 
-1. [[Install dependencies|Install: Dependencies#1-install-dependencies]] and [[download the Cloudbox project folder|Install: Dependencies#2-download-cloudbox-project]].
+1. [[Install dependencies and download the Cloudbox project folder|Install: Dependencies].
 
 1. [[Update the kernel|Install: Kernel]] (if required).
 
