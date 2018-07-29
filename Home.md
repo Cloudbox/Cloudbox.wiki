@@ -102,6 +102,7 @@ _Last updated: Jul 10, 2018._
 
 
 ## More Information ##
+- [[Settings Updater]]
 - [[Ansible Vault]]
 - [[Plex Access Token]]
 - [[Plex Library Section IDs]]
