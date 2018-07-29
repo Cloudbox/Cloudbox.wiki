@@ -4,7 +4,7 @@ Other options for Plex Autoscan.
 
 In addition to being sent scan requests from Sonarr/Radarr/Lidarr, Plex Autoscan can also monitor Google Drive for updates. When a new file is detected, it is checked against the Plex database and if this file is missing, a new scan request is sent to Plex.
 
-Note: This does not work on encrypted drives nor TreamDrives.
+Note: This does not work on either encrypted drives or TeamDrives.
 
 To set this up:
 
