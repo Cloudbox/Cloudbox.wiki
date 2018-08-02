@@ -14,7 +14,7 @@ To set this up:
    /opt/plex_autoscan/config/config.json
    ```
 
-1. Enable the Google Drive monitoring and fill in your Google Drive API Client ID and Secret.
+1. Enable the Google Drive monitoring and fill in your [[Google Drive API Client ID and Secret|Google-Drive-API-Client-ID-and-Client-Secret]].
 
     ```json
     "CLIENT_ID": "yourclientid",
