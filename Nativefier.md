@@ -167,5 +167,5 @@ docker run  -v ~/:/target jiahaog/nativefier --name "NZBHydra2" -p windows -a x6
 
 Ombi on Mac
 ```
-docker run  -v ~/:/target jiahaog/nativefier --name "Ombi" -p mac -a x64 --disable-dev-tools --basic-auth-username myusername --basic-auth-password mypassword https://nzbhydra2.domain.com /target/
+docker run  -v ~/:/target jiahaog/nativefier --name "Ombi" -p mac -a x64 --disable-dev-tools --basic-auth-username myusername --basic-auth-password mypassword https://ombi.domain.com /target/
 ```
