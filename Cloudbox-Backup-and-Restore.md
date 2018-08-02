@@ -107,7 +107,7 @@ There are 2 ways to set this up:
    @weekly PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/cloudbox.yml' --tags backup --skip-tags settings >> '/home/seed/logs/cloudbox_backup-'`date +\%Y-\%m-\%d_\%H-\%M-\%S`.log 2>&1
    ```
 
-   At 6:00 AM Every Night:
+   At 6:00 AM Every Morning:
    ```
    0 6 * * * PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/cloudbox.yml' --tags backup --skip-tags settings >> '/home/seed/logs/cloudbox_backup-'`date +\%Y-\%m-\%d_\%H-\%M-\%S`.log 2>&1
    ```
