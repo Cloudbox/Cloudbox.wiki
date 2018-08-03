@@ -13,7 +13,7 @@ _Note 2: If you are using a Scaleway server, read [[this|FAQ#if-you-are-using-a-
 
 _Note 3: If you are setting this up on a home server, make sure you open the relevant [[ports|Reference: Cloudbox Ports]] (eg `80`, `443`, etc) in your [router](https://portforward.com/router.htm)/firewall, before installing Cloudbox._
 
-_Note 4: If using Ubuntu Desktop, make sure SSH is pre-installed._
+_Note 4: If using Ubuntu Desktop, make sure SSH is enabled._
 
 
 ## Tips
