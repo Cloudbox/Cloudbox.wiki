@@ -49,8 +49,6 @@ Listed below are some scenarios and their migration steps.
 
    2. Add Cloudflare API into [[settings|Install: Settings]].
 
-1. Run the [[Cloudbox Installer|Install: Cloudbox]].
-
 1. Replace the domain name in app specific config files:
 
    - `/opt/cloudplow/config.json`
@@ -66,6 +64,9 @@ Listed below are some scenarios and their migration steps.
    - `/opt/sabnzbd/app/sabnzbd.ini` (only if installed)
 
 1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in Sonarr, Radarr, and Lidarr.
+
+1. Run the [[Cloudbox Installer|Install: Cloudbox]].
+
 
 ## Keep Cloudbox on the Same Server but Change the Domain Name
 
@@ -83,8 +84,6 @@ Listed below are some scenarios and their migration steps.
 
    2. Add Cloudflare API into [[settings|Install: Settings]].
 
-1. Run the [[Cloudbox Installer|Install: Cloudbox]].
-
 1. Replace the domain name in app specific config files:
 
    - `/opt/cloudplow/config.json`
@@ -101,6 +100,7 @@ Listed below are some scenarios and their migration steps.
 
 1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in Sonarr, Radarr, and Lidarr.
 
+1. Run the [[Cloudbox Installer|Install: Cloudbox]].
 
 
 
