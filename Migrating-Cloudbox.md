@@ -20,8 +20,7 @@ Listed below are some scenarios and their migration steps.
 
 1. Run the [[Cloudbox Installer|Install: Cloudbox]].
 
-1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in Sonarr and Radarr.
-
+1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in Sonarr, Radarr, and Lidarr.
 
 
 
@@ -52,8 +51,21 @@ Listed below are some scenarios and their migration steps.
 
 1. Run the [[Cloudbox Installer|Install: Cloudbox]].
 
-1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in Sonarr and Radarr.
+1. Replace the domain name in app specific config files:
 
+   - `/opt/cloudplow/config.json`
+
+   - `/opt/emby/config/system.xml` (only if installed)
+
+   - `/opt/motd/config.json`
+
+   - `/opt/plex_dupefinder/config.json` (only if installed)
+
+   - `/opt/plex_patrol/settings.ini` (only if installed)
+
+   - `/opt/sabnzbd/app/sabnzbd.ini` (only if installed)
+
+1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in Sonarr, Radarr, and Lidarr.
 
 ## Keep Cloudbox on the Same Server but Change the Domain Name
 
@@ -64,6 +76,14 @@ Listed below are some scenarios and their migration steps.
 1. Point the new domain's [[DNS|Prerequisites: Domain Name]] to your current server. 
 
 1. Replace the domain name in [[Cloudbox settings|Install: Settings]].
+
+1. If you are using Cloudflare: 
+
+   1. Register your domain with [[Cloudflare|Prerequisites: Cloudflare]].
+
+   2. Add Cloudflare API into [[settings|Install: Settings]].
+
+1. Run the [[Cloudbox Installer|Install: Cloudbox]].
 
 1. Replace the domain name in app specific config files:
 
@@ -79,17 +99,7 @@ Listed below are some scenarios and their migration steps.
 
    - `/opt/sabnzbd/app/sabnzbd.ini` (only if installed)
 
-1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in Sonarr and Radarr.
-
-
-1. If you are using Cloudflare: 
-
-   1. Register your domain with [[Cloudflare|Prerequisites: Cloudflare]].
-
-   2. Add Cloudflare API into [[settings|Install: Settings]].
-
-1. Run the [[Cloudbox Installer|Install: Cloudbox]].
-
+1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in Sonarr, Radarr, and Lidarr.
 
 
 
