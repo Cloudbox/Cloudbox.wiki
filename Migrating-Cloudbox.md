@@ -20,7 +20,8 @@ Listed below are some scenarios and their migration steps.
 
 1. Run the [[Cloudbox Installer|Install: Cloudbox]].
 
-1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in Sonarr, Radarr, and Lidarr.
+1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Extras: Lidarr#plex-autoscan]].
+
 
 
 
@@ -63,9 +64,10 @@ Listed below are some scenarios and their migration steps.
 
    - `/opt/sabnzbd/app/sabnzbd.ini` (only if installed)
 
+1. Run the [[Cloudbox Installer|Install: Cloudbox]].
+
 1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Extras: Lidarr#plex-autoscan]].
 
-1. Run the [[Cloudbox Installer|Install: Cloudbox]].
 
 
 ## Keep Cloudbox on the Same Server but Change the Domain Name
@@ -98,9 +100,11 @@ Listed below are some scenarios and their migration steps.
 
    - `/opt/sabnzbd/app/sabnzbd.ini` (only if installed)
 
-1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in Sonarr, Radarr, and Lidarr.
-
 1. Run the [[Cloudbox Installer|Install: Cloudbox]].
+
+1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Extras: Lidarr#plex-autoscan]].
+
+
 
 
 
