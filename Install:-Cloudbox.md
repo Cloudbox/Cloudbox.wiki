@@ -11,9 +11,11 @@
    sudo ansible-playbook cloudbox.yml --tags cloudbox
    ```
 
-1. When asked for a Plex Claim Token (_not the same as a Plex login token - a Plex Claim Token starts with `CLAIM_`_), go to https://plex.tv/claim, login to your Plex account if required, copy the claim token, and paste it at the prompt. When you paste it, you may not see the claim token; this is normal. Just press enter to continue.
+1. When asked for a Plex Claim Token (_not the same as a Plex login token - a Plex Claim Token starts with `CLAIM_`_), go to https://plex.tv/claim, login to your Plex account if required, copy the claim token, and paste it at the prompt. 
 
-   _Note: If you make a mistake here, see [[here|FAQ#if-you-are-unable-to-find-your-plex-server]]._
+   _Note1: When you paste it, you may not see the claim token; this is normal. Just press enter to continue._
+
+   _Note 2: If you make a mistake here, see [[here|FAQ#if-you-are-unable-to-find-your-plex-server]]._
 
     ![Plex Claim Token Prompt 1](https://i.imgur.com/2r3ShsU.png)
 
