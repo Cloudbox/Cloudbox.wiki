@@ -98,22 +98,34 @@
    <summary>Plex's Naming Preference</summary> <br />
 
     Example: <br />
-    `/Gotham/Season 01/Gotham - s01e01 - Pilot.mkv`
+    ```
+    /Gotham/Season 01/Gotham - s01e01 - Pilot.mkv
+    ```
 
     Standard Episode Format: <br />
-    `{Series Title} - s{season:00}e{episode:00} - {Episode Title}`
+    ```
+    {Series Title} - s{season:00}e{episode:00} - {Episode Title}
+    ```
 
     Anime Episode Format: <br />
-    `{Series Title} - s{season:00}e{episode:00} - {Episode Title}`
+    ```
+    {Series Title} - s{season:00}e{episode:00} - {Episode Title}
+    ```
 
     Daily Episode Format: <br />
-    `{Series Title} - {Air-Date} - {Episode Title}`
+    ```
+    {Series Title} - {Air-Date} - {Episode Title}
+    ```
 
     Season Folder Format: <br />
-    `Season {season:00}`
+    ```
+    Season {season:00}
+    ```
 
     Multi-Episode Style: <br />
-    `Prefixed Range`
+    ```
+    Prefixed Range
+    ```
 
     Reference: https://support.plex.tv/articles/200220687-naming-series-season-based-tv-shows/  <br />
    </details><br />
@@ -123,10 +135,14 @@
    <summary>Radarr's Wiki Example</summary> <br />
 
     Example:  <br />
-    `The Series Title 2010 - S01E01 - [HDTV-720P PROPER][DTS 5.1][X264]-RLSGRP`
+    ```
+    The Series Title 2010 - S01E01 - [HDTV-720P PROPER][DTS 5.1][X264]-RLSGRP.mkv
+    ```
 
     Standard Episode Format: <br />
-    `{Series Title} - S{season:00}E{episode:00} - {[QUALITY FULL]}{[MEDIAINFO AUDIOCODEC}{ MEDIAINFO AUDIOCHANNELS]}{[MEDIAINFO VIDEOCODEC]}{-RELEASE GROUP}`
+    ```
+    {Series Title} - S{season:00}E{episode:00} - {[QUALITY FULL]}{[MEDIAINFO AUDIOCODEC}{ MEDIAINFO AUDIOCHANNELS]}{[MEDIAINFO VIDEOCODEC]}{-RELEASE GROUP}
+    ```
 
     Reference: https://github.com/Radarr/Radarr/wiki/Sorting-and-Renaming
    </details><br />
