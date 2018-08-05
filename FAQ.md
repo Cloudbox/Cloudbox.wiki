@@ -733,6 +733,20 @@ You may resolve this by either
      sudo ansible-playbook cloudbox.yml --tags plex
      ```
 
+ - Installing Cloudbox again (do this for existing Plex DBs/installs):
+
+   - Remove Plex Preferences file. 
+
+     ```
+     sudo rm "/opt/plex/Library/Application Support/Plex Media Server/Preferences.xml"
+     ```
+
+   - Reinstall the Plex container by running the following command in `~/cloudbox`:
+
+     ```
+     sudo ansible-playbook cloudbox.yml --tags plex
+     ```
+
 
  - Using SSH Tunneling to log into Plex and set your credentials:
 
