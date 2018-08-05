@@ -5,11 +5,15 @@ Plex Autoscan comes configured out of the box (as related to Cloudbox). However,
 If you would like to learn more about what Plex Autoscan does and all the options available, visit https://github.com/l3uddz/plex_autoscan.
 
 
-## 1. Obtain a Plex Access Token
+## 1. Do a Single Manual Scan to Build the Plex DB. 
+
+ - See this. 
+
+## 2. Obtain a Plex Access Token
 
  - See the [[Plex Access Token]] page.
 
-## 2. Add the Plex Access Token into Plex Autoscan
+## 3. Add the Plex Access Token into Plex Autoscan
 
    1. On the server's shell, run the following command:
 
@@ -25,7 +29,7 @@ If you would like to learn more about what Plex Autoscan does and all the option
 _Note: For Mediabox/Feederbox setups, do this on the Mediabox._
 
 
-## 3. Obtaining the Plex Autoscan URL
+## 4. Obtaining the Plex Autoscan URL
 
 The Plex Autoscan URL is needed during the setup of [[Sonarr|Install: Sonarr#7-plex-autoscan]] and [[Radarr|Install: Radarr#7-plex-autoscan]].
 
@@ -59,7 +63,7 @@ _Note 2: For Mediabox/Feederbox setups, do this on the Mediabox. Also make sure 
 
 
 
-## 4. Upload Control File to Google Drive
+## 5. Upload Control File to Google Drive
 
 The following step is important so that Plex Autoscan can remove missing/replaced media files out of Plex (i.e. empty trash). Without it, Plex will be left with "unavailable" media that can't play (i.e. media posters with trash icons on them).
 
