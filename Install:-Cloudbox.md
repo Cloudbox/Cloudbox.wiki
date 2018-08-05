@@ -33,4 +33,4 @@
     sudo reboot
      ```
 
-1. If you do not see your Plex server after logging in (perhaps because the claim token was entered, incorrectly), see [[here|FAQ#if-you-are-unable-to-find-your-plex-server]].
+1. If you do not see your Plex server after logging in, then most likely the Plex claim token was entered incorrectly. To fix this, see [[here|FAQ#if-you-are-unable-to-find-your-plex-server]].
