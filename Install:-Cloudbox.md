@@ -15,7 +15,7 @@
 
    _Note: If you make a mistake here, see [[here|FAQ#if-you-are-unable-to-find-your-plex-server]]._
 
-    ![Plex Claim Token Prompt](http://i.imgur.com/SkRnay2.png)
+    ![Plex Claim Token Prompt](https://i.imgur.com/H89fxRc.png)
 
     ![Plex Claim Token](https://i.imgur.com/SPXZFIg.png)
 
