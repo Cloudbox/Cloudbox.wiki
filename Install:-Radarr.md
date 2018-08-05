@@ -102,13 +102,19 @@
    <summary>Plex's Naming Preference</summary> <br />
 
     Example: <br />
-    `/Guardians of the Galaxy (2014)/Guardians of the Galaxy (2014).mkv`
+    ```
+    /Guardians of the Galaxy (2014)/Guardians of the Galaxy (2014).mkv
+    ```
 
     Standard Movie Format: <br />
-    `{Movie Title} ({Release Year})`
+    ```
+    {Movie Title} ({Release Year})
+    ```
 
     Movie Folder Format: <br />
-    `{Movie Title} ({Release Year})`
+    ```
+    {Movie Title} ({Release Year})
+    ```
 
     Reference: https://support.plex.tv/articles/200381023-naming-movie-files/  <br />
    </details><br />
@@ -118,10 +124,14 @@
    <summary>Radarr's Wiki Example</summary> <br />
 
     Example:  <br />
-    `The Movie Title (2010) - [ULTIMATE EXTENDED EDITION][BLURAY-1080P PROPER][DTS 5.1][X264]-EVOLVE`
+    ```
+    The Movie Title (2010) - [ULTIMATE EXTENDED EDITION][BLURAY-1080P PROPER][DTS 5.1][X264]-EVOLVE
+    ```
 
     Standard Movie Format: <br />
-    `{Movie Title} ({Release Year}) - {[EDITION TAGS]}{[QUALITY FULL]}{[MEDIAINFO AUDIOCODEC}{ MEDIAINFO AUDIOCHANNELS]}{[MEDIAINFO VIDEOCODEC]}{-RELEASE GROUP}`
+    ```
+    {Movie Title} ({Release Year}) - {[EDITION TAGS]}{[QUALITY FULL]}{[MEDIAINFO AUDIOCODEC}{ MEDIAINFO AUDIOCHANNELS]}{[MEDIAINFO VIDEOCODEC]}{-RELEASE GROUP}
+    ```
 
     Reference: https://github.com/Radarr/Radarr/wiki/Sorting-and-Renaming
    </details><br />
@@ -131,7 +141,9 @@
    <summary>Desimaniac's Naming Preference</summary> <br />
 
     Example:  <br />
-    `/Guardians of the Galaxy (2014)/Guardians.of.the.Galaxy.2014.1080p.BluRay.x264-SPARKS.mkv`
+    ```
+    /Guardians of the Galaxy (2014)/Guardians.of.the.Galaxy.2014.1080p.BluRay.x264-SPARKS.mkv
+    ```
 
     Reference: https://github.com/desimaniac/docs/blob/master/my_sonarr_and_radarr_naming_preferences.md
    </details>
