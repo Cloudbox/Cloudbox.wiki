@@ -11,7 +11,7 @@ If you would like to learn more about what Plex Autoscan does and all the option
 
 ## 2. Obtain a Plex Access Token
 
- - See the [[Plex Access Token]] page.
+ - See [[here|Plex Access Token]].
 
 ## 3. Add the Plex Access Token into Plex Autoscan
 
