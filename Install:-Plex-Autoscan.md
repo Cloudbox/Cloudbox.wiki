@@ -64,7 +64,7 @@ _Note 1: The url will not use _plex.domain.com_ if the IP address it points to d
 
 
 
-_Note 2: For Mediabox/Feederbox setups, do this on the Mediabox. Also make sure that the port is open in the Mediabox's firewall and/or Router._
+_Note 2: For Mediabox/Feederbox setups, do this on the Mediabox. Also make sure that the port is open in the Mediabox's firewall and/or router._
 
 
 
