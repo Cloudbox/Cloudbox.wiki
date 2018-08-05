@@ -22,7 +22,7 @@
 
 ---
 
-_Note: By default, Cloudbox will install NZBHydra2, as NZBHydra v1 is no longer being developed. But it is available to users who still want to use it._
+_Note: By default, Cloudbox will install NZBHydra2, as NZBHydra1 is no longer being developed. But it is available to users who still want to use it._
 
 ---
 
