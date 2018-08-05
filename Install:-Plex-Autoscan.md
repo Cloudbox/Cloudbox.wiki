@@ -7,7 +7,7 @@ If you would like to learn more about what Plex Autoscan does and all the option
 
 ## 1. Do a Single Manual Scan in Plex to Build the DB 
 
- - See [[this|Install: Plex-Media-Server#5-scan-media-libraries]]. 
+ - You will need to do this for each library you have. For more info, see [[this|Install: Plex-Media-Server#5-scan-media-libraries]]. 
 
 ## 2. Obtain a Plex Access Token
 
