@@ -17,12 +17,11 @@
 
     ![Plex Claim Token Prompt](http://i.imgur.com/SkRnay2.png)
 
-    ![Plex Claim Token](https://i.imgur.com/HZJ2Oqo.png)
+    ![Plex Claim Token](https://i.imgur.com/SPXZFIg.png)
 
 1. The next screen will show you what claim token was submitted (it will be shown in lowercase) and will continue with the rest of the Cloudbox install.
 
-    ![Plex Claim Token Shown](https://i.imgur.com/SPXZFIg.png)
-
+    ![Plex Claim Token Shown](https://i.imgur.com/ubnNg3I.png)
 
 1. Reboot after install completes (this is important):
 
