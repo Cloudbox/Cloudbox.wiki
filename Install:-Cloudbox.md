@@ -13,7 +13,7 @@
 
 1. When asked for a Plex Claim Token (_not the same as a Plex login token - a Plex Claim Token starts with `CLAIM_`_), go to https://plex.tv/claim, login to your Plex account if required, copy the claim token, and paste it at the prompt. 
 
-   _Note 1: You may not see the claim token after pasting it. Assume it pasted OK and just press enter to continue._
+   _Note 1: You may not see the claim token after pasting it. Assume it pasted OK and press enter to continue._
 
    _Note 2: If you make a mistake here, see [[here|FAQ#if-you-are-unable-to-find-your-plex-server]]._
 
