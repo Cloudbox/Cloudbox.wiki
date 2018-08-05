@@ -15,9 +15,11 @@
 
    _Note: If you make a mistake here, see [[here|FAQ#if-you-are-unable-to-find-your-plex-server]]._
 
-    ![Plex Claim Token Prompt](https://i.imgur.com/2r3ShsU.png)
+    ![Plex Claim Token Prompt 1](https://i.imgur.com/2r3ShsU.png)
 
     ![Plex Claim Token](https://i.imgur.com/UgwP2Ip.png)
+
+    ![Plex Claim Token Prompt 2](https://i.imgur.com/iJnsiYT.png)
 
 1. The next screen will show you what claim token was submitted (it will be shown in lowercase) and will continue with the rest of the Cloudbox install.
 
