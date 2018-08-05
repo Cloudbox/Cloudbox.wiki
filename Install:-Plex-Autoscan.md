@@ -5,7 +5,7 @@ Plex Autoscan comes configured out of the box (as related to Cloudbox). However,
 If you would like to learn more about what Plex Autoscan does and all the options available, visit https://github.com/l3uddz/plex_autoscan.
 
 
-## 1. Do a Single Manual Scan in Plex to Build the DB 
+## 1. Do a Single Manual Scan in Plex to Build the Plex DB 
 
  - You will need to do this for each library you have. For more info, see [[this|Install: Plex-Media-Server#5-scan-media-libraries]]. 
 
