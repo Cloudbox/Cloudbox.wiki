@@ -23,7 +23,7 @@
 
     ![Plex Claim Token Prompt 2](https://i.imgur.com/iJnsiYT.png)
 
-1. The next screen will show you what claim token was submitted (it will be shown in lowercase) and will continue with the rest of the Cloudbox install.
+1. The next task on the screen will show you what claim token was submitted (in lowercase) and it will continue with the rest of the Cloudbox install.
 
     ![Plex Claim Token Shown](https://i.imgur.com/VNXiCDZ.png)
 
