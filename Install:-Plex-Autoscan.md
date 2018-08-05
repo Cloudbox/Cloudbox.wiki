@@ -24,7 +24,8 @@ If you would like to learn more about what Plex Autoscan does and all the option
 
       - Note: Make sure it is within the quotes (`"`) and there is a comma (`,`) after it.
 
-   1. `Ctrl-x`, `y`, and `enter` to save.
+   1. <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
+
 
 _Note: For Mediabox/Feederbox setups, do this on the Mediabox._
 
