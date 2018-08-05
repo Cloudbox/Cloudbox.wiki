@@ -59,6 +59,11 @@ To resolve this, on the next upload task (i.e. when size threshold is reached on
 
 # Config
 
+## Default config.json file
+
+See [[Config: Cloudplow]]
+
+
 ## Location
 
 ```
@@ -67,9 +72,6 @@ To resolve this, on the next upload task (i.e. when size threshold is reached on
 
 Note: Config changes require a restart: `sudo systemctl restart cloudplow`.
 
-### Default config.json file
-
-See [[Config: Cloudplow]]
 
 
 
