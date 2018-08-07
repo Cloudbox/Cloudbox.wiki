@@ -123,7 +123,7 @@ There are 2 ways to set this up:
 
 **Cloudbox Restore** downloads the backup .tar file and and restores it to the `/opt` folder. This can be done on the same server or brand new one, with everything exactly as you left it at the time of backup.
 
-We will assume you are restoring to a new / clean server.
+Steps below assume you are restoring to a new / wiped server.
 
 1. [[Create a user account|Install: Account]] and login as that user.
 
