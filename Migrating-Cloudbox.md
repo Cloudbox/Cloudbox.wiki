@@ -35,9 +35,7 @@ Listed below are some scenarios and their migration steps.
 1. [[Revoke|Revoking SSL Certificates]] your domain's SSL certificates.<sup name="a1">[\[1\]](#f1) </sup>
 
 
-### New Server
-
-1. Point the new domain's [[DNS|Prerequisites: Domain Name]] to your new server. 
+### New Server 
 
 1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip step #6).
 
@@ -48,6 +46,10 @@ Listed below are some scenarios and their migration steps.
    1. Register your domain with [[Cloudflare|Prerequisites: Cloudflare]].
 
    2. Add Cloudflare API into [[settings|Install: Settings]].
+
+1. If you are not using Cloudflare: 
+
+   - Point the new domain's [[DNS|Prerequisites: Domain Name]] to your new server.
 
 1. Replace the domain name in app specific config files:
 
@@ -75,8 +77,6 @@ Listed below are some scenarios and their migration steps.
 
 1. [[Revoke|Revoking SSL Certificates]] your domain's SSL certificates.<sup name="a1">[\[1\]](#f1) </sup>
 
-1. Point the new domain's [[DNS|Prerequisites: Domain Name]] to your current server. 
-
 1. Replace the domain name in [[Cloudbox settings|Install: Settings]].
 
 1. If you are using Cloudflare: 
@@ -84,6 +84,10 @@ Listed below are some scenarios and their migration steps.
    1. Register your domain with [[Cloudflare|Prerequisites: Cloudflare]].
 
    2. Add Cloudflare API into [[settings|Install: Settings]].
+
+1. If you are not using Cloudflare: 
+
+   - Point the new domain's [[DNS|Prerequisites: Domain Name]] to your new server.
 
 1. Replace the domain name in app specific config files:
 
