@@ -16,7 +16,7 @@ Listed below are some scenarios and their migration steps.
 
 1. If you are not using Cloudflare: 
 
-   - Point the domain's [[DNS|Prerequisites: Domain Name]] to the new server.
+   - Point your domain's [[DNS|Prerequisites: Domain Name]] to the new server.
 
 1. Run the [[Cloudbox Installer|Install: Cloudbox]].
 
@@ -49,7 +49,7 @@ Listed below are some scenarios and their migration steps.
 
 1. If you are not using Cloudflare: 
 
-   - Point the new domain's [[DNS|Prerequisites: Domain Name]] to the new server.
+   - Point your new domain's [[DNS|Prerequisites: Domain Name]] to the new server.
 
 1. Replace the domain name in app specific config files:
 
@@ -87,7 +87,7 @@ Listed below are some scenarios and their migration steps.
 
 1. If you are not using Cloudflare: 
 
-   - Point the new domain's [[DNS|Prerequisites: Domain Name]] to the new server.
+   - Point your new domain's [[DNS|Prerequisites: Domain Name]] to the new server.
 
 1. Replace the domain name in app specific config files:
 
