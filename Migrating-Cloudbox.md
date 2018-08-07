@@ -45,7 +45,7 @@ Listed below are some scenarios and their migration steps.
 
    1. Register your domain with [[Cloudflare|Prerequisites: Cloudflare]].
 
-   2. Add Cloudflare API into [[settings|Install: Settings]].
+   2. Add the Cloudflare API into [[settings|Install: Settings]].
 
 1. If you are not using Cloudflare: 
 
@@ -83,7 +83,7 @@ Listed below are some scenarios and their migration steps.
 
    1. Register your domain with [[Cloudflare|Prerequisites: Cloudflare]].
 
-   2. Add Cloudflare API into [[settings|Install: Settings]].
+   2. Add the Cloudflare API into [[settings|Install: Settings]].
 
 1. If you are not using Cloudflare: 
 
