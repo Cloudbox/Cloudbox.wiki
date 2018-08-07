@@ -10,7 +10,7 @@ To access Portainer, visit  https://portainer._yourdomain.com_
 
 ## 3. Initial Setup
 
-1. The first time you go to the Portainer page, you will be presented with the message "Please create the initial administrator user.". Fill in your preferred admin password. Click `Create User`.
+1. The first time you go to the Portainer page, you will be presented with the message "Please create the initial administrator user.". Fill in your preferred admin username andq password. Click `Create User`.
 
     ![ ](https://i.imgur.com/lqRwB04.png)
 
@@ -18,7 +18,9 @@ To access Portainer, visit  https://portainer._yourdomain.com_
 
     ![](https://i.imgur.com/pJc8fYo.png)
 
-1. On the "Connect Portainer to the Docker environment you want to manage." screen, select `Manage the local Docker environment` and click `Connect`.  Don't be confused by "local" in this context.  It is referring to the relationship between the Docker instance you're managing [on your Cloudbox] and this instance of Portainer [also on your Cloudbox].  These things are local to each other on your Cloudbox server, wherever that is.  They may be remote from you, but they are local to each other.  Pay no mind to what looks like a warning at the bottom.  Cloudbox has already taken care of that.
+1. On the "Connect Portainer to the Docker environment you want to manage." screen, select `Local: Manage the local Docker environment` and click `Connect`.  
+
+    _Note: Don't be confused by "local" in this context.  It is referring to the relationship between the Docker instance you're managing [on your Cloudbox] and this instance of Portainer [also on your Cloudbox].  These things are local to each other on your Cloudbox server, wherever that is.  They may be remote from you, but they are local to each other.  Pay no mind to what looks like a warning at the bottom.  Cloudbox has already taken care of that._
 
     ![](https://i.imgur.com/VoBPGwG.png)
 
