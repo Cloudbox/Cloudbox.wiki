@@ -10,11 +10,11 @@ To access Portainer, visit  https://portainer._yourdomain.com_
 
 ## 3. Initial Setup
 
-1. The first time you go to the Portainer page, you will be presented with the message "Please create the initial administrator user.". Fill in your preferred admin username andq password. Click `Create User`.
+1. The first time you go to the Portainer page, you will be presented with the message "Please create the initial administrator user.". Fill in your preferred admin username and password. Click `Create User`.
 
     ![ ](https://i.imgur.com/lqRwB04.png)
 
-1. On this first visit when you set up the admin user, you will be logged in automagically. On future visits, you will be asked to log in.  On the login page, fill in your username (`admin`, unless you changed it) and password. Click `Login`.
+1. On this first visit when you set up the admin user, you will be logged in automagically. On future visits, you will be asked to log in with your username and password.
 
     ![](https://i.imgur.com/pJc8fYo.png)
 
