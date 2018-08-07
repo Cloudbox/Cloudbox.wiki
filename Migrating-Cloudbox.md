@@ -12,11 +12,11 @@ Listed below are some scenarios and their migration steps.
 
 ### New Server
 
-1. Point the DNS to the new server. 
-
-   _Note: This step is not needed if you are using Cloudflare with Cloudbox._
-
 1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip step #6).
+
+1. If you are not using Cloudflare: 
+
+   - Point the domain's [[DNS|Prerequisites: Domain Name]] to the new server.
 
 1. Run the [[Cloudbox Installer|Install: Cloudbox]].
 
@@ -49,7 +49,7 @@ Listed below are some scenarios and their migration steps.
 
 1. If you are not using Cloudflare: 
 
-   - Point the new domain's [[DNS|Prerequisites: Domain Name]] to your new server.
+   - Point the new domain's [[DNS|Prerequisites: Domain Name]] to the new server.
 
 1. Replace the domain name in app specific config files:
 
@@ -87,7 +87,7 @@ Listed below are some scenarios and their migration steps.
 
 1. If you are not using Cloudflare: 
 
-   - Point the new domain's [[DNS|Prerequisites: Domain Name]] to your new server.
+   - Point the new domain's [[DNS|Prerequisites: Domain Name]] to the new server.
 
 1. Replace the domain name in app specific config files:
 
