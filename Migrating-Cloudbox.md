@@ -34,13 +34,12 @@ Listed below are some scenarios and their migration steps.
 
 1. [[Revoke|Revoking SSL Certificates]] your domain's SSL certificates.<sup name="a1">[\[1\]](#f1) </sup>
 
-1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip step #7).
 
 ### New Server
 
 1. Point the new domain's [[DNS|Prerequisites: Domain Name]] to your new server. 
 
-1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip step #7).
+1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip step #6).
 
 1. Add in your new domain name into [[settings|Install: Settings]].
 
