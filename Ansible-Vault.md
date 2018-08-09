@@ -293,7 +293,7 @@ Encryption successful
 
 Running `ansible-playbook` tasks, will no longer prompt you for a vault password. 
 
-Each time a playbook is ran, the decryption will occur on-the-fly, and your file will remain decrypted after the playbook finishes. 
+Each time a playbook is ran, the decryption will occur on-the-fly, but your file will remain encrypted after the playbook finishes. 
 
 Example:
 
