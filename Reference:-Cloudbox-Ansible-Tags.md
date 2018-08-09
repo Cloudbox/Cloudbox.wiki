@@ -1,3 +1,10 @@
+# Command
+
+```
+sudo ansible-playbook cloudbox.yml --tags <TAG>
+```
+
+
 # Major Tags
 
 | Ansible Tags | Function                     |
