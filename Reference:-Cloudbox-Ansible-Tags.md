@@ -17,7 +17,7 @@ sudo ansible-playbook cloudbox.yml --tags <TAG>
 | `kernel`     | Update the Kernel            |
 
 
-# Default Apps
+# Default Tasks
 
 | Ansible Tags    | Function                                |
 |:--------------- |:--------------------------------------- |
