@@ -11,7 +11,7 @@ The following steps will be done on the Mediabox.
 
 1. In rclone config, create an sftp remote to your Feederbox called `feeder` ([asciicast](https://asciinema.org/a/184084?t=0&speed=1&size=medium&cols=75&rows=25)).
 
-   Note: If you don't already have one, add the [[subdomain|Add  for `feederbox`. 
+   Note: If you don't already have one, add the `feederbox` [[subdomain|Adding a Subdomain]] and point it to your Feederbox's IP address. 
 
 2. In your Cloudbox folder, run the following command:
 
