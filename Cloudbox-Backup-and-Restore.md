@@ -36,7 +36,11 @@ _Note 2: If you wish to move your Cloudbox to another server, see [[Migrating Cl
 
 # Cloudbox Backup
 
-**Cloudbox Backup** creates a backup .tar file of the entire `/opt` folder, which includes all settings and configuration files for the Docker apps installed with Cloudbox, and uploads it to your Rclone or Rsync remote. Backup can be ran manually, for an immediate backup, or scheduled to run periodically.
+**Cloudbox Backup** creates a backup .tar file (`cloudbox.tar`) of the entire `/opt` folder, which includes all settings and configuration files for the Docker apps installed with Cloudbox, and uploads it to your Rclone or Rsync remote. 
+
+The files `accounts.yml`, `settings.yml`, `adv_settings.yml`, `rclone.conf`, and (if you had one) `backup_excludes.txt` are kept separate from the backup backup .tar file.  
+
+Backup can be ran manually, for an immediate backup, or scheduled to run periodically.
 
 
 ## Manual Backup
@@ -131,7 +135,7 @@ Steps below assume you are restoring to a new / wiped server.
 
 1. [[Update the kernel|Install: Kernel]] (if required).
 
-1. Drop in your backed-up settings into the `~/cloudbox` folder
+1. Drop in the following files, into the `~/cloudbox` folder:
 
    - `settings.yml`
    
@@ -140,6 +144,8 @@ Steps below assume you are restoring to a new / wiped server.
    - `rclone.conf`
 
    - `backup_exludes.txt` (if you had a custom one)
+
+   Note: These are backed up separately from the cloudbox.tar file. 
 
 1. Run the restore command (in `~/cloudbox`).
 
