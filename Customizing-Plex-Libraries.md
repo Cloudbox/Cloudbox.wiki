@@ -67,7 +67,7 @@ Here is a simplified version of my library setup, which is based on [Scenario 1]
 - `Movies/Movies/` is my main movies folder (mostly Hollywood films and a few misc foreign ones). <br />
 - `Movies/Movies-Kids/` folder is for family rated, animated films.
 - `Movies/Movies-Anime/` folder is for Japanese, animated films.
-- Both Kids and Anime libraries are generated dynamically via the PlexLibrary script.
+- Both Kids and Anime libraries are generated dynamically via the [[Python-PlexLibrary|https://github.com/adamgot/python-plexlibrary]] script.
 
 
 
