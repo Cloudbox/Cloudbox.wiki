@@ -147,6 +147,9 @@ Steps below assume you are restoring to a new / wiped server.
    sudo ansible-playbook cloudbox.yml --tags restore
    ```
 
-1. [[Install Cloudbox|Install: Cloudbox]].
+1. Install [[Cloudbox|Install: Cloudbox]] / [[Mediabox|Install: Mediabox]] / [[Feederbox|Install: Feederbox]]_
 
-After install, everything should be like it was at the time of backup.
+1. Install any extras you had previously.
+
+
+After the install, everything should be like it was at the time of backup.
