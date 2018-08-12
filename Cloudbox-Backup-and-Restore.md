@@ -137,6 +137,8 @@ Steps below assume you are restoring to a new / wiped server.
 
 1. Drop in the following files, into the `~/cloudbox` folder:
 
+   - `accounts.yml`
+
    - `settings.yml`
    
    - `adv_settings.yml`
