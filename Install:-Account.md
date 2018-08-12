@@ -11,7 +11,7 @@ Instead, you can use the guide below to create a non-root user account and use t
 
 Choose **ONE** of the following:
 
-###    i. Create a new user account `seed` (recommended)
+###    i. Create a new user account `seed` (the default username)
 
 In this step, you will create the user account `seed` and add it to the `seed` and `sudo` groups.  
 
