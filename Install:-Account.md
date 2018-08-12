@@ -1,10 +1,8 @@
 ## 1. Forward 
 
-**Do NOT** use `root` to login and setup Cloudbox, as Cloubox installs certain things to `/home/USER/` folder, where as, `root` uses `/root/` as it's home folder. This will definitely lead to things not working properly.
+You will **NOT** use `root` to setup Cloudbox, as Cloudbox installs certain things to `/home/USER/` folder, where as, `root` uses `/root/` as it's home folder. This will definitely break the install.
 
-And definitely **DO NOT** mix and match with 2 different accounts during setup (i.e. setup some parts in `root` and others in a non-root account), doing so will also break functionality due to permission issues.
-
-**_TLDR: Do not use root to setup Cloudbox._**
+**_TLDR: Do not use root to install Cloudbox._**
 
 ## 2. Setup
 
