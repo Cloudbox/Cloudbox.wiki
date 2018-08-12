@@ -273,4 +273,8 @@ docker exec -u plex -i plex bash -c 'export LD_LIBRARY_PATH=/usr/lib/plexmediase
 ### Make Plex scan a specific folder via Webapp or curl
 
 
-You can also use the [[Plex Autoscan URL|Install: Plex-Autoscan#4-obtaining-the-plex-autoscan-url]] page to scan a folder. See [[here|https://github.com/l3uddz/plex_autoscan#misc]]. 
+You can also use the [[Plex Autoscan URL|Install: Plex-Autoscan#4-obtaining-the-plex-autoscan-url]] webpage to scan a folder. 
+
+And you can even send requests over http (eg. curl).  
+
+For more info on both, see [[here|https://github.com/l3uddz/plex_autoscan#misc]]. 
