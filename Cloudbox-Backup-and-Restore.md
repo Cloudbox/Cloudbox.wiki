@@ -145,7 +145,7 @@ Steps below assume you are restoring to a new / wiped server.
 
    - `backup_exludes.txt` (if you had a custom one)
 
-   Note: These are backed up separately from the cloudbox.tar file. 
+   _Note: These are backed up separately from the `cloudbox.tar` file._
 
 1. Run the restore command (in `~/cloudbox`).
 
