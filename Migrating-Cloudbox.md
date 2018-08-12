@@ -2,6 +2,7 @@ This guide will outline some basic steps to copy/move your Cloudbox setup to ano
 
 Listed below are some scenarios and their migration steps.
 
+_Note: The following steps are for full "Cloudbox" installs and can be modified for Mediabox/Feederbox setups._
 
 ## Move Cloudbox to Another Server and Keep the Same Domain Name
 
