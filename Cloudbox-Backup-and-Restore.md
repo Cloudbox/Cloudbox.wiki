@@ -157,7 +157,7 @@ Steps below assume you are restoring to a new / wiped server.
 
 1. Install [[Cloudbox|Install: Cloudbox]] / [[Mediabox|Install: Mediabox]] / [[Feederbox|Install: Feederbox]].
 
-1. Install any extras you had previously.
+1. Install any extra containers you had previously.
 
 
 After the install, everything should be like it was at the time of backup.
