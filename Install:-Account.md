@@ -2,7 +2,7 @@
 
 You will **NOT** use `root` to setup Cloudbox, as Cloudbox installs certain things to `/home/USER/` folder, where as, `root` uses `/root/` as it's home folder. This will definitely break the install.
 
-Instead, you can use the guide below to create a non-root user account and use that going further. 
+Instead, you can use the guide below to create a non-root user account and use that going forward. 
 
 **_TLDR: Do not use root to install Cloudbox._**
 
