@@ -36,9 +36,9 @@ _Note 2: If you wish to move your Cloudbox to another server, see [[Migrating Cl
 
 # Cloudbox Backup
 
-**Cloudbox Backup** creates a backup .tar file (`cloudbox.tar`) of the entire `/opt` folder, which includes all settings and configuration files for the Docker apps installed with Cloudbox, and uploads it to your Rclone or Rsync remote. 
+**Cloudbox Backup** creates a backup tar file (`cloudbox.tar`) of the entire `/opt` folder, which includes all settings and configuration files for the Docker apps installed with Cloudbox, and uploads it to your Rclone or Rsync remote. 
 
-The files `accounts.yml`, `settings.yml`, `adv_settings.yml`, `rclone.conf`, and (if you had one) `backup_excludes.txt` are kept separate from the backup backup .tar file.  
+The files `accounts.yml`, `settings.yml`, `adv_settings.yml`, `rclone.conf`, and (if you had one) `backup_excludes.txt` are kept separately from the backup tar file.  
 
 Backup can be ran manually, for an immediate backup, or scheduled to run periodically.
 
