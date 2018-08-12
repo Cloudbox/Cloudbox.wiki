@@ -248,7 +248,7 @@ If no updates, stop anyway.
 
 ## Plex
 
-### Make Plex scan a specific folder
+### Make Plex scan a specific folder via CLI
 
 You'll need to get the [[Plex Library Section IDs]].
 
@@ -269,3 +269,8 @@ Example: TV Show + specific season
 ```
 docker exec -u plex -i plex bash -c 'export LD_LIBRARY_PATH=/usr/lib/plexmediaserver;/usr/lib/plexmediaserver/Plex\ Media\ Scanner --scan --refresh --section 2 --directory '"'"'/data/TV/El Chapo/Season 02/'"'"''
 ```
+
+### Make Plex scan a specific folder via Webapp
+
+
+You can also use the [[Plex Autoscan URL Page|Install: Plex-Autoscan#4-obtaining-the-plex-autoscan-url]] to scan a folder. See [[here|https://github.com/l3uddz/plex_autoscan#misc]]. 
