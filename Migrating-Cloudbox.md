@@ -12,7 +12,7 @@ Listed below are some scenarios and their migration steps.
 
 ### New Server
 
-1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip step #6).
+1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip steps #6 and #7).
 
 1. If you are not using Cloudflare: 
 
@@ -37,7 +37,7 @@ Listed below are some scenarios and their migration steps.
 
 ### New Server 
 
-1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip step #6).
+1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip steps #6 and #7).
 
 1. Add in your new domain name into [[settings|Install: Settings]].
 
