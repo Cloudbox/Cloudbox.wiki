@@ -2,7 +2,7 @@
 
 - [Cloudbox](https://cloudbox.rocks) is an [Ansible](https://www.ansible.com/how-ansible-works) and [docker](https://www.docker.com/what-container) based solution for rapidly deploying a cloud media server on any x64 Ubuntu Server.  
 
-- Primary functions are: the automatic acquisition of media, storing that media on the cloud, and being able to  play it back from anywhere.
+- Primary functions are: the automatic acquisition of media, storing that media on the cloud, and being able to  play it back from anywhere and from any device.
 
 
 # Why use Cloudbox?
