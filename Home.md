@@ -1,6 +1,6 @@
 _Last updated on Aug 18, 2018._
 
-**WARNING: Wiki has not caught up yet with the latest release.**
+**WARNING: The Wiki has not caught up yet with the latest release.**
 
 
 ## Basics ##
