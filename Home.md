@@ -42,7 +42,7 @@ _Last updated on Aug 18, 2018._
     1. [[Sonarr|Install: Sonarr]]
     1. [[Radarr|Install: Radarr]]
     1. [[PlexPy (Tautulli)|Install: PlexPy (Tautulli)]]
-    1. [[Plex Requests|Install: Plex Requests]]
+    1. [[Ombi|Install: Ombi]]
     1. [[Portainer|Install: Portainer]]
     1. [[Organizr|Install: Organizr]]
 </details>
