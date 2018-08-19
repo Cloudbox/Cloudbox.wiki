@@ -26,7 +26,7 @@ Pick one of the setups below. This will on whether you meet certain criteria, as
 **Steps:**
 
 
-- Created an A Record for your subdomains with `*` for host and set the value to your server IP address.
+Created an A Record for your subdomains with `*` for host and set the value to your server IP address.
 
    | **Type** | **Host** | **Value**           | **TTL**   |
    |:-------- |:-------- |:------------------- |:--------- |
