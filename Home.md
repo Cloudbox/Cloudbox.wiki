@@ -63,7 +63,7 @@ _Last updated on Aug 18, 2018._
     1. [[Plex Media Server|Install: Plex Media Server]]
     1. [[Plex Autoscan|Install: Plex Autoscan]]
     1. [[PlexPy (Tautulli)|Install: PlexPy (Tautulli)]]
-    1. [[Plex Requests|Install: Plex Requests]]
+    1. [[Ombi|Install: Ombi]]
 
 </details>
 
