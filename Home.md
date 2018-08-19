@@ -1,6 +1,6 @@
 _Last updated on Aug 18, 2018._
 
-**Wiki has not caught up with the latest Master branch (yet)**
+**WARNING: Wiki has not caught up yet with the latest release.**
 
 
 ## Basics ##
