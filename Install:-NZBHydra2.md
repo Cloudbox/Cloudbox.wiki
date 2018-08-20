@@ -42,6 +42,10 @@ To Setup NZBHydra2, follow the steps below.
 
 Enter setup by clicking on "Config" at the top.
 
+### Main
+
+- Under 'Security', click the icon next to the 'API key *' field to generate an API key. Click 'Save'.
+
 ### Authorization
 
 - Login settings are preset out of the box (`user` / `passwd` as set in [[settings.yml|Install: Settings]]).
@@ -56,7 +60,7 @@ Enter setup by clicking on "Config" at the top.
 
 ### Indexers
 
-- Add your indexers. Be sure to click "Save" when done.
+- Add your indexers. Click "Save".
 
 ### Downloaders
 
