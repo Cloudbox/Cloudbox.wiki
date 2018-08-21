@@ -968,7 +968,7 @@ sudo ufw allow proto tcp from  172.17.0.1/27 to 172.17.0.31 port 3468
 
 ---
 
-Alternatively, you can set it up this way.
+Alternatively, you can set it up this way:
 
 _Note: This method benefits from completely closing off Plex Autoscan to the outside._
 
