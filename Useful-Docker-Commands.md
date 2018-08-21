@@ -88,7 +88,7 @@ docker run -d  \
 	-e PGID=<strong>1000</strong> -e PUID=<strong>1000</strong>  \
 	-v /opt/<strong>APPNAME</strong>:<strong>/CONFIG</strong>  \
 	-v /etc/localtime:/etc/localtime:ro  \
-        --label com.github.cloudbox.cloudbox_managed=true
+        --label com.github.cloudbox.cloudbox_managed=true \
 	--network=cloudbox  \
 	--network-alias=<strong>APPNAME</strong>  \
 	-p 127.0.0.1:<strong>PORT</strong>:<strong>PORT</strong>  \
@@ -100,7 +100,7 @@ docker run -d  \
 
 </pre>
 
-Note: `--label com.github.cloudbox.cloudbox_managed=true` is used to determine whether the container is shut down or not during Cloudbox backup. If you want this container to not shut down during related tasks, leave the label out. 
+Note: `--label com.github.cloudbox.cloudbox_managed=true` is used to determine whether the container is shut down or not during Cloudbox backup. If you want this container to not shut down during related tasks, leave the label out or set it to `false`.
 
 ## Format (detailed)
 
@@ -118,6 +118,7 @@ docker run -d \
     -p <strong>host_port3</strong>:<strong>container_misc_port2</strong> \
     -v /opt/<strong>APPNAME</strong>/:/config \
     -v /mnt/:/mnt/ \
+    --label com.github.cloudbox.cloudbox_managed=true \
     -e VIRTUAL_PORT=<strong>container_webadmin_port</strong> \
     -e VIRTUAL_HOST=<strong>APPNAME.yourdomain</strong> \
     -e LETSENCRYPT_HOST=<strong>APPNAME.yourdomain</strong> \
@@ -136,6 +137,7 @@ docker run -d  \
 	-e PGID=1000 -e PUID=1000  \
 	-v /opt/thelounge:/home/lounge/data  \
 	-v /etc/localtime:/etc/localtime:ro  \
+        --label com.github.cloudbox.cloudbox_managed=true \
 	--network=cloudbox  \
 	--network-alias=thelounge  \
 	-p 127.0.0.1:9001:9000  \
@@ -151,6 +153,7 @@ docker run -d \
 	--name=nextcloud  \
 	--restart=always \
 	-v '/opt/nextcloud:/var/www'  \
+        --label com.github.cloudbox.cloudbox_managed=true \
 	--network=cloudbox  \
 	--network-alias=nextcloud  \
 	-p '127.0.0.1:4674:80'  \
@@ -183,6 +186,8 @@ Notes:
     - To set the docker container's timezone to your host timezone.
   - `-e PUID=<your_user_ID> -e PGID=<your_group_ID>`
     - Replace `<user>` and `<group>` to match yours' (see [here](FAQ#find-your-user-id-uid-and-group-id-gid)).
+  - `--label com.github.cloudbox.cloudbox_managed=true \`
+    - Is used to determine whether the container is shut down or not during Cloudbox backup. If you want this container to not shut down during related tasks, leave the label out or set it to `false`.
 - **Mount Paths:**
 
   Mount paths are in the format of `path/on/host:path/within/container`. You may change the path on host (left side), but not the path set for the container, internally (right side).
