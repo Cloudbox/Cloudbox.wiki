@@ -88,6 +88,7 @@ docker run -d  \
 	-e PGID=<strong>1000</strong> -e PUID=<strong>1000</strong>  \
 	-v /opt/<strong>APPNAME</strong>:<strong>/CONFIG</strong>  \
 	-v /etc/localtime:/etc/localtime:ro  \
+        --label com.github.cloudbox.cloudbox_managed=true
 	--network=cloudbox  \
 	--network-alias=<strong>APPNAME</strong>  \
 	-p 127.0.0.1:<strong>PORT</strong>:<strong>PORT</strong>  \
@@ -98,6 +99,8 @@ docker run -d  \
 	<strong>docker/image</strong>
 
 </pre>
+
+Note: `--label com.github.cloudbox.cloudbox_managed=true` is used to determine whether the container is shut down or not during Cloudbox backup. If you want this container to not shut down during related tasks, leave the label out. 
 
 ## Format (detailed)
 
