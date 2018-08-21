@@ -100,8 +100,6 @@ docker run -d  \
 
 </pre>
 
-Note: `--label com.github.cloudbox.cloudbox_managed=true` is used to determine whether the container is shut down or not during Cloudbox backup. If you want this container to not shut down during related tasks, leave the label out or set it to `false`.
-
 ## Format (detailed)
 
 Note: containers will not always use `/config`.
