@@ -48,6 +48,15 @@ rutorrent:
   downloads:
 ```
 
+```yaml
+backup:
+  .
+  .
+  .
+  pushover_app_token:
+  pushover_user_key:
+```
+
 New users are asked to ignore them.
 
 ## Editing settings.yml ##
