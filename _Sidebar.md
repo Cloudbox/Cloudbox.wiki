@@ -23,7 +23,7 @@
 
 <details open><summary><strong>Cloudbox</strong></summary>
 
-1. [[Account|Install: Account]]
+1. [[Account|Install: User Account]]
 1. [[Dependencies|Install: Dependencies]]
 1. [[Kernel|Install: Kernel]]
 1. [[Settings|Install: Settings]]
