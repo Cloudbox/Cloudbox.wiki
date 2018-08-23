@@ -31,21 +31,21 @@ backup:
 
 ##  Options in settings.yml
 
-Choose one of the following:
+- Choose one of the following:
 
-- [[HTML Page|https://cloudbox.rocks/wiki/settings.html]] (better format)
-- [[Wiki Page|Cloudbox Settings Options]]
+  - [[HTML Page|https://cloudbox.rocks/wiki/settings.html]] (better format)
+  - [[Wiki Page|Cloudbox Settings Options]]
 
-Note: The following options will be depecrated in the future, new users are asked to ignore them.
 
-New users will skip the following options:
+- Note: The following options will be depecrated in the future, new users are asked to ignore them.
 
-```yaml
-nzbget:
-  downloads:
-rutorrent:
-  downloads:
-```
+
+  ```yaml
+  nzbget:
+    downloads:
+  rutorrent:
+    downloads:
+  ```
 
 ## Editing settings.yml ##
 
