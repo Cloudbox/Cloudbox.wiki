@@ -7,10 +7,6 @@
 downloads:
   nzbs: /mnt/local/downloads/nzbs
   torrents: /mnt/local/downloads/torrents
-nzbget:                                                        <--- New users ignore
-  downloads:                                                   <--- New users ignore
-rutorrent:                                                     <--- New users ignore
-  downloads:                                                   <--- New users ignore
 plex:
   tag: public
   transcodes: /home/{{user}}/transcodes
@@ -25,8 +21,6 @@ backup:
   use_rclone: false
   cron_time: weekly
   cron_state: absent
-  pushover_app_token:  <--- New users ignore
-  pushover_user_key:  <--- New users ignore
 ```
 ## Editing settings.yml ##
 
