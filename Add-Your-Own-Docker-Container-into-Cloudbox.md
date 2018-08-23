@@ -132,11 +132,10 @@ Notes:
 
 ## Network
 
-Note: These are important.
+Note: These are important, but leave them out if your docker run command requires `--net=host`.
 
   - `--network=cloudbox `
   - `--network-alias=<name> `   (aliases are shortcuts to communicate across dockers)
-  - Note: Leave these out if your docker run command requires `--net=host`.
 
 ## Ports
 
