@@ -1,5 +1,5 @@
 
-**Note:** Having `{{user}}` in the path tells Ansible to fill in the username automatically. You do not need to fill in your actual username.
+**Note:** Having `{{user}}` in the path tells Ansible to fill in the username, automatically. You do not need to fill in your actual username.
 
 ---
 
