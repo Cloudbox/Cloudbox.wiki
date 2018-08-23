@@ -32,7 +32,6 @@ _Last updated on Aug 18, 2018._
    <ul>
      <li>[[accounts.yml|Install: accounts.yml]]
      <li>[[settings.yml|Install: settings.yml]]
-     <li>[[adv_settings.yml|Install: adv_settings.yml]]
    </ul>
    </details>
 1. [[Cloudbox|Install: Cloudbox]]
