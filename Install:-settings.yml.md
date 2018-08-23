@@ -28,6 +28,24 @@ backup:
   pushover_app_token:
   pushover_user_key:
 ```
+## Editing settings.yml ##
+
+
+1. Go to the Cloudbox folder:
+
+   ```bash
+   cd ~/cloudbox/
+   ```
+
+1. Open the file in nano:
+
+   ```bash
+   nano settings.yml
+   ```
+
+1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
+
+
 
 ##  Options in settings.yml
 
@@ -58,21 +76,4 @@ backup:
 ```
 
 New users should ignore them.
-
-## Editing settings.yml ##
-
-
-1. Go to the Cloudbox folder:
-
-   ```bash
-   cd ~/cloudbox/
-   ```
-
-1. Open the file in nano:
-
-   ```bash
-   nano settings.yml
-   ```
-
-1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
 
