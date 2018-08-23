@@ -110,7 +110,7 @@ _Last updated on Aug 18, 2018._
 
 ## More Information ##
 - [[Settings Updater]]
-- [[Ansible Vault]]
+- [[Ansible Vault Primer]]
 - [[Plex Access Token]]
 - [[Plex Library Section IDs]]
 - [[Cloudplow]]
