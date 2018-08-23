@@ -108,7 +108,7 @@
 
 ## More Information ##
 - [[Settings Updater]]
-- [[Ansible Vault]]
+- [[Ansible Vault Primer]]
 - [[Plex Access Token]]
 - [[Plex Library Section IDs]]
 - [[Cloudplow]]
