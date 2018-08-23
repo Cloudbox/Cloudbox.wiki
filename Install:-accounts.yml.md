@@ -40,6 +40,6 @@ pushover:
 Choose one of the following:
 
 - [[HTML Page|https://cloudbox.rocks/wiki/accounts_yml.html]] (better format)
-- [[Wiki Page|accounts.yml Options]]
+- [[Wiki Page|Options in accounts.yml]]
 
 
