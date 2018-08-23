@@ -102,6 +102,7 @@
 
 ## Advanced Configuration ##
 - [[Customizing Plex Libraries]]
+- [[adv_settings.yml|adv_settings.yml]]
 
 ## Experimental ##
 - [[Downloading into UnionFS]]
