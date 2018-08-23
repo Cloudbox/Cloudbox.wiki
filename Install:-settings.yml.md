@@ -33,7 +33,7 @@ backup:
 
 Choose one of the following:
 
-  - [[HTML Page|https://cloudbox.rocks/wiki/settings.html]] (better format)
+  - [[HTML Page|https://cloudbox.rocks/wiki/settings_yml.html]] (better format)
   - [[Wiki Page|settings.yml Options]]
 
 
