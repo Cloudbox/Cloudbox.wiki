@@ -41,7 +41,6 @@ Note: The following options will be depecrated in the future, new users are aske
 New users will skip the following options:
 
 ```yaml
----
 nzbget:
   downloads:
 rutorrent:
