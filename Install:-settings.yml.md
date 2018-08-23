@@ -57,7 +57,7 @@ backup:
   pushover_user_key:
 ```
 
-New users are asked to ignore them.
+New users should ignore them.
 
 ## Editing settings.yml ##
 
