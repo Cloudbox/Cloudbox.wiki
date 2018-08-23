@@ -1,8 +1,6 @@
 
 
-Add these into the docker run/create command:
-
-## Format
+# Format
 
 <pre>
 docker run -d  \
@@ -23,7 +21,7 @@ docker run -d  \
 
 </pre>
 
-## Format (detailed)
+# Format (detailed)
 
 Note: containers will not always use `/config`.
 
@@ -48,7 +46,7 @@ docker run -d \
 </pre>
 
 
-## Examples
+# Examples
 
 
 ```
@@ -86,7 +84,7 @@ docker run -d \
 ```
 
 
-## Details
+# Details
 
 ```
 Notes:
@@ -98,9 +96,8 @@ Notes:
  at the end of all the lines except the last one.
 ```
 
-### Basics
+## Basics
 
-- **Basics:**
   - `--name=<name>`
   - `--restart=always`
     - To have it startup automatically.
