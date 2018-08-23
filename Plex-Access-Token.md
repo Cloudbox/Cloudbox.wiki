@@ -1,13 +1,13 @@
 The following guide will take you through obtaining a Plex Access Token for your Plex account.
 
 
-1. On the server's shell, run the following command:
+- On the server's shell, run the following command:
 
       ```bash
       /opt/scripts/plex/plex_token.sh
       ```
    
-   1. You will be prompted to enter your Plex login and then presented with the Plex Access Token (under `Your X_PLEX_TOKEN:`)
+- You will be prompted to enter your Plex login and then presented with the Plex Access Token (under `Your X_PLEX_TOKEN:`)
 
 
 
