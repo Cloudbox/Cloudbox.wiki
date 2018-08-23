@@ -1,18 +1,16 @@
 
-##  Overview of Settings ##
+##  Overview of settings.yml ##
 
 
 ```yaml
 ---
-user: seed
-passwd: password123
-domain: testcloudbox.ml
-email: your@email.com
-cloudflare_api_token:
+downloads:
+  nzbs: /mnt/local/downloads/nzbs
+  torrents: /mnt/local/downloads/torrents
 nzbget:
-  downloads: /mnt/local/downloads/nzbget
+  downloads:
 rutorrent:
-  downloads: /mnt/local/downloads/rutorrent
+  downloads:
 plex:
   tag: public
   transcodes: /home/{{user}}/transcodes
@@ -31,7 +29,7 @@ backup:
   pushover_user_key:
 ```
 
-##  Options in Settings
+##  Options in settings.yml
 
 Choose one of the following:
 
@@ -39,7 +37,7 @@ Choose one of the following:
 - [[Wiki Page|Cloudbox Settings Options]]
 
 
-## Editing Settings ##
+## Editing settings.yml ##
 
 
 1. Go to the Cloudbox folder:
