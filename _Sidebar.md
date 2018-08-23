@@ -27,6 +27,9 @@
 1. [[Dependencies|Install: Dependencies]]
 1. [[Kernel|Install: Kernel]]
 1. [[Settings|Install: Settings]]
+   - accounts.yml
+   - settings.yml
+   - adv_settings.yml
 1. [[Cloudbox|Install: Cloudbox]]
 1. Application Setup
     1. [[Rclone|Install: Rclone|Install: Rclone]]
