@@ -57,7 +57,7 @@ Choose one of the following:
 
 ## Deprecated Options in settings.yml
 
-The following options are deprecated and will be removed in the future.
+The following options are deprecated and will be removed in the future. New users should ignore them.
 
 ```yaml
 nzbget:
@@ -75,5 +75,5 @@ backup:
   pushover_user_key:
 ```
 
-New users should ignore them.
+
 
