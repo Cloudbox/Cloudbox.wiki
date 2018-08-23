@@ -98,16 +98,18 @@ Notes:
 
 ## Basics
 
-  - `--name=<name>`
-  - `--restart=always`
-    - To have it startup automatically.
-  - `-v /etc/localtime:/etc/localtime:ro`
-    - To set the docker container's timezone to your host timezone.
-  - `-e PUID=<your_user_ID> -e PGID=<your_group_ID>`
-    - Replace `<user>` and `<group>` to match yours' (see [here](FAQ#find-your-user-id-uid-and-group-id-gid)).
-  - `--label com.github.cloudbox.cloudbox_managed=true`
-    - Is used to determine whether the container is shut down or not during Cloudbox backup. If you want this container to not shut down during related tasks, leave the label out or set it to `false`.
-- **Mount Paths:**
+- `--name=<name>`
+- `--restart=always`
+  - To have it startup automatically.
+- `-v /etc/localtime:/etc/localtime:ro`
+  - To set the docker container's timezone to your host timezone.
+- `-e PUID=<your_user_ID> -e PGID=<your_group_ID>`
+  - Replace `<user>` and `<group>` to match yours' (see [here](FAQ#find-your-user-id-uid-and-group-id-gid)).
+- `--label com.github.cloudbox.cloudbox_managed=true`
+  - Is used to determine whether the container is shut down or not during Cloudbox backup. If you want this container to not shut down during related tasks, leave the label out or set it to `false`.
+
+
+## Mount Paths
 
   Mount paths are in the format of `path/on/host:path/within/container`. You may change the path on host (left side), but not the path set for the container, internally (right side).
 
