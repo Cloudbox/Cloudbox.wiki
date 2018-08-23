@@ -17,15 +17,6 @@ pushover:
   user_key:
   priority:
 ```
-
-##  Options in accounts.yml
-
-Choose one of the following:
-
-- [[HTML Page|https://cloudbox.rocks/wiki/accounts_yml.html]] (better format)
-- [[Wiki Page|accounts.yml Options]]
-
-
 ## Editing accounts.yml ##
 
 
@@ -42,4 +33,13 @@ Choose one of the following:
    ```
 
 1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
+
+
+##  Options in accounts.yml
+
+Choose one of the following:
+
+- [[HTML Page|https://cloudbox.rocks/wiki/accounts_yml.html]] (better format)
+- [[Wiki Page|accounts.yml Options]]
+
 
