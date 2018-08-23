@@ -25,7 +25,7 @@ _Last updated on Aug 18, 2018._
 
 <details open><summary><strong>Cloudbox</strong></summary>
 
-1. [[Account|Install: Account]]
+1. [[User Account|Install: User Account]]
 1. [[Dependencies|Install: Dependencies]]
 1. [[Kernel|Install: Kernel]]
 1. [[Settings|Install: Settings]]
@@ -51,7 +51,7 @@ _Last updated on Aug 18, 2018._
 
 <details><summary><strong>Mediabox</strong></summary>
 
-1. [[Account|Install: Account]]
+1. [[User Account|Install: User Account]]
 1. [[Dependencies|Install: Dependencies]]
 1. [[Kernel|Install: Kernel]]
 1. [[Settings|Install: Settings]]
@@ -71,7 +71,7 @@ _Last updated on Aug 18, 2018._
 
 <details><summary><strong>Feederbox</strong></summary>
 
-1. [[Account|Install: Account]]
+1. [[User Account|Install: User Account]]
 1. [[Dependencies|Install: Dependencies]]
 1. [[Kernel|Install: Kernel]]
 1. [[Settings|Install: Settings]]
