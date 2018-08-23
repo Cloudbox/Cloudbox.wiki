@@ -22,7 +22,7 @@ pushover:
 
 Choose one of the following:
 
-- [[HTML Page|https://cloudbox.rocks/wiki/settings.html]] (better format)
+- [[HTML Page|https://cloudbox.rocks/wiki/accounts_yml.html]] (better format)
 - [[Wiki Page|accounts.yml Options]]
 
 
