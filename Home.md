@@ -121,6 +121,7 @@ _Last updated on Aug 18, 2018._
 - [[Updating Cloudbox Apps]]
 - [[Google Drive API Client ID and Client Secret]]
 - [[Useful Docker Commands]]
+- [[Add Your Own Docker Container into Cloudbox]]
 - [[Migrating Cloudbox]]
 - [[Revoking SSL Certificates]]
 - [[Feeder Mount]]
