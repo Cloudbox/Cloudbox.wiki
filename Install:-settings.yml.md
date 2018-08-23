@@ -34,7 +34,7 @@ backup:
 Choose one of the following:
 
   - [[HTML Page|https://cloudbox.rocks/wiki/settings.html]] (better format)
-  - [[Wiki Page|Cloudbox Settings Options]]
+  - [[Wiki Page|settings.yml Options]]
 
 
 ## Deprecated Options in settings.yml
