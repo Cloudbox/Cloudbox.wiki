@@ -8,9 +8,9 @@ downloads:
   nzbs: /mnt/local/downloads/nzbs
   torrents: /mnt/local/downloads/torrents
 nzbget:                                                        <--- New users ignore
-  downloads:  <--- New users ignore
-rutorrent:  <--- New users ignore
-  downloads:  <--- New users ignore
+  downloads:                                                   <--- New users ignore
+rutorrent:                                                     <--- New users ignore
+  downloads:                                                   <--- New users ignore
 plex:
   tag: public
   transcodes: /home/{{user}}/transcodes
