@@ -129,11 +129,16 @@ Notes:
       - Set ownership: `sudo chown -R <user>:<group> /mnt/downloads/<name>`
         - Replace `<user>` and `<group>` to match yours' (see [here](FAQ#find-your-user-id-uid-and-group-id-gid))
       - Set permissions: `sudo chmod -R g+s /mnt/downloads/<name>`
-- **Network (these are important):**
+
+## Network
+
+Note: These are important.
+
   - `--network=cloudbox `
   - `--network-alias=<name> `   (aliases are shortcuts to communicate across dockers)
   - Note: Leave these out if your docker run command requires `--net=host`.
-- **Ports:**
+
+## Ports
 
   Ports are in the format of `host_port:container_port`.
 
@@ -144,7 +149,8 @@ Notes:
   - For all other ports:
     - `-p <host_port>:<container_other_ports>`
 
-- **Nginx Proxy Stuff:**
+## Nginx Proxy Stuff
+
   - `-e VIRTUAL_PORT=<container_webpage_port>` (same port as the one mentioned above)
   - `-e VIRTUAL_HOST=<name>.<yourdomain>`
   - `-e LETSENCRYPT_HOST=<name>.<yourdomain>`
