@@ -1,0 +1,45 @@
+
+##  Overview of accounts.yml ##
+
+
+```yaml
+---
+user: seed
+passwd: password123
+domain: testcloudbox.ml
+email: your@email.com
+cloudflare_api_token:
+plex:
+  user:
+  pass:
+pushover:
+  app_token:
+  user_key:
+  priority:
+```
+
+##  Options in accounts.yml
+
+Choose one of the following:
+
+- [[HTML Page|https://cloudbox.rocks/wiki/settings.html]] (better format)
+- [[Wiki Page|Cloudbox Settings Options]]
+
+
+## Editing accounts.yml ##
+
+
+1. Go to the Cloudbox folder:
+
+   ```bash
+   cd ~/cloudbox/
+   ```
+
+1. Open the file in nano:
+
+   ```bash
+   nano accounts.yml
+   ```
+
+1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
+
