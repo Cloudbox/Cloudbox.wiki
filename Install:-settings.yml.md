@@ -31,21 +31,24 @@ backup:
 
 ##  Options in settings.yml
 
-- Choose one of the following:
+Choose one of the following:
 
   - [[HTML Page|https://cloudbox.rocks/wiki/settings.html]] (better format)
   - [[Wiki Page|Cloudbox Settings Options]]
 
 
-- Note: The following options will be depecrated in the future, new users are asked to ignore them.
+## Deprecated Options in settings.yml
 
+The following options are deprecated and will be removed in the future.
 
-  ```yaml
-  nzbget:
-    downloads:
-  rutorrent:
-    downloads:
-  ```
+```yaml
+nzbget:
+  downloads:
+rutorrent:
+  downloads:
+```
+
+New users are asked to ignore them.
 
 ## Editing settings.yml ##
 
