@@ -148,7 +148,7 @@ Note: These are important, but leave them out if your docker run command require
   - For all other ports:
     - `-p <host_port>:<container_other_ports>`
 
-## Nginx Proxy Stuff
+## Nginx Proxy
 
   - `-e VIRTUAL_PORT=<container_webpage_port>` (same port as the one mentioned above)
   - `-e VIRTUAL_HOST=<name>.<yourdomain>`
