@@ -28,8 +28,8 @@
 1. [[Kernel|Install: Kernel]]
 1. [[Settings|Install: Settings]]
    - [[accounts.yml\|Install: accounts.yml]]
-   - settings.yml
-   - adv_settings.yml
+   - [[settings.yml\|Install: settings.yml]]
+   - [[adv_settings.yml\|Install: adv_settings.yml]]
 1. [[Cloudbox|Install: Cloudbox]]
 1. Application Setup
     1. [[Rclone|Install: Rclone|Install: Rclone]]
