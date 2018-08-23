@@ -1,6 +1,6 @@
 ## Forward
 
-adv_settings are only required if there is an option you need to change from the default setup (e.g. custom subdomain for Ombi) or an optional app requires setting up (e.g. Telly).  
+Modifying adv_settings.yml is only required if there is an option you need to change from the default setup (e.g. custom subdomain for Ombi) or an optional app requires some extra setup parameters (e.g. Telly).  
 
 
 ##  Overview of adv_settings.yml ##
