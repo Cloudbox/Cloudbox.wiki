@@ -42,7 +42,7 @@ _Note: The keywords or phrases that are monitored during Rclone tasks (that will
 On top of uploading your media files to the cloud storage, Cloudplow also functions as a UnionFS whiteout cleaner (i.e. `*_HIDDEN~` files).
 
 <details>
-<summary>What are `*_HIDDEN~` files?</summary><br />
+<summary>What are <code>*_HIDDEN~</code> files?</summary><br />
 
 When Sonarr & Radarr upgrade your media files, they attempt delete the previous ones. When that data is still on the local server, it is deleted immediately, but when it has been moved to the cloud storage provider, for example Google Drive, it is unable to do so because the Google Drive mount is set as read-only (via Plexdrive). 
 
