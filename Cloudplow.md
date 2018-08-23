@@ -141,7 +141,7 @@ Cloudplow can throttle Rclone uploads during active, playing Plex streams (pause
 
   - `url` - Leave as default.
 
-  - `throttle_speed` - Categorized option to configure upload speeds for various stream counts (where `5` represents 5 streams or more). `M` is MB/s.
+  - `throttle_speeds` - Categorized option to configure upload speeds for various stream counts (where `5` represents 5 streams or more). `M` is MB/s.
 
      - Format: `"STREAM COUNT": "THROTTLED UPLOAD SPEED",`
 
