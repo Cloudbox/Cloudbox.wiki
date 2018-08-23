@@ -33,10 +33,6 @@
      <li>[[adv_settings.yml|Install: adv_settings.yml]]
    </ul>
    </details>
-1. [[Settings|Install: Settings]]
-   - [[accounts.yml\|Install: accounts.yml]]
-   - [[settings.yml\|Install: settings.yml]]
-   - [[adv_settings.yml\|Install: adv_settings.yml]]
 1. [[Cloudbox|Install: Cloudbox]]
 1. Application Setup
     1. [[Rclone|Install: Rclone|Install: Rclone]]
