@@ -97,7 +97,7 @@ Note: Config changes require a restart: `sudo systemctl restart cloudplow`.
 
 `"max_size_gb":` Max size (in GB) Cloudplow allows `/mnt/local/Media` to get before starting an upload task.
 
-_Note: Must not be less than 2 GB._
+  - _Note: `max_size_gb` must not be less than 2 GB._
 
 
 
