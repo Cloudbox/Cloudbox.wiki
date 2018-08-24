@@ -94,7 +94,12 @@
 </details>
 
 
-
+## Recommended Reading ##
+- [[Cloudplow]]
+- [[Cloudbox Backup and Restore]]
+- [[Updating Cloudbox]]
+- [[Updating Cloudbox Apps]]
+- [[Migrating Cloudbox]]
 
 
 
@@ -103,24 +108,18 @@
 - [[Customizing Plex Libraries]]
 - [[adv_settings.yml|adv_settings.yml]]
 
-## Experimental ##
-- [[Downloading into UnionFS]]
+
 
 ## More Information ##
 - [[Settings Updater]]
 - [[Ansible Vault Primer]]
 - [[Plex Access Token]]
 - [[Plex Library Section IDs]]
-- [[Cloudplow]]
 - [[Plex Autoscan]]
-- [[Cloudbox Backup and Restore]]
 - [[Pushover]]
-- [[Updating Cloudbox]]
-- [[Updating Cloudbox Apps]]
 - [[Google Drive API Client ID and Client Secret]]
 - [[Useful Docker Commands]]
 - [[Add Your Own Docker Container into Cloudbox]]
-- [[Migrating Cloudbox]]
 - [[Revoking SSL Certificates]]
 - [[Feeder Mount]]
 - [[Adding a Subdomain|Adding a Subdomain]]
@@ -133,6 +132,9 @@
 - [[Heimdall|Extras: Heimdall]]
 - [[Lidarr|Extras: Lidarr]]
 - [[NZBHydra|Extras: NZBHydra]]
+
+## Experimental ##
+- [[Downloading into UnionFS]]
 
 #### Docs coming soon for ... ####
 - Ombi
