@@ -107,13 +107,6 @@ _Last updated on Aug 18, 2018._
 
 
 
-
-## Advanced Configuration ##
-- [[Customizing Plex Libraries]]
-- [[adv_settings.yml|adv_settings.yml]]
-
-
-
 ## More Information ##
 - [[Settings Updater]]
 - [[Ansible Vault Primer]]
@@ -128,6 +121,12 @@ _Last updated on Aug 18, 2018._
 - [[Feeder Mount]]
 - [[Adding a Subdomain|Adding a Subdomain]]
 - [[HTTP Auth Support|HTTP Auth Support]]
+
+## Advanced Configuration ##
+- [[Customizing Plex Libraries]]
+- [[adv_settings.yml|adv_settings.yml]]
+
+
 
 ## Experimental ##
 - [[Downloading into UnionFS]]
