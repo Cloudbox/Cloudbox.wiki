@@ -125,6 +125,10 @@
 - [[Adding a Subdomain|Adding a Subdomain]]
 - [[HTTP Auth Support|HTTP Auth Support]]
 
+## Experimental ##
+- [[Downloading into UnionFS]]
+
+
 ## Extras ##
 - [[Nextcloud|Extras: Nextcloud]]
 - [[Resilio Sync|Extras: Resilio Sync]]
@@ -133,8 +137,6 @@
 - [[Lidarr|Extras: Lidarr]]
 - [[NZBHydra|Extras: NZBHydra]]
 
-## Experimental ##
-- [[Downloading into UnionFS]]
 
 #### Docs coming soon for ... ####
 - Ombi
