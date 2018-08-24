@@ -47,7 +47,7 @@ schedule = low_diskspace,5,60,close_low_diskspace=100M
 #schedule = watch_directory_1,5,5,"load.start=/downloads/watched/*.torrent"
 
 # Default directory
-directory.default.set = /downloads/rutorrent/
+directory.default.set = /downloads/rutorrent
 
 # Bind
 network.bind_address.set = 0.0.0.0
