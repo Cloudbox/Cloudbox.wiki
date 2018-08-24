@@ -79,7 +79,9 @@ system.umask.set = 002
 # Allocate disk space
 system.file.allocate.set = 0
 network.max_open_files.set = 1024
+
 schedule = watch_directory,5,5,"load.start=/downloads/torrents/rutorrent/watched/*.torrent,d.delete_tied="
+
 # move completed downloads from incoming/ to completed/
 method.insert = d.get_finished_dir, simple, "cat=/downloads/torrents/rutorrent/completed/,$d.custom1="
 method.insert = d.data_path, simple, "if=(d.is_multi_file), (cat,(d.directory),/), (cat,(d.directory),/,(d.name))"
