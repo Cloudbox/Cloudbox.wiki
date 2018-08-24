@@ -98,14 +98,20 @@ _Last updated on Aug 18, 2018._
 
 
 
+## Recommended Reading ##
+- [[Cloudplow]]
+- [[Cloudbox Backup and Restore]]
+- [[Updating Cloudbox]]
+- [[Updating Cloudbox Apps]]
+- [[Migrating Cloudbox]]
+
+
+
 
 ## Advanced Configuration ##
 - [[Customizing Plex Libraries]]
+- [[adv_settings.yml|adv_settings.yml]]
 
-
-
-## Experimental ##
-- [[Downloading into UnionFS]]
 
 
 ## More Information ##
@@ -113,20 +119,19 @@ _Last updated on Aug 18, 2018._
 - [[Ansible Vault Primer]]
 - [[Plex Access Token]]
 - [[Plex Library Section IDs]]
-- [[Cloudplow]]
 - [[Plex Autoscan]]
-- [[Cloudbox Backup and Restore]]
 - [[Pushover]]
-- [[Updating Cloudbox]]
-- [[Updating Cloudbox Apps]]
 - [[Google Drive API Client ID and Client Secret]]
 - [[Useful Docker Commands]]
 - [[Add Your Own Docker Container into Cloudbox]]
-- [[Migrating Cloudbox]]
 - [[Revoking SSL Certificates]]
 - [[Feeder Mount]]
 - [[Adding a Subdomain|Adding a Subdomain]]
 - [[HTTP Auth Support|HTTP Auth Support]]
+
+## Experimental ##
+- [[Downloading into UnionFS]]
+
 
 
 ## Extras ##
