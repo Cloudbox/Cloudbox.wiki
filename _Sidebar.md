@@ -104,10 +104,6 @@
 
 
 
-## Advanced Configuration ##
-- [[Customizing Plex Libraries]]
-- [[adv_settings.yml|adv_settings.yml]]
-
 
 
 ## More Information ##
@@ -124,6 +120,12 @@
 - [[Feeder Mount]]
 - [[Adding a Subdomain|Adding a Subdomain]]
 - [[HTTP Auth Support|HTTP Auth Support]]
+
+## Advanced Configuration ##
+- [[Customizing Plex Libraries]]
+- [[adv_settings.yml|adv_settings.yml]]
+
+
 
 ## Experimental ##
 - [[Downloading into UnionFS]]
