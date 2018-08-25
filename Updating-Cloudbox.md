@@ -2,7 +2,7 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
 
 ### Foreward
 
-- You will not lose your existing data (e.g. Plex/Sonarr/Radarr libraries, configs, etc) as that is stored in `/opt`.
+- You will not lose your existing data (e.g. Plex libraries, Sonarr/Radarr db, configs, etc) as that is stored in `/opt`.
 
 - Your `ansible.cfg`, `accounts.`yml, `settings.yml`, and `adv_settings.yml` files will remain intact.
 
