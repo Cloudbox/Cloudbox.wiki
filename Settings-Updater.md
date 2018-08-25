@@ -1,15 +1,15 @@
 
-Cloudbox now comes with a _Settings Updater_ role, which updates your `settings.yml` file when updates are made to the default settings file (settings.yml.default).
+Cloudbox now comes with a _Settings Updater_ role, which updates your `accounts.yml`, `settings.yml`, and `adv_settings.yml` file when updates are made to the default settings file (e.g. `settings.yml.default`).
 
 This allows new features and variable changes to be added directly into your settings file so that Cloudbox continues to function properly.
 
 Few points regarding this:
 
-- Cloudbox will now come with a `settings.yml.default` file, in lieu of a standard `settings.yml` one.
+- Cloudbox project files will now come with a `.default` settings file (e.g. `settings.yml.default`), in lieu of a `.yml` one.
 
-- Doing a git pull/hard reset will no longer wipe out a one's `settings.yml` file.
+- Doing a git pull/hard reset will no longer wipe out a one's `.yml` files.
 
-- When the Cloudbox install/update command is run, any new additions to `settings.yml.default` (e.g. new variables) will be added into the user's `settings.yml`, automatically. The install/update will then immediately exit and show this message:
+- When the Cloudbox install/update command is run, any new additions to `.default` files (e.g. new variables) will be added into the user's `.yml` ones, automatically. The install/update will then immediately exit and show this message:
 
 
       TASK [settings : Check 'settings-updater.py' run status for new settings] **********************************************************************************************************************************************************
@@ -22,8 +22,8 @@ Few points regarding this:
 
 
 
-- User can then take a look at `settings.yml` or the `settings_updater.log` file to see what was added.
+- User can then take a look at `.yml` or the `settings_updater.log` file to see what was added.
 
-- After making any necessary changes to the `settings.yml` file, user can re-run the Cloudbox install/update.
+- After making any necessary changes to the `.yml` file, user can re-run the Cloudbox install/update.
 
 
