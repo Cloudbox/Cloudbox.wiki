@@ -6,7 +6,7 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
 
 - Your `ansible.cfg`, `accounts.`yml, `settings.yml`, and `adv_settings.yml` files will remain intact.
 
-- Since Docker may be re-installed during the update, some non-Cloudbox docker containers _may_ either get stopped or removed during this process, but their persistent config data should remain intact. 
+- Since Docker may be updated during the update, some non-Cloudbox docker containers _may_ either get stopped or removed during this process, but their persistent config data should remain intact. 
 
 
 
