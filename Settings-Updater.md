@@ -5,7 +5,7 @@ This allows new features and variable changes to be added directly into your set
 
 Few points regarding this:
 
-- Cloudbox project files will now come with a `.default` settings file (e.g. `settings.yml.default`), in lieu of a `.yml` one.
+- Cloudbox project files will now come with a `.default` settings file (e.g. `settings.yml.default`), in lieu of a `.yml` (e.g. `settings.yml`) one.
 
 - Doing a git pull/hard reset will no longer wipe out a one's `.yml` files.
 
