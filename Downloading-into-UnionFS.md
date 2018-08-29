@@ -27,7 +27,7 @@ The reason this is not done by default, are due to stability issues with using U
 2. Change `directory` to:
 
    ```
-   directory = /mnt/unionfs/downloads/torrents/rutorrent
+   directory = /mnt/unionfs/downloads/rutorrent
    ```
 
    or, if you have it going to subdirs:
