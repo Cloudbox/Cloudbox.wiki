@@ -27,10 +27,16 @@ The reason this is not done by default, are due to stability issues with using U
 2. Change `directory` to:
 
    ```
-   directory = /mnt/unionfs/downloads/rutorrent
+   directory = /mnt/unionfs/downloads/torrents/rutorrent
    ```
 
-   _**Note**: This assumes your ruTorrent downloads folder was set to `/mnt/local/downloads/rutorrent/` during the  [[initial setup|Install: Settings]]. If it is located elsewhere (e.g. `~/downloads/rutorrent/`), then you will need to move the downloads folder to `/mnt/local/downloads/rutorrent/`, beforehand._ 
+   or, if you have it going to subdirs:
+
+   ```
+   directory = /mnt/unionfs/downloads/torrents/rutorrent/incoming
+   ```
+
+   _**Note**: This assumes your torrents downloads folder was set to `/mnt/local/downloads/torrents/` during the  [[initial setup|Install: Settings]]._ 
 
 ## Sonarr
 
