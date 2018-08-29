@@ -27,7 +27,9 @@ The reason this is not done by default, are due to stability issues with using U
 
 1. Open `/opt/rutorrent/rtorrent/rtorrent.rc`.
 
-2. Change `directory` to:
+2. Change `directory` to one of the following:
+
+   if your ruTorrent is setup with the old download paths:
 
    ```
    directory.default.set = /mnt/unionfs/downloads/rutorrent
