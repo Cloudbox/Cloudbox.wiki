@@ -7,7 +7,7 @@ The reason this is not done by default, are due to stability issues with using U
 
 ## NZBGet
 
-1. Go to "Settings" -> "Paths" -> "MainDir".
+1. Go to "Settings" -> "Paths".
 
 2. Change paths to:
 
