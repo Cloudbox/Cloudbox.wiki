@@ -18,7 +18,7 @@ The reason this is not done by default, are due to stability issues with using U
    | Interdir | `${MainDir}/intermediate` |
 
 
-   _Note: This assumes your NZBs downloads folder was set to `/mnt/local/downloads/nzbs/` during the  [[initial setup|Install: Settings]]._ 
+   _Note: This assumes your NZB downloads folder was set to `/mnt/local/downloads/nzbs/` during the  [[initial setup|Install: Settings]]._ 
 
 
 ## ruTorrent
@@ -33,13 +33,13 @@ The reason this is not done by default, are due to stability issues with using U
    directory.default.set = /mnt/unionfs/downloads/rutorrent
    ```
 
-   or, if your Torrents downloads folder was set to `/mnt/local/downloads/torrents/` during the  [[initial setup|Install: Settings]]:
+   or, if your Torrent downloads folder was set to `/mnt/local/downloads/torrents/` during the  [[initial setup|Install: Settings]]:
 
    ```
    directory.default.set = /mnt/unionfs/downloads/torrents/rutorrent
    ```
 
-   or, if your Rutorrent has subdirs setup AND your Torrents downloads folder was set to `/mnt/local/downloads/torrents/` during the  [[initial setup|Install: Settings]]:
+   or, if your Rutorrent has subdirs setup AND your Torrent downloads folder was set to `/mnt/local/downloads/torrents/` during the  [[initial setup|Install: Settings]]:
 
    ```
    directory.default.set = /mnt/unionfs/downloads/torrents/rutorrent/incoming
