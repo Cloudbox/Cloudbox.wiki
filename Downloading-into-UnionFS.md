@@ -39,7 +39,7 @@ The reason this is not done by default, are due to stability issues with using U
    directory.default.set = /mnt/unionfs/downloads/torrents/rutorrent
    ```
 
-   or, if your ruTorrent has subdirs setup AND your Torrent downloads folder was set to `/mnt/local/downloads/torrents/` during the  [[initial setup|Install: Settings]]:
+   or, if your ruTorrent has subdirs setup AND your Torrent downloads folder was set to `/mnt/local/downloads/torrents` during the  [[initial setup|Install: Settings]]:
 
    ```
    directory.default.set = /mnt/unionfs/downloads/torrents/rutorrent/incoming
