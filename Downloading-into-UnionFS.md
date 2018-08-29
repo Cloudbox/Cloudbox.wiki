@@ -12,10 +12,10 @@ The reason this is not done by default, are due to stability issues with using U
 2. Change path to:
 
    ```
-   /mnt/unionfs/downloads/nzbget
+   /mnt/unionfs/downloads/nzbs/nzbget
    ```
 
-   _Note: This assumes your NZBGet downloads folder was set to `/mnt/local/downloads/nzbget/` during the  [[initial setup|Install: Settings]]. If it is located elsewhere (e.g. `~/downloads/nzbget/`), then you will need to move the downloads folder to `/mnt/local/downloads/nzbget/`, beforehand._ 
+   _Note: This assumes your NZBs downloads folder was set to `/mnt/local/downloads/nzbget/` during the  [[initial setup|Install: Settings]]._ 
 
 
 ## ruTorrent
@@ -36,7 +36,7 @@ The reason this is not done by default, are due to stability issues with using U
    directory = /mnt/unionfs/downloads/torrents/rutorrent/incoming
    ```
 
-   _**Note**: This assumes your torrents downloads folder was set to `/mnt/local/downloads/torrents/` during the  [[initial setup|Install: Settings]]._ 
+   _**Note**: This assumes your Torrents downloads folder was set to `/mnt/local/downloads/torrents/` during the  [[initial setup|Install: Settings]]._ 
 
 ## Sonarr
 
