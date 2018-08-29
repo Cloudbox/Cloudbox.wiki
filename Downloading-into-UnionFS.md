@@ -58,7 +58,7 @@ The reason this is not done by default, are due to stability issues with using U
 
 1. Set "Use Hardlinks instead of Copy" to `No`.
 
-   - **Note**: Having this option enabled will prevent actively seeded/open files from being uploaded during UFSC/CP upload tasks.
+   - **Note**: Having this option enabled will prevent actively seeded/open files from being uploaded during Cloudplow upload tasks.
 
 
 ### Root Paths
