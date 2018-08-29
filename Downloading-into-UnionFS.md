@@ -43,7 +43,7 @@ The reason this is not done by default, are due to stability issues with using U
 
    ```
    directory.default.set = /mnt/unionfs/downloads/torrents/rutorrent/incoming
-   method.insert = d.get_finished_dir, simple, "cat=/downloads/torrents/rutorrent/completed/,$d.custom1="
+   method.insert = d.get_finished_dir, simple, "cat=/mnt/unionfs/downloads/torrents/rutorrent/completed/,$d.custom1="
    ```
 
 ## Sonarr
