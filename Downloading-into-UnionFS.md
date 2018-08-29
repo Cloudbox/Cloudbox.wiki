@@ -9,13 +9,16 @@ The reason this is not done by default, are due to stability issues with using U
 
 1. Go to "Settings" -> "Paths" -> "MainDir".
 
-2. Change path to:
+2. Change paths to:
 
-   ```
-   /mnt/unionfs/downloads/nzbs/nzbget
-   ```
+   |Setting | Path |
+   :--------|:-----|
+   | Maindir | `/mnt/unionfs/downloads/nzbs/nzbget` |
+   | Destdir | `${MainDir}/completed` |
+   | Interdir | `${MainDir}/intermediate` |
 
-   _Note: This assumes your NZBs downloads folder was set to `/mnt/local/downloads/nzbget/` during the  [[initial setup|Install: Settings]]._ 
+
+   _Note: This assumes your NZBs downloads folder was set to `/mnt/local/downloads/nzbs/` during the  [[initial setup|Install: Settings]]._ 
 
 
 ## ruTorrent
@@ -27,16 +30,21 @@ The reason this is not done by default, are due to stability issues with using U
 2. Change `directory` to:
 
    ```
-   directory = /mnt/unionfs/downloads/rutorrent
+   directory.default.set = /mnt/unionfs/downloads/rutorrent
    ```
 
-   or, if you have it going to subdirs:
+   or, if your Torrents downloads folder was set to `/mnt/local/downloads/torrents/` during the  [[initial setup|Install: Settings]]:
 
    ```
-   directory = /mnt/unionfs/downloads/torrents/rutorrent/incoming
+   directory.default.set = /mnt/unionfs/downloads/torrents/rutorrent
    ```
 
-   _**Note**: This assumes your Torrents downloads folder was set to `/mnt/local/downloads/torrents/` during the  [[initial setup|Install: Settings]]._ 
+   or, if your Rutorrent has subdirs setup AND your Torrents downloads folder was set to `/mnt/local/downloads/torrents/` during the  [[initial setup|Install: Settings]]:
+
+   ```
+   directory.default.set = /mnt/unionfs/downloads/torrents/rutorrent/incoming
+   method.insert = d.get_finished_dir, simple, "cat=/downloads/torrents/rutorrent/completed/,$d.custom1="
+   ```
 
 ## Sonarr
 
