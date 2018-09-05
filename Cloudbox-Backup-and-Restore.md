@@ -130,7 +130,7 @@ There are 2 ways to set this up:
 
 Steps below assume you are restoring to a new / wiped server.
 
-1. [[Create a user account|Install: Account]] and login as that user.
+1. [[Create a user account|Install: User Account]] and login as that user.
 
 1. [[Install dependencies and download the Cloudbox project folder|Install: Dependencies]].
 
