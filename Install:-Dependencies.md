@@ -3,14 +3,14 @@
 
 
 ```bash
-curl -s https://cloudbox.rocks/install_dependencies.sh | sudo -H sh
+curl -s https://cloudbox.rocks/dependencies.sh | sudo -H sh
 
 ```
 
   or
 
 ```bash
-wget -qO- https://cloudbox.rocks/install_dependencies.sh | sudo -H sh
+wget -qO- https://cloudbox.rocks/dependencies.sh | sudo -H sh
 ```
 
 **Recommended Ansible Version: `2.5.8`** 
