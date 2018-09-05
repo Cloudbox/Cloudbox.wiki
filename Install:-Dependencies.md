@@ -13,7 +13,7 @@ curl -s https://cloudbox.rocks/install_dependencies.sh | sudo -H sh
 wget -qO- https://cloudbox.rocks/install_dependencies.sh | sudo -H sh
 ```
 
-**Current Compatible Ansible Version: `2.5.1`** 
+**Current Compatible Ansible Version: `2.5.8`** 
 
 - `2.6.0` probably works too.
 
