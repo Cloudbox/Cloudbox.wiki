@@ -28,6 +28,7 @@ _Note 2: If you wish to move your Cloudbox to another server, see [[Migrating Cl
 | <pre>                         </pre> Items Backed UP              | <pre>     </pre> Backed Up From                   | <pre>     </pre> Restored To |
 |:----------------------------- |:-------------------------------- |:----------- |
 | App Data                      | `/opt/`                          | `/opt/`     |
+| Ansible Config                | `~/cloudbox/ansible.cfg`         |             |
 | Account Settings              | `~/cloudbox/accounts.yml`        |             |
 | Cloudbox Settings             | `~/cloudbox/settings.yml`        |             |
 | Cloudbox Advanced Settings    | `~/cloudbox/adv_settings.yml`    |             |
@@ -136,6 +137,8 @@ Steps below assume you are restoring to a new / wiped server.
 1. [[Update the kernel|Install: Kernel]] (if required).
 
 1. Drop in the following files, into the `~/cloudbox` folder:
+
+   - `ansible.cfg`
 
    - `accounts.yml`
 
