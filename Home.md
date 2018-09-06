@@ -17,7 +17,7 @@ _Last updated on Aug 18, 2018._
 1. [[Cloudflare|Prerequisites: Cloudflare]] (Optional, but recommended)
 1. [[Cloud Storage|Prerequisites: Cloud Storage]]
 1. [[Plex|Prerequisites: Plex]] / [[Emby|Prerequisites: Emby]] - Account
-1. [[Usenet vs BitTorrent|Prerequisites: Usenet vs BitTorrent]]
+1. [[Usenet vs. BitTorrent|Prerequisites: Usenet vs BitTorrent]]
 
 
 ## Install ##
