@@ -20,13 +20,13 @@ wget -qO- https://cloudbox.rocks/dep.sh | sudo -H sh
 ## 2. Download Cloudbox Repository
 
 ```bash
-curl -s https://cloudbox.rocks/repo.sh | bash
+curl -s https://cloudbox.rocks/repo.sh | bash && cd ~/cloudbox
 
 ```
 
   or
 
 ```bash
-wget -qO- https://cloudbox.rocks/repo.sh | bash
+wget -qO- https://cloudbox.rocks/repo.sh | bash && cd ~/cloudbox
 ```
 
