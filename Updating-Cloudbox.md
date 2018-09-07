@@ -22,7 +22,7 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
 1. Pull the latest changes.
 
    ```bash
-   cd ~/cloudbox && git pull
+   curl -s https://cloudbox.rocks/repo.sh | bash
    ```
 
    Note: If you get any errors here, see [this](FAQ#errors-during-git-pull).
