@@ -13,50 +13,52 @@ Choose **ONE** of the following:
 
 ###    i. Create a new user account `seed` (default)
 
-In this step, you will create the user account `seed` and add it to the `seed` and `sudo` groups.  
+- In this step, you will create the user account `seed` and add it to the `seed` and `sudo` groups.  
 
+  _Note: Run the following commands line by line._
 
-Run the following commands line by line:
-
-
-```bash
-sudo useradd -m seed
-sudo usermod -aG sudo seed
-sudo passwd seed
-sudo chsh -s /bin/bash seed
-su seed
-```
-
+   ```bash
+   sudo useradd -m seed
+   sudo usermod -aG sudo seed
+   sudo passwd seed
+   sudo chsh -s /bin/bash seed
+   su seed
+   ```
+ 
 _Note: If you have an existing user account that you don't plan on using, it may be a good idea to remove it and just stick with using `seed` for everything._
 
 ###    ii. Create new user account other than `seed`
 
-_Note: This will set the group to the same name as your user account._
+- Run the following commands line by line:
 
-Run the following commands line by line:
+   ```bash
+   sudo useradd -m <username>
+   sudo usermod -aG sudo <username>
+   sudo passwd <username>
+   sudo chsh -s /bin/bash <username>
+   su <username>
+   ```
 
-```bash
-sudo useradd -m <username>
-sudo usermod -aG sudo <username>
-sudo passwd <username>
-sudo chsh -s /bin/bash <username>
-su <username>
-```
+   _Note: This will set the group to the same name as your user account._
 
-Set `user` in [[settings.yml|Install: Settings]] to your username.
+- Set `user` in [[settings.yml|Install: Settings]] to your username.
 
 _Note: If you decide to change your username after Cloudbox install, you will need to update the service.d files with your new username/group, see [[FAQ|FAQ#error-process-xxxxx-execstopbinfusermount--uz-mntplexdrive-codeexited-status217user]]._
 
 
 ###    iii. Use an existing (non-root) user account
 
-_Note: Set the group to the same name as your user account._
+- Run the following command: 
 
-```bash
-sudo usermod -aG sudo <username>
-```
 
-Set `user` in [[settings.yml|Install: Settings]] to your username.
+   ```bash
+   sudo usermod -aG sudo <username>
+   ```
+
+   _Note: This will set the group to the same name as your user account._
+
+
+- Set `user` in [[settings.yml|Install: Settings]] to your username.
 
 _Note: If you decide to change your username after Cloudbox install, you will need to update the service.d files with your new username/group, see [[FAQ|FAQ#error-process-xxxxx-execstopbinfusermount--uz-mntplexdrive-codeexited-status217user]]._
 
