@@ -1,7 +1,7 @@
 The following guide will take you through obtaining a Plex Access Token for your Plex account.
 
 
-- On the server's shell, run the following command<a href="#note1" id="note1ref"><sup>[1]</sup></a> :
+- On the server's shell, run the following command<a href="#note1" id="note1ref"><sup>[1]</sup></a>:
 
   ```bash
   /opt/scripts/plex/plex_token.sh
@@ -13,5 +13,4 @@ The following guide will take you through obtaining a Plex Access Token for your
 
 ---
 
-<sub>Credit:<br></sub>
-<sub> <a id="note1" href="#note1ref"><sup>1</sup></a> https://github.com/wernight</sub><br>
+<sub> <a id="note1" href="#note1ref"><sup>1</sup></a> Credit: https://github.com/wernight</sub><br>
