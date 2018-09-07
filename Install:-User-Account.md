@@ -39,8 +39,6 @@ _Note: If you have an existing user account that you don't plan on using, it may
    su <username>
    ```
 
-   _Note: This will set the group to the same name as your user account._
-
 - Set `user` in [[settings.yml|Install: Settings]] to your username.
 
 _Note: If you decide to change your username after Cloudbox install, you will need to update the service.d files with your new username/group, see [[FAQ|FAQ#error-process-xxxxx-execstopbinfusermount--uz-mntplexdrive-codeexited-status217user]]._
@@ -53,6 +51,7 @@ _Note: If you decide to change your username after Cloudbox install, you will ne
 
    ```bash
    sudo usermod -aG sudo <username>
+   sudo usermod -aG <username> <username>
    ```
 
    _Note: This will set the group to the same name as your user account._
