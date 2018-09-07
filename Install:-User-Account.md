@@ -54,7 +54,7 @@ _Note: If you decide to change your username after Cloudbox install, you will ne
    sudo usermod -aG <username> <username>
    ```
 
-   _Note: This will set the group to the same name as your user account._
+   _Note: This will set the group to the same name as your user account, which is required._
 
 
 - Set `user` in [[settings.yml|Install: Settings]] to your username.
