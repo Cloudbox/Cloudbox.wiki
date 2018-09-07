@@ -31,6 +31,8 @@ _Note: If you have an existing user account that you don't plan on using, it may
 
 ###    ii. Create new user account other than `seed`
 
+_Note: This will set the group to the same name as your user account._
+
 Run the following commands line by line:
 
 ```bash
@@ -47,6 +49,8 @@ _Note: If you decide to change your username after Cloudbox install, you will ne
 
 
 ###    iii. Use an existing (non-root) user account
+
+_Note: Set the group to the same name as your user account._
 
 ```bash
 sudo usermod -aG sudo <username>
