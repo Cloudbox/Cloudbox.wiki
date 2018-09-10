@@ -116,7 +116,7 @@ _Note: It is advised to leave at least 100GB free on `/opt` for the storage of D
 ### PlexPy (Tautulli)
 
 
-| Docker Path  <pre>                 </pre>          | Host Path <pre>                                                            </pre>                        | Description <pre>                                                                                                                                       </pre>                                                                |
+| Docker Path  <pre>                 </pre>          | Host Path <pre>                                                            </pre>                        | Description <pre>                                     </pre>                                                                |
 |:----------- |:-------------------------------------------------------------- |:------------------------------------- |
 | `/logs/`     | `/opt/plex/Library/Application Support/Plex Media Server/Logs/`| Location of the Plex logs used by PlexPy.  |
 
