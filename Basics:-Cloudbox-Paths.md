@@ -70,7 +70,7 @@ _Note: For more info, see the [[Cloudplow]] page._
 
 The Dockerized app (e.g. Plex) will "see" the **Docker Path**, but that path will actually be the **Host Path** on the server. 
 
-By default, NZBGet and ruTorrent downloads are stored in `/mnt/local/downloads/` on the server (i.e **Host Path**), however, this can be changed to point elsewhere (e.g. a second hard drive) by editing the [[settings.yml|Install: Settings]] file. But regardless of the download location chosen, the **Docker Path** will always be the same.
+By default, NZB and Torrent downloads are stored in `/mnt/local/downloads/nzbs/` and `/mnt/local/downloads/torrents/`, respectively. However, this can be changed to point elsewhere (e.g. a second hard drive) by editing the [[settings.yml|Install: Settings]] file. But regardless of the download location chosen, the **Docker Path** will always be the same.
 
 _Note: It is advised to leave at least 100GB free on `/opt` for the storage of Docker data_.
 
@@ -89,8 +89,8 @@ _Note: It is advised to leave at least 100GB free on `/opt` for the storage of D
 | Docker Path  <pre>                 </pre>          | Host Path <pre>                                     </pre>                        | Description <pre>                                                                                                                                                           </pre>                                                                |
 |:---------------------- |:--------------------------------- |:--------------------------------------------------------------------------- |
 | `/movies/`              | `/mnt/unionfs/Media/Movies/`       | Sonarr will import to `/movies/`, which is actually `/mnt/unionfs/Media/Movies/` on host system. |
-| `/downloads/torrents/` | `/mnt/local/downloads/torrents/` (default) | Torrent downloads folder as set in settings.yml.  <br /> <br /> For example, when using ruTorrent<sup name="a1">[\[1\]](#f1) </sup>, Sonarr will import from `/downloads/torrents/rutorrent/`, which is essentially `/mnt/local/downloads/torrents/rutorrent/` on host system.                     |
 | `/downloads/nzbs/`    | `/mnt/local/downloads/nzbs/` (default) | NZB downloads folder as set in settings.yml.  <br /> <br /> For example, when using NZBGet, Sonarr will import from `/downloads/nzbs/nzbget/`, which is essentially `/mnt/local/downloads/nzbs/nzbget/` on host system.                          |
+| `/downloads/torrents/` | `/mnt/local/downloads/torrents/` (default) | Torrent downloads folder as set in settings.yml.  <br /> <br /> For example, when using ruTorrent<sup name="a1">[\[1\]](#f1) </sup>, Sonarr will import from `/downloads/torrents/rutorrent/`, which is essentially `/mnt/local/downloads/torrents/rutorrent/` on host system.                     |
 
 
 ### Radarr
@@ -99,8 +99,8 @@ _Note: It is advised to leave at least 100GB free on `/opt` for the storage of D
 | Docker Path  <pre>                 </pre>          | Host Path <pre>                                     </pre>                        | Description <pre>                                                                                                                                                           </pre>                                                                |
 |:---------------------- |:--------------------------------- |:--------------------------------------------------------------------------- |
 | `/movies/`              | `/mnt/unionfs/Media/Movies/`       | Radarr will import to `/movies/`, which is actually `/mnt/unionfs/Media/Movies/` on host system. |
-| `/downloads/torrents/` | `/mnt/local/downloads/torrents/` (default) | Torrent downloads folder as set in settings.yml.  <br /> <br /> For example, when using ruTorrent<sup name="a1">[\[1\]](#f1) </sup>, Radarr will import from `/downloads/torrents/rutorrent/`, which is essentially `/mnt/local/downloads/torrents/rutorrent/` on host system.                     |
 | `/downloads/nzbs/`    | `/mnt/local/downloads/nzbs/` (default) | NZB downloads folder as set in settings.yml.  <br /> <br /> For example, when using NZBGet, Radarr will import from `/downloads/nzbs/nzbget/`, which is essentially `/mnt/local/downloads/nzbs/nzbget/` on host system.                          |
+| `/downloads/torrents/` | `/mnt/local/downloads/torrents/` (default) | Torrent downloads folder as set in settings.yml.  <br /> <br /> For example, when using ruTorrent<sup name="a1">[\[1\]](#f1) </sup>, Radarr will import from `/downloads/torrents/rutorrent/`, which is essentially `/mnt/local/downloads/torrents/rutorrent/` on host system.                     |
 
 ### Lidarr
 
@@ -108,8 +108,8 @@ _Note: It is advised to leave at least 100GB free on `/opt` for the storage of D
 | Docker Path  <pre>                 </pre>          | Host Path <pre>                                     </pre>                        | Description <pre>                                                                                                                                                           </pre>                                                                |
 |:---------------------- |:--------------------------------- |:--------------------------------------------------------------------------- |
 | `/movies/`              | `/mnt/unionfs/Media/Movies/`       | Lidarr will import to `/movies/`, which is actually `/mnt/unionfs/Media/Movies/` on host system. |
-| `/downloads/torrents/` | `/mnt/local/downloads/torrents/` (default) | Torrent downloads folder as set in settings.yml.  <br /> <br /> For example, when using ruTorrent<sup name="a1">[\[1\]](#f1) </sup>, Lidarr will import from `/downloads/torrents/rutorrent/`, which is essentially `/mnt/local/downloads/torrents/rutorrent/` on host system.                     |
 | `/downloads/nzbs/`    | `/mnt/local/downloads/nzbs/` (default) | NZB downloads folder as set in settings.yml.  <br /> <br /> For example, when using NZBGet, Lidarr will import from `/downloads/nzbs/nzbget/`, which is essentially `/mnt/local/downloads/nzbs/nzbget/` on host system.                          |
+| `/downloads/torrents/` | `/mnt/local/downloads/torrents/` (default) | Torrent downloads folder as set in settings.yml.  <br /> <br /> For example, when using ruTorrent<sup name="a1">[\[1\]](#f1) </sup>, Lidarr will import from `/downloads/torrents/rutorrent/`, which is essentially `/mnt/local/downloads/torrents/rutorrent/` on host system.                     |
 
 ### PlexPy (Tautulli)
 
