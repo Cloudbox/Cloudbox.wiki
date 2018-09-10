@@ -51,7 +51,7 @@ Choose one of the following:
 
 ## Deprecated Options in settings.yml
 
-The following options are deprecated and will be removed in the future. New users should ignore them.
+The following options are deprecated and will be removed in the future. New users should ignore them (i.e. leave them blank). 
 
 ```yaml
 nzbget:
