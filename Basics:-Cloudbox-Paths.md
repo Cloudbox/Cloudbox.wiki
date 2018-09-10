@@ -89,7 +89,7 @@ _Note: It is advised to leave at least 100GB free on `/opt` for the storage of D
 | Docker Path  <pre>                 </pre>          | Host Path <pre>                                     </pre>                        | Description <pre>                                                                                                                                                           </pre>                                                                |
 |:---------------------- |:--------------------------------- |:--------------------------------------------------------------------------- |
 | `/movies/`              | `/mnt/unionfs/Media/Movies/`       | Sonarr will import to `/movies/`, which is actually `/mnt/unionfs/Media/Movies/` on host system. |
-| `/downloads/torrents/` | `/mnt/local/downloads/torrents/` (default) | Torrent downloads folder as set in settings.yml.  <br /> <br /> For example, when using ruTorrent, Sonarr will import from `/downloads/torrents/rutorrent/`, which is essentially `/mnt/local/downloads/torrents/rutorrent/` on host system.                     |
+| `/downloads/torrents/` | `/mnt/local/downloads/torrents/` (default) | Torrent downloads folder as set in settings.yml.  <br /> <br /> For example, when using ruTorrent<sup name="a1">[\[1\]](#f1) </sup>, Sonarr will import from `/downloads/torrents/rutorrent/`, which is essentially `/mnt/local/downloads/torrents/rutorrent/` on host system.                     |
 | `/downloads/nzbs/`    | `/mnt/local/downloads/nzbs/` (default) | NZB downloads folder as set in settings.yml.  <br /> <br /> For example, when using NZBGet, Sonarr will import from `/downloads/nzbs/nzbget/`, which is essentially `/mnt/local/downloads/nzbs/nzbget/` on host system.                          |
 
 
@@ -99,7 +99,7 @@ _Note: It is advised to leave at least 100GB free on `/opt` for the storage of D
 | Docker Path  <pre>                 </pre>          | Host Path <pre>                                     </pre>                        | Description <pre>                                                                                                                                                           </pre>                                                                |
 |:---------------------- |:--------------------------------- |:--------------------------------------------------------------------------- |
 | `/movies/`              | `/mnt/unionfs/Media/Movies/`       | Radarr will import to `/movies/`, which is actually `/mnt/unionfs/Media/Movies/` on host system. |
-| `/downloads/torrents/` | `/mnt/local/downloads/torrents/` (default) | Torrent downloads folder as set in settings.yml.  <br /> <br /> For example, when using ruTorrent, Radarr will import from `/downloads/torrents/rutorrent/`, which is essentially `/mnt/local/downloads/torrents/rutorrent/` on host system.                     |
+| `/downloads/torrents/` | `/mnt/local/downloads/torrents/` (default) | Torrent downloads folder as set in settings.yml.  <br /> <br /> For example, when using ruTorrent<sup name="a1">[\[1\]](#f1) </sup>, Radarr will import from `/downloads/torrents/rutorrent/`, which is essentially `/mnt/local/downloads/torrents/rutorrent/` on host system.                     |
 | `/downloads/nzbs/`    | `/mnt/local/downloads/nzbs/` (default) | NZB downloads folder as set in settings.yml.  <br /> <br /> For example, when using NZBGet, Radarr will import from `/downloads/nzbs/nzbget/`, which is essentially `/mnt/local/downloads/nzbs/nzbget/` on host system.                          |
 
 ### Lidarr
@@ -108,7 +108,7 @@ _Note: It is advised to leave at least 100GB free on `/opt` for the storage of D
 | Docker Path  <pre>                 </pre>          | Host Path <pre>                                     </pre>                        | Description <pre>                                                                                                                                                           </pre>                                                                |
 |:---------------------- |:--------------------------------- |:--------------------------------------------------------------------------- |
 | `/movies/`              | `/mnt/unionfs/Media/Movies/`       | Lidarr will import to `/movies/`, which is actually `/mnt/unionfs/Media/Movies/` on host system. |
-| `/downloads/torrents/` | `/mnt/local/downloads/torrents/` (default) | Torrent downloads folder as set in settings.yml.  <br /> <br /> For example, when using ruTorrent, Lidarr will import from `/downloads/torrents/rutorrent/`, which is essentially `/mnt/local/downloads/torrents/rutorrent/` on host system.                     |
+| `/downloads/torrents/` | `/mnt/local/downloads/torrents/` (default) | Torrent downloads folder as set in settings.yml.  <br /> <br /> For example, when using ruTorrent<sup name="a1">[\[1\]](#f1) </sup>, Lidarr will import from `/downloads/torrents/rutorrent/`, which is essentially `/mnt/local/downloads/torrents/rutorrent/` on host system.                     |
 | `/downloads/nzbs/`    | `/mnt/local/downloads/nzbs/` (default) | NZB downloads folder as set in settings.yml.  <br /> <br /> For example, when using NZBGet, Lidarr will import from `/downloads/nzbs/nzbget/`, which is essentially `/mnt/local/downloads/nzbs/nzbget/` on host system.                          |
 
 ### PlexPy (Tautulli)
@@ -117,3 +117,7 @@ _Note: It is advised to leave at least 100GB free on `/opt` for the storage of D
 | Docker Path  <pre>                 </pre>          | Host Path <pre>                                                            </pre>                        | Description <pre>                                                                                                                                       </pre>                                                                |
 |:----------- |:-------------------------------------------------------------- |:------------------------------------- |
 | `/logs/`     | `/opt/plex/Library/Application Support/Plex Media Server/Logs/`| Location of the Plex logs used by PlexPy.  |
+
+
+---
+<sup><b name="f1">[1](#a1)</b> Rutorrent downloads into `/downloads/torrents/rutorrent/incoming/` and moves completed downloads to `/downloads/torrents/rutorrent/completed/`. These sub-directories are compatible with Sonarr, Radarr, and Lidarr. </sub>
