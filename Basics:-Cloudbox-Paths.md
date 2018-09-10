@@ -24,7 +24,7 @@ Media
 
 | Path  <pre>                 </pre>                 | Description  <pre>                                                                                              </pre>                                                                                                                                                          |
 |:---------------------- |:------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `/Media/`     | Location of the `Movies` and `TV` folders.                                                                                                                         |
+| `/Media/`     | Location of all your media folders.                                                                                                                         |
 | `/Media/Movies/` | Location of all your movies (folder format: `/Media/Movies/Movie Name (year)/movie file.ext`).                                                                                                  |
 | `/Media/Music/` | Location of all your music.                                 |
 | `/Media/TV/`   | Location of all your TV shows (folder format: `/Media/TV/TV Show Name/Season 00/episode file.ext`). |
