@@ -21,11 +21,11 @@ Media
 ![](https://i.imgur.com/Q8cxZW4.png)
 
 
-| Path  <pre>                 </pre>                 | Description  <pre>                               </pre>                                                                                                                                                          |
+| Path  <pre>                 </pre>                 | Description  <pre>                                                    </pre>                                                                                                                                                          |
 |:---------------------- |:------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `/Media/`     | Location of the `Movies` and `TV` folders.                                                                                                                         |
-| `/Media/Movies/` | Location of all your movies (folder format: `/Media/Movies/Movie Name (year)/movie file.ext`)                                                                                                  |
-| `/Media/TV/`   | Location of all your TV shows (folder format: `/Media/TV/TV Show Name/Season 00/episode file.ext`) |
+| `/Media/Movies/` | Location of all your movies (folder format: `/Media/Movies/Movie Name (year)/movie file.ext`).                                                                                                  |
+| `/Media/TV/`   | Location of all your TV shows (folder format: `/Media/TV/TV Show Name/Season 00/episode file.ext`). |
 
 _Note: If you would like to customize your Plex libraries differently, see [[Customizing Plex Libraries]]._
 
