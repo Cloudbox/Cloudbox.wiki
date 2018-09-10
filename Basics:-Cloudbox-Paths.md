@@ -21,7 +21,7 @@ Media
 ![](https://i.imgur.com/Q8cxZW4.png)
 
 
-| Path  <pre>                 </pre>                 | Description  <pre>                                                    </pre>                                                                                                                                                          |
+| Path  <pre>                 </pre>                 | Description  <pre>                                                                                  </pre>                                                                                                                                                          |
 |:---------------------- |:------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `/Media/`     | Location of the `Movies` and `TV` folders.                                                                                                                         |
 | `/Media/Movies/` | Location of all your movies (folder format: `/Media/Movies/Movie Name (year)/movie file.ext`).                                                                                                  |
