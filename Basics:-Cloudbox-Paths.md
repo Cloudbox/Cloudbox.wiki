@@ -15,6 +15,7 @@ Note 2: This wiki uses `~/` interchangeably with `/home/<username>/`, which is d
 ```
 Media
 ├── Movies
+├── Music
 └── TV
 ```
 
@@ -25,6 +26,7 @@ Media
 |:---------------------- |:------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `/Media/`     | Location of the `Movies` and `TV` folders.                                                                                                                         |
 | `/Media/Movies/` | Location of all your movies (folder format: `/Media/Movies/Movie Name (year)/movie file.ext`).                                                                                                  |
+| `/Media/Music/` | Location of all your music.                                 |
 | `/Media/TV/`   | Location of all your TV shows (folder format: `/Media/TV/TV Show Name/Season 00/episode file.ext`). |
 
 _Note: If you would like to customize your Plex libraries differently, see [[Customizing Plex Libraries]]._
