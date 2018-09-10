@@ -21,11 +21,11 @@ Media
 ![](https://i.imgur.com/Q8cxZW4.png)
 
 
-| Path                   | Purpose                                                                                                                                                            |
+| Path  <pre>                 </pre>                 | Description  <pre>                 </pre>                                                                                                                                                          |
 |:---------------------- |:------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| <pre>/Media/</pre>     | <pre> Location of the `Movies` and `TV` folders   </pre>                                                                                                                         |
-| <pre>/Media/Movies/</pre> | <pre> Location of all your movies (folder format: /Media/Movies/Movie Name (year)/movie file.ext) </pre>                                                                                                  |
-| <pre>/Media/TV/</pre>   | <pre> Location of all your TV shows (folder format: /Media/TV/TV Show Name/Season 00/episode file.ext)</pre> |
+| `/Media/`     | Location of the `Movies` and `TV` folders.                                                                                                                         |
+| `/Media/Movies/` | Location of all your movies (folder format: `/Media/Movies/Movie Name (year)/movie file.ext`)                                                                                                  |
+| `/Media/TV/`   | Location of all your TV shows (folder format: `/Media/TV/TV Show Name/Season 00/episode file.ext`) |
 
 _Note: If you would like to customize your Plex libraries differently, see [[Customizing Plex Libraries]]._
 
@@ -48,7 +48,7 @@ mnt
 
 
 
-| <pre>                 </pre> Path                   | <pre>                                                                                                 </pre> Purpose                                                                                                                                                            |
+| <pre>                 </pre> Path                   | <pre>                                                                                                 </pre> Description                                                                                                                                                            |
 |:---------------------- |:------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `/mnt/local/Media/`     | Location of media stored on the server.  <br /><br />This is the local part of `/mnt/unionfs/Media/`.                                                                                                                        |
 | `/mnt/plexdrive/Media/` | Location of media stored on Google Drive (mounted by Plexdrive).                                                                                                  |
@@ -59,9 +59,9 @@ _Note: Make sure `/mnt/local/` has enough space to store the imported media (bef
 ### Cloudplow
 
 
-| Path               | Purpose                                                                                                                                                                                       |
+| Path<pre>                 </pre>               | Description <pre>                 </pre>                                                                                                                                                                                      |
 |:------------------ |:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| <pre>/mnt/local/Media/</pre> | <pre> Location of media stored on the server. <br /><br /> Size of this path is checked periodically (default 30 min). <br /><br /> When the folder size reaches its target (default 200GB), media files are moved off/uploaded to the cloud, freeing up local disk space. </pre> |
+| `/mnt/local/Media/` | Location of media stored on the server. <br /><br /> Size of this path is checked periodically (default 30 min). When the folder size reaches its target (default 200GB), media files are moved off/uploaded to the cloud, freeing up local disk space. |
 
 _Note: For more info, see the [[Cloudplow]] page._
 
@@ -76,35 +76,44 @@ _Note: It is advised to leave at least 100GB free on `/opt` for the storage of D
 
 ### Plex
 
-| Docker Path    | Host Path                   | Purpose                      |
+| Docker Path <pre>                 </pre>   | Host Path <pre>                 </pre>                  | Description <pre>                 </pre>                     |
 |:-------------- |:--------------------------- |:---------------------------- |
-| <pre>/data/Movies/</pre> | <pre>/mnt/unionfs/Media/Movies/</pre> | <pre> Plex reads this for Movies </pre>  |
-| <pre>/data/TV/</pre>     | <pre>/mnt/unionfs/Media/TV/</pre>     | <pre> Plex reads this for TV Shows </pre>|
+| `/data/Movies/` | `/mnt/unionfs/Media/Movies/` | Plex reads this for Movies.   |
+| `/data/TV/`     | `/mnt/unionfs/Media/TV/`    | Plex reads this for TV Shows. |
+| `/data/Musi/`   | `/mnt/unionfs/Media/Music/`     | Plex reads this for TV Shows. |
 
 
 ### Sonarr
 
 
-| Docker Path            | Host Path                         | Purpose                                                                 |
-|:---------------------- |:--------------------------------- |:----------------------------------------------------------------------- |
-| <pre>/tv/</pre>                  | <pre>/mnt/unionfs/Media/TV/</pre>           | <pre> Sonarr will import to "/tv/", which is actually "/mnt/unionfs/Media/TV/" on host system.    </pre> |
-| <pre>/downloads/rutorrent/</pre> | <pre>/mnt/local/downloads/rutorrent/ (default) </pre> | <pre> ruTorrent download folder as set in settings.yml </pre>  <br /> </br> Sonarr will import from "/downloads/rutorrent/", which is actually "/mnt/local/downloads/rutorrent/ " on host system.                     |
-| <pre>/downloads/nzbget/</pre>    | <pre>/mnt/local/downloads/nzbget/ (default)   </pre> | <pre> NZBGet download folder as set in settings.yml </pre>                          |
+| Docker Path  <pre>                 </pre>          | Host Path <pre>                                     </pre>                        | Description <pre>                                                                                                                                                           </pre>                                                                |
+|:---------------------- |:--------------------------------- |:--------------------------------------------------------------------------- |
+| `/movies/`              | `/mnt/unionfs/Media/Movies/`       | Sonarr will import to `/movies/`, which is actually `/mnt/unionfs/Media/Movies/` on host system. |
+| `/downloads/torrents/` | `/mnt/local/downloads/torrents/` (default) | Torrent downloads folder as set in settings.yml.  <br /> <br /> For example, when using ruTorrent, Sonarr will import from `/downloads/torrents/rutorrent/`, which is essentially `/mnt/local/downloads/torrents/rutorrent/` on host system.                     |
+| `/downloads/nzbs/`    | `/mnt/local/downloads/nzbs/` (default) | NZB downloads folder as set in settings.yml.  <br /> <br /> For example, when using NZBGet, Sonarr will import from `/downloads/nzbs/nzbget/`, which is essentially `/mnt/local/downloads/nzbs/nzbget/` on host system.                          |
 
 
 ### Radarr
 
 
-| Docker Path            | Host Path                         | Purpose                                                                     |
+| Docker Path  <pre>                 </pre>          | Host Path <pre>                                     </pre>                        | Description <pre>                                                                                                                                                           </pre>                                                                |
 |:---------------------- |:--------------------------------- |:--------------------------------------------------------------------------- |
-| <pre>/movies/</pre>              | <pre>/mnt/unionfs/Media/Movies/</pre>       | <pre> Radarr will import to "/movies/", which is actually "/mnt/unionfs/Media/Movies/" on host system </pre> |
-| <pre>/downloads/rutorrent/</pre> | <pre>/mnt/local/downloads/rutorrent/ (default) </pre> | <pre> ruTorrent download folder as set in settings.yml  </pre>                          |
-| <pre>/downloads/nzbget/</pre>    | <pre>/mnt/local/downloads/nzbget/ (default) </pre>   | <pre> NZBGet download folder as set in settings.yml </pre>                               |
+| `/movies/`              | `/mnt/unionfs/Media/Movies/`       | Radarr will import to `/movies/`, which is actually `/mnt/unionfs/Media/Movies/` on host system. |
+| `/downloads/torrents/` | `/mnt/local/downloads/torrents/` (default) | Torrent downloads folder as set in settings.yml.  <br /> <br /> For example, when using ruTorrent, Radarr will import from `/downloads/torrents/rutorrent/`, which is essentially `/mnt/local/downloads/torrents/rutorrent/` on host system.                     |
+| `/downloads/nzbs/`    | `/mnt/local/downloads/nzbs/` (default) | NZB downloads folder as set in settings.yml.  <br /> <br /> For example, when using NZBGet, Radarr will import from `/downloads/nzbs/nzbget/`, which is essentially `/mnt/local/downloads/nzbs/nzbget/` on host system.                          |
 
+### Lidarr
+
+
+| Docker Path  <pre>                 </pre>          | Host Path <pre>                                     </pre>                        | Description <pre>                                                                                                                                                           </pre>                                                                |
+|:---------------------- |:--------------------------------- |:--------------------------------------------------------------------------- |
+| `/movies/`              | `/mnt/unionfs/Media/Movies/`       | Lidarr will import to `/movies/`, which is actually `/mnt/unionfs/Media/Movies/` on host system. |
+| `/downloads/torrents/` | `/mnt/local/downloads/torrents/` (default) | Torrent downloads folder as set in settings.yml.  <br /> <br /> For example, when using ruTorrent, Lidarr will import from `/downloads/torrents/rutorrent/`, which is essentially `/mnt/local/downloads/torrents/rutorrent/` on host system.                     |
+| `/downloads/nzbs/`    | `/mnt/local/downloads/nzbs/` (default) | NZB downloads folder as set in settings.yml.  <br /> <br /> For example, when using NZBGet, Lidarr will import from `/downloads/nzbs/nzbget/`, which is essentially `/mnt/local/downloads/nzbs/nzbget/` on host system.                          |
 
 ### PlexPy (Tautulli)
 
 
-| Docker Path | Host Path                                                      | Purpose                               |
+| Docker Path  <pre>                 </pre>          | Host Path <pre>                                                            </pre>                        | Description <pre>                                                                                                                                       </pre>                                                                |
 |:----------- |:-------------------------------------------------------------- |:------------------------------------- |
-| <pre>/logs/     </pre>     | <pre>/opt/plex/Library/Application Support/Plex Media Server/Logs/</pre> | <pre> Location of Plex logs </pre> |
+| `/logs/`     | `/opt/plex/Library/Application Support/Plex Media Server/Logs/`| Location of the Plex logs used by PlexPy.  |
