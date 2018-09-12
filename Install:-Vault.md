@@ -2,3 +2,52 @@ Ansible Vault is a feature of Ansible that allows users to encrypt data with AES
 
 We will use this to encrypt [[accounts.yml|Install: accounts.yml]], where all the account info is stored.
 
+## Password File
+
+1. First we need to create a password file. The location and name is up to you.
+
+   ```
+   touch ~/.ansible_vault 
+   ```
+
+1. Will use an example password of `password321`.
+
+   ```
+   nano ~/.ansible_vault
+   ```
+
+1. Type in your password
+
+   ```
+   password321
+   ```
+
+1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
+
+## Ansible Config
+
+We will now need to add the location of the password file into `ansible.cfg`, in the format of:
+
+1. Edit `ansible.cfg`
+
+   ```
+   nano ~/cloudbox/ansible.cfg
+   ```
+
+2. Add the following line:
+
+   ```
+   vault_password_file = /PATH/TO/PASSWORD/FILE
+   ```
+
+3. It should now look like this:
+
+   ```
+   [defaults]
+   inventory = inventories/local
+   callback_whitelist = profile_tasks
+   command_warnings = False
+   retry_files_enabled = False
+   hash_behaviour = merge
+   vault_password_file = ~/.ansible_vault
+   ```
