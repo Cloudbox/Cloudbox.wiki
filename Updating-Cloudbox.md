@@ -13,7 +13,7 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
 
 ### Update Cloudbox
 
-1. Rerun the Dependency Installer script.
+1. Run Dependency Installer script.
 
    ```bash
    curl -s https://cloudbox.rocks/dep.sh | sudo -H sh
