@@ -117,7 +117,7 @@ docker run -d \
       - Create the folder: `mkdir /opt/<name>`
       - Set ownership: `sudo chown -R <user>:<group> /opt/<name>`
         - Replace `<user>` and `<group>` to match yours' (see [here](FAQ#find-your-user-id-uid-and-group-id-gid))
-      - Set permissions: `sudo chmod -R g+s /opt/<name>`
+      - Set permissions: `sudo chmod -R ugo+X /opt<name>`
   - `-v /mnt/downloads/<name>:/mnt/downloads/<name>`
     - Only required if your Docker app needs a path for downloads.
     - You will need to set `/mnt/downloads/<name>` as the downloads path in your app.
