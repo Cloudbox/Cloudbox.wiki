@@ -223,6 +223,8 @@ Once a password file is created, it's location will need to be added to `ansible
 _Note: Prompted vault passwords (i.e. `--ask-vault-pass` or `--vault-id @prompt`) will not work with Cloudbox's Ansible playbook, however, you can use some other scripted solution (e.g. ssh based key script with ssh forwarding) to generate a password file and pass the path location to the env variable `ANSIBLE_VAULT_PASSWORD_FILE`._
 
 
+## Password File
+
 1. First we need to create a password file. The location and name is up to you.
 
    ```
