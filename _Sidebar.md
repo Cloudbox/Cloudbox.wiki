@@ -58,6 +58,7 @@
 1. [[User Account|Install: User Account]]
 1. [[Dependencies|Install: Dependencies]]
 1. [[Kernel|Install: Kernel]]
+1. [[Ansible Vault|Install: Ansible Vault]]
 1. [[Settings|Install: Settings]]
 1. [[Mediabox|Install: Mediabox]]
 1. Application Setup
@@ -78,6 +79,7 @@
 1. [[User Account|Install: User Account]]
 1. [[Dependencies|Install: Dependencies]]
 1. [[Kernel|Install: Kernel]]
+1. [[Ansible Vault|Install: Ansible Vault]]
 1. [[Settings|Install: Settings]]
 1. [[Feederbox|Install: Feederbox]]
 1. Application Setup
