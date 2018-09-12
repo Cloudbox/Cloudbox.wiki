@@ -28,9 +28,18 @@ pushover:
 
 1. Open the file for editing:
 
-   ```bash
-   ansible-vault edit accounts.yml
-   ```
+   - For encrypted `accounts.yml`:
+
+     ```bash
+     ansible-vault edit accounts.yml
+     ```
+
+   - For plain text `accounts.yml`:
+
+     ```bash
+     nano accounts.yml
+     ```
+
 
 1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
 
