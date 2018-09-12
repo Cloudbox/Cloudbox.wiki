@@ -34,13 +34,17 @@ We will now need to add the location of the password file into `ansible.cfg`, in
    nano ~/cloudbox/ansible.cfg
    ```
 
-2. Add the following line:
+1. Add the following line:
 
    ```
    vault_password_file = /path/to/password/file
    ```
 
-3. It should now look like this:
+1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
+
+
+
+1. `ansible.cfg` should now look like this:
 
    ```
    [defaults]
