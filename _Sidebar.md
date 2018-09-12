@@ -27,7 +27,7 @@
 1. [[Dependencies|Install: Dependencies]]
 1. [[Kernel|Install: Kernel]]
 1. [[Ansible Vault|Install: Ansible Vault]]
-1. <details><summary>[[Settings|Install: Settings]]</summary> 
+1. <details open><summary>[[Settings|Install: Settings]]</summary> 
    <ul>
      <li>[[accounts.yml|Install: accounts.yml]]
      <li>[[settings.yml|Install: settings.yml]]
