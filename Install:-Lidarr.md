@@ -4,10 +4,7 @@
 
 1. [Intro](#1-intro)
 2. [URL](#2-url)
-3. [Initial Setup](#3-initial-setup)
-	1. [Domain](#i-domain)
-	2. [Install](#ii-install)
-4. [Settings](#4-settings)
+3. [Settings](#4-settings)
    1. [General](#i-general)
    2. [Media Management](#ii-media-management)
    3. [Download Client](#iii-download-client)
@@ -19,8 +16,8 @@
    5. [Connect](#v-connect)
       - [Torrent Cleanup](#torrent-cleanup)
       - [Plex Autoscan](#plex-autoscan)
-5. [Music Path](#5-music-path)
-6. [API Key](#6-api-key)
+4. [Music Path](#5-music-path)
+5. [API Key](#6-api-key)
 
 <!-- /TOC -->
 
@@ -37,23 +34,7 @@
 - To access Lidarr, visit https://lidarr._yourdomain.com_
 
 
-# 3. Initial Setup
-
-## i. Domain
-
-See [[Adding a Subdomain|Adding a Subdomain]] on how to add the subdomain `lidarr` to your DNS provider.
-
-_Note: You can skip this step if you are using [[Cloudflare|Prerequisites: Cloudflare]] with Cloudbox._
-
-## ii. Install
-
-Run the following commands:
-
- ```bash
- cd ~/cloudbox/
- sudo ansible-playbook cloudbox.yml --tags lidarr
- ```
-# 4. Settings
+# 3. Settings
 
 ## i. General
 
@@ -355,7 +336,7 @@ Torrent Cleanup Script is a custom script that will cleanup torrents from ruTorr
 
 1. Click "Save" to add Plex Autoscan.
 
-## 5. Music Path
+## 4. Music Path
 
 1. When you are ready to add your first artist to Lidarr, click the "Path" drop-down and select "Add a different path".
 
@@ -366,7 +347,7 @@ Torrent Cleanup Script is a custom script that will cleanup torrents from ruTorr
 1. All artist added now will have that path set.
 
 
-## 6. API Key
+## 5. API Key
 
 This is used during the setup of [[Organizr|Install: Organizr]].
 
