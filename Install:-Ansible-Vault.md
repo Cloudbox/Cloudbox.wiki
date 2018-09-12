@@ -51,3 +51,17 @@ We will now need to add the location of the password file into `ansible.cfg`, in
    hash_behaviour = merge
    vault_password_file = ~/.ansible_vault
    ```
+
+## Encrypt accounts.yml
+
+1. Run the following command:
+
+   ```
+   ansible-vault encrypt ~/cloudbox/accounts.yml
+   ```
+
+1. You will get the following output:
+
+   ```
+   Encryption successful
+   ```
