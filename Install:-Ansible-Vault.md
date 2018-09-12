@@ -6,13 +6,13 @@ _Note: For more information on Ansible Vault, checkout the [[Ansible Vault Prime
 
 ## Password File
 
-1. First we need to create a password file. The location and the filename is up to you.
+1. First we need to create a password file (the location and the filename is up to you):
 
    ```
    nano ~/.ansible_vault
    ```
 
-1. Type in your password
+1. Type in your password:
 
    ```
    password321
@@ -24,7 +24,7 @@ _Note: For more information on Ansible Vault, checkout the [[Ansible Vault Prime
 
 We will now need to add the location of the password file into `ansible.cfg`, in the format of:
 
-1. Edit `ansible.cfg`
+1. Edit `ansible.cfg`:
 
    ```
    nano ~/cloudbox/ansible.cfg
