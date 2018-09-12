@@ -105,7 +105,7 @@ docker run -d \
   - Replace `<user>` and `<group>` to match yours' (see [here](FAQ#find-your-user-id-uid-and-group-id-gid)).
 - `--label com.github.cloudbox.cloudbox_managed=true`
   - Is used to determine whether the container is shut down or not during Cloudbox backup. If you want this container to not shut down during related tasks, leave the label out or set it to `false`.
-
+  - If you do leave this out or set this to `false`, it will probably be a good idea to store the config files at another location other than `/opt` as a running container could cause issues during Cloudbox Backup. 
 
 ## Mount Paths
 
