@@ -4,7 +4,7 @@ We will use this to encrypt [[accounts.yml|Install: accounts.yml]], where all th
 
 ## Password File
 
-1. First we need to create a password file. The location and name is up to you.
+1. First we need to create a password file. The location and the filename is up to you.
 
    ```
    touch ~/.ansible_vault 
