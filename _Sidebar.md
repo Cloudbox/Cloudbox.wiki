@@ -60,7 +60,12 @@
 1. [[Dependencies|Install: Dependencies]]
 1. [[Kernel|Install: Kernel]]
 1. [[Ansible Vault|Install: Ansible Vault]]
-1. [[Settings|Install: Settings]]
+1. <details open><summary>[[Settings|Install: Settings]]</summary> 
+   <ul>
+     <li>[[accounts.yml|Install: accounts.yml]]
+     <li>[[settings.yml|Install: settings.yml]]
+   </ul>
+   </details>
 1. [[Mediabox|Install: Mediabox]]
 1. Application Setup
     1. [[Rclone|Install: Rclone]]
@@ -81,7 +86,12 @@
 1. [[Dependencies|Install: Dependencies]]
 1. [[Kernel|Install: Kernel]]
 1. [[Ansible Vault|Install: Ansible Vault]]
-1. [[Settings|Install: Settings]]
+1. <details open><summary>[[Settings|Install: Settings]]</summary> 
+   <ul>
+     <li>[[accounts.yml|Install: accounts.yml]]
+     <li>[[settings.yml|Install: settings.yml]]
+   </ul>
+   </details>
 1. [[Feederbox|Install: Feederbox]]
 1. Application Setup
     1. [[Rclone|Install: Rclone|Install: Rclone]]
