@@ -2,7 +2,7 @@ Ansible Vault is a feature of Ansible that allows users to encrypt data with AES
 
 We will use this to encrypt [[accounts.yml|Install: accounts.yml]], where all the account info is stored.
 
-_Note: For more information on Ansible Vault, checkout the [[Ansible Vault Primer]] page._
+_Note: For more information on Ansible Vault, checkout the [[Ansible Vault Primer]]._
 
 ## Password File
 
