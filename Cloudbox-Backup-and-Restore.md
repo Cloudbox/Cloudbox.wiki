@@ -78,9 +78,6 @@ There are 2 ways to set this up:
 
 1. Run a manual backup once:
 
-   Note: This step is required even if scheduled backup was enabled (i.e. `cron_state` set to `present`) when you first installed Cloudbox, since a manual backup has to be run once to create the cron job.
-
-
    1. Go into your Cloudbox folder.
 
       ```shell
@@ -90,7 +87,7 @@ There are 2 ways to set this up:
    2. Run the backup command.
 
       ```shell
-      sudo ansible-playbook cloudbox.yml --tags backup
+      sudo ansible-playbook cloudbox.yml --tags set-backup
       ```
 
 
@@ -110,10 +107,11 @@ There are 2 ways to set this up:
 
 3. Examples:
 
-   Weekly (At Midnight Every Sunday):
-   ```
-   @weekly sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/cloudbox.yml' --tags backup --skip-tags settings >> '/home/seed/logs/cloudbox_backup.log' 2>&1
-   ```
+   -  Weekly (At Midnight Every Sunday):
+   
+      ```
+      @weekly sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/cloudbox.yml' --tags backup --skip-tags settings >> '/home/seed/logs/cloudbox_backup.log' 2>&1
+      ```
 
    At 6:00 AM Every Morning:
    ```
