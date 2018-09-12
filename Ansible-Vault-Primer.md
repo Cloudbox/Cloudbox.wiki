@@ -12,7 +12,7 @@ Ansible Vault is a feature of Ansible that allows users to encrypt data with AES
 
 When an Ansible Playbook is run the encrypted data is decrypted on the fly via a user-supplied password. This password is either provided via a password file or with a prompt.
 
-# Ansible Vault
+# Ansible Vault Basic Commands
 
 ## Encrypting a File
 
