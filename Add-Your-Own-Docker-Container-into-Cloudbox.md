@@ -126,7 +126,7 @@ docker run -d \
       - Create the folder: `mkdir /mnt/downloads/<name>`
       - Set ownership: `sudo chown -R <user>:<group> /mnt/downloads/<name>`
         - Replace `<user>` and `<group>` to match yours' (see [here](FAQ#find-your-user-id-uid-and-group-id-gid))
-      - Set permissions: `sudo chmod -R g+s /mnt/downloads/<name>`
+      - Set permissions: `sudo chmod -R ugo+X /mnt/downloads/<name>`
 
 ## Network
 
