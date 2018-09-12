@@ -125,7 +125,7 @@ _Last updated on Aug 18, 2018._
 - [[Ansible Vault Primer]]
 - [[Plex Access Token]]
 - [[Plex Library Section IDs]]
-- [[Plex Autoscan]]
+- [[Plex Autoscan Extras]]
 - [[Pushover]]
 - [[Google Drive API Client ID and Client Secret]]
 - [[Useful Docker Commands]]
