@@ -206,11 +206,19 @@ _Note: The decryption here is permanent, until you re-encrypt the file again._
    ```
 
 
-# Password Setup
 
-## Password File
+# Password File Setup
 
-Before running commands via Ansible Playbook, a password file will need to be created and it's location setup in `ansible.cfg`. 
+Storing the password in a password file allows Ansible to run commands without a prompt. 
+
+The following commands can run without password prompts:
+
+- `ansible-vault view`
+- `ansible-vault edit`
+- `ansible-vault encrypt`
+- `ansible-vault decrypt`
+
+Once a password file is created, it's location will need to be added to `ansible.cfg`. 
 
 _Note: Prompted vault passwords (i.e. `--ask-vault-pass` or `--vault-id @prompt`) will not work with Cloudbox's Ansible playbook, however, you can use some other scripted solution (e.g. ssh based key script with ssh forwarding) to generate a password file and pass the path location to the env variable `ANSIBLE_VAULT_PASSWORD_FILE`._
 
