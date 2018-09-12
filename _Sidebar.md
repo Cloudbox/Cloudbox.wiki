@@ -92,6 +92,7 @@
     1. [[Jackett|Install: Jackett]]
     1. [[Sonarr|Install: Sonarr]]
     1. [[Radarr|Install: Radarr]]
+    1. [[Lidarr|Install: Lidarr]]
     1. [[Portainer|Install: Portainer]]
     1. [[Organizr|Install: Organizr]]
 
@@ -140,7 +141,6 @@
 - [[Resilio Sync|Extras: Resilio Sync]]
 - [[Plex Dupefinder|Extras: Plex Dupefinder]]
 - [[Heimdall|Extras: Heimdall]]
-- [[Lidarr|Extras: Lidarr]]
 - [[NZBHydra|Extras: NZBHydra]]
 
 
