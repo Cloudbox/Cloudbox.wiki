@@ -37,7 +37,7 @@ _Note 2: If you wish to move your Cloudbox to another server, see [[Migrating Cl
 
 # Cloudbox Backup
 
-**Cloudbox Backup** creates a backup tar files of all the folders in the `/opt` folder, which includes all settings and configuration files for the Docker apps installed with Cloudbox, and uploads it to your Rclone or Rsync remote. 
+**Cloudbox Backup** creates a backup tarball (.tar) files for every folder in `/opt`, where all settings and configuration files are located, and uploads it to an Rclone or Rsync remote. 
 
 Note: The following files are  are kept separately from the backup tars files for easy access:   `ansible.cfg`, `accounts.yml`, `settings.yml`, `adv_settings.yml`, `rclone.conf`, and `backup_excludes.txt` (if you had a custom one).
 
@@ -113,12 +113,12 @@ There are 2 ways to set this up:
       @weekly sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/cloudbox.yml' --tags backup --skip-tags settings >> '/home/seed/logs/cloudbox_backup.log' 2>&1
       ```
 
-   At 6:00 AM Every Morning:
-   ```
-   0 6 * * * sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/cloudbox.yml' --tags backup --skip-tags settings >> '/home/seed/logs/cloudbox_backup.log' 2>&1
-   ```
+   - At 6:00 AM Every Morning:
+     ```
+      0 6 * * * sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/cloudbox.yml' --tags backup --skip-tags settings >> '/home/seed/logs/cloudbox_backup.log' 2>&1
+     ```
 
-   For more scheduling examples, visit https://crontab.guru/.
+   - For more scheduling examples, visit https://crontab.guru/.
 
 - **Note**: If you modify the one that Ansible creates [automatically](#scheduling-backup-via-cloudbox), you must remove/replace the comment header (`#Ansible: Backup Cloudbox`), or else Ansible will reset it back to what [[settings.yml|Install: Settings]] is set to.
 
@@ -127,7 +127,7 @@ There are 2 ways to set this up:
 
 # Cloudbox Restore
 
-**Cloudbox Restore** downloads the backup .tar file and and restores it to the `/opt` folder. This can be done on the same server or brand new one, with everything exactly as you left it at the time of backup.
+**Cloudbox Restore** downloads the backup tarball files and and restores it to the `/opt` folder. This can be done on the same server or brand new one, with everything exactly as you left it at the time of backup.
 
 Steps below assume you are restoring to a new / wiped server.
 
@@ -151,7 +151,7 @@ Steps below assume you are restoring to a new / wiped server.
 
    - `backup_exludes.txt` (if you had a custom one)
 
-   _Note: These files were backed up separately from the `cloudbox.tar` file._
+   _Note: These files were backed up separately from the backup tarball files._
 
 1. Run the restore command (in `~/cloudbox`).
 
@@ -164,4 +164,3 @@ Steps below assume you are restoring to a new / wiped server.
 1. Install any extra containers you had previously.
 
 
-After the install, everything should be like it was at the time of backup.
