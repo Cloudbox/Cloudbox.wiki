@@ -45,6 +45,7 @@
     1. [[Plex Autoscan|Install: Plex Autoscan]]
     1. [[Sonarr|Install: Sonarr]]
     1. [[Radarr|Install: Radarr]]
+    1. [[Lidarr|Install: Lidarr]]
     1. [[PlexPy (Tautulli)|Install: PlexPy (Tautulli)]]
     1. [[Ombi|Install: Ombi]]
     1. [[Portainer|Install: Portainer]]
