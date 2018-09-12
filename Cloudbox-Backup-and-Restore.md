@@ -15,7 +15,7 @@
 
 # Intro
 
-Backup and Restore is an integral part of Cloudbox, this is what makes it so great! Everything related to installed applications can be backed up.
+Backup and Restore is a built-in feature of Cloudbox that makes it easy to back-up your entire Cloudbox setup, with the ability to restore it anywhere.
 
 _Note 1: Torrent seeding content, anything in `/mnt/`, `/home/`, or anywhere else other than the `/opt/` folder, will **NOT** be backed up (media files are moved to the cloud via [[Cloudplow]], anyway)._
 
@@ -27,7 +27,7 @@ _Note 2: If you wish to move your Cloudbox to another server, see [[Migrating Cl
 
 | <pre>                         </pre> Items Backed UP              | <pre>     </pre> Backed Up From                   | <pre>     </pre> Restored To |
 |:----------------------------- |:-------------------------------- |:----------- |
-| App Data                      | `/opt/`                          | `/opt/`     |
+| Application Data              | `/opt/`                          | `/opt/`     |
 | Ansible Config                | `~/cloudbox/ansible.cfg`         |             |
 | Account Settings              | `~/cloudbox/accounts.yml`        |             |
 | Cloudbox Settings             | `~/cloudbox/settings.yml`        |             |
@@ -37,9 +37,9 @@ _Note 2: If you wish to move your Cloudbox to another server, see [[Migrating Cl
 
 # Cloudbox Backup
 
-**Cloudbox Backup** creates a backup tar file (`cloudbox.tar`) of the entire `/opt` folder, which includes all settings and configuration files for the Docker apps installed with Cloudbox, and uploads it to your Rclone or Rsync remote. 
+**Cloudbox Backup** creates a backup tar files of all the folders in the `/opt` folder, which includes all settings and configuration files for the Docker apps installed with Cloudbox, and uploads it to your Rclone or Rsync remote. 
 
-The files `ansible.cfg`, `accounts.yml`, `settings.yml`, `adv_settings.yml`, `rclone.conf`, and (if you had one) `backup_excludes.txt` are kept separately from the backup tar file.  
+Note: The following files are  are kept separately from the backup tars files for easy access:   `ansible.cfg`, `accounts.yml`, `settings.yml`, `adv_settings.yml`, `rclone.conf`, and `backup_excludes.txt` (if you had a custom one).
 
 Backup can be ran manually, for an immediate backup, or scheduled to run periodically.
 
@@ -96,30 +96,33 @@ There are 2 ways to set this up:
 
 ### Scheduling Backup Manually via Cron
 
-1. Edit the crontab in root.
+1. Edit the crontab for the user.
 
    ```bash
-   sudo crontab -e
+   crontab -e
    ```
 
-2. To add in your cron task, you must use specify PATH variable and the full Ansible path (eg.
-   `PATH='/usr/bin:/bin:/usr/local/bin' /usr/local/bin/ansible-playbook /home/seed/cloudbox/cloudbox.yml --tags backup`).
+2. To add in your cron task, add the following after your desired cron schedule (replace `seed` with your user name):
 
-   Examples:
+   ```
+   sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/cloudbox.yml' --tags backup --skip-tags settings >> '/home/seed/logs/cloudbox_backup.log' 2>&1
+   ```
+
+3. Examples:
 
    Weekly (At Midnight Every Sunday):
    ```
-   @weekly PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/cloudbox.yml' --tags backup --skip-tags settings >> '/home/seed/logs/cloudbox_backup-'`date +\%Y-\%m-\%d_\%H-\%M-\%S`.log 2>&1
+   @weekly sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/cloudbox.yml' --tags backup --skip-tags settings >> '/home/seed/logs/cloudbox_backup.log' 2>&1
    ```
 
    At 6:00 AM Every Morning:
    ```
-   0 6 * * * PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/cloudbox.yml' --tags backup --skip-tags settings >> '/home/seed/logs/cloudbox_backup-'`date +\%Y-\%m-\%d_\%H-\%M-\%S`.log 2>&1
+   0 6 * * * sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/cloudbox.yml' --tags backup --skip-tags settings >> '/home/seed/logs/cloudbox_backup.log' 2>&1
    ```
 
-   Can find other examples at https://crontab.guru/ .
+   For more scheduling examples, visit https://crontab.guru/.
 
-   **Note**: If you modify the one that Ansible creates [automatically](#scheduling-backup-via-cloudbox), you must remove the comment header (`#Ansible: Backup Cloudbox`), or else Ansible will reset it back to what [[settings.yml|Install: Settings]] is set to.
+- **Note**: If you modify the one that Ansible creates [automatically](#scheduling-backup-via-cloudbox), you must remove/replace the comment header (`#Ansible: Backup Cloudbox`), or else Ansible will reset it back to what [[settings.yml|Install: Settings]] is set to.
 
    
 
