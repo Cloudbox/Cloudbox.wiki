@@ -151,6 +151,7 @@ Note: These are important, but leave them out if your docker run command require
   - `-e VIRTUAL_PORT=<container_webpage_port>` (same port as the one mentioned above)
   - `-e VIRTUAL_HOST=<name>.<yourdomain>`
   - `-e LETSENCRYPT_HOST=<name>.<yourdomain>`
-  - `-e LETSENCRYPT_EMAIL=<your@email.com>`  #This should be a real email address.
+  - `-e LETSENCRYPT_EMAIL=<your@email.com>` 
+    - This should be a real email address.
 
 
