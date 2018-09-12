@@ -37,7 +37,7 @@ We will now need to add the location of the password file into `ansible.cfg`, in
 2. Add the following line:
 
    ```
-   vault_password_file = /PATH/TO/PASSWORD/FILE
+   vault_password_file = /path/to/password/file
    ```
 
 3. It should now look like this:
