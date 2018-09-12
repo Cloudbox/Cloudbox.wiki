@@ -44,7 +44,7 @@ session.on_completion.set = yes
 schedule = socket_chmod,0,0,"execute=chmod,0660,/run/php/.rtorrent.sock"
 schedule = socket_chgrp,0,0,"execute=chgrp,abc,/run/php/.rtorrent.sock"
 schedule = low_diskspace,5,60,close_low_diskspace=100M
-#schedule = watch_directory_1,5,5,"load.start=/downloads/watched/*.torrent"
+schedule = watch_directory,5,5,"load.start=/downloads/torrents/rutorrent/watched/*.torrent,d.delete_tied="
 
 # Default directory
 directory.default.set = /downloads/torrents/rutorrent/incoming
@@ -79,8 +79,6 @@ system.umask.set = 002
 # Allocate disk space
 system.file.allocate.set = 0
 network.max_open_files.set = 1024
-
-schedule = watch_directory,5,5,"load.start=/downloads/torrents/rutorrent/watched/*.torrent,d.delete_tied="
 
 # move completed downloads from incoming/ to completed/
 method.insert = d.get_finished_dir, simple, "cat=/downloads/torrents/rutorrent/completed/,$d.custom1="
