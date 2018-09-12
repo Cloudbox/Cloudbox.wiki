@@ -23,7 +23,6 @@
 
 - Quickly install and uninstall apps.
 
-- Configuration files for all key applications are conveniently stored in /opt, which makes backup so easy. Easily pack up your server and move to another one with Cloudbox's built-in Backup.
 
 
 ### Cloud Storage
@@ -46,6 +45,10 @@
 ### Secure
 
 - Cloudbox uses secure HTTPS provided by Let's Encrypt SSL certificates.
+
+### Easy Backup and Restore
+
+- Configuration files for all key applications are conveniently stored in /opt, which makes backup so easy. Easily pack up your server and move to another one with Cloudbox's built-in Backup.
 
 
 # How does Cloudbox function ?
