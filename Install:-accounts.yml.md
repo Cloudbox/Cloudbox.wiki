@@ -26,10 +26,10 @@ pushover:
    cd ~/cloudbox/
    ```
 
-1. Open the file in nano:
+1. Open the file for editing:
 
    ```bash
-   nano accounts.yml
+   ansible-vault edit accounts.yml
    ```
 
 1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
