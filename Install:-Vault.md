@@ -7,12 +7,6 @@ We will use this to encrypt [[accounts.yml|Install: accounts.yml]], where all th
 1. First we need to create a password file. The location and the filename is up to you.
 
    ```
-   touch ~/.ansible_vault 
-   ```
-
-1. Will use an example password of `password321`.
-
-   ```
    nano ~/.ansible_vault
    ```
 
