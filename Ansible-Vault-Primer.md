@@ -241,7 +241,7 @@ _Note: Prompted vault passwords (i.e. `--ask-vault-pass` or `--vault-id @prompt`
 
 1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
 
-1. The password will look like this: 
+1. The password file will look like this: 
 
    Command:
    ```
