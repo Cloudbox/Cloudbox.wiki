@@ -82,7 +82,7 @@ _Note: It is advised to leave at least 100GB free on `/opt` for the storage of D
 |:-------------- |:--------------------------- |:---------------------------- |
 | `/data/Movies/` | `/mnt/unionfs/Media/Movies/` | Plex reads this for Movies.   |
 | `/data/TV/`     | `/mnt/unionfs/Media/TV/`    | Plex reads this for TV Shows. |
-| `/data/Musi/`   | `/mnt/unionfs/Media/Music/`     | Plex reads this for TV Shows. |
+| `/data/Music/`   | `/mnt/unionfs/Media/Music/`     | Plex reads this for TV Shows. |
 
 
 ### Sonarr
