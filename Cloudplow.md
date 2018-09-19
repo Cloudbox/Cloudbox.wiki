@@ -46,7 +46,7 @@ On top of uploading your media files to the cloud storage, Cloudplow also functi
 
 When Sonarr & Radarr upgrade your media files, they attempt delete the previous ones. When that data is still on the local server, it is deleted immediately, but when it has been moved to the cloud storage provider, for example Google Drive, it is unable to do so because the Google Drive mount is set as read-only (via Plexdrive). 
 
-Instead, UnionFS will create a whiteout file (a blank file in the format of `filename.ext_HIDDEN~`), at `/mnt/unionfs/.unionfs-fuse/` and that will make the file invisible to whatever tries to access it via the UnionFS mount (.e.g. `/mnt/unionfs/`) and, therefore, Sonarr & Radarr will consider the file deleted, however, the media file will still exist on the cloud. 
+Instead, UnionFS will create a whiteout file (a blank file in the format of `filename.ext_HIDDEN~`), at `/mnt/local/.unionfs-fuse/` and that will make the file invisible to whatever tries to access it via the UnionFS mount (.e.g. `/mnt/unionfs/`) and, therefore, Sonarr & Radarr will consider the file deleted, however, the media file will still exist on the cloud. 
 
 To resolve this, on the next upload task (i.e. when size threshold is reached on the next interval check), Cloudplow will scan for the whiteout file(s), remove the corresponding media file from the cloud storage, then remove the whiteout file (since it isn't needed anymore), and as a result, keep your content free of duplicates. 
 </details>
