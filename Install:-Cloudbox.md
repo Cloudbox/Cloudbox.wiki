@@ -32,7 +32,7 @@
 
 </details> 
 
-1. Reboot after install completes (this is important):
+4. Reboot after install completes (this is important):
 
     ```bash
     sudo reboot
