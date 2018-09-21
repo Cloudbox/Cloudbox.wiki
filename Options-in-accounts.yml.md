@@ -21,20 +21,16 @@
 
    - Note: CDN (i.e. proxy) will not be turned on, by default, but you may turn them on later (see [[here|Prerequisites: Cloudflare#post-setup]]).
 
-- `plex`: Plex Credentials. This parameter is optional. 
-
-  - This will be used to 1) claim the Plex server under your username, and 2) generate Plex Access tokens for apps such as Plex Autoscan, etc.
+- `plex`: Plex Credentials. This will be used to 1) claim the Plex server under your username, and 2) generate Plex Access tokens for apps such as Plex Autoscan, etc. This parameter is optional. 
 
   - `user` - Plex username or email address on the profile.
 
   - `pass` - Plex password.
 
-- `pushover`: Pushover credentials and settings. This parameter is optional. 
-
-  - This will be used to send out messages during certain tasks (e.g. backup). 
+- `pushover`: Pushover credentials and settings. This will be used to send out messages during certain tasks (e.g. backup). This parameter is optional. 
 
   - `app_token` - Token from the App that will be created for Cloudbox. 
 
   - `user_key` - User key for Pushover. 
 
-  - `priority` - Priority Level of pushover messages. Choices are: `-2`, `-1`, `0`, `1`, `2`. Default is blank (`0`).
+  - `priority` - Priority Level of pushover messages. Choices are: `-2`, `-1`, `0`, `1`, `2`. Default is blank (i.e. `0`).
