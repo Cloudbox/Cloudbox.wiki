@@ -1,5 +1,5 @@
 
-1. Go into the Cloudbox folder
+1. Go into the Cloudbox folder:
 
     ```bash
     cd ~/cloudbox
@@ -32,7 +32,7 @@
 
 </details> 
 
-4. Reboot after install completes (this is important):
+4. Reboot after install completes (this is especially important the first time):
 
     ```bash
     sudo reboot
