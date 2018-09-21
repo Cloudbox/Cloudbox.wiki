@@ -17,7 +17,7 @@
 
    - Note: CDN (i.e. proxy) will not be turned on, by default, but you may turn them on later (see [[here|Prerequisites: Cloudflare#post-setup]]).
 
-- `plex`: Plex Credentials. This will be used to 1) claim the Plex server under your username, and 2) generate Plex Access tokens for apps such as Plex Autoscan, etc. This parameter is optional. 
+- `plex`: Plex Credentials. This will be used to 1) claim the Plex server under your username, and 2) generate Plex Access Tokens for apps such as Plex Autoscan, etc. This parameter is optional. 
 
   - `user` - Plex username or email address on the profile.
 
