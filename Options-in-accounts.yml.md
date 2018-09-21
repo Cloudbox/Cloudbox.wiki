@@ -23,7 +23,7 @@
 
   - `pass` - Plex password.
 
-- `pushover`: Pushover credentials and settings. This will be used to send out messages during certain tasks (e.g. backup). This parameter is optional. 
+- `pushover`: Pushover settings. This will be used to send out messages during certain tasks (e.g. backup). This parameter is optional. 
 
   - `app_token` - Token from the App that will be created for Cloudbox. 
 
