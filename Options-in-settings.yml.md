@@ -27,7 +27,7 @@
 
 - `rclone`:
 
-  - `version`: Rclone version that is installed by Cloudbox. Choices are `latest` or version number (e.g. `1.42`). Default is `latest`.
+  - `version`: Rclone version that is installed by Cloudbox. Choices are `latest` (or `current`), `beta`, or a specific version number (e.g. `1.42`). Default is `latest`.
 
 - `backup`:
 
