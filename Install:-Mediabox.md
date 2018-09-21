@@ -30,6 +30,9 @@
 
       ![Plex Claim Token Shown](https://i.imgur.com/VNXiCDZ.png)
 
+   _Note: After install, if you do not see your Plex server after logging in, then Plex claim token was likely entered-in incorrectly. To fix this, see [[here|FAQ#if-you-are-unable-to-find-your-plex-server]]._
+
+
 </details> 
 
 4. Reboot after install completes (this is especially important the first time):
@@ -39,4 +42,3 @@
      ```
 
 
-_Note: If you do not see your Plex server after logging in, then Plex claim token was likely entered in incorrectly in Step 3. To fix this, see [[here|FAQ#if-you-are-unable-to-find-your-plex-server]]._
