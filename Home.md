@@ -142,7 +142,6 @@ _Last updated on Sep 12, 2018._
 - [[Resilio Sync|Extras: Resilio Sync]]
 - [[Plex Dupefinder|Extras: Plex Dupefinder]]
 - [[Heimdall|Extras: Heimdall]]
-- [[Lidarr|Extras: Lidarr]]
 - [[NZBHydra|Extras: NZBHydra]]
 
 #### Docs coming soon for ... ####
