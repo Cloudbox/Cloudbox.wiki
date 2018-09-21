@@ -1,8 +1,4 @@
 
-**Note:** Having `{{user}}` in the path tells Ansible to fill in the username automatically. You do not need to fill in your actual username.
-
----
-
 - `user`: User account for the server. If user account with this name does not already exist, it will be created during install. Default is `seed`. This parameter is required.
 
 - `passwd`: Password for the user account. This parameter is required.
