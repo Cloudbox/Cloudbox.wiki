@@ -11,7 +11,7 @@
    sudo ansible-playbook cloudbox.yml --tags cloudbox
    ```
 
-1. <details><summary>If you did not enter your Plex credentials in [[accounts.yml|Install: accounts.yml]]</summary>
+1. <details><summary>If you did not enter your Plex credentials in [[accounts.yml|Install: accounts.yml]].</summary>
 
 
    1. When asked for a Plex Claim Token (_not the same as a Plex login token - a Plex Claim Token starts with `CLAIM_`_), go to https://plex.tv/claim, login to your Plex account if required, copy the claim token, and paste it at the prompt. 
