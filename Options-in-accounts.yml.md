@@ -25,8 +25,8 @@
 
 - `pushover`: Pushover settings. This will be used to send out messages during certain tasks (e.g. backup). This parameter is optional. 
 
-  - `app_token` - Token from the App that will be created for Cloudbox. 
+  - `app_token` - Pushover Application API Token (create a new application for Cloudbox). 
 
-  - `user_key` - User key for Pushover. 
+  - `user_key` - Pushover User Key. 
 
-  - `priority` - Priority Level of pushover messages. Choices are: `-2`, `-1`, `0`, `1`, and `2`. Default is blank (i.e. `0`).
+  - `priority` - Priority level for messages. Choices are: `-2`, `-1`, `0`, `1`, and `2`. Default is blank (i.e. `0`).
