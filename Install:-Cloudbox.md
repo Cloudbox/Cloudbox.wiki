@@ -1,5 +1,5 @@
 
-1. Go into the Cloudbox folder
+1. Go into the Cloudbox folder:
 
     ```bash
     cd ~/cloudbox
