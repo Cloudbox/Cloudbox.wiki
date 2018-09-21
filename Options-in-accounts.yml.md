@@ -29,4 +29,4 @@
 
   - `user_key` - User key for Pushover. 
 
-  - `priority` - Priority Level of pushover messages. Choices are: `-2`, `-1`, `0`, `1`, `2`. Default is blank (i.e. `0`).
+  - `priority` - Priority Level of pushover messages. Choices are: `-2`, `-1`, `0`, `1`, and `2`. Default is blank (i.e. `0`).
