@@ -19,11 +19,11 @@ To update your entire Cloudbox, see [[Updating Cloudbox]].
 | Jackett                                           | Container restart     |
 | NZBHydra                                          | Container restart     |
 | PlexRequests                                      | Update within the app |
-| Ombi                                              | Update within the app |
+| Ombi                                              | Ansible tag |
 | Organizr                                          | Update within the app |
-| Portainer                                         | Cloudbox update tag   |
-| Cloudplow <sup name="a1">[\[1\]](#f1) </sup>      | Cloudbox update tag   |
-| Emby                                              | Cloudbox update tag   |
+| Portainer                                         | Ansible tag   |
+| Cloudplow <sup name="a1">[\[1\]](#f1) </sup>      | Ansible tag   |
+| Emby                                              | Ansible tag   |
 <br />
 
 
