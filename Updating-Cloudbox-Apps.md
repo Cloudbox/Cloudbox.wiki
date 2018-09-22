@@ -55,7 +55,7 @@ To update your entire Cloudbox, see [[Updating Cloudbox]].
 <br />
 
 
-## Ansible Tags to Update Apps
+## Ansible tags to update apps
 
 
 | Apps                        | Ansible Tags   |
