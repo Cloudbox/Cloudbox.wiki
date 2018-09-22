@@ -69,6 +69,7 @@ To update your entire Cloudbox, see [[Updating Cloudbox]].
 | Jackett                     | `jackett`      |
 | NZB Hydra                   | `nzbhydra`     |
 | Plex Requests - Meteor      | `plexrequests` |
+| Ombi                        | `ombi` |
 | Organizr                    | `organizr`     |
 | Portainer                   | `portainer`    |
 | Watchtower                  | `watchtower`   |
