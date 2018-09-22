@@ -11,14 +11,15 @@ To update your entire Cloudbox, see [[Updating Cloudbox]].
 |:------------------------------------------------- |:--------------------- |
 | Plex                                              | Container restart     |
 | PlexPy                                            | Update within the app |
-| Plex AutoScan  <sup name="a1">[\[1\]](#f1) </sup> | Cloudbox update tag   |
+| Plex AutoScan  <sup name="a1">[\[1\]](#f1) </sup> | Ansible tag   |
 | Sonarr                                            | Container restart     |
 | Radarr                                            | Container restart     |
 | NZBGet                                            | Container restart     |
-| ruTorrent                                         | Cloudbox update tag   |
+| ruTorrent                                         | Ansible tag   |
 | Jackett                                           | Container restart     |
 | NZBHydra                                          | Container restart     |
 | PlexRequests                                      | Update within the app |
+| Ombi                                              | Update within the app |
 | Organizr                                          | Update within the app |
 | Portainer                                         | Cloudbox update tag   |
 | Cloudplow <sup name="a1">[\[1\]](#f1) </sup>      | Cloudbox update tag   |
@@ -46,7 +47,7 @@ To update your entire Cloudbox, see [[Updating Cloudbox]].
 
    You can simply update within the app itself. Changes will persist after docker restarts.
 
-- **"Cloudbox update tag"**
+- **"Ansible tag"**
 
    See the next section on how to update Cloudbox apps via their Ansible tag.
 
