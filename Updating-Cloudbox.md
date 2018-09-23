@@ -16,13 +16,13 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
 1. Run Dependency Installer script.
 
    ```bash
-   curl -s https://cloudbox.rocks/dep.sh | sudo -H sh
+   curl -s https://cloudbox.works/dep.sh | sudo -H sh
    ```
 
 1. Pull the latest changes.
 
    ```bash
-   curl -s https://cloudbox.rocks/repo.sh | bash && cd ~/cloudbox
+   curl -s https://cloudbox.works/repo.sh | bash && cd ~/cloudbox
    ```
 
 1. Run the Cloudbox installer with your preferred [[tag|Basics:-Cloudbox-Install-Types]].
