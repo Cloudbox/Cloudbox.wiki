@@ -1,16 +1,15 @@
 
 ## 1. Install Dependencies
 
-
 ```bash
-curl -s https://cloudbox.rocks/dep.sh | sudo -H sh
+curl -s https://raw.githubusercontent.com/Cloudbox/cloudbox.github.io/master/dep.sh | sudo -H sh
 
 ```
 
   or
 
 ```bash
-wget -qO- https://cloudbox.rocks/dep.sh | sudo -H sh
+wget -qO- https://raw.githubusercontent.com/Cloudbox/cloudbox.github.io/master/dep.sh | sudo -H sh
 ```
 
 **Recommended Ansible Version: `2.5.8`** 
@@ -18,13 +17,12 @@ wget -qO- https://cloudbox.rocks/dep.sh | sudo -H sh
 ## 2. Download Cloudbox Repository
 
 ```bash
-curl -s https://cloudbox.rocks/repo.sh | bash && cd ~/cloudbox
+curl -s https://raw.githubusercontent.com/Cloudbox/cloudbox.github.io/master/repo.sh | bash && cd ~/cloudbox
 
 ```
 
   or
 
 ```bash
-wget -qO- https://cloudbox.rocks/repo.sh | bash && cd ~/cloudbox
+wget -qO- https://raw.githubusercontent.com/Cloudbox/cloudbox.github.io/master/repo.sh | bash && cd ~/cloudbox
 ```
-
