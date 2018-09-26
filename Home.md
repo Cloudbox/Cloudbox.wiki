@@ -165,7 +165,7 @@ _Last updated on Sep 12, 2018._
 - [[FAQ]]
 - [[Logs]]
 
-## Community ##
+## Links ##
 - [Website](https://cloudbox.works)
 - [Reddit](https://reddit.com/r/Cloudbox)
 - [Discord](https://discord.io/cloudbox)
