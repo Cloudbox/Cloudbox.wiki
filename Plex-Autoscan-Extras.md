@@ -41,7 +41,7 @@ To set this up:
     },
    ```
 
-1. Google Drive paths go under `SERVER_PATH_MAPPINGS` and should look like this (filled in by default):
+1. Google Drive paths go under `SERVER_PATH_MAPPINGS` and should look like this (pre-filled by default):
 
     ```json
      "SERVER_PATH_MAPPINGS": {
