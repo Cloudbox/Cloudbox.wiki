@@ -7,4 +7,4 @@ You can also find these on the Github Repo or in your Cloudbox project files.
 - [[NZBGet|Config: NZBGet]]
 - [[ruTorrent (old paths)|Config: ruTorrent (old paths)]]
 - [[ruTorrent (new paths)|Config: ruTorrent (new paths)]]
-
+- [[Plex Autoscan|Config: Plex Autoscan]]
