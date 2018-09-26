@@ -25,7 +25,7 @@ Default Paths:
    ```
    Media
    ├── Movies
-   └── Music
+   ├── Music
    └── TV
    ```
 
