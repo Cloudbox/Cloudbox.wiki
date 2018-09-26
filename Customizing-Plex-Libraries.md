@@ -92,6 +92,7 @@ Media
 │   ├── Foreign
 │   ├── Hollywood
 │   └── Kids
+├── Music
 └── TV
 
 ```
@@ -230,6 +231,7 @@ Media
 ├── Movies-Foreign
 ├── Movies-Hollywood
 ├── Movies-Kids
+├── Music
 └── TV
 
 ```
