@@ -172,6 +172,9 @@ _Note: For Mediabox / Feederbox setup, this will be done on the Mediabox._
               "/Movies/Kids/"
           ],
           "6": [
+              "/Music/"
+          ]
+          "7": [
               "/TV/"
           ]
        },
@@ -314,6 +317,9 @@ _Note: For Mediabox / Feederbox, this will be done on the Mediabox._
               "/Movies-Kids/"
           ],
           "6": [
+              "/Music/"
+          ],
+          "7": [
               "/TV/"
           ]
        },
