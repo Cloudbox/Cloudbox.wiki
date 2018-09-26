@@ -377,7 +377,7 @@ _Note: For Mediabox / Feederbox, this will be done on the Mediabox._
         },
         ```
 
-        Note: There may be paths such as `"My Drive/Media/Movies/"` filled in for [[Google Drive monitoring|Plex Autoscan Extras#google-drive-monitoring]]. You can either ignore them, if you are not planning on using this feature, or tweak them to match your Google Drive folder paths. See [[Plex Autoscan Extras|Plex Autoscan Extras#google-drive-monitoring]] for more info. 
+        Note: There may be paths such as `"My Drive/Media/Movies/"` filled in for [[Google Drive monitoring|Plex Autoscan Extras#google-drive-monitoring]]. if you are not planning on using this feature of Plex Autoscan, you can simply ignore them. However, if you do want to use it, then you will need to tweak the folers to match your Google Drive folder paths. See [[Plex Autoscan Extras|Plex Autoscan Extras#google-drive-monitoring]] for more info. 
 
 1. <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
 
