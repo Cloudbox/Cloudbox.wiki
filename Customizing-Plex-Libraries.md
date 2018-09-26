@@ -173,7 +173,7 @@ _Note: For Mediabox / Feederbox setup, this will be done on the Mediabox._
           ],
           "6": [
               "/Music/"
-          ]
+          ],
           "7": [
               "/TV/"
           ]
