@@ -336,23 +336,34 @@ _Note: For Mediabox / Feederbox, this will be done on the Mediabox._
         ```json
         "SERVER_PATH_MAPPINGS": {
           "/data/Movies-3D/": [
-            "/mnt/unionfs/Media/Movies-3D/"
+            "/mnt/unionfs/Media/Movies-3D/",
+            "My Drive/Media/Movies-3D/"
           ],
           "/data/Movies-4K/": [
-            "/mnt/unionfs/Media/Movies-4K/"
+            "/mnt/unionfs/Media/Movies-4K/",
+            "My Drive/Media/Movies-4K/"
           ],
           "/data/Movies-Foreign/": [
-            "/mnt/unionfs/Media/Movies-Foreign/"
+            "/mnt/unionfs/Media/Movies-Foreign/",
+            "My Drive/Media/Movies-Foreign/"
           ],
           "/data/Movies-Hollywood/": [
-            "/mnt/unionfs/Media/Movies-Hollywood/"
+            "/mnt/unionfs/Media/Movies-Hollywood/",
+            "My Drive/Media/Movies-Hollywood/"
           ],
           "/data/Movies-Kids/": [
-            "/mnt/unionfs/Media/Movies-Kids/"
+            "/mnt/unionfs/Media/Movies-Kids/",
+            "My Drive/Media/Movies-Kids/"
           ],
           "/data/TV/": [
             "/tv/",
             "/mnt/unionfs/Media/TV/"
+            "My Drive/Media/TV/"
+          ],
+          "/data/Music/": [
+            "/music/",
+            "/mnt/unionfs/Media/Music/",
+            "My Drive/Media/Music/"
           ]
         },
         ```
