@@ -50,15 +50,15 @@ To set this up:
          "/mnt/unionfs/Media/Movies/",
          "My Drive/Media/Movies/"
        ],
-       "/data/TV/": [
-         "/tv/",
-         "/mnt/unionfs/Media/TV/",
-         "My Drive/Media/TV/"
-       ],
        "/data/Music/": [
          "/music/",
          "/mnt/unionfs/Media/Music/",
          "My Drive/Media/Music/"
+       ],
+       "/data/TV/": [
+         "/tv/",
+         "/mnt/unionfs/Media/TV/",
+         "My Drive/Media/TV/"
        ]
     },
     ```
