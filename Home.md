@@ -170,6 +170,9 @@ _Last updated on Sep 12, 2018._
 - [Reddit](https://reddit.com/r/Cloudbox)
 - [Discord](https://discord.io/cloudbox)
 
+## Community Project
+- [Repo](https://github.com/Cloudbox/Community)
+- [Wiki](https://github.com/Cloudbox/Community/wiki)
 
 ## External Links ##
 - [How to enable iGPU for Hetzner.com servers](https://github.com/desimaniac/docs/blob/master/enable_igpu_on_hetzner.md) (to enable hardware accelerated transcoding in Plex/Emby)
