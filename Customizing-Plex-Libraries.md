@@ -256,7 +256,7 @@ _Note: Remember, folders are case sensitive in Google Drive and in Linux (e.g. `
 In our example, we will create the following folders: `/Media/Movies-3D`, `/Media/Movies-4K`, `/Media/Movies-Foreign`, `/Media/Movies-Hollywood`, and `/Media/Movies-Kids`.
 
 
-![](https://i.imgur.com/nM1bCxm.png)
+![](https://i.imgur.com/iuRepcO.png)
 
 ### 2. Add Libraries to Plex
 
