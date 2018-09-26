@@ -19,7 +19,7 @@ Media
 └── TV
 ```
 
-![](https://i.imgur.com/Q8cxZW4.png)
+![](https://i.imgur.com/kwnNjni.png)
 
 
 | Path  <pre>                 </pre>                 | Description  <pre>                                                                                              </pre>                                                                                                                                                          |
