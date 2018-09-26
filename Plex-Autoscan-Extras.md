@@ -40,6 +40,32 @@ To set this up:
       ]
     },
    ```
+
+1. Google Drive paths go under `SERVER_PATH_MAPPINGS` and should look like this (filled in by default):
+
+    ```json
+     "SERVER_PATH_MAPPINGS": {
+       "/data/Movies/": [
+         "/movies/",
+         "/mnt/unionfs/Media/Movies/",
+         "My Drive/Media/Movies/"
+       ],
+       "/data/TV/": [
+         "/tv/",
+         "/mnt/unionfs/Media/TV/",
+         "My Drive/Media/TV/"
+       ],
+       "/data/Music/": [
+         "/music/",
+         "/mnt/unionfs/Media/Music/",
+         "My Drive/Media/Music/"
+       ]
+    },
+    ```
+
+    Note: If you are using [[Scenario 2 Custom Library Setup|Customizing Plex Libraries#scenario-2]], you will need to tweak this section of the config.
+
+
 1. Save and Exit. 
 
 1. Next, you will need to authorize Google Drive. To do so, run the following command:
@@ -86,29 +112,6 @@ To set this up:
    2018-06-24 05:57:58,511 -     INFO -  AUTOSCAN [140007964366656]: Access tokens were successfully retrieved!
    ```
 
-1. Google Drive paths in `SERVER_PATH_MAPPINGS` will look like this:
-
-    ```json
-     "SERVER_PATH_MAPPINGS": {
-       "/data/Movies/": [
-         "/movies/",
-         "/mnt/unionfs/Media/Movies/",
-         "My Drive/Media/Movies/"
-       ],
-       "/data/TV/": [
-         "/tv/",
-         "/mnt/unionfs/Media/TV/",
-         "My Drive/Media/TV/"
-       ],
-       "/data/Music/": [
-         "/music/",
-         "/mnt/unionfs/Media/Music/",
-         "My Drive/Media/Music/"
-       ]
-    },
-    ```
-
-    Note: If you are using [[Scenario 2 Custom Library Setup|Customizing Plex Libraries#scenario-2]], you will need to tweak this section of the config.
 
 
 1. Plex Autoscan will now start monitoring Google Drive.
