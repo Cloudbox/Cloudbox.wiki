@@ -40,8 +40,9 @@ To set this up:
       ]
     },
    ```
+1. Save and Exit. 
 
-1. Next, you will need to authorize Google Drive.
+1. Next, you will need to authorize Google Drive. Run the following command:
 
    ```shell
    /opt/plex_autoscan/scan.py authorize
