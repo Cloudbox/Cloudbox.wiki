@@ -14,13 +14,32 @@ To set this up:
    /opt/plex_autoscan/config/config.json
    ```
 
-1. Enable the Google Drive monitoring and fill in your [[Google Drive API Client ID and Secret|Google-Drive-API-Client-ID-and-Client-Secret]].
+1. Under 'GDRIVE' section, enable Google Drive monitoring and fill in your [[Google Drive API Client ID and Secret|Google-Drive-API-Client-ID-and-Client-Secret]].
 
     ```json
     "CLIENT_ID": "yourclientid",
     "CLIENT_SECRET": "yourclientsecret",
     "ENABLED": true,
     ```
+
+1. So that the entire section now looks like this:
+
+   ```json
+   "GDRIVE":{
+      "CLIENT_ID":"abcdefgh",
+      "CLIENT_SECRET":"1234567",
+      "ENABLED":true,
+      "POLL_INTERVAL":60,
+      "SCAN_EXTENSIONS":[
+        "webm","mkv","flv","vob","ogv","ogg","drc","gif",
+        "gifv","mng","avi","mov","qt","wmv","yuv","rm",
+        "rmvb","asf","amv","mp4","m4p","m4v","mpg","mp2",
+        "mpeg","mpe","mpv","m2v","m4v","svi","3gp","3g2",
+        "mxf","roq","nsv","f4v","f4p","f4a","f4b","mp3",
+        "flac","ts"
+      ]
+    },
+   ```
 
 1. Next, you will need to authorize Google Drive.
 
