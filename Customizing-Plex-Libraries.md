@@ -172,10 +172,10 @@ _Note: For Mediabox / Feederbox setup, this will be done on the Mediabox._
               "/Movies/Kids/"
           ],
           "6": [
-              "/Music/"
+              "/TV/"
           ],
           "7": [
-              "/TV/"
+              "/Music/"
           ]
        },
        ```
@@ -317,10 +317,10 @@ _Note: For Mediabox / Feederbox, this will be done on the Mediabox._
               "/Movies-Kids/"
           ],
           "6": [
-              "/Music/"
+              "/TV/"
           ],
           "7": [
-              "/TV/"
+              "/Music/"
           ]
        },
        ```
@@ -364,15 +364,15 @@ _Note: For Mediabox / Feederbox, this will be done on the Mediabox._
             "/mnt/unionfs/Media/Movies-Kids/",
             "My Drive/Media/Movies-Kids/"
           ],
-          "/data/Music/": [
-            "/music/",
-            "/mnt/unionfs/Media/Music/",
-            "My Drive/Media/Music/"
-          ],
           "/data/TV/": [
             "/tv/",
             "/mnt/unionfs/Media/TV/"
             "My Drive/Media/TV/"
+          ],
+          "/data/Music/": [
+            "/music/",
+            "/mnt/unionfs/Media/Music/",
+            "My Drive/Media/Music/"
           ]
         },
         ```
