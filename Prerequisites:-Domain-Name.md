@@ -45,7 +45,7 @@ Namecheap > Domain List > Manage > Advanced DNS > Add New Record > A Record > `*
 
 **Notes:**
 
- - For DNS providers that do not allow wildcards.
+ - For DNS providers that do not allow wildcards (e.g. Freenom).
 
  - For [[Mediabox / Feederbox  install types|Basics: Cloudbox Install Types]].
 
