@@ -21,7 +21,7 @@ _Note: The following steps are for full "Cloudbox" installs and can be modified 
 
 1. Run the [[Cloudbox Installer|Install: Cloudbox]].
 
-1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Extras: Lidarr#plex-autoscan]].
+1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Install: Lidarr#plex-autoscan]].
 
 
 
@@ -68,7 +68,7 @@ _Note: The following steps are for full "Cloudbox" installs and can be modified 
 
 1. Run the [[Cloudbox Installer|Install: Cloudbox]].
 
-1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Extras: Lidarr#plex-autoscan]].
+1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Install: Lidarr#plex-autoscan]].
 
 
 
@@ -106,7 +106,7 @@ _Note: The following steps are for full "Cloudbox" installs and can be modified 
 
 1. Run the [[Cloudbox Installer|Install: Cloudbox]].
 
-1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Extras: Lidarr#plex-autoscan]].
+1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Install: Lidarr#plex-autoscan]].
 
 
 
