@@ -135,6 +135,8 @@ Steps below assume you are restoring to a new / wiped server.
 
 1. [[Install dependencies and download the Cloudbox project folder|Install: Dependencies]].
 
+1. [[Update the kernel|Install: Kernel]] (if required).
+
 1. Drop in the following files, into the `~/cloudbox` folder:
 
    - `ansible.cfg`
@@ -150,8 +152,6 @@ Steps below assume you are restoring to a new / wiped server.
    - `backup_exludes.txt` (if you had a custom one)
 
    _Note: These files were backed up separately from the backup tarball files._
-
-1. [[Update the kernel|Install: Kernel]] (if required).
 
 1. Run the restore command (in `~/cloudbox`).
 
