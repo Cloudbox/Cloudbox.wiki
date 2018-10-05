@@ -15,6 +15,7 @@ _If you would like to learn more about what Plex Autoscan does and all the optio
 
 ## 2. Obtain a Plex Access Token
 
+_You can skip this step if you entered in your Plex credentials in [[accounts.yml|Install: accounts.yml]] during setup._
  - See [[here|Plex Access Token]].
 
 ## 3. Add the Plex Access Token into Plex Autoscan
