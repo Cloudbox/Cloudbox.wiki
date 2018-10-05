@@ -15,7 +15,7 @@
 
 ### NEWS-SERVERS
 
-- Add your [[news servers|Prerequisites: Preferred Downloading Method#i-usenet]].
+- Add your [[news servers|Prerequisites: Usenet vs BitTorrent#i-usenet]].
 
 ### SECURITY
 
