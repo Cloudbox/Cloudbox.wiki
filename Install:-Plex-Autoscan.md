@@ -5,7 +5,7 @@ Plex Autoscan comes configured out of the box (as related to Cloudbox). However,
 _If you would like to learn more about what Plex Autoscan does and all the options available, visit https://github.com/l3uddz/plex_autoscan._
 
 
-## 1. Do a Manual Scan in Plex, Once
+## 1. Do a One-Time, Manual Scan in Plex
 
  - For Plex Autoscan to work, at least one item needs to exist in each library before new items can show up. 
 
