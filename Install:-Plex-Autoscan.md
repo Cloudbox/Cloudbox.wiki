@@ -2,7 +2,7 @@
 
 Plex Autoscan comes configured out of the box (as related to Cloudbox). However, there a few things that need to be set by you.
 
-If you would like to learn more about what Plex Autoscan does and all the options available, visit https://github.com/l3uddz/plex_autoscan.
+_If you would like to learn more about what Plex Autoscan does and all the options available, visit https://github.com/l3uddz/plex_autoscan._
 
 
 ## 1. Do a Manual Scan in Plex, Once
