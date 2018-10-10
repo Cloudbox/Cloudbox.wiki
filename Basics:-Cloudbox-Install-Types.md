@@ -17,7 +17,7 @@
 | [Organizr](https://github.com/causefx/Organizr) ([Docker](https://github.com/linuxserver/docker-organizr))      |             | ![Yes][yes] |             | ![Yes][yes] |
 | [Cloudplow](https://github.com/l3uddz/cloudplow)                                                                |             | ![Yes][yes] |             | ![Yes][yes] |
 | [NZBGet](https://nzbget.net) ([Docker](https://gitlab.com/hotio/suitarr))                                       |             | ![Yes][yes] |             | ![Yes][yes] |
-| [rTorrent](https://github.com/rakshasa/rtorrent/wiki) / [ruTorrent](https://github.com/Novik/ruTorrent)         |             | ![Yes][yes] |             | ![Yes][yes] |
+| [rTorrent](https://github.com/rakshasa/rtorrent/wiki) / [ruTorrent](https://github.com/Novik/ruTorrent) ([Docker](https://github.com/horjulf/docker-rutorrent-autodl))         |             | ![Yes][yes] |             | ![Yes][yes] |
 | [Jackett](https://github.com/Jackett/Jackett) ([Docker](https://gitlab.com/hotio/suitarr))                      |             | ![Yes][yes] |             | ![Yes][yes] |
 | [NZBHydra 2](https://github.com/theotherp/nzbhydra2) ([Docker](https://gitlab.com/hotio/suitarr))               |             | ![Yes][yes] |             | ![Yes][yes] |
 | [Sonarr](https://sonarr.tv) ([Docker](https://gitlab.com/hotio/suitarr))                                        |             | ![Yes][yes] |             | ![Yes][yes] |
