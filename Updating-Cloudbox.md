@@ -13,13 +13,13 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
 
 ### Update Cloudbox
 
-1. Run Dependency Installer script.
+1. Run [[dependency installer|Install: Dependencies#1-install-dependencies]] script.
 
    ```bash
    curl -s https://cloudbox.works/dep.sh | sudo -H sh
    ```
 
-1. Pull the latest changes.
+1. [[Pull|Install: Dependencies#2-download-cloudbox-repository]] the latest changes.
 
    ```bash
    curl -s https://cloudbox.works/repo.sh | bash >/dev/null && cd ~/cloudbox
