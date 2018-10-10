@@ -31,7 +31,7 @@ pushover:
    - For encrypted `accounts.yml`:
 
      ```bash
-     ansible-vault edit accounts.yml
+     EDITOR=nano ansible-vault edit accounts.yml
      ```
 
    - For plain text `accounts.yml`:
