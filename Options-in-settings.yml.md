@@ -7,11 +7,11 @@
 
     - `nzbs`: Path for Usenet app downloads (e.g. NZBGet). Default is `/mnt/local/downloads/nzbs`.
 
-       - Example: NZBGet would download into `/mnt/local/downloads/nzbs/nzbget/completed`, where as, SABnzbd would go to `/mnt/local/downloads/nzbs/sabnzbd/complete`
+       - With the default path, NZBGet would download into `/mnt/local/downloads/nzbs/nzbget/completed`, where as, SABnzbd would go to `/mnt/local/downloads/nzbs/sabnzbd/complete`
 
     - `torrents`: Path for BitTorrent app downloads. Default is `/mnt/local/downloads/torrents`.
 
-       - Example: ruTorrent would download into `/mnt/local/downloads/torrents/rutorrent/completed`.
+       - With the default path, ruTorrent would download into `/mnt/local/downloads/torrents/rutorrent/completed`.
 
 - `plex`:
 
