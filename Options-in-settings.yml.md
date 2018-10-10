@@ -9,7 +9,7 @@
 
        - Example: NZBGet would download into `/mnt/local/downloads/nzbs/nzbget/completed`, where as, SABnzbd would go to `/mnt/local/downloads/nzbs/sabnzbd/complete`
 
-    - `torrents`: Path for Torrent downloads. Default is `/mnt/local/downloads/torrents`.
+    - `torrents`: Path for BitTorrent app downloads. Default is `/mnt/local/downloads/torrents`.
 
        - Example: ruTorrent would download into `/mnt/local/downloads/torrents/rutorrent/completed`.
 
