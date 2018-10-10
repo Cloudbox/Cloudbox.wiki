@@ -11,7 +11,7 @@
 | [Nginx-Proxy](https://github.com/jwilder/nginx-proxy) ([Docker](https://hub.docker.com/r/jwilder/nginx-proxy/)) | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
 | [Plex](https://www.plex.tv) ([Docker](https://github.com/plexinc/pms-docker))                                   |             | ![Yes][yes] | ![Yes][yes] |             |
 | [Tautulli (PlexPy)](http://tautulli.com/) ([Docker](https://github.com/Tautulli/Tautulli-Docker))               |             | ![Yes][yes] | ![Yes][yes] |             |
-| [Ombi](https://ombi.io)                                                                                         |             | ![Yes][yes] | ![Yes][yes] |             |
+| [Ombi](https://ombi.io)  ([Docker](https://github.com/linuxserver/docker-ombi))                                                                                        |             | ![Yes][yes] | ![Yes][yes] |             |
 | [Plex Autoscan](https://github.com/l3uddz/plex_autoscan)                                                        |             | ![Yes][yes] | ![Yes][yes] |             |
 | [Portainer](https://portainer.io) ([Docker](https://hub.docker.com/r/portainer/portainer/))                     |             | ![Yes][yes] |             | ![Yes][yes] |
 | [Organizr](https://github.com/causefx/Organizr) ([Docker](https://github.com/linuxserver/docker-organizr))      |             | ![Yes][yes] |             | ![Yes][yes] |
