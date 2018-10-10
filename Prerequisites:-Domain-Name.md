@@ -1,4 +1,4 @@
-Cloudbox apps are accessed via https://appname._yourdomain.com_ (see [[Basics: Accessing Cloudbox Apps]]). The steps below will help you set up a domain and DNS settings for use with Cloudbox.
+You will need a domain name as Cloudbox apps are only accessed via https://appname._yourdomain.com_ (see [[Basics: Accessing Cloudbox Apps]]). The steps below will help you set up a domain and DNS settings for use with Cloudbox.
 
 # 1. Domain Provider
 
