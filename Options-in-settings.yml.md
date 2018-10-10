@@ -3,13 +3,17 @@
 
 ---
 
-- `nzbget`
+- `downloads`
 
-    - `downloads`: Path for NZBGet downloads. Default is `/mnt/local/downloads/nzbget`.
+    - `nzbs`: Path for Usenet app downloads (e.g. NZBGet). Default is `/mnt/local/downloads/nzbs`.
+
+       - Example: NZBGet would download into `/mnt/local/downloads/nzbs/nzbget/completed`, where as, SABnzbd would go to `/mnt/local/downloads/nzbs/sabnzbd/complete`
 
 - `rutorrent`:
 
-    - `downloads`: Path for ruTorrent downloads. Default is `/mnt/local/downloads/rutorrent`.
+    - `torrents`: Path for Torrent downloads. Default is `/mnt/local/downloads/torrents`.
+
+       - Example: ruTorrent would download into `/mnt/local/downloads/torrents/rutorrent/completed`.
 
 - `plex`:
 
@@ -66,3 +70,16 @@
   - `pushover_app_token`: Pushover App Token. Enables notifications to be sent when a backup task starts and finishes (requires both the `pushover_app_token` and the `pushover_user_key`). Default is blank.
 
   - `pushover_user_key`: Pushover User Key. Enables notifications to be sent when a backup task starts and finishes (requires both the `pushover_app_token` and the `pushover_user_key`). Default is blank.
+
+
+---
+
+The following settings are deprecated, new users will leave them blank (but not completely remove them):
+
+- `nzbget`
+
+    - `downloads`: Path for NZBGet downloads.
+
+- `rutorrent`:
+
+    - `downloads`: Path for ruTorrent downloads. 
