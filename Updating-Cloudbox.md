@@ -22,7 +22,7 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
 1. Pull the latest changes.
 
    ```bash
-   curl -s https://cloudbox.works/repo.sh | bash && cd ~/cloudbox
+   curl -s https://cloudbox.works/repo.sh | bash >/dev/null && cd ~/cloudbox
    ```
 
 1. Run the Cloudbox installer with your preferred [[tag|Basics:-Cloudbox-Install-Types]].
