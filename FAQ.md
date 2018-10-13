@@ -1028,42 +1028,39 @@ Cloudbox uses Sonarr's develop branch and Radarr's nightly branch during install
 
 ## Change ruTorrent password after installation
 
+1. Stop the container: 
 
-- To change the password for the current ruTorrent container:
+   ```
+   docker stop rutorrent
+   ```
 
-  * Stop the container: 
+1. Go into the folder where ruTorrent .htpasswd resides: 
 
-    ```
-    docker stop rutorrent
-    ```
+   ```
+   cd /opt/rutorrent/nginx
+   ```
 
-  * Go into the folder where ruTorrent .htpasswd resides: 
-
-    ```
-    cd /opt/rutorrent/nginx
-    ```
-
-  * Rename the old .htpasswd: 
+1. Rename the old .htpasswd: 
    
-    ```
-    mv .htpasswd .htpasswd.bak
-    ```
+   ```
+   mv .htpasswd .htpasswd.bak
+   ```
 
-  * Generate a new .htpasswd (where `USER` is your preferred username): 
+1. Generate a new .htpasswd (where `USER` is your preferred username): 
 
-    ```
-    htpasswd -c .htpasswd USER
-    ```
+   ```
+   htpasswd -c .htpasswd USER
+   ```
 
-  * Verify that `/opt/rutorrent/nginx/nginx.conf` has `auth_basic "Restricted Content";` and `auth_basic_user_file /config/nginx/.htpasswd;` inside all location references. See image below.
+1. Verify that `/opt/rutorrent/nginx/nginx.conf` has `auth_basic "Restricted Content";` and `auth_basic_user_file /config/nginx/.htpasswd;` inside all location references. See image below.
 
-    ![  ](https://i.imgur.com/VyyijSP.png)
+   ![  ](https://i.imgur.com/VyyijSP.png)
 
-  * Start the container: 
+1. Start the container: 
 
-    ```
-    docker start rutorrent
-    ```
+   ```
+   docker start rutorrent
+   ```
 
 
 ## Change ruTorrent download path after installation
