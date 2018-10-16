@@ -67,11 +67,11 @@ Example:
 http://plex.domain.com:3468/aiG7Uwie9iodTTlaisahcieNaeVonu6I
 ```
 
-_Note 1: The url will not use _plex.domain.com_ if the IP address it points to does not match the server's IP address (e.g. Cloudflare CDN enabled)._
+_Note 1: The url will not use _plex.domain.com_ if the IP address it points to does not match the server's IP address (e.g. Cloudflare CDN enabled)._ 
 
+_Note 2: If the url is _plex.domain.com_, but you decide to enable Cloudflare proxy for the `plex` subdomain later, you will need to get generate another Plex Autoscan URL and enter that into Sonarr/Radarr/Lidarr._ As the request will need to go to you server's actual IP and not a Cloudflare one.
 
-
-_Note 2: For Mediabox/Feederbox setups, do this on the Mediabox. Also make sure that the port is open in the Mediabox's firewall and/or router._
+_Note 3: For Mediabox/Feederbox setups, do this on the Mediabox. Also make sure that the port is open in the Mediabox's firewall and/or router._
 
 
 
