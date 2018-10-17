@@ -166,4 +166,4 @@ Steps below assume you are restoring to a new / wiped server.
 
 1. Install any extra containers you had previously.
 
-
+1. All application data will be restored, just as it was before the backup was made. 
