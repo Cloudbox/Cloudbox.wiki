@@ -29,74 +29,63 @@ If you already have an Rclone remote pointed to Google Drive with the remote nam
 
 1. Create a [[Google Drive API Client ID and Client Secret]] for Rclone.
 
-1. `Client ID`:
+1. For "Google Application Client ID", use the Client ID you got from Step #5. 
 
-   `Client ID` from Step 5.
+   ![](https://i.imgur.com/59dHZqb.png)
 
-1. `Client Secret`:
+1. For "Google Application Client Secret", use the Client Secret you got from Step #5.
 
-   `Client Secret` from Step 5.
+   ![](https://i.imgur.com/SqSsa8z.png)
 
-1. (New for Rclone 1.40) `Scope that rclone should use when requesting access from drive:`
+1. For the "Scope that rclone should use when requesting access from drive", type in `drive`, or the corresponding number (i.e. `1`), to select "Full access all files, excluding Application Data Folder", and press enter. 
 
-   ```
-   drive
-   ```
-   (Full access all files, excluding Application Data Folder)
+   ![](https://i.imgur.com/P6o3cNz.png)
 
-   _Note: You can also type in the number for the option._
+1. For "ID of the root folder", leave blank and press enter. 
 
-1. (New for Rclone 1.40) `ID of the root folder`:
+   ![](https://i.imgur.com/Bdsb6BM.png)
 
-   Leave blank and press `enter`.
+1. For "Service Account Credentials JSON file path", leave blank and press `enter`.
 
-1. (New for Rclone 1.40) `Service Account Credentials JSON file path:`
+   ![](https://i.imgur.com/eaXumNJ.png)
 
-   Leave blank and press `enter`.
+1. For "Edit advanced config", type `n` and press enter.
 
-1. `Use auto config?`
+   ![](https://i.imgur.com/kxH6x1N.png)
 
-   ```
-   n
-   ```
+1. For "Use auto config?", type `n` for "...remote or headless machine" and press enter.
 
-   (you are working on a remote or headless machine)
+   ![](https://i.imgur.com/EbYDWTT.png)
 
-1. `If your browser doesn't open automatically go to the following link:`
+1. In the next section, copy the link shown, and open it in your host PC's browser. If asked, login with your Google account and click "Allow".
 
-   - Copy the link the screen shows and paste it in your browser on the host computer.
+   ![](https://i.imgur.com/oL0DQPv.png)
 
-   - If asked, login with your Google account and click `Allow`.
+   ![](https://i.imgur.com/fTrfnTD.png)
 
-      - _Note: You must use the same Google account as the Google Drive one you intend to use (see [[Prerequisites|Prerequisites: Cloud Storage]])._
+   ![](https://i.imgur.com/SCYqFgL.png)
 
-   - Copy the `verification code`.
+    _Note: You must use the same Google account as the Google Drive one you intend to use (see [[Prerequisites|Prerequisites: Cloud Storage]])._
 
 
-1. `Enter verification code>`
+1. After clicking, you will be given a "verification code". Copy this and paste it on the command prompt. 
 
-   Paste the `verification code` from above.
+   ![](https://i.imgur.com/waUb6qz.png)
 
-1. `Configure this as a team drive?`
+   ![](https://i.imgur.com/97cQOOv.png)
 
-   ```
-   n
-   ```
-   (no)
 
-1. Confirm Remote is OK:
+1. For "Configure this as a team drive?", type `n` and press enter.
 
-   ```
-   y
-   ```
-   (Yes this is OK)
+   ![](https://i.imgur.com/b7dfkIC.png)
 
-1. `Rclone Config Menu:`
+1. To confirm that the remote details look OK, type `y` and press enter.
 
-   ```
-   q
-   ```
-   (Quit config)
+   ![](https://i.imgur.com/igpNDKb.png)
+
+1. To exit, type `q` and press enter.
+
+   ![](https://i.imgur.com/h9lbQDn.png)
 
 
 
