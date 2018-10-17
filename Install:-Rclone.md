@@ -113,16 +113,20 @@ If you already have an Rclone remote pointed to Google Drive with the remote nam
 
 ## Rclone already setup with Google Drive
 
-Make sure your remote is named `google` or to whatever you specified in the [[settings|Install: Settings]].
+Rename the Google Drive remote to `google` (if it isn't already):
 
-1. Find your Rclone configuration file.
+1. Find and edit your Rclone configuration file.
 
    ```
-   rclone config file
+   nano $(rclone config file | tail -n 1)
    ```
+1. Rename the Google Drive drive remote (name between the brackets) to `google`.
 
-1. Edit your Rclone configuration file (e.g. `nano /path/to/rclone.conf`)
+1. Save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
 
-1. Rename the Google Drive drive remote to `google`.
 
-1. Copy this file into `~/.config/rclone/`.
+1. Copy the config file to `~/.config/rclone/rclone.conf` (if it isn't there already):
+
+   ```
+   cp -n $(rclone config file | tail -n 1) ~/.config/rclone/rclone.conf2
+   ```
