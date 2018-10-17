@@ -72,8 +72,13 @@ See [[Config: Cloudplow]]
 
 Note: Config changes require a restart: `sudo systemctl restart cloudplow`.
 
+## Editing
 
+Edit in your favorite code editor  (with json highlighting) or even a unix editor like nano. 
 
+```
+nano /opt/cloudplow/config.json
+```
 
 ## Modify Upload Threshold and Interval
 
