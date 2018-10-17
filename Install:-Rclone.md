@@ -15,15 +15,15 @@ If you already have an Rclone remote pointed to Google Drive with the remote nam
    rclone config
    ```
 
-1. Type `n` for "New remote" and press enter. 
+1. Type `n` for "New remote" and press <kbd class="platform-all">Enter</kbd>. 
 
    ![](https://i.imgur.com/vYZn9Sb.png)
 
-1. For "name", type in `google` and press enter.
+1. For "name", type in `google` and press <kbd class="platform-all">Enter</kbd>.
 
    ![](https://i.imgur.com/7N97EGa.png)
 
-1. For "Type of storage", type in `drive`, or the corresponding number, and press enter.
+1. For "Type of storage", type in `drive`, or the corresponding number, and press <kbd class="platform-all">Enter</kbd>.
 
    ![](https://i.imgur.com/CPuWt5u.png)
 
@@ -37,15 +37,15 @@ If you already have an Rclone remote pointed to Google Drive with the remote nam
 
    ![](https://i.imgur.com/SqSsa8z.png)
 
-1. For the "Scope that rclone should use when requesting access from drive", type in `drive`, or the corresponding number (i.e. `1`), to select "Full access all files, excluding Application Data Folder", and press enter. 
+1. For the "Scope that rclone should use when requesting access from drive", type in `drive`, or the corresponding number (i.e. `1`), to select "Full access all files, excluding Application Data Folder", and press <kbd class="platform-all">Enter</kbd>. 
 
    ![](https://i.imgur.com/P6o3cNz.png)
 
-1. For "ID of the root folder", leave blank and press enter. 
+1. For "ID of the root folder", leave blank and press <kbd class="platform-all">Enter</kbd>. 
 
    ![](https://i.imgur.com/Bdsb6BM.png)
 
-1. For "Service Account Credentials JSON file path", leave blank and press `enter`.
+1. For "Service Account Credentials JSON file path", leave blank and press <kbd class="platform-all">Enter</kbd>.
 
    ![](https://i.imgur.com/eaXumNJ.png)
 
@@ -53,33 +53,36 @@ If you already have an Rclone remote pointed to Google Drive with the remote nam
 
    ![](https://i.imgur.com/kxH6x1N.png)
 
-1. For "Use auto config?", type `n` for "...remote or headless machine" and press enter.
+1. For "Use auto config?", type `n` for "...remote or headless machine" and press <kbd class="platform-all">Enter</kbd>.
 
    ![](https://i.imgur.com/EbYDWTT.png)
 
-1. In the next section, copy the link shown, and open it in your host PC's browser. If asked, login with your Google account and click "Allow".
+1. In the next section, copy the link shown, and open it in your host PC's browser. 
 
    ![](https://i.imgur.com/oL0DQPv.png)
 
+1. If asked to login, use the Google Drive account you want to store your data in (see [[Prerequisites|Prerequisites: Cloud Storage]]). 
+
    ![](https://i.imgur.com/fTrfnTD.png)
+
+1. Give access by clicking "Allow".
 
    ![](https://i.imgur.com/SCYqFgL.png)
 
-    _Note: You must use the same Google account as the Google Drive one you intend to use (see [[Prerequisites|Prerequisites: Cloud Storage]])._
-
-
-1. After clicking, you will be given a "verification code". Copy this and paste it on the command prompt. 
+1. You will now be given a "verification code". Copy it. 
 
    ![](https://i.imgur.com/waUb6qz.png)
+
+1. Paste the "verification code" at the command prompt.
 
    ![](https://i.imgur.com/97cQOOv.png)
 
 
-1. For "Configure this as a team drive?", type `n` and press enter.
+1. For "Configure this as a team drive?", type `n` and press <kbd class="platform-all">Enter</kbd>.
 
    ![](https://i.imgur.com/b7dfkIC.png)
 
-1. To confirm that the remote details look OK, type `y` and press enter.
+1. To confirm that the remote details look OK, type `y` and press <kbd class="platform-all">Enter</kbd>.
 
    ![](https://i.imgur.com/igpNDKb.png)
 
