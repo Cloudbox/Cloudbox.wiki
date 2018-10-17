@@ -120,8 +120,16 @@ If Rclone is already setup with Google Drive, you will need to rename the Google
    ```
 1. Rename the Google Drive drive remote (name between the brackets) to `google`.
 
-1. Save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
+1. It will now look like this:
 
+   ```
+   [google]
+   type = drive
+   client_id = 1234567890123-mjffsmxvendscftuvnyngkhegapovgnv.apps.googleusercontent.com
+   client_secret = klflzftkrwuwuedesxzewsfz
+   token = {"access_token":"ya30.gelftvrymioiilvdtfegfvhfgallrhocewjckdnnvmxdjpjzbdhkmgulvqhgbafkdtpottzthhnyzysxwlpf-38ikRIxZvimyoxyKdse$
+   ```
+1. Save the file and exit: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
 
 1. Copy the config file to `~/.config/rclone/rclone.conf` (if it isn't there already):
 
