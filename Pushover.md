@@ -152,6 +152,8 @@ To setup notifications, follow the steps below:
 
 Pushover can send notifications whenever an event occurs in Plex Requests (e.g. media is requested by someone).
 
+- Create a Pushover application for "Plex Requests" (see Step 5 [[here|Pushover#pushover-setup]]).
+
 - [Plex Requests](Plex-Requests#1-accessing-plex-requests) -> Admin -> Notifications -> check "Enable Pushover notifications" and type in your Pushover User Key and the Application Token (you can click the "Test Pushover" to check if it's working ok) -> Click "Update Settings".
 
 
@@ -159,7 +161,7 @@ Pushover can send notifications whenever an event occurs in Plex Requests (e.g. 
 
 Pushover can send you notifications whenever an event occurs with Plex (e.g. someone starts watching something,  new media is added, etc)
 
-1. Create a Pushover application for "Cloudbox Backup" (see Step 5 [[here|Pushover#pushover-setup]]).
+1. Create a Pushover application for "PlexPy" (see Step 5 [[here|Pushover#pushover-setup]]).
 
 1. Enable notifications: [[PlexPy|Install: PlexPy (Tautulli)#1-accessing-plexpy]] -> Settings -> Notification Agents -> Click the gray "bell" icon next to "Pushover" -> and select when you want to be alerted -> Click "close". The "bell" icon will turn yellow. 
 
