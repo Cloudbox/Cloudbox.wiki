@@ -28,8 +28,6 @@ If you already have an Rclone remote pointed to Google Drive with the remote nam
    google
    ```
 
-    _Note: This is the same is specified under Rclone Renote under [[settings.yml|Install: Settings]] (default is `google` in lowercase)._
-
 1. `Type of storage to configure:`
 
    ```
