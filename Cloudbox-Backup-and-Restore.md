@@ -151,7 +151,9 @@ Steps below assume you are restoring to a new / wiped server.
 
    - `backup_exludes.txt` (if you had a custom one)
 
-   _Note: These files were backed up separately from the backup tarball files._
+   _Note 1: These files were backed up separately from the backup tarball files._
+
+   _Note 2: During the restore process, the `rclone.conf` file will be moved to `~/.config/rclone/rclone.conf`._
 
 1. Run the restore command (in `~/cloudbox`).
 
@@ -159,7 +161,6 @@ Steps below assume you are restoring to a new / wiped server.
    sudo ansible-playbook cloudbox.yml --tags restore
    ```
 
-   _Note: During restore the `rclone.conf` file will be moved out of `~/cloudbox` and into `~/.config/rclone/rclone.conf`._
 
 1. Install [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]].
 
