@@ -25,7 +25,7 @@ If you already have an Rclone remote pointed to Google Drive with the remote nam
 
 1. For "Type of storage", type in `drive`, or the corresponding number, and press enter.
 
-   ![](https://i.imgur.com/ykmdjKb.png)
+   ![](https://i.imgur.com/CPuWt5u.png)
 
 1. Create a [[Google Drive API Client ID and Client Secret]] for Rclone.
 
