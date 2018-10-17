@@ -128,5 +128,5 @@ Rename the Google Drive remote to `google` (if it isn't already):
 1. Copy the config file to `~/.config/rclone/rclone.conf` (if it isn't there already):
 
    ```
-   cp -n $(rclone config file | tail -n 1) ~/.config/rclone/rclone.conf2
+   cp -n $(rclone config file | tail -n 1) ~/.config/rclone/rclone.conf
    ```
