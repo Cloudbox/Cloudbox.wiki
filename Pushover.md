@@ -85,13 +85,15 @@ Listed below are the things you'll need from Pushover's site.
 
 To have Pushover send you alerts every time a Cloudbox backup task starts and finishes, follow to steps below.
 
+1. Create a Pushover application for "Cloudbox Backup" (see Step 5 [[here|Pushover#pushover-setup]]).
+
 1. Edit the settings.yml file.
 
    ```bash
      nano ~/cloudbox/settings.yml
    ```
 
-1. Type in your Pushover User Key and the Application Token under "backup" (without quotes).
+1. Type in your Pushover User Key and the Application Token (from Step #1) under "backup" (without quotes).
 
    ```yaml
      backup:
@@ -120,13 +122,15 @@ Cloudplow can send notifications when it:
 
 To setup notifications, follow the steps below:
 
+1. Create a Pushover application for "Cloudplow" (see Step 5 [[here|Pushover#pushover-setup]]).
+
 1. Edit the Cloudplow config.json file:
 
     ```
     nano /opt/cloudplow/config.json
     ```
 
-1. Type in your Pushover User Key and the Application Token within the quotes ("").
+1. Type in your Pushover User Key and the Application Token (from Step #1) within the quotes ("").
 
    ```json
     "notifications": {
@@ -154,6 +158,8 @@ Pushover can send notifications whenever an event occurs in Plex Requests (e.g. 
 ## PlexPy
 
 Pushover can send you notifications whenever an event occurs with Plex (e.g. someone starts watching something,  new media is added, etc)
+
+1. Create a Pushover application for "Cloudbox Backup" (see Step 5 [[here|Pushover#pushover-setup]]).
 
 1. Enable notifications: [[PlexPy|Install: PlexPy (Tautulli)#1-accessing-plexpy]] -> Settings -> Notification Agents -> Click the gray "bell" icon next to "Pushover" -> and select when you want to be alerted -> Click "close". The "bell" icon will turn yellow. 
 
