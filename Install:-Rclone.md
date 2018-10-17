@@ -9,32 +9,23 @@ If you already have an Rclone remote pointed to Google Drive with the remote nam
 
 ## New Rclone Setup
 
-1. Run the command:
+1. Run the following command:
 
    ```
    rclone config
    ```
 
-1. `Rclone Config Menu:`
+1. Type `n` for "New remote" and press enter. 
 
-   ```
-   n
-   ```
-   (add a new remote).
+   ![](https://i.imgur.com/vYZn9Sb.png)
 
-1. `Remote Name:`
+1. For "name", type in `google` and press enter.
 
-   ```
-   google
-   ```
+   ![](https://i.imgur.com/7N97EGa.png)
 
-1. `Type of storage to configure:`
+1. For "Type of storage", type in `drive`, or the corresponding number, and press enter.
 
-   ```
-   drive
-   ```
-
-   _Note: You can also type in the number for Google Drive._
+   ![](https://i.imgur.com/ykmdjKb.png)
 
 1. Create a [[Google Drive API Client ID and Client Secret]] for Rclone.
 
