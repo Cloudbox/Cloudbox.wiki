@@ -87,6 +87,9 @@ To have Pushover send you alerts every time a Cloudbox backup task starts and fi
 
 1. Create a Pushover application for "Cloudbox Backup" (see Step 5 [[here|Pushover#pushover-setup]]).
 
+   _Tip: If you have a Mediabox/Feederbox setup, you can create 2 different applications within Pushover specify "Mediabox Backup" and "Feederbox Backup" as their names._
+ 
+
 1. Edit the settings.yml file.
 
    ```bash
@@ -105,7 +108,6 @@ To have Pushover send you alerts every time a Cloudbox backup task starts and fi
 1. <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
 
 
-Tip: If you have a Mediabox/Feederbox setup, you can create 2 different applications within Pushover specify "Mediabox Backup" and "Feederbox Backup" as their names.
 
 ## Cloudplow
 
