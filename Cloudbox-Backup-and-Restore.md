@@ -159,6 +159,8 @@ Steps below assume you are restoring to a new / wiped server.
    sudo ansible-playbook cloudbox.yml --tags restore
    ```
 
+   _Note: During restore the `rclone.conf` file will be moved out of `~/cloudbox` and into `~/.config/rclone/rclone.conf`._
+
 1. Install [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]].
 
 1. Install any extra containers you had previously.
