@@ -1,18 +1,45 @@
 
-<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:1 -->
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:1 -->
 
-1. [URL](#1-url)
-2. [Initial Setup](#2-initial-setup)
-3. [Settings](#3-settings)
+1. [Intro](#1-intro)
+2. [URL](#2-url)
+3. [Initial Setup](#3-initial-setup)
+	1. [Domain](#i-domain)
+	2. [Install](#ii-install)
+4. [Setup Wizard](#4-setup-wizard)
+5. [Settings](#5-settings)
 
 <!-- /TOC -->
----
-## 1. URL
+
+## 1. Intro
+[Plex Requests](http://plexrequests.8bits.ca/) is a simple automated way for users to request new content for Plex. 
+
+![](https://i.imgur.com/mZELL2M.png)
+
+![](https://i.imgur.com/XXAHC8k.png)
+
+## 2. URL
 
 - To access Plex Requests, visit https://plexrequests._yourdomain_.com
 
+## 3. Initial Setup
 
-## 2. Initial Setup
+### i. Domain
+
+- See [[Adding a Subdomain|Adding a Subdomain]] on how to add the subdomain `plexrequests` to your DNS provider.
+
+- _Note: You can skip this step if you are using [[Cloudflare|Prerequisites: Cloudflare]] with Cloudbox._
+
+### ii. Install
+
+  - Run the following commands:
+
+    ```bash
+    cd ~/cloudbox/
+    sudo ansible-playbook cloudbox.yml --tags plexrequests  
+    ```
+
+## 4. Setup Wizard
 
 1. First time you go to the Plex Requests page, you will be presented with the "Welcome to Plex Requests" screen. Click the orange-colored `admin page` link to be taken to the "Admin" page, then click the `Close` button.
 
@@ -26,7 +53,7 @@
 
     ![](https://i.imgur.com/2axV0sW.png)
 
-## 3. Settings
+## 5. Settings
 
 1. You will now be taken to the "General" settings page. You may select whatever options you like here. Click `Update Settings` to save changes.
 
