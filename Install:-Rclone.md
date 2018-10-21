@@ -29,11 +29,11 @@ If you already have an Rclone remote pointed to Google Drive with the remote nam
 
 1. Create a [[Google Drive API Client ID and Client Secret]] for Rclone.
 
-1. For "Google Application Client ID", use the Client ID you got from Step #5. 
+1. For "Google Application Client ID", paste the Client ID from Step #5, and press <kbd class="platform-all">Enter</kbd>.
 
    ![](https://i.imgur.com/59dHZqb.png)
 
-1. For "Google Application Client Secret", use the Client Secret you got from Step #5.
+1. For "Google Application Client Secret", paste the Client Secret from Step #5, and press <kbd class="platform-all">Enter</kbd>.
 
    ![](https://i.imgur.com/SqSsa8z.png)
 
