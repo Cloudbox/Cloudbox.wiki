@@ -273,7 +273,12 @@
 
 ## iv. Indexers
 
-After adding in your favorite [[indexers|Prerequisites: Preferred Downloading Method]], you may add the following ...
+1. Go to "Settings" -> "Indexers".
+
+1. Set "Advanced Settings": `Shown`
+
+1. Add in your your favorite [[indexers|Prerequisites: Usenet vs BitTorrent]].
+
 
 ### NZBHydra2
 
