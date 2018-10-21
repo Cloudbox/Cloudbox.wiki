@@ -18,6 +18,8 @@
 
 -Wikipedia
 
+![](https://camo.githubusercontent.com/745c768935c59dcf6430437cf2fd000144bc4fd8/68747470733a2f2f692e696d6775722e636f6d2f74356c725650342e706e67)
+
 ## 2. URL
 
  - To access Resilio, visit http://resilio._yourdomain.com_
