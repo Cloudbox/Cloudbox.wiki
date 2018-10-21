@@ -20,7 +20,7 @@
 
 [Nextcloud](https://nextcloud.com) is a free, open-source, self-hosted file sharing solution, that functions similarly to Dropbox.
 
-![](https://i.imgur.com/TGUgyBE.png)
+![](https://i.imgur.com/aIHp22i.png)
 
 ## 2. URL
 
