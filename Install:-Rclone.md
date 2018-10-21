@@ -49,7 +49,7 @@ If you already have an Rclone remote pointed to Google Drive with the remote nam
 
    ![](https://i.imgur.com/eaXumNJ.png)
 
-1. For "Edit advanced config", type `n` and press enter.
+1. For "Edit advanced config", type `n` and press <kbd class="platform-all">Enter</kbd>.
 
    ![](https://i.imgur.com/kxH6x1N.png)
 
