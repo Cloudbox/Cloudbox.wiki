@@ -142,8 +142,8 @@
 - [[Resilio Sync|Extras: Resilio Sync]]
 - [[Plex Dupefinder|Extras: Plex Dupefinder]]
 - [[Heimdall|Extras: Heimdall]]
-- [[NZBHydra|Extras: NZBHydra]]
-
+- [[NZBHydra v1|Extras: NZBHydra]]
+- [[Plex Requests|Extras: Plex Requests]]
 
 #### Docs coming soon for ... ####
 - Ombi
