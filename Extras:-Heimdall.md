@@ -56,7 +56,7 @@ Run the following commands:
 
 ### iii. Login
 
-Login settings are preset out of the box (`user` / `passwd` as set in [[settings.yml|Install: Settings]]).
+Login settings are preset out of the box (`user` / `passwd` as set in [[accounts.yml|Install: Settings]]).
 
 ## 4. Customizing
 
