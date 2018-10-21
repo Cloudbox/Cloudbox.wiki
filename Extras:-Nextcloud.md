@@ -1,18 +1,37 @@
+
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:1 -->
+
+1. [Intro](#1-intro)
+2. [URL](#2-url)
+3. [Initial Setup](#3-initial-setup)
+	1. [Domain](#i-domain)
+	2. [Install](#ii-install)
+	3. [Login](#iii-login)
+4. [Customizing](#4-customizing)
+	1. [Adding Items](#i-adding-items)
+	2. [Organizing](#ii-organizing)
+	3. [Tags](#iii-tags)
+	4. [Settings](#iv-settings)
+5. [Supported Applications](#5-supported-applications)
+
+<!-- /TOC -->
+
+## 1. Intro
 Nextcloud is a free, open-source, self-hosted file sharing solution, that functions similarly to Dropbox.
 
-## 1. URL
+## 2. URL
 
  - To access Nextcloud, visit https://nextcloud._yourdomain.com_
 
-## 2. Initial Setup
+## 3. Initial Setup
 
-### 1. Domain
+### i. Domain
 
 - See [[Adding a Subdomain|Adding a Subdomain]] on how to add the subdomain `nextcloud` to your DNS provider.
 
 - _Note: You can skip this step if you are using [[Cloudflare|Prerequisites: Cloudflare]] with Cloudbox._
 
-### 2. Install
+### ii. Install
 
   - Run the following commands:
 
@@ -21,7 +40,7 @@ Nextcloud is a free, open-source, self-hosted file sharing solution, that functi
     sudo ansible-playbook cloudbox.yml --tags nextcloud  
     ```
 
-### 3. Setup Wizard
+### 4. Setup Wizard
 
 1. Visit https://nextcloud._yourdomain.com_
 
