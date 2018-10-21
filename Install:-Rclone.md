@@ -73,7 +73,7 @@ If you already have an Rclone remote pointed to Google Drive with the remote nam
 
    ![](https://i.imgur.com/waUb6qz.png)
 
-1. Paste the "verification code" at the command prompt.
+1. Paste the "verification code" at the command prompt and press <kbd class="platform-all">Enter</kbd>.
 
    ![](https://i.imgur.com/97cQOOv.png)
 
