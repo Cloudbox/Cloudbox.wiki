@@ -43,7 +43,8 @@ Note: The following files are  are kept separately from the backup tars files fo
 
 Backup can be ran manually, for an immediate backup, or scheduled to run periodically.
 
-
+_Note: During backup, all Cloudbox managed Docker containers will shut down i.e. Plex will be unavailable until the tarring up of the '/opt' folder is complete._
+ 
 ## Manual Backup
 
 This is handy for times when you just need to make an immediate backup of your server, regardless of whether you have backup scheduler enabled or not.
