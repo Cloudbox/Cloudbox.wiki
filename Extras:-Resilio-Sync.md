@@ -26,13 +26,13 @@
 
 ## 3. Initial Setup
 
-### 1. Domain
+### i. Domain
 
 - See [[Adding a Subdomain|Adding a Subdomain]] on how to add the subdomain `resilio` to your DNS provider.
 
 - _Note: You can skip this step if you are using [[Cloudflare|Prerequisites: Cloudflare]] with Cloudbox._
 
-### 2. Install
+### ii. Install
 
 - Run the following commands:
 
