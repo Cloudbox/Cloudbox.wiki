@@ -19,7 +19,7 @@
 
 ### SECURITY
 
-- Login settings are preset out of the box (`user` / `passwd` as set in [[settings.yml|Install: Settings]]).
+- Login settings are preset out of the box (`user` / `passwd` as set in [[accounts.yml|Install: accounts.yml]]).
 
 
 
