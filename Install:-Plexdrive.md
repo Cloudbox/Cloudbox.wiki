@@ -12,7 +12,7 @@ _Note: If your server has < 16GB of RAM, give [[this|FAQ#server-ram-is-being-max
     ```bash
     /opt/plexdrive/plexdrive mount -v 3 --refresh-interval=1m --chunk-check-threads=8 --chunk-load-threads=8 --chunk-load-ahead=4 --max-chunks=100 --fuse-options=allow_other,read_only --config=/opt/plexdrive --cache-file=/opt/plexdrive/cache.bolt /mnt/plexdrive
     ```
-1. At `Enter your generated client ID:`, paste in the Google API Client ID from Step #1 and press <kbd class="platform-all">Enter</kbd>`.
+1. At `Enter your generated client ID:`, paste in the Google API Client ID from Step #1 and press <kbd class="platform-all">Enter</kbd>.
 
 1. At `Enter your generated client secret:`, paste in the Google API Client Secret from Step #1 and press <kbd class="platform-all">Enter</kbd>.
 
