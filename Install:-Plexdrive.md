@@ -12,14 +12,14 @@ _Note: If your server has < 16GB of RAM, give [[this|FAQ#server-ram-is-being-max
     ```bash
     /opt/plexdrive/plexdrive mount -v 3 --refresh-interval=1m --chunk-check-threads=8 --chunk-load-threads=8 --chunk-load-ahead=4 --max-chunks=100 --fuse-options=allow_other,read_only --config=/opt/plexdrive --cache-file=/opt/plexdrive/cache.bolt /mnt/plexdrive
     ```
-1. At `Enter your generated client ID:`, paste in the Google API Client ID and press `enter`.
+1. At `Enter your generated client ID:`, paste in the Google API Client ID from Step #1 and press <kbd class="platform-all">Enter</kbd>`.
 
-1. At `Enter your generated client secret:`, paste in the Google API Client Secret and press `enter`.
+1. At `Enter your generated client secret:`, paste in the Google API Client Secret from Step #1 and press <kbd class="platform-all">Enter</kbd>.
 
 
    [![](https://i.imgur.com/QSOXgLU.png)](https://i.imgur.com/QSOXgLU.png)
 
-1. Copy the link on the screen  and paste it in your host computer's internet browser. Login with your Google account, if asked, and click `Allow`. You will copy the `authorization code` from your browser, paste it at the prompt, and press `enter`.
+1. Copy the link on the screen  and paste it in your host computer's internet browser. Login with your Google account, if asked, and click `Allow`. You will copy the `authorization code` from your browser, paste it at the prompt, and press <kbd class="platform-all">Enter</kbd>.
 
 
    Note 1: You must use the same Google account as the one you are planning to use for Google Drive (see [[Prerequisites|Prerequisites: Cloud Storage]]).
