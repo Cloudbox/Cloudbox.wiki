@@ -1,11 +1,28 @@
-> Resilio Sync (formerly BitTorrent Sync) by Resilio, Inc. is a proprietary peer-to-peer file synchronization tool available for Windows, Mac, Linux, Android, iOS, Windows Phone, Amazon Kindle Fire and BSD. It can sync files between devices on a local network, or between remote devices over the Internet via a modified version of the BitTorrent protocol. <br /><br /> _-Wikipedia_
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:1 -->
 
+1. [Intro](#1-intro)
+2. [URL](#2-url)
+3. [Initial Setup](#3-initial-setup)
+	1. [Domain](#i-domain)
+	2. [Install](#ii-install)
+4. [Setup Wizard](#4-setup-wizard)
+5. [Adding Folder(s)](#5-adding-folders)
 
-## 1. URL
+<!-- /TOC -->
+
+---
+
+## 1. Intro
+
+[Resilio Sync](https://www.resilio.com/individuals/) (formerly BitTorrent Sync) by Resilio, Inc. is a proprietary peer-to-peer file synchronization tool available for Windows, Mac, Linux, Android, iOS, Windows Phone, Amazon Kindle Fire and BSD. It can sync files between devices on a local network, or between remote devices over the Internet via a modified version of the BitTorrent protocol. 
+
+-Wikipedia
+
+## 2. URL
 
  - To access Resilio, visit http://resilio._yourdomain.com_
 
-## 2. Initial Setup
+## 3. Initial Setup
 
 ### 1. Domain
 
@@ -22,7 +39,7 @@
   sudo ansible-playbook cloudbox.yml --tags resilio
   ```
 
-### 3. Setup Wizard
+### 4. Setup Wizard
 
 1. Visit https://resilio._yourdomain.com_
 
@@ -55,7 +72,7 @@
    ![](https://i.imgur.com/SRFQNEP.png)
 
 
-## 3. Adding Folder(s)
+## 5. Adding Folder(s)
 
 1. Click the `+` at the top left and select the folder type.
 
