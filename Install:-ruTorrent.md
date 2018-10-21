@@ -10,7 +10,7 @@
 
 
 ### Login
-Login settings are preset out of the box (`user` / `passwd` as set in [[settings.yml|Install: Settings]]).
+Login settings are preset out of the box (`user` / `passwd` as set in [[accounts.yml|Install: accounts.yml]]).
 
 _Note: If you need to change the password after installing Cloudbox, see the [[FAQ|FAQ#to-change-your-rutorrent-password-after-installation]]._
 
