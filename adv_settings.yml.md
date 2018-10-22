@@ -49,7 +49,7 @@ telly:
 
 Choose one of the following:
 
-  - [[HTML Page|https://cloudbox.rocks/wiki/adv_settings_yml.html]] (better format)
+  - [[HTML Page|https://cloudbox.works/wiki/adv_settings_yml.html]] (better format)
   - [[Wiki Page|Options in adv_settings.yml]]
 
 
