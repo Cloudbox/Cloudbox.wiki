@@ -34,7 +34,7 @@
 
 </details> 
 
-4. Reboot after install completes (this is especially important the first time):
+4. Reboot after install completes (this is especially important for new installs):
 
     ```bash
     sudo reboot
