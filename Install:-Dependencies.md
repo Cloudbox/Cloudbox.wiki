@@ -3,7 +3,6 @@
 
 ```
 curl -s https://cloudbox.works/dep.sh | sudo -H sh
-
 ```
 
   or
