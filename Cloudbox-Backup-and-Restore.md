@@ -152,9 +152,11 @@ Steps below assume you are restoring to a new / wiped server.
 
    - `backup_exludes.txt` (if you had a custom one)
 
-   _Note 1: These files were backed up separately from the backup tarball files._
+   _Note 1: These files were backed up separately from the backup tarball files so they can easily be copied here._
 
    _Note 2: During the restore process, the `rclone.conf` file will be moved to `~/.config/rclone/rclone.conf`._
+
+   _Note 3: The `/opt` folder gets downloaded/restored automatically in the next step, and requires no manual intervention._
 
 1. Run the restore command (in `~/cloudbox`).
 
