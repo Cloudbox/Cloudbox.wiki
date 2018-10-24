@@ -128,7 +128,7 @@ There are 2 ways to set this up:
 
 # Cloudbox Restore
 
-**Cloudbox Restore** downloads the backup tarball files and and restores it to the `/opt` folder. This can be done on the same server or brand new one, with everything exactly as you left it at the time of backup.
+**Cloudbox Restore** downloads the backup tarball files and and restores it to the `/opt` folder (this is done automatically and requires no manual intervention). Backup can be restored on the same server or brand new one, with everything exactly as you left it at the time of backup.
 
 Steps below assume you are restoring to a new / wiped server.
 
