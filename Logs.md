@@ -1,13 +1,13 @@
 
-## Plex Autoscan
+# Plex Autoscan
 
 
-### Check Status:
+## Check Status:
 ```
 sudo systemctl status plex_autoscan.service
 ```
 
-### Previous Activity:
+## Previous Activity:
 
 ```
 cat /opt/plex_autoscan/plex_autoscan.log
@@ -15,7 +15,7 @@ cat /opt/plex_autoscan/plex_autoscan.log
 
 Older logs are named as plex_autoscan.log.1, plex_autoscan.log.2, etc.
 
-### Live Log:
+## Live Log:
 ```
 tail -f /opt/plex_autoscan/plex_autoscan.log
 ```
