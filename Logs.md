@@ -118,7 +118,7 @@ docker logs -f letsencrypt
 Note: `--follow` = `-f`
 
 
-## Lets Encrypt
+## Let's Encrypt
 
 In addition to the above, you may use the following commands to display info about your existing certificates.
 
