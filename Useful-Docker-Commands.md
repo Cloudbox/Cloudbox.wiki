@@ -79,23 +79,14 @@ Via Portainer:
 
 # Misc
 
-## Watchtower
+## Let's Encrypt
 
-Tool to automaticaly update Docker images and containers.
-
-Note: We recommend you manually update the docker images and containers via their [[Ansible tags|Updating Cloudbox Apps]]. Updating Docker containers with Watchtower has been known to cause data corruption. So use at your own risk.
+Force renew all certificates that are currently in use: 
 
 ```
-docker start watchtower && docker logs -f watchtower
+docker exec letsencrypt /app/force_renew
 ```
 
-Wait 15 secs for it to finish updating all images except rutorrent (it ignores).. then:
-
-```
-docker stop watchtower
-```
-
-If no updates, stop anyway.
 
 
 ## Plex
@@ -130,3 +121,21 @@ You can also use the [[Plex Autoscan URL|Install: Plex-Autoscan#4-obtaining-the-
 And you can even send requests over http (eg. curl).  
 
 For more info on both, see [[here|https://github.com/l3uddz/plex_autoscan#misc]]. 
+
+## Watchtower
+
+Tool to automaticaly update Docker images and containers.
+
+Note: We recommend you manually update the docker images and containers via their [[Ansible tags|Updating Cloudbox Apps]]. Updating Docker containers with Watchtower has been known to cause data corruption. So use at your own risk.
+
+```
+docker start watchtower && docker logs -f watchtower
+```
+
+Wait 15 secs for it to finish updating all images except rutorrent (it ignores).. then:
+
+```
+docker stop watchtower
+```
+
+If no updates, stop anyway.
