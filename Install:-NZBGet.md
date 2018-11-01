@@ -1,4 +1,4 @@
-[NZBGet](https://nzbget.net/) (by Andrey Prygunkov aka _hugbug_) is a very efficient, cross-platform usenet downloader.
+[NZBGet](https://nzbget.net/) (by Andrey Prygunkov aka hugbug) is a very efficient, cross-platform usenet downloader.
 
 ![](https://nzbget.net/images/Web-Interface-01-Downloads.png)
 
@@ -9,19 +9,23 @@
 ## 2. Settings
 
 
-### PATHS
+### Paths
 
 - Download paths have already been specified, no need to change those.
 
-### NEWS-SERVERS
+### News-Servers
 
 - Add your [[news servers|Prerequisites: Usenet vs BitTorrent#i-usenet]].
 
-### SECURITY
+### Security
 
 - Login settings are preset out of the box (`user` / `passwd` as set in [[accounts.yml|Install: accounts.yml]]).
 
+### Download Queue
 
+- Disk Space
+
+  - By default, minimum disk space is set at 100000 (100GB). When space goes lower than this, NZBGet will pause the queue. If you have a smaller hard drive, you will need to lower this setting. 
 
 ## 3. Extensions
 
