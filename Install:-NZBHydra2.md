@@ -19,13 +19,11 @@
 
 ---
 
-Three Ways to setup NZB indexers: 
+Two Ways to setup NZB indexers: 
 
-1) Setup your NZB indexers here and then just add NZBHydra2 into Sonarr and Radarr (benefit of having to enter them in only once).
+1) Setup your NZB indexers here and then just add NZBHydra2 into Sonarr/Radarr/Lidarr. Benefit from having to enter all the indexers in only place.
 
-2) Skip this page and setup all your NZB Indexers directly into Sonarr and Radarr (benefit of seeing indexer sources during manual lookups in Sonarr and Radarr). 
-
-3) Setup your indexers in Sonarr and Radarr, directly. But also, setup your indexers in NZBHydra2 to use as a separate tool for manual downloads, by sending NZBs directly to NZBGet. 
+2) Skip this page and setup all your NZB Indexers directly into Sonarr/Radarr/Lidarr. Benefit from the seeing indexer sources during manual lookups in Sonarr/Radarr/Lidarr. This method is also helpful in diagnosing issues during failed searches. In addition to this, you can also add your indexers in NZBHydra, and use it as separate tool for searching and downloading, by sending NZBs directly to NZBGet. **RECOMMENDED**.
 
 
 ---
