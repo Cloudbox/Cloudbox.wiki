@@ -177,7 +177,7 @@
 
 - "Import Extra Files": `Yes` (_can be your preference_)
 
-- "Extra File Extensions": `srt, sub, idx, rar`
+- "Extra File Extensions": `srt, sub, idx`
 
 ### File Management
 
