@@ -198,7 +198,7 @@
 
    - Enable: `Yes`
 
-   - Remove: `Yes`
+   - Remove: `Yes` (_your preference_)
 
 1. Failed Download Handling
 
