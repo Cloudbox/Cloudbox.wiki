@@ -363,11 +363,11 @@ Note: Each Indexer will need to be added separately.
 
 ### Torrent Cleanup
 
-Torrent Cleanup Script is a custom script that will cleanup torrents from ruTorrent that were auto-extracted, but still being seeded. So if the script detects that .rar files are in the folder that Sonarr just imported from, it will delete the imported video file(s), leaving just the .rar files for seeding.
+Torrent Cleanup Script is a custom script that will cleanup torrents from ruTorrent that were auto-extracted, but still being seeded. So if the script detects that `.rar` files are in the folder that Sonarr just imported from, it will delete the imported video file(s), leaving just the `.rar` files for seeding.
 
 
 <!--
-If the script detects that .rar files are in the folder that Sonarr just imported from, it will delete the imported video file(s), leaving just the .rar files for seeding.
+If the script detects that `.rar` files are in the folder that Sonarr just imported from, it will delete the imported video file(s), leaving just the `.rar` files for seeding.
 -->
 
 
@@ -391,7 +391,7 @@ If the script detects that .rar files are in the folder that Sonarr just importe
 
 1. The settings will look like this:
 
-   ![Sonarr Torrent Cleanup Script CloudBox](https://i.imgur.com/Yspk75y.png)
+   ![Sonarr Torrent Cleanup Script CloudBox](https://i.imgur.com/CVQQ6Uf.png)
 
 1. Click "Save" to add the Torrent Cleanup script.
 
