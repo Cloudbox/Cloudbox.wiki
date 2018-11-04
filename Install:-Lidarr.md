@@ -331,7 +331,7 @@ Torrent Cleanup Script is a custom script that will cleanup torrents from ruTorr
 
 1. The settings will look like this:
 
-    ![Lidarr Plex Autoscan](https://i.imgur.com/tHonzVA.png)
+    ![Lidarr Plex Autoscan](https://i.imgur.com/58MCXxM.png)
 
 
 1. Click "Save" to add Plex Autoscan.
