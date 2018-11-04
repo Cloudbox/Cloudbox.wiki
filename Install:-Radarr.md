@@ -345,11 +345,11 @@ Note: Each Indexer will need to be added separately.
 
 ###  Torrent Cleanup
 
-Torrent Cleanup Script is a custom script that will cleanup torrents from ruTorrent that were auto-extracted, but still being seeded. So if the script detects that .rar/.zip files are in the folder that Radarr just imported from, it will delete the imported video file(s), leaving just the .rar/.zip files for seeding.
+Torrent Cleanup Script is a custom script that will cleanup torrents from ruTorrent that were auto-extracted, but still being seeded. So if the script detects that `.rar` files are in the folder that Radarr just imported from, it will delete the imported video file(s), leaving just the `.rar` files for seeding.
 
 
 <!--
-If the script detects that .rar/.zip files are in the folder that Radarr just imported from, it will delete the imported video file(s), leaving just the .rar/.zip files for seeding.
+If the script detects that `.rar` files are in the folder that Radarr just imported from, it will delete the imported video file(s), leaving just the `.rar` files for seeding.
 -->
 
 1. Click "Settings" -> "Connect".
@@ -368,14 +368,14 @@ If the script detects that .rar/.zip files are in the folder that Radarr just im
 
    1. On Rename:`No`
 
-   1. Path: `/scripts/torrent/TorrentCleanup.py`
+   1. Path: `/scripts/torrents/TorrentCleanup.py`
 
    1. Arguments:`radarr`
 
 
 1. The settings will look like this:
 
-    ![Radarr Torrent Cleanup Script CloudBox](http://i.imgur.com/PUNAGed.png)
+    ![Radarr Torrent Cleanup Script CloudBox](https://i.imgur.com/1azZZVN.png)
 
 <!--  https://i.imgur.com/WL8Wym4.png -->
 
