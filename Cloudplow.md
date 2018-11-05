@@ -29,9 +29,9 @@ _Note: The size threshold and the check interval can be changed via steps mentio
 <details>
 <summary>Google Drive Ban Sleep</summary><br />
 
-Recently, Google Drive has implemented a max upload of ~750GB per day. When this limit is reached, Google Drive will put you in a 24 hour soft ban. When Cloudplow encounters this (as "Failed to copy: googleapi: Error 403: User rate limit exceeded"), it will go into a 25 hour ban sleep, and upon waking up, will resume checking and uploading tasks. This is so much better than having a Rclone task running all day long with the bwlimit set at 8M. 
+Recently, Google Drive has implemented a max upload of ~750GB per day. When this limit is reached, Google Drive will put you in a 24 hour soft ban. When Cloudplow encounters this (as "Failed to copy: googleapi: Error 403: User rate limit exceeded"), it will go into a 25 hour ban sleep (i.e. the uploading is suspended), and upon waking up, it will resume its checking and uploading tasks. This is so much better than having an Rclone task running all day long with the bwlimit set to 8MB/sec.
 
-_Note: The keywords or phrases that are monitored during Rclone tasks (that will cause this remote's upload task to abort), and the sleep time that those Rclone tasks are suspended for, can be changed at any time by editing the `config.json` file._
+_Note: The keywords or phrases that are used to monitor the ban, and the duration of the sleep time, can be changed at any time by editing the `config.json` file._
 
 </details>
 
