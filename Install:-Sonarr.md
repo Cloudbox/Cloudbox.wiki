@@ -414,7 +414,7 @@ If the script detects that `.rar` files are in the folder that Sonarr just impor
 
    1. Filter Series Tags: _Leave Blank_
 
-   1. URL: [[Your Plex Autoscan URL|Install: Plex-Autoscan#3-obtaining-the-plex-autoscan-url]]
+   1. URL: [[Your Plex Autoscan URL|Install: Plex-Autoscan#4-obtaining-the-plex-autoscan-url]]
 
    1. Method:`POST`
 
