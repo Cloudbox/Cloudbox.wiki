@@ -323,7 +323,7 @@ Torrent Cleanup Script is a custom script that will cleanup torrents from ruTorr
 
    1. On Rename: `Yes`
 
-   1. URL: [[Your Plex Autoscan URL|Install: Plex-Autoscan#3-obtaining-the-plex-autoscan-url]]
+   1. URL: [[Your Plex Autoscan URL|Install: Plex-Autoscan#4-obtaining-the-plex-autoscan-url]]
 
    1. Method:`POST`
 
