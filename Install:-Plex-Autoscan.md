@@ -45,7 +45,7 @@ _Note: For Mediabox/Feederbox setups, do this on the Mediabox._
 
 ## 4. Obtaining the Plex Autoscan URL
 
-The Plex Autoscan URL is needed during the setup of [[Sonarr|Install: Sonarr#plex-autoscan]] and [[Radarr|Install: Radarr#plex-autoscan]].
+The Plex Autoscan URL is needed during the setup of [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Install: Lidarr#plex-autoscan]].
 
 
 To get your Plex Autoscan URL, run the following command:
