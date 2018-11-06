@@ -92,12 +92,3 @@ rclone touch google:/mounted.bin
 _Note 1: If your Rclone remote config has a different name for Google Drive, replace `google:` with yours'._
 
 _Note 2: Above command requires Rclone version 1.39+_
-
-
-
-
----
-
-<sub>Credit:<br></sub>
-<sub> <a id="note1" href="#note1ref"><sup>1</sup></a> https://github.com/wernight</sub><br>
-<sub> <a id="note2" href="#note2ref"><sup>2</sup></a> https://github.com/jacobwgillespie</sub>
