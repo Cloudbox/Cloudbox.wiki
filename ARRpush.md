@@ -3,7 +3,7 @@ ARRpush for Autodl-IRSSI
 (Work in Progress)
 
 
-## New ARRPush Script (arrpush.py)
+## New ARRpush Script (arrpush.py)
 
 ### ruTorrent
 
