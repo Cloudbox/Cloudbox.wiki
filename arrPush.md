@@ -1,4 +1,4 @@
-arrPush for Autodl-IRSSI
+ARRpush for Autodl-IRSSI
 
 (Work in Progress)
 
