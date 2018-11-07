@@ -23,7 +23,6 @@ Sends autodl-irssi feed to Sonarr/Radarr.
 
 #### TV
 
-- New -> TV
 
 - Choose .torrent action: `Run Program`
 
@@ -42,7 +41,6 @@ Sends autodl-irssi feed to Sonarr/Radarr.
 
 #### Movies
 
-- New -> Movies
 
 - Choose .torrent action: `Run Program`
 
@@ -76,7 +74,6 @@ Sends autodl-irssi feed to Sonarr/Radarr.
 
 #### TV
 
-- New -> TV
 
 - Choose .torrent action: `Run Program`
 
@@ -102,7 +99,6 @@ Sends autodl-irssi feed to Sonarr/Radarr.
 
 #### Movies
 
-- New -> Movies
 
 - Choose .torrent action: `Run Program`
 
