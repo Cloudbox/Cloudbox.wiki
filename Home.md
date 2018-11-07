@@ -144,6 +144,7 @@ _Last updated on Oct 17, 2018._
 - [[Heimdall|Extras: Heimdall]]
 - [[NZBHydra v1|Extras: NZBHydra]]
 - [[Plex Requests|Extras: Plex Requests]]
+- [[Sickbeard MP4 Automator|Extra: Sickbeard MP4 Automator]]
 
 #### Docs coming soon for ... ####
 - Ombi
