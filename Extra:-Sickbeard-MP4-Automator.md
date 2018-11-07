@@ -70,7 +70,7 @@ Out of box, the install process would have put your Sonarr and Radarr API keys i
 If they are missing, you will need to add them in yourself.
 
 
-## Sonarr
+## 5. Sonarr
 
 ### Disable 'Plex Autoscan'
 
@@ -120,7 +120,7 @@ _This is now handled by the 'plex\_autoscan.py' script._
 1. Click "Save" to add the Sickbeard MP4 Automator script.
 
 
-## Radarr
+## 6. Radarr
 
 ### Disable 'Plex Autoscan'
 
