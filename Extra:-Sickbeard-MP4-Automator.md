@@ -72,7 +72,7 @@ If they are missing, you will need to add them in yourself.
 
 ## 5. Sonarr
 
-### Disable 'Plex Autoscan'
+### i. Disable 'Plex Autoscan'
 
 _This is now handled by the 'plex\_autoscan.py' script._
 
@@ -91,7 +91,7 @@ _This is now handled by the 'plex\_autoscan.py' script._
 1. Click "Save"
 
 
-### Add 'Sickbeard MP4 Automator'
+### ii. Add 'Sickbeard MP4 Automator'
 
 1. Click "Settings" -> "Connect".
 
@@ -122,7 +122,7 @@ _This is now handled by the 'plex\_autoscan.py' script._
 
 ## 6. Radarr
 
-### Disable 'Plex Autoscan'
+### i. Disable 'Plex Autoscan'
 
 _This is now handled by the plex\_autoscan.py' script._
 
@@ -141,7 +141,7 @@ _This is now handled by the plex\_autoscan.py' script._
 1. Click "Save"
 
 
-### Add 'Sickbeard MP4 Automator'
+### ii. Add 'Sickbeard MP4 Automator'
 
 1. Click "Settings" -> "Connect".
 
