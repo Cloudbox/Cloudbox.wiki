@@ -23,22 +23,37 @@ ARRpush for Autodl-IRSSI
 
 - Choose .torrent action: `Run Program`
 
-- Command: `/scripts/torrents/arrpush.py`
+- Command: 
 
-- Arguments: `"http://sonarr:8989" "API_KEY" "$(TorrentName)" "$(TorrentUrl)" "$(TorrentSize)" "$(Tracker)"`
+  ```
+  /scripts/torrents/arrpush.py
+  ```
+
+- Arguments: 
+
+  ```
+  "http://sonarr:8989" "API_KEY" "$(TorrentName)" "$(TorrentUrl)" "$(TorrentSize)" "$(Tracker)"
+  ```
 
 
 #### Movies
 
-- New -> TV
+- New -> Movies
 
 - Choose .torrent action: `Run Program`
 
-- Command: `/scripts/torrents/arrpush.py`
+- Command: 
 
-- Arguments: `"http://sonarr:8989" "API_KEY" "$(TorrentName)" "$(TorrentUrl)" "$(TorrentSize)" "$(Tracker)"`
+  ```
+  /scripts/torrents/arrpush.py
+  ```
 
+- Arguments: 
 
+  ```
+  "http://radarr:7878" "API_KEY" "$(TorrentName)" "$(TorrentUrl)" "$(TorrentSize)" "$(Tracker)"`
+  ```
+  
 
 
 ## Legacy ARRpush Script (arrpush.sh)
@@ -61,9 +76,20 @@ ARRpush for Autodl-IRSSI
 
 - Choose .torrent action: `Run Program`
 
-- Command: `/scripts/torrents/arrpush.sh`
+- Command: 
 
-- Arguments: `sonarr "$(TorrentName)" "$(TorrentUrl)" "$(TorrentSize)" "$(Tracker)"`
+  ```
+  /scripts/torrents/arrpush.sh
+  ```
+
+- Arguments: 
+
+  ```
+  sonarr "$(TorrentName)" "$(TorrentUrl)" "$(TorrentSize)" "$(Tracker)"
+  ```
+
+  Replace `API_KEY` with your Sonarr API Key.
+
 
 - Example: 
 
@@ -76,9 +102,19 @@ ARRpush for Autodl-IRSSI
 
 - Choose .torrent action: `Run Program`
 
-- Command: `/scripts/torrents/arrpush.sh`
+- Command: 
 
-- Arguments: `radarr "$(TorrentName)" "$(TorrentUrl)" "$(TorrentSize)" "$(Tracker)"`
+  ```
+  /scripts/torrents/arrpush.sh
+  ```
+
+- Arguments: 
+
+  ```
+  radarr "$(TorrentName)" "$(TorrentUrl)" "$(TorrentSize)" "$(Tracker)"
+  ```
+
+  Replace `API_KEY` with your Radarr API Key.
 
 
 - Example: 
