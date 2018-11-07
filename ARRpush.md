@@ -38,6 +38,13 @@ Sends autodl-irssi feed to Sonarr/Radarr.
   "http://sonarr:8989" "API_KEY" "$(TorrentName)" "$(TorrentUrl)" "$(TorrentSize)" "$(Tracker)"
   ```
 
+  Replace `API_KEY` with your Sonarr API Key.
+
+
+- Example: 
+
+  ![](https://i.imgur.com/Yg2kgOC.png)
+
 
 #### Movies
 
@@ -55,7 +62,13 @@ Sends autodl-irssi feed to Sonarr/Radarr.
   ```
   "http://radarr:7878" "API_KEY" "$(TorrentName)" "$(TorrentUrl)" "$(TorrentSize)" "$(Tracker)"`
   ```
-  
+
+  Replace `API_KEY` with your Radarr API Key.
+
+
+- Example: 
+
+  ![](https://i.imgur.com/FnGBpRG.png)
 
 
 ## Legacy ARRpush Script (arrpush.sh)
@@ -89,12 +102,6 @@ Sends autodl-irssi feed to Sonarr/Radarr.
   sonarr "$(TorrentName)" "$(TorrentUrl)" "$(TorrentSize)" "$(Tracker)"
   ```
 
-  Replace `API_KEY` with your Sonarr API Key.
-
-
-- Example: 
-
-  ![](https://i.imgur.com/Yg2kgOC.png)
 
 
 #### Movies
@@ -114,12 +121,7 @@ Sends autodl-irssi feed to Sonarr/Radarr.
   radarr "$(TorrentName)" "$(TorrentUrl)" "$(TorrentSize)" "$(Tracker)"
   ```
 
-  Replace `API_KEY` with your Radarr API Key.
 
-
-- Example: 
-
-  ![](https://i.imgur.com/FnGBpRG.png)
 
 
 <!--
