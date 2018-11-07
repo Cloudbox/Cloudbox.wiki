@@ -17,7 +17,7 @@
 
 ## 3. Initial Setup
 
-Sickbeard MP4 Automator on 'Cloudbox' or 'Feederbox' setups.
+Sickbeard MP4 Automator is installed on 'Cloudbox' or 'Feederbox' setups.
 
 ### i. Repo
 
