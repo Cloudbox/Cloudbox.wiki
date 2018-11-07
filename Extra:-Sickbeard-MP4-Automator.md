@@ -168,3 +168,10 @@ _This is now handled by the plex\_autoscan.py' script._
    ![SMA for Radarr](https://i.imgur.com/q6bjG3x.png)
 
 1. Click "Save" to add the Sickbeard MP4 Automator script.
+
+## User-Submitted Configs
+
+Here are some user submitted configs and a general description of what they do. 
+
+
+- 
