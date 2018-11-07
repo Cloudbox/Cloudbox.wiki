@@ -1,15 +1,15 @@
 (work in progress)
 
 
-## Introduction
+# Introduction
 
 
 Sends autodl-irssi feed to Sonarr/Radarr. 
 
 
-## New ARRpush Script (arrpush.py)
+# New ARRpush Script (arrpush.py)
 
-### ruTorrent
+## ruTorrent
 
 - Click the 'autodl-irssi' icon. 
 
@@ -19,9 +19,9 @@ Sends autodl-irssi feed to Sonarr/Radarr.
 
   ![](https://i.imgur.com/9Ghy8jp.png)
 
-### autodl-irssi Filters:
+## autodl-irssi Filters:
 
-#### TV
+### TV
 
 
 - Choose .torrent action: `Run Program`
@@ -46,7 +46,7 @@ Sends autodl-irssi feed to Sonarr/Radarr.
   ![](https://i.imgur.com/Yg2kgOC.png)
 
 
-#### Movies
+### Movies
 
 
 - Choose .torrent action: `Run Program`
@@ -71,9 +71,9 @@ Sends autodl-irssi feed to Sonarr/Radarr.
   ![](https://i.imgur.com/FnGBpRG.png)
 
 
-## Legacy ARRpush Script (arrpush.sh)
+# Legacy ARRpush Script (arrpush.sh)
 
-### ruTorrent
+## ruTorrent
 
 - Click the 'autodl-irssi' icon. 
 
@@ -83,9 +83,9 @@ Sends autodl-irssi feed to Sonarr/Radarr.
 
   ![](https://i.imgur.com/9Ghy8jp.png)
 
-### autodl-irssi Filters:
+## autodl-irssi Filters:
 
-#### TV
+### TV
 
 
 - Choose .torrent action: `Run Program`
@@ -104,7 +104,7 @@ Sends autodl-irssi feed to Sonarr/Radarr.
 
 
 
-#### Movies
+### Movies
 
 
 - Choose .torrent action: `Run Program`
