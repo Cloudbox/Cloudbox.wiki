@@ -9,7 +9,7 @@
 
 1. Sonarr/Radarr renames the file and executes the Sickbeard MP4 Automator (SMA) script.
 
-1. SMA runs, converts the renamed file to an mp4, following the config in autoProcess.ini, and deletes the original file (can be changed in the settings). 
+1. SMA runs, converts the renamed file to an mp4, following the config in `autoProcess.ini`, and deletes the original file (can be changed in the settings). 
 
 1. SMA executes the `plex_autoscan.py` post-processing script to notify Plex Autoscan to scan the new file's directory.
 
