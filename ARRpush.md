@@ -1,6 +1,8 @@
-ARRpush for Autodl-IRSSI
 
-(Work in Progress)
+## Introduction
+
+
+Sends autodl-irssi feed to Sonarr/Radarr. 
 
 
 ## New ARRpush Script (arrpush.py)
