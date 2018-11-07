@@ -1,5 +1,5 @@
 
-Cloudbox now comes with a _Settings Updater_ role, which updates your `accounts.yml`, `settings.yml`, and `adv_settings.yml` file when updates are made to the default settings file (e.g. `settings.yml.default`).
+Cloudbox now comes with a _Settings (Updater)_ role, which updates your `accounts.yml`, `settings.yml`, and `adv_settings.yml` file when updates are made to the default settings file (e.g. `settings.yml.default`).
 
 This allows new features and variable changes to be added directly into your settings file so that Cloudbox continues to function properly.
 
