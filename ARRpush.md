@@ -41,7 +41,7 @@ ARRpush for Autodl-IRSSI
 
 
 
-## Legacy ARRPush Script (arrpush.sh)
+## Legacy ARRpush Script (arrpush.sh)
 
 ### ruTorrent
 
