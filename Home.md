@@ -27,7 +27,6 @@ _Last updated on Oct 17, 2018._
 
 1. [[User Account|Install: User Account]]
 1. [[Dependencies|Install: Dependencies]]
-1. [[Kernel|Install: Kernel]]
 1. [[Ansible Vault|Install: Ansible Vault]] (Optional, but recommended)
 1. [[Settings|Install: Settings]]
    - [[accounts.yml|Install: accounts.yml]]
