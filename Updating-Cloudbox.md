@@ -25,7 +25,7 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
    curl -s https://cloudbox.works/repo.sh | bash >/dev/null && cd ~/cloudbox
    ```
 
-1. Run the Cloudbox installer with your preferred [[tag|Basics:-Cloudbox-Install-Types]].
+1. Run the Cloudbox installer with your preferred [[tag|Basics:-Cloudbox-Install-Types]] (e.g. `cloudbox`).
 
 
    ```bash
