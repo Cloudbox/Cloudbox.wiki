@@ -7,20 +7,16 @@
 downloads:
   nzbs: /mnt/local/downloads/nzbs
   torrents: /mnt/local/downloads/torrents
+nzbget: 
+  downloads: (new users leave this blank)
+rutorrent:
+  downloads: (new users leave this blank)
 plex:
   tag: public
   transcodes: /home/{{user}}/transcodes
 rclone:
   version: latest
-backup:
-  tar_dest: /home/{{user}}/Backups
-  rsync_dest: rsync://somehost.com/Backups
-  rclone_dest: google:/Backups
-  keep_local_copy: true
-  use_rsync: false
-  use_rclone: false
-  cron_time: weekly
-  cron_state: absent
+shell: zsh
 ```
 ## Editing settings.yml ##
 
@@ -60,14 +56,6 @@ rutorrent:
   downloads:
 ```
 
-```yaml
-backup:
-  .
-  .
-  .
-  pushover_app_token:
-  pushover_user_key:
-```
 
 
 
