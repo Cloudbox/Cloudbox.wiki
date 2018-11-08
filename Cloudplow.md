@@ -121,6 +121,7 @@ Cloudplow can throttle Rclone uploads during active, playing Plex streams (pause
       "max_streams_before_throttle": 1,
       "rclone": {
           "throttle_speeds": {
+              "0": "1000M",
               "1": "50M",
               "2": "40M",
               "3": "30M",
