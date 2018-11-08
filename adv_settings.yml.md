@@ -10,13 +10,22 @@ Modifying adv_settings.yml is only required if there is an option you need to ch
 
 ```yaml
 ---
-shell: zsh
+install:
+  auto_restart: yes
+kernel:
+  version: default
 plex:
   open_port: no
   force_auto_adjust_quality: no
-  allow_high_output_bitrates: no
+  force_high_output_bitrates: no
+  db_cache_size: default
+suitarr:
+  version: default
 organizr:
   direct_domain: no
+nginx:
+  direct_domain: no
+  subdomain: web
 ombi:
   subdomain: ombi
 plexrequests:
@@ -25,6 +34,7 @@ telly:
   playlist: "/opt/telly/file.m3u or URL2M3U"
   streams: "1"
   log_requests:
+sickbeard_mp4_automator: no
 ```
 ## Editing adv_settings.yml ##
 
