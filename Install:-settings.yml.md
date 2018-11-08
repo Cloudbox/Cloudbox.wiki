@@ -7,10 +7,6 @@
 downloads:
   nzbs: /mnt/local/downloads/nzbs
   torrents: /mnt/local/downloads/torrents
-nzbget: 
-  downloads: (new users leave this blank)
-rutorrent:
-  downloads: (new users leave this blank)
 plex:
   tag: public
   transcodes: /home/{{user}}/transcodes
