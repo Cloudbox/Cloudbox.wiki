@@ -3,7 +3,7 @@
 
 ---
 
-- `downloads`
+- `downloads` - Where downloads go.
 
     - `nzbs`: Path for Usenet app downloads. Default is `/mnt/local/downloads/nzbs`.
 
@@ -13,7 +13,7 @@
 
        - With the default path, ruTorrent downloads would go to `/mnt/local/downloads/torrents/rutorrent/completed`.
 
-- `plex`:
+- `plex`: Plex options.
 
   - `tag`: Determines what version of Plex to install. Options are `public`, `beta`, or [[version tag|https://hub.docker.com/r/plexinc/pms-docker/tags/]] (e.g. `"1.12.3.4973-215c28d86"`). Default is `public`.
 
@@ -27,11 +27,11 @@
 
     - Note: It is recommended to **not** use `/tmp` or `/dev/shm` as a transcode location because the paths are cleared on reboots, causing Docker to create the folder as root and Plex transcoder to crash. Another reason why not to: [https://forums.plex.tv/discussion/comment/1502936/#Comment_1502936](https://forums.plex.tv/discussion/comment/1502936/#Comment_1502936).
 
-- `rclone`:
+- `rclone`: Rclone options.
 
   - `version`: Rclone version that is installed by Cloudbox. Choices are `latest` (or `current`), `beta`, or a specific version number (e.g. `1.42`). Default is `latest`.
 
-- `shell`: Type of shell ot use. Choices are `zsh` or, `bash`. Default is `zsh`.
+- `shell`: Type of shell to use. Choices are `zsh` or, `bash`. Default is `zsh`.
 
 
 ---
