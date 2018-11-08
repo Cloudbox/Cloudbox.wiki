@@ -105,14 +105,12 @@
 - [[Updating Cloudbox]]
 - [[Updating Cloudbox Apps]]
 - [[Migrating Cloudbox]]
-
-
+- [[Settings Updater]]
 
 
 
 
 ## More Information ##
-- [[Settings Updater]]
 - [[Ansible Vault Primer]]
 - [[Plex Access Token]]
 - [[Plex Library Section IDs]]
