@@ -1,3 +1,4 @@
+```yaml
 ---
 local:
   keep_local_copy: true
@@ -14,3 +15,4 @@ cron:
 vault_service:
   user:
   pass:
+```
