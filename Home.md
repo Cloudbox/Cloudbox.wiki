@@ -1,4 +1,4 @@
-_Last updated on Oct 17, 2018._
+_Last updated on Nov 8, 2018._
 
 **WARNING: The Wiki has not caught up yet with the latest release.**
 
@@ -107,6 +107,7 @@ _Last updated on Oct 17, 2018._
 - [[Updating Cloudbox]]
 - [[Updating Cloudbox Apps]]
 - [[Migrating Cloudbox]]
+- [[Settings Updater]]
 
 
 
