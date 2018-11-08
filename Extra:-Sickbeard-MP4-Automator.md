@@ -19,17 +19,8 @@
 
 Sickbeard MP4 Automator is installed on 'Cloudbox' or 'Feederbox' setups.
 
-### i. Repo
 
-Checkout the develop branch.
-
-```bash
-cd ~/cloudbox
-curl -s https://cloudbox.works/repo.sh | bash
-git checkout develop
-```
-
-### ii. Settings
+### i. Settings
 
 Set the following option in `adv_settings.yml`:
 
@@ -37,7 +28,7 @@ Set the following option in `adv_settings.yml`:
 sickbeard_mp4_automator: yes
 ```
 
-### iii. Install
+### ii. Install
 
 Run the following command:
 
