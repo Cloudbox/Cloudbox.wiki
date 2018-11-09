@@ -19,17 +19,17 @@
 
 1. First time you go to the Ombi page, you will be presented with the "Welcome to Ombi" screen. Click the orange-colored `Next` link to be taken to the "Media Server Selection" page.
 
-   ![](https://i.imgur.com/w6r1vfP.png)
+   [![](https://i.imgur.com/w6r1vfP.png)](https://i.imgur.com/w6r1vfP.png)
 
 1. Select the media server of your choice `Emby` or `Plex` by clicking the respected logo (you may also `Skip` this step for now). Both setups are shown below.
 
-   ![](https://i.imgur.com/tbLysFM.png)
+   [![](https://i.imgur.com/tbLysFM.png)](https://i.imgur.com/tbLysFM.png)
 
    1. **Plex:**
 
       Enter your Plex username and password and click the `Request Token` button.
 
-      ![](https://i.imgur.com/KLrjDTU.png)
+      [![](https://i.imgur.com/KLrjDTU.png)](https://i.imgur.com/KLrjDTU.png)
 
    1. **Emby:**
 
@@ -38,11 +38,11 @@
          1. Port: `8096`
          1. Api Key: Emby Api Key (Settings -> Expert -> Advanced -> Security (tab) -> Api Keys -> Add one in for Ombi).  Tic the SSL box if you are using https://emby._mydomain_.com
 
-      ![](https://i.imgur.com/fWr5UhM.png)
+      [![](https://i.imgur.com/fWr5UhM.png)](https://i.imgur.com/fWr5UhM.png)
 
 5. Whether you selected `Plex` or `emby` once you enter the proper authentication info and all goes well you will see the "Sign in" prompt asking you for a Username and Password, simply enter your credentials from the previous screen in order to sign in.
 
-    ![](https://i.imgur.com/e7dkVAd.png)
+    [![](https://i.imgur.com/e7dkVAd.png)](https://i.imgur.com/e7dkVAd.png)
 
 
 ## 3. Settings
