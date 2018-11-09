@@ -2,7 +2,7 @@
 {
     "core": {
         "dry_run": false,
-	    "rclone_config_path": "/home/seed/.config/rclone/rclone.conf"
+	"rclone_config_path": "/home/seed/.config/rclone/rclone.conf"
     },
     "hidden": {
         "/mnt/local/.unionfs-fuse": {
