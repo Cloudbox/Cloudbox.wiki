@@ -6,7 +6,7 @@ threads = 20
 output_directory =
 copy_to =
 move_to =
-; If you want you can add 'mkv' to 'output_extension' and under 'output_format', then if it is an mkv it wont convert to mp4, if it is anything other than mkv/mp4 it will convert to mp4.
+; 'output_extension' and under 'output_format' - Adding 'mkv' will stop mkv from converting to mp4, if it is anything other than mkv and mp4, it will still be converted to mp4.
 output_extension = mp4
 output_format = mp4
 ; 'delete_original' - optional if you want a orignal version and a direct play friendly versions set to False
