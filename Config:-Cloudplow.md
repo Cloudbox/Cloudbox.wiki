@@ -1,2 +1,2 @@
-- [Config: Cloudplow - Default]]
-- [Config: Cloudplow - With Notifications]]
+- [[Config: Cloudplow - Default]]
+- [[Config: Cloudplow - With Notifications]]
