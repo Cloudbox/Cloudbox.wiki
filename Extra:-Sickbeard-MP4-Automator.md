@@ -165,4 +165,4 @@ _This is now handled by the plex\_autoscan.py' script._
 Here are some user submitted configs and a general description of what they do. 
 
 
-- 
+- [[SMA Config by kinv]]
