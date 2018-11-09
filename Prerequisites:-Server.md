@@ -1,10 +1,8 @@
-## Getting a Server
+# Getting a Server
 
 You will need a dedicated server, from a server provider (e.g. Hetzner, kimsufi, OVH, etc), installed with Ubuntu Server [16.04](http://releases.ubuntu.com/16.04/) or [18.04](http://releases.ubuntu.com/18.04/).
 
-- Example from Hetzner:
 
-  ![](https://i.imgur.com/DcZAAWM.png)
 
 
 _Note 1: Cloudbox only supports x64 (i.e. AMD64) machines. ARM based hardware is not supported._
@@ -16,14 +14,28 @@ _Note 3: If you are setting this up on a home server, make sure you open the rel
 _Note 4: If using Ubuntu Desktop, make sure SSH is enabled._
 
 
-## Tips
+# Tips
 
-### Ubuntu Install
-- When installing the server yourself, select `Install Ubuntu Server with the HWE kernel`. You can then skip the [[Kernel update page|Install: Kernel]] in the wiki.
+## Ubuntu
+
+### 16.04
+
+- If given an option like below, choose the one with the `HWE Kernel`. 
 
      ![](https://i.imgur.com/nBCsD9E.png)
 
-### Partitioning:
+- If you get an option like below, select choose `ubuntu-1604-xenial-64-minimal`.
+
+  ![](https://i.imgur.com/DcZAAWM.png)
+
+
+### 18.04
+
+- If you get an option like below, select choose `ubuntu-1804-beaver-64-minimal`.
+
+  ![](https://i.imgur.com/DcZAAWM.png)
+
+## Partitioning:
 - If you have multiple hard drives on the server (eg. 2 x 4 TB), put them in RAID 0 to maximize space and speed (you don't need redundancy as you can schedule backups of Cloudbox).
 
 - Set all available space to `/` (remove `/home` and `/data` partitions).
