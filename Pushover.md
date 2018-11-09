@@ -132,7 +132,7 @@ To setup notifications, follow the steps below:
     nano /opt/cloudplow/config.json
     ```
 
-1. Type in your Pushover User Key and the Application Token (from Step #1) within the quotes ("").
+1. Add the following notification section and type in your Pushover User Key and the Application Token (from Step #1) within the quotes (""). Take a look at an example of this [[here|Config: Cloudplow - With Notifications]].
 
    ```json
     "notifications": {
