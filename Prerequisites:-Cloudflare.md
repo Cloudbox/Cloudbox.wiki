@@ -11,7 +11,7 @@
 
 ## Intro
 
-[Cloudflare](https://www.cloudflare.com) a service that, among other things, protects and accelerates a wide network of websites. By acting as a "man in the middle", it it can act like a free DNS provider.
+[Cloudflare](https://www.cloudflare.com) a service that, among other things, protects and accelerates a wide network of websites. By being the "man in the middle", it can act like a free DNS provider.
 
 Cloudbox makes adding subdomains to Cloudflare's DNS settings a breeze via automation. All you need is the API key.
 
