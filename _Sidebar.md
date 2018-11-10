@@ -98,7 +98,7 @@
 
 
 ## Recommended Reading ##
-- [[Cloudplow]]
+- [[Cloudplow]] (Media Uploader)
 - [[Cloudbox Backup and Restore]]
 - [[Updating Cloudbox]]
 - [[Updating Cloudbox Apps]]
