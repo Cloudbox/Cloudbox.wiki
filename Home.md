@@ -1,4 +1,4 @@
-_Last updated on Nov 8, 2018._
+_Last updated on Nov 9, 2018._
 
 **WARNING: The Wiki has not caught up yet with the latest release.**
 
@@ -100,7 +100,7 @@ _Last updated on Nov 8, 2018._
 
 
 ## Recommended Reading ##
-- [[Cloudplow]]
+- [[Cloudplow]] (Media Uploader)
 - [[Cloudbox Backup and Restore]]
 - [[Updating Cloudbox]]
 - [[Updating Cloudbox Apps]]
