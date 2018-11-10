@@ -112,6 +112,11 @@ To set this up:
    2018-06-24 05:57:58,511 -     INFO -  AUTOSCAN [140007964366656]: Access tokens were successfully retrieved!
    ```
 
+1. Restart the service:
+
+    ```shell
+   sudo systemctl restart plex_autoscan
+   ```
 
 
 1. Plex Autoscan will now start monitoring Google Drive.
