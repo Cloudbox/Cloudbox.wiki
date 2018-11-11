@@ -213,9 +213,12 @@ _Note: For Mediabox / Feederbox setup, this will be done on the Feederbox._
 
 Set your Movie Paths in [[Radarr|Install: Radarr#8-adding-the-movies-path]] to reflect the new sub-dirs (e.g. `/movies/3D`).
 
-### 7. Change Root Paths in Plex Requests
+### 7. Misc
 
-Set the default "Root save directory for movies" on the Radarr setup page of [[Plex Requests|Install: Plex-Requests#3-settings"Root save directory for movies"]] (e.g. `/movies/3D`).
+
+#### i. Change Root Paths in Plex Requests
+
+Set the default "Root save directory for movies" on the Radarr setup page of [[Plex Requests|Extras: Plex-Requests#3-settings"Root save directory for movies"]] (e.g. `/movies/3D`).
 
 ***
 
@@ -410,6 +413,9 @@ _Note: For Mediabox / Feederbox, this will be done on the Feederbox._
 Set your Movie Paths in [[Radarr|Install: Radarr#8-adding-the-movies-path]] to reflect the new sub-dirs (e.g. `/mnt/unionfs/Media/Movies-3D`).
 
 
-### 7. Change Root Paths in Plex Requests
+### 7. Misc
 
-Set the default "Root save directory for movies" on the Radarr setup page of [[Plex Requests|Install: Plex-Requests#3-settings"Root save directory for movies"]] (e.g. `/mnt/unionfs/Media/Movies-3D`).
+
+#### i. Change Root Paths in Plex Requests
+
+Set the default "Root save directory for movies" on the Radarr setup page of [[Plex Requests|Extras: Plex-Requests#3-settings"Root save directory for movies"]] (e.g. `/mnt/unionfs/Media/Movies-3D`).
