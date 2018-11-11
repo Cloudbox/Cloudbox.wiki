@@ -18,7 +18,9 @@ The following steps will be done on the Mediabox.
    ```
    sudo ansible-playbook cloudbox.yml --tags feeder-mount
    ```
-3. Your docker containers will restart and media on Feederbox will be available in the UnionFS mount.
+3. Your docker containers will restart and media on Feederbox will be available to them. 
+
+  _Note: You do not need to do anything to your apps (eg no need to edit Plex library paths etc)._
 
 
 # Dismount Feeder
