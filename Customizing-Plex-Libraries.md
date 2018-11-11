@@ -11,9 +11,9 @@
 
 
 
-## Intro
+# Intro
 
-### Basics
+## Basics
 
 In the default Cloudbox install, there only two main Plex libraries: one for Movies and one for TV Shows. With the idea that all movies are to be placed within the `/Media/Movies` folder in Google Drive.
 
@@ -40,7 +40,7 @@ If you would like to have custom libraries in Plex, you may do so with this guid
 
 
 
-### Scenarios
+## Scenarios
 
 - Adding folders (i.e. libraries) directly under `Media/Movies/` (or `Media/TV/`) (i.e. the standard paths) &rightarrow; [Scenario 1](#scenario-1). This is the recommended option. 
 
@@ -48,7 +48,7 @@ If you would like to have custom libraries in Plex, you may do so with this guid
 
 
 
-### Example 
+## Example 
 
 Here is a simplified version of my library setup, which is based on [Scenario 1](#scenario-1).
 
@@ -76,7 +76,7 @@ Here is a simplified version of my library setup, which is based on [Scenario 1]
 
 
 
-## Scenario 1
+# Scenario 1
 
 Movie libraries under `/Media/Movies`.
 
@@ -104,7 +104,7 @@ _Note: You could do the same to TV shows (i.e. have multiple sub-dirs within `TV
 
 
 
-### 1. Create Folders in Google Drive
+## 1. Create Folders in Google Drive
 
 
 Let's say you wanted to have separate movie libraries for: 3D, 4K, Foreign, Hollywood, and Kids. You would first have to create these folders within the `/Media/Movies` path in Google Drive. `/Media/Movies` folder will contain nothing but these folders.
@@ -115,18 +115,18 @@ In our example, we will create the following folders: `/Media/Movies/3D`, `/Medi
 
 ![](https://i.imgur.com/uze7hRK.png)
 
-### 2. Add Libraries to Plex
+## 2. Add Libraries to Plex
 
 You will add each of these folders as separate libraries within Plex (see [[example|Install: Plex-Media-Server#adding-the-movie-library]]). You may name these libraries as whatever you want. The folders will be located in the `/data/Movies` folder.
 
 In our example, this will be: `/data/Movies/3D`, `/data/Movies/4K`, `/data/Movies/Foreign`, `/data/Movies/Hollywood`, and `/data/Movies/Kids`.
 
-### 3. Retrieve Plex Library Section IDs
+## 3. Retrieve Plex Library Section IDs
 
  - See [[Plex Library Section IDs]].
 
 
-### 4. Modify Plex Autoscan Config
+## 4. Modify Plex Autoscan Config
 
 _Note: For Mediabox / Feederbox setup, this will be done on the Mediabox._
 
@@ -188,7 +188,7 @@ _Note: For Mediabox / Feederbox setup, this will be done on the Mediabox._
 
 _Note: Do not modify `SERVER_PATH_MAPPINGS` as this does not require any changes._
 
-### 5. Modify Cloudplow Config
+## 5. Modify Cloudplow Config
 
 _Note: For Mediabox / Feederbox setup, this will be done on the Feederbox._
 
@@ -209,20 +209,20 @@ _Note: For Mediabox / Feederbox setup, this will be done on the Feederbox._
 1. Restart Cloudplow: `sudo systemctl restart cloudplow`.
 
 
-### 6. Change Root Paths in Radarr
+## 6. Change Root Paths in Radarr
 
 Set your Movie Paths in [[Radarr|Install: Radarr#8-adding-the-movies-path]] to reflect the new sub-dirs (e.g. `/movies/3D`).
 
-### 7. Misc
+## 7. Misc
 
 
-#### i. Change Root Paths in Plex Requests
+### i. Change Root Paths in Plex Requests
 
 Set the default "Root save directory for movies" on the Radarr setup page of [[Plex Requests|Extras: Plex-Requests#3-settings"Root save directory for movies"]] (e.g. `/movies/3D`).
 
 ***
 
-## Scenario 2
+# Scenario 2
 
 Movie libraries under `/Media`.
 
@@ -249,7 +249,7 @@ _Note: You could do the same to TV shows, but this guide will not go over that. 
 
 
 
-### 1. Create Folders in Google Drive
+## 1. Create Folders in Google Drive
 
 
 Let's say you wanted to have separate movies libraries for: general movies folder, 3D, 4K, Foreign, Hollywood, and Kids. You would first have to create these folders within the `/Media` path in Google Drive. `/Media/` folder will contain nothing but these folders (and the `TV` folder).
@@ -261,19 +261,19 @@ In our example, we will create the following folders: `/Media/Movies-3D`, `/Medi
 
 ![](https://i.imgur.com/iuRepcO.png)
 
-### 2. Add Libraries to Plex
+## 2. Add Libraries to Plex
 
 You will add each of these folders as separate libraries within Plex (see [[example|Install: Plex-Media-Server#adding-the-movie-library]]). You may name these libraries as whatever you want. The folders will be located in the `/data` folder.
 
 In our example, this will be: `/data/Movies-3D`, `/data/Movies-4K`, `/data/Movies-Foreign`, `/data/Movies-Hollywood`, and `/data/Movies-Kids`.
 
 
-### 3. Retrieve Plex Library Section IDs
+## 3. Retrieve Plex Library Section IDs
 
  - See [[Plex Library Section IDs]].
 
 
-### 4. Modify Plex Autoscan Config
+## 4. Modify Plex Autoscan Config
 
 _Note: For Mediabox / Feederbox, this will be done on the Mediabox._
 
@@ -387,7 +387,7 @@ _Note: For Mediabox / Feederbox, this will be done on the Mediabox._
 1. Restart Plex Autoscan: `sudo systemctl restart plex_autoscan`
 
 
-### 5. Modify Cloudplow Config
+## 5. Modify Cloudplow Config
 
 _Note: For Mediabox / Feederbox, this will be done on the Feederbox._
 
@@ -408,14 +408,14 @@ _Note: For Mediabox / Feederbox, this will be done on the Feederbox._
 1. Restart Cloudplow: `sudo systemctl restart cloudplow`.
 
 
-### 6. Change Root Paths in Radarr
+## 6. Change Root Paths in Radarr
 
 Set your Movie Paths in [[Radarr|Install: Radarr#8-adding-the-movies-path]] to reflect the new sub-dirs (e.g. `/mnt/unionfs/Media/Movies-3D`).
 
 
-### 7. Misc
+## 7. Misc
 
 
-#### i. Change Root Paths in Plex Requests
+### i. Change Root Paths in Plex Requests
 
 Set the default "Root save directory for movies" on the Radarr setup page of [[Plex Requests|Extras: Plex-Requests#3-settings"Root save directory for movies"]] (e.g. `/mnt/unionfs/Media/Movies-3D`).
