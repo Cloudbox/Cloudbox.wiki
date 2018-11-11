@@ -13,6 +13,7 @@ _Note 3: If you are setting this up on a home server, make sure you open the rel
 
 _Note 4: If using Ubuntu Desktop, make sure SSH is enabled._
 
+_Note 5: Do not install Ubuntu 18.10 as there is currently no Docker release out for it. See [here](https://github.com/docker/for-linux/issues/442)._
 
 # Tips
 
