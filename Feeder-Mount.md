@@ -1,7 +1,7 @@
 # Intro
-For setups with separate Feeder and Plex boxes, you will have newly downloaded media that will not be instantly available on cloud storage (e.g. Google Drive) and, therefore, inaccessible to Plex when Sonarr/Radarr sends a media scan request.
+For setups with separate Feeder and Media boxes, you will have newly downloaded media that will not be instantly available on cloud storage (e.g. Google Drive) and, therefore, inaccessible to Mediabox (e.g. Plex) when Sonarr/Radarr sends a media scan request.
 
-To remedy this issue, you can use Cloudbox's Feeder Mounter to mount your Feederbox's `/mnt/local` path, onto your Mediabox's `/mnt/feeder`, so that you are able to play those newly downloaded media files even if they haven't been uploaded to the cloud.
+To remedy this issue, you can use Cloudbox's Feeder Mounter to mount your Feederbox's `/mnt/local` path, onto your Mediabox's `/mnt/feeder` location, so that you are able to play those newly downloaded media files even if they haven't been uploaded to the cloud.
 
 _Note: Running the below commands will replace your unionfs.service file. If you have any custom paths in there (e.g. `/mnt/rclone`), make sure you back that up and add them back in once you mount/dismount the Feederbox._
 
