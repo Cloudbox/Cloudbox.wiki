@@ -53,6 +53,7 @@
 - [ruTorrent](#rutorrent)
   - [Change ruTorrent password after installation](#change-rutorrent-password-after-installation)
   - [Change ruTorrent download path after installation](#change-rutorrent-download-path-after-installation)
+  - [Enable access to public torrent trackers](#enable-access-to-public-torrent-trackers)
 - [Nextcloud](#nextcloud)
 	- [Backup/Restore DB](#backuprestore-db)
 - [Misc](#misc)
@@ -1018,23 +1019,68 @@ Cloudbox uses Sonarr's develop branch and Radarr's nightly branch during install
 
 ## Change ruTorrent download path after installation
 
-1. Edit the rtorrent.rc file:
+1. Stop ruTorrent Docker container:
+
+   ```
+   docker stop rutorrent
+   ```
+
+1. Edit the `rtorrent.rc` file:
 
    ```
    /opt/rutorrent/rtorrent/rtorrent.rc
    ```
 
-2. Replace the following line:
+1. Set the following options:
 
    ```
    directory = /downloads/rutorrent
    ```
 
-3. Restart ruTorrent Docker container:
+1. Start ruTorrent Docker container:
 
    ```
    docker restart rutorrent
    ```
+
+## Enable access to public torrent trackers
+
+By default access to DHT and UDP are disabled since most sever providers do now allow this. Attempting to add a torrent from a public tracker would result in the torrent being stuck, like this:
+
+![](https://i.imgur.com/RCIQk7p.png)
+
+To enable access to public trackers, do the following:
+
+
+1. Stop ruTorrent Docker container:
+
+   ```
+   docker stop rutorrent
+   ```
+
+1. Edit the `rtorrent.rc` file:
+
+   ```
+   /opt/rutorrent/rtorrent/rtorrent.rc
+   ```
+
+1. Set the following options:
+
+   ```
+   dht.mode.set = on
+   ```
+
+   ```
+   trackers.use_udp.set = yes
+   ```
+
+
+1. Start ruTorrent Docker container:
+
+   ```
+   docker start rutorrent
+   ```
+
 
 # Nextcloud
 
