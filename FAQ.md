@@ -1074,6 +1074,10 @@ To enable access to public trackers, do the following:
    trackers.use_udp.set = yes
    ```
 
+   ```
+   protocol.pex.set = yes
+   ```
+
 
 1. Start ruTorrent Docker container:
 
