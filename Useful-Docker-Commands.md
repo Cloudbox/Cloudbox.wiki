@@ -113,15 +113,6 @@ Example: TV Show + specific season
 docker exec -u plex -i plex bash -c 'export LD_LIBRARY_PATH=/usr/lib/plexmediaserver;/usr/lib/plexmediaserver/Plex\ Media\ Scanner --scan --refresh --section 2 --directory '"'"'/data/TV/El Chapo/Season 02/'"'"''
 ```
 
-### Make Plex scan a specific folder via Webapp / HTTP
-
-
-You can also use the [[Plex Autoscan URL|Install: Plex-Autoscan#4-obtaining-the-plex-autoscan-url]] webpage to scan a folder. 
-
-And you can even send requests over http (eg. curl).  
-
-For more info on both, see [[here|https://github.com/l3uddz/plex_autoscan#misc]]. 
-
 ## Watchtower
 
 Tool to automaticaly update Docker images and containers.
