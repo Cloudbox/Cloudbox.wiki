@@ -1,6 +1,6 @@
 The info below will show you how to update your Cloudbox apps, individually.
 
-To update your entire Cloudbox, see [[Updating Cloudbox]].
+To update Cloudbox as a whole (i.e. the core part and all the default roles), see [[Updating Cloudbox]].
 
 
 ## Update to a newer version
