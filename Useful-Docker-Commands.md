@@ -89,31 +89,7 @@ docker exec letsencrypt /app/force_renew
 
 
 
-## Plex
-
-### Make Plex scan a specific folder via CLI
-
-You'll need to get the [[Plex Library Section IDs]].
-
-
-Replace `<section ID>` and `<movie or tv show path>` in the following command:
-
-```
-docker exec -u plex -i plex bash -c 'export LD_LIBRARY_PATH=/usr/lib/plexmediaserver;/usr/lib/plexmediaserver/Plex\ Media\ Scanner --scan --refresh --section <section ID> --directory '"'"'/data/<movie or tv show path>'"'"''
-```
-
-
-Example: TV Show
-```
-docker exec -u plex -i plex bash -c 'export LD_LIBRARY_PATH=/usr/lib/plexmediaserver;/usr/lib/plexmediaserver/Plex\ Media\ Scanner --scan --refresh --section 2 --directory '"'"'/data/TV/No Activity US/'"'"''
-```
-
-Example: TV Show + specific season
-```
-docker exec -u plex -i plex bash -c 'export LD_LIBRARY_PATH=/usr/lib/plexmediaserver;/usr/lib/plexmediaserver/Plex\ Media\ Scanner --scan --refresh --section 2 --directory '"'"'/data/TV/El Chapo/Season 02/'"'"''
-```
-
-## Watchtower
+# Watchtower
 
 Tool to automaticaly update Docker images and containers.
 
