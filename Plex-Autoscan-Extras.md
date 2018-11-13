@@ -169,7 +169,7 @@ _Note 1: This is only done on the box where Plex is installed._
 
 _Note 2: The path used here have to be exactly what Plex uses for it's library._
 
-_Note 3: This method does not use Plex Autoscan and, therefore, Plex will immediately start scanning the given paths._
+_Note 3: This method does not use Plex Autoscan. Therefore, Plex will immediately start scanning the given paths._
 
 
 Format:
