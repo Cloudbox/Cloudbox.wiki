@@ -112,6 +112,8 @@ To set this up:
    2018-06-24 05:57:58,511 -     INFO -  AUTOSCAN [140007964366656]: Access tokens were successfully retrieved!
    ```
 
+   _Note: Ignore any `Segmentation fault` messages._
+
 1. Restart the service:
 
     ```shell
@@ -119,6 +121,76 @@ To set this up:
    ```
 
 
-1. Plex Autoscan will now start monitoring Google Drive.
+1. Plex Autoscan will now start monitoring Google Drive. 
 
----
+
+## Make Plex scan a specific file or folder via Webapp / HTTP
+
+### Webapp
+
+![](https://i.imgur.com/s92pdIR.png)
+
+
+1. Enable `SERVER_ALLOW_MANUAL_SCAN` in your config.json file. 
+
+2. Visit your [[Plex Autoscan URL|Install: Plex-Autoscan#4-obtaining-the-plex-autoscan-url]] webpage. 
+
+3. Enter in the path to scan. This can be in any form (e.g. `/data/Media/...`, `/mnt/unionfs/Media/...`, `My Drive/Media/....`). The 'Server Path Mappings' will redirect the scan to the correct location.
+
+4. The request will now show up under Plex Autoscan logs. 
+
+### curl
+
+1. Enable `SERVER_ALLOW_MANUAL_SCAN` in your config.json file.
+
+1. Initiate a scan request via curl or equivalent tool:
+
+   _Note: The path can be in any form (e.g. `/data/Media/...`, `/mnt/unionfs/Media/...`, `My Drive/Media/....`). The 'Server Path Mappings' will redirect the scan to the correct location._
+
+
+      ```shell
+      curl -d "eventType=Manual&filepath=/mnt/unionfs/Media/Movies/Shut In (2016)/Shut In (2016) - Bluray-1080p.x264.DTS-GECKOS.mkv" http://ipaddress:3468/0c1fa3c9867e48b1bb3aa055cb86`
+      ```
+
+      or
+
+      ```shell
+      curl -d "eventType=Manual&filepath=/data/Movies/Shut In (2016)/Shut In (2016) - Bluray-1080p.x264.DTS-GECKOS.mkv" http://ipaddress:3468/0c1fa3c9867e48b1bb3aa055cb86`
+      ```
+ 
+2. Visit your [[Plex Autoscan URL|Install: Plex-Autoscan#4-obtaining-the-plex-autoscan-url]] webpage. 
+
+For more details on both options, [[here|https://github.com/l3uddz/plex_autoscan#misc]]. 
+
+
+## Make Plex scan a specific filer or folder via CLI
+
+_Note 1: This is only done on the box where Plex is installed._
+
+_Note 2: The path used here have to be exactly what Plex uses for it's library._
+
+_Note 3: This method does not use Plex Autoscan._
+
+You'll need to get the [[Plex Library Section IDs]].
+
+Replace `<section ID>` and `<movie or tv show path>` in the following command:
+
+Format:
+```
+docker exec -u plex -i plex bash -c 'export LD_LIBRARY_PATH=/usr/lib/plexmediaserver;/usr/lib/plexmediaserver/Plex\ Media\ Scanner --scan --refresh --section <section ID> --directory '"'"'/data/<movie or tv show path>'"'"''
+```
+
+Example: Movie (Section ID 1)
+```
+docker exec -u plex -i plex bash -c 'export LD_LIBRARY_PATH=/usr/lib/plexmediaserver;/usr/lib/plexmediaserver/Plex\ Media\ Scanner --scan --refresh --section 1 --directory '"'"'/Movies/Movies/The Predator (2018)/'"'"''
+```
+
+Example: TV Show (Section ID 2)
+```
+docker exec -u plex -i plex bash -c 'export LD_LIBRARY_PATH=/usr/lib/plexmediaserver;/usr/lib/plexmediaserver/Plex\ Media\ Scanner --scan --refresh --section 2 --directory '"'"'/data/TV/TV/The Walking Dead/'"'"''
+```
+
+Example: TV Show with specific season scanned (Section ID 2)
+```
+docker exec -u plex -i plex bash -c 'export LD_LIBRARY_PATH=/usr/lib/plexmediaserver;/usr/lib/plexmediaserver/Plex\ Media\ Scanner --scan --refresh --section 2 --directory '"'"'/data/TV/TV/Marvels Daredevil/Season 03/'"'"''
+```
