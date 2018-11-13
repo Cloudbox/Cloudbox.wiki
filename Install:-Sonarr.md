@@ -92,7 +92,7 @@
 
 - "Replace Illegal Characters": `Yes`
 
-- Set your preferred naming format (you can use the ones mentioned below).
+- Set your preferred naming format (you can use the ones mentioned below - CLICK to expand).
 
    <details>
    <summary>Plex's Naming Preference</summary> <br />
