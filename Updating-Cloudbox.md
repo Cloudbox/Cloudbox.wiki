@@ -1,4 +1,4 @@
-You can use this guide to keep your Cloudbox up-to-date with new additions/changes etc.
+You can use this guide to keep up with new additions/changes with Cloudbox.
 
 ### Foreward
 
@@ -25,16 +25,20 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
    curl -s https://cloudbox.works/repo.sh | bash >/dev/null && cd ~/cloudbox
    ```
 
-1. Run the Cloudbox installer with your preferred [[tag|Basics:-Cloudbox-Install-Types]] (e.g. `cloudbox`).
-
+1. Run the Cloudbox installer with your preferred [[tag|Basics:-Cloudbox-Install-Types]] (`cloudbox`, `mediabox`, or `feederbox`). Add any "non-default" roles onto the list of tags, separated by a comma. 
+   
+   Examples:
 
    ```bash
    sudo ansible-playbook cloudbox.yml --tags cloudbox
    ```
 
-   _Note 1: Install may quit if new changes were added into any of the `.yml` files (e.g. `settings.yml`) via the [[Settings Updater]] role. If this happens, check the the updated `.yml` file for the new additions and re-start the install.
+   ```bash
+   sudo ansible-playbook cloudbox.yml --tags cloudbox,emby,plexrequests
+   ```
 
-   _Note 2: Any extra roles that need updating will need to be listed after `--tags`, separated by a comma. Example: `sudo ansible-playbook cloudbox.yml --tags cloudbox,emby,nextcloud`._
+   _Note: Install may quit if new changes were added into any of the `.yml` files (e.g. `settings.yml`) via the [[Settings Updater]] role. If this happens, check the the updated `.yml` file for the new additions and re-start the install._
+
 
 1. Reboot when the install completes.
 
