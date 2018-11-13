@@ -158,7 +158,7 @@ To set this up:
       curl -d "eventType=Manual&filepath=/data/Movies/Shut In (2016)/Shut In (2016) - Bluray-1080p.x264.DTS-GECKOS.mkv" http://ipaddress:3468/0c1fa3c9867e48b1bb3aa055cb86`
       ```
  
-2. Visit your [[Plex Autoscan URL|Install: Plex-Autoscan#4-obtaining-the-plex-autoscan-url]] webpage. 
+4. The request will now show up under Plex Autoscan logs. 
 
 For more details on both options, [[here|https://github.com/l3uddz/plex_autoscan#misc]]. 
 
@@ -169,13 +169,13 @@ _Note 1: This is only done on the box where Plex is installed._
 
 _Note 2: The path used here have to be exactly what Plex uses for it's library._
 
-_Note 3: This method does not use Plex Autoscan._
+_Note 3: This method does not use Plex Autoscan and, therefore, Plex will immediately start scanning the given paths._
 
-You'll need to get the [[Plex Library Section IDs]].
-
-Replace `<section ID>` and `<movie or tv show path>` in the following command:
 
 Format:
+
+_Note: _Replace `<section ID>` ([[Plex Library Section IDs]]) and `<movie or tv show path>` with yours._
+
 ```
 docker exec -u plex -i plex bash -c 'export LD_LIBRARY_PATH=/usr/lib/plexmediaserver;/usr/lib/plexmediaserver/Plex\ Media\ Scanner --scan --refresh --section <section ID> --directory '"'"'/data/<movie or tv show path>'"'"''
 ```
