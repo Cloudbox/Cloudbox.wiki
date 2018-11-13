@@ -139,7 +139,7 @@ To set this up:
 
 4. The request will now show up under Plex Autoscan logs. 
 
-### curl
+### HTTP
 
 1. Enable `SERVER_ALLOW_MANUAL_SCAN` in your config.json file.
 
