@@ -32,8 +32,9 @@ You can use this guide to keep your Cloudbox up-to-date with new additions/chang
    sudo ansible-playbook cloudbox.yml --tags cloudbox
    ```
 
-   Note: Install may quit if new changes were added into any of the `.yml` files (e.g. `settings.yml`) via the _[[Settings Updater]]_. If this happens, check the the updated `.yml` file for the new additions and re-start the install.
+   _Note 1: Install may quit if new changes were added into any of the `.yml` files (e.g. `settings.yml`) via the [[Settings Updater]] role. If this happens, check the the updated `.yml` file for the new additions and re-start the install.
 
+   _Note 2: Any extra roles that need updating will need to be listed after `--tags`, separated by a comma. Example: `sudo ansible-playbook cloudbox.yml --tags cloudbox,emby,nextcloud`._
 
 1. Reboot when the install completes.
 
