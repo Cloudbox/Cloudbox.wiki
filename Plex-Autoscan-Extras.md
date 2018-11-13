@@ -148,11 +148,11 @@ To set this up:
    _Note: The path can be in any form (e.g. `/data/Media/...`, `/mnt/unionfs/Media/...`, `My Drive/Media/....`). The 'Server Path Mappings' will redirect the scan to the correct location._
 
 
+    Examples:
+
       ```shell
       curl -d "eventType=Manual&filepath=/mnt/unionfs/Media/Movies/Shut In (2016)/Shut In (2016) - Bluray-1080p.x264.DTS-GECKOS.mkv" http://ipaddress:3468/0c1fa3c9867e48b1bb3aa055cb86`
       ```
-
-      or
 
       ```shell
       curl -d "eventType=Manual&filepath=/data/Movies/Shut In (2016)/Shut In (2016) - Bluray-1080p.x264.DTS-GECKOS.mkv" http://ipaddress:3468/0c1fa3c9867e48b1bb3aa055cb86`
