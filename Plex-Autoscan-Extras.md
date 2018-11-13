@@ -177,7 +177,7 @@ Format:
 _Note: Replace `<section ID>` ([[Plex Library Section IDs]]) and `<movie or tv show path>` with yours._
 
 ```
-docker exec -u plex -i plex bash -c 'export LD_LIBRARY_PATH=/usr/lib/plexmediaserver;/usr/lib/plexmediaserver/Plex\ Media\ Scanner --scan --refresh --section <section ID> --directory '"'"'/data/<movie or tv show path>'"'"''
+docker exec -u plex -i plex bash -c 'export LD_LIBRARY_PATH=/usr/lib/plexmediaserver;/usr/lib/plexmediaserver/Plex\ Media\ Scanner --scan --refresh --section <section ID> --directory '"'"'<movie or tv show path>'"'"''
 ```
 
 Example: Movie (Section ID 1)
