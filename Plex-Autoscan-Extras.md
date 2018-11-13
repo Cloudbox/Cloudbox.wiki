@@ -1,6 +1,6 @@
 Other options for Plex Autoscan.
 
-## Google Drive Monitoring
+# Google Drive Monitoring
 
 In addition to Plex Autoscan receiving scan requests from Sonarr/Radarr/Lidarr, it can also monitor Google Drive directly for updates. When a new file is detected, it is checked against the Plex database and if this file is missing, a new scan request is sent to Plex.
 
@@ -124,9 +124,9 @@ To set this up:
 1. Plex Autoscan will now start monitoring Google Drive. 
 
 
-## Make Plex scan a specific file or folder via Webapp / HTTP
+# Make Plex scan a specific file or folder
 
-### Webapp
+## Webapp
 
 ![](https://i.imgur.com/s92pdIR.png)
 
@@ -139,7 +139,7 @@ To set this up:
 
 4. The request will now show up under Plex Autoscan logs. 
 
-### HTTP
+## HTTP
 
 1. Enable `SERVER_ALLOW_MANUAL_SCAN` in your config.json file.
 
@@ -163,7 +163,7 @@ To set this up:
 For more details on both options, [[here|https://github.com/l3uddz/plex_autoscan#misc]]. 
 
 
-## Make Plex scan a specific filer or folder via CLI
+## CLI
 
 _Note 1: This is only done on the box where Plex is installed._
 
