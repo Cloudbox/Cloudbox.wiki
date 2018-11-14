@@ -80,7 +80,7 @@
 
 1. Uncheck **Enable automatic port mapping** and click **Next**.
 
-  ![](https://i.imgur.com/fD1AknT.png)
+   ![](https://i.imgur.com/fD1AknT.png)
 
 1. **Check** to accept the terms and click **Next**.
 
