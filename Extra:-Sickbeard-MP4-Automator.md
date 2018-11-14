@@ -1,3 +1,17 @@
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:1 -->
+
+1. [Introduction](#1-introduction)
+2. [Overview](#2-overview)
+3. [Initial Setup](#3-initial-setup)
+	1. [Settings](#i-settings)
+	2. [Install](#ii-install)
+4. [Setup](#4-setup)
+5. [Sonarr](#5-sonarr)
+6. [Radarr](#6-radarr)
+7. [API](#7-api-key)
+
+<!-- /TOC -->
+
 ## 1. Introduction
 
 [Sickbeard MP4 Automator](https://github.com/mdhiggins/sickbeard_mp4_automator) Automatically converts video files to a standardized mp4 format.
