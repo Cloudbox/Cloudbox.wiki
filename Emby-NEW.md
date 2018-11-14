@@ -118,7 +118,7 @@ In this section, we will add two libraries: one for Movies and one for TV Shows.
 
    _Note: These [[paths|Basics: Cloudbox Paths]] are for the standard library setup. If you have [[customized|Customizing-Plex-Libraries]] it, use those paths instead._
 
-  ![](https://i.imgur.com/UiXspBL.png)
+   ![](https://i.imgur.com/UiXspBL.png)
 
 1. Click **OK**.
 
@@ -141,7 +141,7 @@ In this section, we will add two libraries: one for Movies and one for TV Shows.
 
    _Note: These [[paths|Basics: Cloudbox Paths]] are for the standard library setup. If you have [[customized|Customizing-Plex-Libraries]] it, use those paths instead._
 
-  ![](https://i.imgur.com/shR8IZB.png)
+   ![](https://i.imgur.com/shR8IZB.png)
 
 1. Click **OK**.
 
