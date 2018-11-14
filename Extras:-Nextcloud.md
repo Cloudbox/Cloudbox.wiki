@@ -6,7 +6,6 @@
 3. [Initial Setup](#3-initial-setup)
 	1. [Domain](#i-domain)
 	2. [Install](#ii-install)
-	3. [Login](#iii-login)
 4. [Setup Wizard](#4-setup-wizard)
 5. [Adding Folder(s)](#5-adding-folders)
 
