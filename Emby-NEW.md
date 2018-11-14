@@ -104,15 +104,46 @@ In this section, we will add two libraries: one for Movies and one for TV Shows.
 
 1. Go to **Library** and click **Add Media Library**.
 
+   ![](https://i.imgur.com/Reixrpp.png)
+
 1. Under **Content type**, select **Movies**. 
 
-  ![](https://i.imgur.com/MUqjrm5.png)
-    
+   ![](https://i.imgur.com/Afwb8oH.png)
 
-### Add the TV Library
+   ![](https://i.imgur.com/MUqjrm5.png)
+
+1. Click **+** next to **Folders**.
+
+1. **Select** `/data` and then `/Movies`. You can also just **type** in `/data/Movies`.
+
+   _Note: These [[paths|Basics: Cloudbox Paths]] are for the standard library setup. If you have [[customized|Customizing-Plex-Libraries]] it, use those paths instead._
+
+  ![](https://i.imgur.com/UiXspBL.png)
+
+1. Click **OK**.
+
+### Add the TV Shows Library
 
 
+1. Go to **Library** and click **Add Media Library**.
 
+   ![](https://i.imgur.com/Reixrpp.png)
+
+1. Under **Content type**, select **TV shows**. 
+
+   ![](https://i.imgur.com/Afwb8oH.png)
+
+   ![](https://i.imgur.com/ThVUSyI.png)
+
+1. Click **+** next to **Folders**.
+
+1. **Select** `/data` and then `/TV`. You can also just **type** in `/data/TV`.
+
+   _Note: These [[paths|Basics: Cloudbox Paths]] are for the standard library setup. If you have [[customized|Customizing-Plex-Libraries]] it, use those paths instead._
+
+  ![](https://i.imgur.com/shR8IZB.png)
+
+1. Click **OK**.
 
 
 
