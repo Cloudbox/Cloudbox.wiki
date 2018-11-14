@@ -1,3 +1,29 @@
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:1 -->
+
+1. [Introduction](#1-introduction)
+2. [Install](#2-install)
+3. [Config](#3-config)
+	- [Location](#location)
+	- [Example](#example)
+	- [Details](#details)
+	   - [Audio Codec Scores](#audio-codec-scores)
+	   - [Auto Delete](#auto-delete)
+	   - [Filename Scores](#filename-scores)
+	   - [Plex Sections](#plex-sections)
+	   - [Plex Server URL](#plex-server-url)
+	   - [Plex Token](#plex-token)
+	   - [Filesize Scores](#filesize-scores)
+	   - [Skip List](#skip-list)
+	   - [Video Codec Scores](#video-codec-scores)
+	   - [Video Resolution Scoring](#video-resolution-scoring)
+4. [Plex](#4-plex)
+5. [Run Plex Dupefinder](#5-run-plex-dupefinder)
+
+<!-- /TOC -->
+
+
+# Introduction
+
 [Plex Dupefinder](https://github.com/l3uddz/plex_dupefinder/) (by [l3uddz](https://github.com/l3uddz/)) is a python app that finds duplicate versions of media (TV episodes and movies) in your Plex Library and tells Plex to remove the lowest quality versions (based on a scoring algorithm), either automatically or interactively (i.e. with a prompt on each find), leaving you with one high quality media file.
 
 [![](https://i.imgur.com/d1sDNlE.png)](https://i.imgur.com/d1sDNlE.png)
@@ -15,15 +41,12 @@ The scoring is based on: non-configurable and configurable parameters.
   - Note: bitrate, duration, height, width, audio channel, audio and video codecs, video resolutions (e.g. SD, 480p, 720p, 1080p, 4K, etc), and file sizes are all taken from the metadata Plex retrieves during media analysis.
 
 ---
-# Demo
+Demo:
 
 [![asciicast](https://asciinema.org/a/180157.png)](https://asciinema.org/a/180157?cols=180&rows=50)
 
 
-# First Time Setup
-
-
-## 1. Install Plex Dupefinder
+# 1. Install
 
 Run the following commands:
 
@@ -32,99 +55,100 @@ Run the following commands:
   sudo ansible-playbook cloudbox.yml --tags plex_dupefinder
   ```
 
-## 2. Plex Dupefinder Config
+# 2. Config
 
-### Sample:
+
+## Location
+
+   ```bash
+   /opt/plex_dupefinder/config.json
+   ```
+
+
+## Example
 
 ```json
 {
-  "AUDIO_CODEC_SCORES": {
-    "aac": 1000,
-    "ac3": 1000,
-    "dca": 2000,
-    "dca-ma": 4000,
-    "eac3": 1250,
-    "flac": 2500,
-    "mp2": 500,
-    "mp3": 1000,
-    "pcm": 2500,
-    "truehd": 4500,
-    "wmapro": 200,
-    "Unknown": 0
-  },
-  "AUTO_DELETE": false,
-  "FILENAME_SCORES": {
-    "*Remux*": 20000,
-    "*1080p*BluRay*": 15000,
-    "*720p*BluRay*": 10000,
-    "*WEB*NTB*": 5000,
-    "*WEB*VISUM*": 5000,
-    "*WEB*KINGS*": 5000,
-    "*WEB*CasStudio*": 5000,
-    "*WEB*SiGMA*": 5000,
-    "*WEB*QOQ*": 5000,
-    "*WEB*TROLLHD*": 2500,
-    "*REPACK*": 1500,
-    "*PROPER*": 1500,
-    "*WEB*TBS*": -1000,
-    "*HDTV*": -1000,
-    "*dvd*": -1000,
-    "*.avi": -1000,
-    "*.ts": -1000,
-    "*.vob": -5000
-  },
-  "PLEX_SECTIONS": {
-    "Movies": 1,
-    "TV": 2
-  },
-  "PLEX_SERVER": "https://plex.yourdomain.com",
-  "PLEX_TOKEN": "",
-  "SCORE_FILESIZE": true,
-  "SKIP_LIST": [],
-  "VIDEO_CODEC_SCORES": {
-    "h264": 10000,
-    "h265": 5000,
-    "hevc": 5000,
-    "mpeg1video": 250,
-    "mpeg2video": 250,
-    "mpeg4": 500,
-    "msmpeg4": 100,
-    "msmpeg4v2": 100,
-    "msmpeg4v3": 100,
-    "vc1": 3000,
-    "vp9": 1000,
-    "wmv2": 250,
-    "wmv3": 250,
-    "Unknown": 0
-  },
-  "VIDEO_RESOLUTION_SCORES": {
-    "4k": 20000,
-    "1080": 10000,
-    "720": 5000,
-    "480": 3000,
-    "sd": 1000,
-    "Unknown": 0
-  }
+    "AUDIO_CODEC_SCORES": {
+        "aac": 1000,
+        "ac3": 1000,
+        "dca": 2000,
+        "dca-ma": 4000,
+        "eac3": 1250,
+        "flac": 2500,
+        "mp2": 500,
+        "mp3": 1000,
+        "pcm": 2500,
+        "truehd": 4500,
+        "Unknown": 0,
+        "wmapro": 200
+    },
+    "AUTO_DELETE": false,
+    "FILENAME_SCORES": {
+        "*.avi": -1000,
+        "*.ts": -1000,
+        "*.vob": -5000,
+        "*1080p*BluRay*": 15000,
+        "*720p*BluRay*": 10000,
+        "*dvd*": -1000,
+        "*HDTV*": -1000,
+        "*PROPER*": 1500,
+        "*Remux*": 20000,
+        "*REPACK*": 1500,
+        "*WEB*CasStudio*": 5000,
+        "*WEB*KINGS*": 5000,
+        "*WEB*NTB*": 5000,
+        "*WEB*QOQ*": 5000,
+        "*WEB*SiGMA*": 5000,
+        "*WEB*TBS*": -1000,
+        "*WEB*TROLLHD*": 2500,
+        "*WEB*VISUM*": 5000
+    },
+    "PLEX_SECTIONS": {
+        "Movies": 1,
+        "TV": 2
+    },
+    "PLEX_SERVER": "https://plex.yourdomain.com",
+    "PLEX_TOKEN": "",
+    "SCORE_FILESIZE": true,
+    "SKIP_LIST": [],
+    "VIDEO_CODEC_SCORES": {
+        "h264": 10000,
+        "h265": 5000,
+        "hevc": 5000,
+        "mpeg1video": 250,
+        "mpeg2video": 250,
+        "mpeg4": 500,
+        "msmpeg4": 100,
+        "msmpeg4v2": 100,
+        "msmpeg4v3": 100,
+        "Unknown": 0,
+        "vc1": 3000,
+        "vp9": 1000,
+        "wmv2": 250,
+        "wmv3": 250
+    },
+    "VIDEO_RESOLUTION_SCORES": {
+        "480": 3000,
+        "720": 5000,
+        "1080": 10000,
+        "4k": 20000,
+        "sd": 1000,
+        "Unknown": 0
+    }
 }
-
 ```
 
-### 1. Edit config.json
+## Details
 
-- Run the following command:
+### Audio Codec Scores
 
-   ```bash
-   nano /opt/plex_dupefinder/config.json
-   ```
+- You can set `AUDIO_CODEC_SCORES` to your preference.
 
- - Note: Make sure all edits are within quotes (`"`) and there is a comma (`,`) after it (all except the last one).
-
-### 2. Audio Codec Scores (Optional)
-
-- You can set `AUDIO_CODEC_SCORES` to your preference. However, default settings should be sufficient for most.
+- The default settings should be sufficient for most.
 
 
-### 3. Auto Delete
+### Auto Delete
 
 - Under `AUTO_DELETE`, set your desired option.
 
@@ -140,15 +164,14 @@ Run the following commands:
 
       - Select the item to keep (and delete the rest): `#` (i.e. `1`, `2`, `3`, etc).
 
+### Filename Scores
+
+- You can set `FILENAME_SCORES` to your preference. 
+
+- The default settings should be sufficient for most.
 
 
-
-### 4. Filename Scores (Optional)
-
-- You can set `FILENAME_SCORES` to your preference. However, default settings should be sufficient for most.
-
-
-### 5. Plex Library Sections
+### Plex Sections
 
 1. Go to Plex and get all the names of your Plex Libraries you want to find duplicates in.
 
@@ -190,11 +213,11 @@ Run the following commands:
      },
      ```
 
-### 6. Plex Server URL
+### Plex Server URL
 
 - Pre-filled with your Plex server's URL.
 
-### 7. Plex Token
+### Plex Token
 
 1. Obtain a Plex Access Token: See [[Plex Access Token]].
 
@@ -202,14 +225,15 @@ Run the following commands:
 
       - Note: Make sure it is within the quotes (`"`) and there is a comma (`,`) after it.
 
-### 8. Filesize Scores (Optional)
+### Filesize Scores
 
 - `"SCORE_FILESIZE": true` will add more points to the overall score based on the actual file size. ]
 
 -  Note: In some situations (e.g. a bad encode resulting in a large size), this may be something you want to turn it off (`false`). However, the default settings (i.e. `true`) should be sufficient for most.
 
+- The default settings should be sufficient for most.
 
-### 9. Skip List (Optional)
+### Skip List
 
 - In Auto Delete mode, any file paths matching the patterns (i.e folders), listed in `SKIP_LIST`, will be ignored.
 
@@ -219,20 +243,24 @@ Run the following commands:
   "SKIP_LIST": ["/Movies4K/"]
   ```
 
-### 10. Video Codec Scores (Optional)
-
-- You can set `VIDEO_CODEC_SCORES` to your preference. However, default settings should be sufficient for most.
-
-### 11. Video Resolution Scoring (Optional)
-
-- You can set `VIDEO_RESOLUTION_SCORES` to your preference. However, default settings should be sufficient for most.
+- The default settings should be sufficient for most.
 
 
-### 12. Save config.json
+### Video Codec Scores
 
-- `Ctrl-x`, `y`, and `enter` to save.
+- You can set `VIDEO_CODEC_SCORES` to your preference. 
 
-## 3. Set "Allow media deletion" in Plex
+- The default settings should be sufficient for most.
+
+### Video Resolution Scoring
+
+- You can set `VIDEO_RESOLUTION_SCORES` to your preference. 
+
+- The default settings should be sufficient for most.
+
+# Plex 
+
+You will need to make sure that "Allow media deletion" is enabled in Plex.
 
 1. In Plex, click the Settings icon (top right) -> "Server" (top) -> "Library" (left).
 
@@ -244,7 +272,7 @@ Run the following commands:
     ![](http://i.imgur.com/D82n8vh.png)
 
 
-## 4. Run Plex Dupefinder
+# Run Plex Dupefinder
 
 - Simply run the following command:
 
