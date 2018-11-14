@@ -51,11 +51,11 @@
 1. Visit https://emby._yourdomain.com_.
 
 
-1. **Select** your preferred display language and click **Next**.
+1. Select your **preferred display language**. Click **Next**.
 
    ![](https://i.imgur.com/mbRLNED.png)
 
-1. Type in your **name** in the first field. Type in your **Emby connect username** in the second one. 
+1. Type in your **name** in the first field. Type in your **Emby connect username** in the second one. Click **Next**.
 
    _Note: If you haven't already signed up for Emby connect, please visit https://emby.media/connect to do so._ 
 
@@ -80,11 +80,11 @@
    ![](https://i.imgur.com/YPFIbfH.png)
 
 
-1. Uncheck **Enable automatic port mapping** and click **Next**.
+1. Uncheck **Enable automatic port mapping**. Click **Next**.
 
    ![](https://i.imgur.com/fD1AknT.png)
 
-1. **Check** to accept the terms and click **Next**.
+1. **Check** to accept the terms. Click **Next**.
 
    ![](https://i.imgur.com/KEhZYFa.png)
 
