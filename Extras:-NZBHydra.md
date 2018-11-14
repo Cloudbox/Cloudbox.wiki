@@ -2,22 +2,22 @@
 
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:1 -->
 
-1. [Intro](#1-intro)
+1. [Introduction](#1-introduction)
 2. [URL](#2-url)
 3. [Initial Setup](#3-initial-setup)
 	1. [Domain](#i-domain)
 	2. [Install](#ii-install)
 4. [Settings](#4-settings)
-	- [Authorization](#authorization)
-	- [Indexers](#indexers)
-	- [Downloaders](#downloaders)
+	1. [Authorization](#i-authorization)
+	2. [Indexers](#ii-indexers)
+	3. [Downloaders](#iii-downloaders)
 5. [Sonarr](#5-sonarr)
 6. [Radarr](#6-radarr)
 7. [API](#7-api-key)
 
 <!-- /TOC -->
 
-## 1. Intro
+## 1. Introduction
 
 
 [NZBHydra v1](https://github.com/theotherp/nzbhydra) (by TheOtherP) is a meta search tool for NZB indexers. It provides easy access to a number of NZB indexers. You can search all your indexers from one place and use it as indexer source for tools like Sonarr or CouchPotato.
@@ -68,7 +68,7 @@ Run the following commands:
 
 Enter setup by clicking on "Config" at the top.
 
-### Authorization
+### i. Authorization
 
 1. Change "Auth type" to `Login form`.
 
@@ -82,11 +82,11 @@ Enter setup by clicking on "Config" at the top.
 
  ![](https://i.imgur.com/IAxSk4P.png)
 
-### Indexers
+### ii. Indexers
 
 - Add your indexers. Be sure to click "Save" when done.
 
-### Downloaders
+### iii. Downloaders
 
 1. "Add new downloader" -> "NZBGet".
 
