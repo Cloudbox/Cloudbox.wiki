@@ -108,7 +108,7 @@
 
    ![](https://i.imgur.com/iReeH6e.png)
 
-1. For **Preferred Hardware Encoders**, go to **H.264 (AVC)**, and select **VAAPI H.264** (_for Intel CPUs with Intel Quick Sync Video enabled_). 
+1. Under **Preferred Hardware Encoders**, go to **H.264 (AVC)**, and select **VAAPI H.264** (_for Intel CPUs with Intel Quick Sync Video enabled_). 
 
    ![](https://i.imgur.com/FM7kODJ.png)
 
