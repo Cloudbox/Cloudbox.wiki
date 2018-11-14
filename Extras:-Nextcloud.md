@@ -1,7 +1,7 @@
 
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:1 -->
 
-1. [Intro](#1-intro)
+1. [Introduction](#1-introduction)
 2. [URL](#2-url)
 3. [Initial Setup](#3-initial-setup)
 	1. [Domain](#i-domain)
@@ -12,7 +12,7 @@
 
 <!-- /TOC -->
 
-## 1. Intro
+## 1. Introduction
 
 [Nextcloud](https://nextcloud.com) is a free, open-source, self-hosted file sharing solution, that functions similarly to Dropbox.
 
