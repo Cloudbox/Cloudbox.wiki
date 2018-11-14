@@ -4,15 +4,16 @@
 1. [Introduction](#1-introduction)
 2. [URL](#2-url)
 3. [Initial Setup](#3-initial-setup)
-	1. [Domain](#i-domain)
-	2. [Install](#ii-install)
-	3. [Login](#iii-login)
+	 1. [Domain](#i-domain)
+	 2. [Install](#ii-install)
+	 3. [Login](#iii-login)
 4. [Setup Wizard](#4-setup-wizard)
-	1. [Adding Items](#i-adding-items)
-	2. [Organizing](#ii-organizing)
-	3. [Tags](#iii-tags)
-	4. [Settings](#iv-settings)
-5. [Supported Applications](#5-supported-applications)
+5. [Settings](#5-settings)
+	 1. [Transcoding](#i-transcoding)
+	 2. [Libraries](#ii-libraries)
+  	 - [Add Movie Library](#add-movie-library)
+  	 - [Add TV Shows Library](#add-tv-shows-library)
+5. [API Key](#5-api-key)
 
 <!-- /TOC -->
 
@@ -96,15 +97,42 @@
 <!-- ### 5. Settings -->
 # 5. Settings
 
-## i. Add Media Libraries
+## i. Transcoding
+
+1. Go to **Settings**.
+
+1. Go to **Transcoding**.
+
+   ![](https://i.imgur.com/MFZxd88.png)
+
+1. Under **Enable hardware acceleration when available**, select **Advanced**.
+
+   ![](https://i.imgur.com/iReeH6e.png)
+
+1. For **Preferred Hardware Encoders**, go to **H.264 (AVC)**, and select **VAAPI H.264** (_for Intel CPUs with Intel Quick Sync Video enabled_). 
+
+   ![](https://i.imgur.com/FM7kODJ.png)
+
+1. Under **Transcoding temporary path**, type in or choose `/transcode/`.
+
+   ![](https://i.imgur.com/b9jRVSm.png)
+
+1. Click **Save**.
+
+
+## ii. Libraries
 
 In this section, we will add two libraries: one for Movies and one for TV Shows.
 
-### Add the Movie Library
+### Add Movie Library
 
-1. Go to **Library** and click **Add Media Library**.
+1. Go to **Settings**.
+
+1. Go to **Library**.
 
    ![](https://i.imgur.com/Reixrpp.png)
+
+1. Click **Add Media Library**.
 
 1. Under **Content type**, select **Movies**. 
 
@@ -114,7 +142,7 @@ In this section, we will add two libraries: one for Movies and one for TV Shows.
 
 1. Click **+** next to **Folders**.
 
-1. **Select** `/data` and then `/Movies`, or you can also just **type** in `/data/Movies`. Click **OK**.
+1. Type in or choose `/data/Movies`. Click **OK**.
 
    _Note: These [[paths|Basics: Cloudbox Paths]] are for the standard library setup. If you have [[customized|Customizing-Plex-Libraries]] it, use those paths instead._
 
@@ -122,14 +150,17 @@ In this section, we will add two libraries: one for Movies and one for TV Shows.
 
 1. Click **OK** once more.
 
-  ![](https://i.imgur.com/gjOtiSy.png)
+   ![](https://i.imgur.com/gjOtiSy.png)
 
-### Add the TV Shows Library
+### Add TV Shows Library
 
+1. Go to **Settings**.
 
-1. Go to **Library** and click **Add Media Library**.
+1. Go to **Library**.
 
    ![](https://i.imgur.com/Reixrpp.png)
+
+1. Click **Add Media Library**.
 
 1. Under **Content type**, select **TV shows**. 
 
@@ -139,7 +170,7 @@ In this section, we will add two libraries: one for Movies and one for TV Shows.
 
 1. Click **+** next to **Folders**.
 
-1. **Select** `/data` and then `/TV`, or you can also just **type** in `/data/TV`. Click **OK**.
+1. Type in or choose `/data/TV`. Click **OK**.
 
    _Note: These [[paths|Basics: Cloudbox Paths]] are for the standard library setup. If you have [[customized|Customizing-Plex-Libraries]] it, use those paths instead._
 
@@ -147,32 +178,33 @@ In this section, we will add two libraries: one for Movies and one for TV Shows.
 
 1. Click **OK** once more.
 
-  ![](https://i.imgur.com/gI0jAIq.png)
+   ![](https://i.imgur.com/gI0jAIq.png)
 
 
+# 6. API Key
 
-# Create an API Key
+Instructions below will guide you thru creating an API Key for a specific app.
 
-  1. Click the **Settings** icon.
+1. Click the **Settings** icon.
 
-     ![](https://i.imgur.com/ooc9sCL.png)
+   ![](https://i.imgur.com/ooc9sCL.png)
 
-  1. Under **Expert**, click **Advanced**.
+1. Under **Expert**, click **Advanced**.
 
-     ![](https://i.imgur.com/dslwDdM.png)
- 
-  1. Click the **Security** tab at the top. 
+   ![](https://i.imgur.com/dslwDdM.png)
 
-     ![](https://i.imgur.com/Zd1XW28.png)
+1. Click the **Security** tab at the top. 
 
-  1. Under **Api Keys** click **+**. 
+   ![](https://i.imgur.com/Zd1XW28.png)
 
-     ![](https://i.imgur.com/hcmabil.png)
+1. Under **Api Keys** click **+**. 
 
-  1. Fill in an **App name** (e.g. Ombi) and click **OK**.
+   ![](https://i.imgur.com/hcmabil.png)
 
-     ![](https://i.imgur.com/CSonhIf.png)
+1. Fill in an **App name** (e.g. Ombi) and click **OK**.
 
-  1. And now have your **Api Key**.
+   ![](https://i.imgur.com/CSonhIf.png)
 
-     ![](https://i.imgur.com/Ixi686z.png)
+1. And now have created an **Api Key** for your app.
+
+   ![](https://i.imgur.com/Ixi686z.png)
