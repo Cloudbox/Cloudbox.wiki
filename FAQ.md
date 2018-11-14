@@ -1045,7 +1045,7 @@ Cloudbox uses Sonarr's develop branch and Radarr's nightly branch during install
 
 ## Enable access to public torrent trackers
 
-By default access to DHT,UDP, and PEX are disabled since most private trackers (and some server providers) do now allow this. Attempting to add a torrent from a public tracker would result in the torrent being stuck, like this:
+By default access to DHT, UDP, and PEX are disabled since most private trackers (and some server providers) do now allow this. Attempting to add a torrent from a public tracker would result in the torrent being stuck, like this:
 
 ![](https://i.imgur.com/RCIQk7p.png)
 
