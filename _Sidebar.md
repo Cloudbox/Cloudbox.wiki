@@ -140,12 +140,11 @@
 - [[NZBHydra v1|Extras: NZBHydra]]
 - [[Plex Requests|Extras: Plex Requests]]
 - [[Sickbeard MP4 Automator|Extra: Sickbeard MP4 Automator]]
+- [[Emby|Extras: Emby]]
 
 #### Docs coming soon for ... ####
-- Ombi
-- [[Emby]]
 - Radarr4K
-
+- Sonarr4K
 
 ## Misc Guides ##
 - [[Nativefier]]
