@@ -133,6 +133,8 @@
 
 
 ## Extras ##
+
+- [[Emby|Extras: Emby]]
 - [[Nextcloud|Extras: Nextcloud]]
 - [[Resilio Sync|Extras: Resilio Sync]]
 - [[Plex Dupefinder|Extras: Plex Dupefinder]]
@@ -140,7 +142,6 @@
 - [[NZBHydra v1|Extras: NZBHydra]]
 - [[Plex Requests|Extras: Plex Requests]]
 - [[Sickbeard MP4 Automator|Extra: Sickbeard MP4 Automator]]
-- [[Emby|Extras: Emby]]
 
 #### Docs coming soon for ... ####
 - Radarr4K
