@@ -22,7 +22,7 @@
 <!-- /TOC -->
 
 
-# Introduction
+# 1. Introduction
 
 [Plex Dupefinder](https://github.com/l3uddz/plex_dupefinder/) (by [l3uddz](https://github.com/l3uddz/)) is a python app that finds duplicate versions of media (TV episodes and movies) in your Plex Library and tells Plex to remove the lowest quality versions (based on a scoring algorithm), either automatically or interactively (i.e. with a prompt on each find), leaving you with one high quality media file.
 
@@ -46,7 +46,7 @@ Demo:
 [![asciicast](https://asciinema.org/a/180157.png)](https://asciinema.org/a/180157?cols=180&rows=50)
 
 
-# 1. Install
+# 2. Install
 
 Run the following commands:
 
@@ -55,7 +55,7 @@ Run the following commands:
   sudo ansible-playbook cloudbox.yml --tags plex_dupefinder
   ```
 
-# 2. Config
+# 3. Config
 
 
 ## Location
@@ -258,7 +258,7 @@ Run the following commands:
 
 - The default settings should be sufficient for most.
 
-# Plex 
+# 4. Plex 
 
 You will need to make sure that "Allow media deletion" is enabled in Plex.
 
@@ -272,7 +272,7 @@ You will need to make sure that "Allow media deletion" is enabled in Plex.
     ![](http://i.imgur.com/D82n8vh.png)
 
 
-# Run Plex Dupefinder
+# 5. Run Plex Dupefinder
 
 - Simply run the following command:
 
