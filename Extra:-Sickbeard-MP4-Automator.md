@@ -8,7 +8,6 @@
 4. [Setup](#4-setup)
 5. [Sonarr](#5-sonarr)
 6. [Radarr](#6-radarr)
-7. [API](#7-api-key)
 
 <!-- /TOC -->
 
