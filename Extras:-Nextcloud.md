@@ -7,12 +7,8 @@
 	1. [Domain](#i-domain)
 	2. [Install](#ii-install)
 	3. [Login](#iii-login)
-4. [Customizing](#4-customizing)
-	1. [Adding Items](#i-adding-items)
-	2. [Organizing](#ii-organizing)
-	3. [Tags](#iii-tags)
-	4. [Settings](#iv-settings)
-5. [Supported Applications](#5-supported-applications)
+4. [Setup Wizard](#4-setup-wizard)
+5. [Adding Folder(s)](#5-adding-folders)
 
 <!-- /TOC -->
 
@@ -86,7 +82,7 @@
 
 6. You will now be logged into Nextcloud.
 
-### 4. Adding Folder(s)
+### 5. Adding Folder(s)
 
 1. Click the icon at the top right and select "Apps".
 
