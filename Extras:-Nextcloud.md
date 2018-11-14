@@ -39,7 +39,7 @@
     sudo ansible-playbook cloudbox.yml --tags nextcloud  
     ```
 
-### 4. Setup Wizard
+## 4. Setup Wizard
 
 1. Visit https://nextcloud._yourdomain.com_
 
@@ -82,7 +82,7 @@
 
 6. You will now be logged into Nextcloud.
 
-### 5. Adding Folder(s)
+## 5. Adding Folder(s)
 
 1. Click the icon at the top right and select "Apps".
 
