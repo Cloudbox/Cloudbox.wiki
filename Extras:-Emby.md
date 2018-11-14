@@ -75,7 +75,7 @@
 
    ![](https://i.imgur.com/76WN7KQ.png)
 
-1. Select your preferred metadata language and Country (_`English` and `United States` are recommended_) and click **Next**.
+1. Select your **Preferred Metadata Language** and **Country** (_`English` and `United States` are recommended_) and click **Next**.
 
    ![](https://i.imgur.com/YPFIbfH.png)
 
