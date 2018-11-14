@@ -9,7 +9,7 @@ Revoking keys for the domain:
 1. Run the following script:
 
    ```bash
-   /opt/scripts/nginx/revoke_certs.sh
+   /opt/scripts/nginx-proxy/revoke_certs.sh
    ```
 
    _Note: Do not run this as root (i.e. sudo)._
