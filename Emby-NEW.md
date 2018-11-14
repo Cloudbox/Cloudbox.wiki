@@ -11,8 +11,8 @@
 5. [Settings](#5-settings)
 	 1. [Transcoding](#i-transcoding)
 	 2. [Libraries](#ii-libraries)
-  	 - [Add Movie Library](#add-movie-library)
-  	 - [Add TV Shows Library](#add-tv-shows-library)
+  	     - [Add Movie Library](#add-movie-library)
+  	     - [Add TV Shows Library](#add-tv-shows-library)
 5. [API Key](#5-api-key)
 
 <!-- /TOC -->
