@@ -136,6 +136,8 @@ _Last updated on Nov 9, 2018._
 
 
 ## Extras ##
+
+- [[Emby|Extras: Emby]]
 - [[Nextcloud|Extras: Nextcloud]]
 - [[Resilio Sync|Extras: Resilio Sync]]
 - [[Plex Dupefinder|Extras: Plex Dupefinder]]
@@ -145,8 +147,7 @@ _Last updated on Nov 9, 2018._
 - [[Sickbeard MP4 Automator|Extra: Sickbeard MP4 Automator]]
 
 #### Docs coming soon for ... ####
-- Ombi
-- [[Emby]]
+- Sonarr4K
 - Radarr4K
 - [[Traktarr|Extras: Traktarr]]
 
