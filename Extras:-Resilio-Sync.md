@@ -41,7 +41,7 @@
   sudo ansible-playbook cloudbox.yml --tags resilio
   ```
 
-### 4. Setup Wizard
+## 4. Setup Wizard
 
 1. Visit https://resilio._yourdomain.com_
 
