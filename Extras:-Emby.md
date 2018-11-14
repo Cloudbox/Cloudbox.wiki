@@ -55,7 +55,9 @@
 
    ![](https://i.imgur.com/mbRLNED.png)
 
-1. **Type** in your name in the first field and **type** in your Emby connect username in the second one. If you haven't already signed up for Emby connect, please visit https://emby.media/connect to do so. 
+1. Type in your **name** in the first field. Type in your **Emby connect username** in the second one. 
+
+   _Note: If you haven't already signed up for Emby connect, please visit https://emby.media/connect to do so._ 
 
    ![](https://i.imgur.com/IdAHjqP.png)
 
