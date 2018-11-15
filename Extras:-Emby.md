@@ -105,6 +105,8 @@
 
 1. Go to **Users**.
 
+   ![](https://i.imgur.com/a1zdnRz.png)
+
 1. Click the **Password** tab at the top.
 
 1. Type in your password in **New password** and **New password confirm**. Click **Save**. 
