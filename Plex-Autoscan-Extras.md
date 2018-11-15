@@ -128,7 +128,7 @@ To set this up:
 
 ## Web app
 
-![](https://i.imgur.com/x14BUoJ.png)
+![](https://i.imgur.com/KTrbShI.png)
 
 
 Setup instructions:
