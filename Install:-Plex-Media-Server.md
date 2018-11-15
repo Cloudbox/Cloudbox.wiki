@@ -161,9 +161,11 @@
 
 In this section, we will add two libraries: one for Movies and one for TV.
 
-_Note 1: The order is important (i.e. Movies first, then TV); or else the config file for Plex Autoscan will need to be updated to reflect section ID changes (see [[FAQ|FAQ#if-during-the-first-time-setup-you-switched-the-order-of-plex-libraries-ie-tv-first-then-movies]])._
+_Note 1: The order is important (i.e. Movies first, then TV); or else the config file for Plex Autoscan config will need to be updated to reflect section ID changes. See the [[here|FAQ#if-during-the-first-time-setup-you-switched-the-order-of-plex-libraries-ie-tv-first-then-movies]]._
 
-_Note 2: If you would like to have custom Plex libraries (more than just a Movies and TV one), see [[Customizing Plex Libraries]]._
+_Note 2: If you delete and/or recreate the Movies and/or TV library, the section IDs WILL change and will require updating in Plex Autoscan config, just like the note above. See [[here|FAQ#if-during-the-first-time-setup-you-switched-the-order-of-plex-libraries-ie-tv-first-then-movies]]._
+
+_Note 3: If you would like to have custom Plex libraries (more than just a Movies and TV one), see [[Customizing Plex Libraries]]._
 
 ### Add the Movie Library
 
