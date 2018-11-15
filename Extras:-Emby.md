@@ -184,7 +184,7 @@ In this section, we will add two libraries: one for Movies and one for TV Shows.
 
 # 6. API Key
 
-Instructions below will guide you thru creating an API Key for a specific app.
+Instructions below will guide you through creating an API Key for a specific app.
 
 1. Click the **Settings** icon.
 
