@@ -126,10 +126,12 @@ To set this up:
 
 # Make Plex scan a specific file or folder
 
-## Webapp
+## Web app
 
-![](https://i.imgur.com/s92pdIR.png)
+![](https://i.imgur.com/x14BUoJ.png)
 
+
+Setup instructions:
 
 1. Enable `SERVER_ALLOW_MANUAL_SCAN` in your config.json file. 
 
