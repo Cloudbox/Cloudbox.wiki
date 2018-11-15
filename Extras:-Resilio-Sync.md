@@ -1,6 +1,6 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:1 -->
 
-1. [Intro](#1-intro)
+1. [Introduction](#1-introduction)
 2. [URL](#2-url)
 3. [Initial Setup](#3-initial-setup)
 	1. [Domain](#i-domain)
@@ -12,7 +12,7 @@
 
 ---
 
-## 1. Intro
+## 1. Introduction
 
 [Resilio Sync](https://www.resilio.com/individuals/) (formerly BitTorrent Sync) by Resilio, Inc. is a proprietary peer-to-peer file synchronization tool available for Windows, Mac, Linux, Android, iOS, Windows Phone, Amazon Kindle Fire and BSD. It can sync files between devices on a local network, or between remote devices over the Internet via a modified version of the BitTorrent protocol. 
 
