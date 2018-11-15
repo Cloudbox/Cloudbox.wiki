@@ -8,6 +8,7 @@
 4. [Setup](#4-setup)
 5. [Sonarr](#5-sonarr)
 6. [Radarr](#6-radarr)
+7. [User Submitted Configs](#7-user-submitted-configs)
 
 <!-- /TOC -->
 
@@ -181,7 +182,7 @@ _This is now handled by the plex\_autoscan.py' script._
 
 1. Click "Save" to add the Sickbeard MP4 Automator script.
 
-## User-Submitted Configs
+## User Submitted Configs
 
 Here are some user submitted configs and a general description of what they do. 
 
