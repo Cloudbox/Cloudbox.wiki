@@ -77,7 +77,7 @@ If they are missing, you will need to add them in yourself.
 
 ## 5. Sonarr
 
-### i. Set 'Plex Autoscan' to 'On Rename' only
+### i. Set 'Plex Autoscan' to rename only
 
 _This is now handled by the 'plex\_autoscan.py' script._
 
@@ -135,9 +135,9 @@ _This is now handled by the 'plex\_autoscan.py' script._
 
 ## 6. Radarr
 
-### i. Disable 'Plex Autoscan'
+### i. Set 'Plex Autoscan' to rename only
 
-_This is now handled by the plex\_autoscan.py' script._
+_This is now handled by the 'plex\_autoscan.py' script._
 
 1. Click "Settings" -> "Connect".
 
@@ -149,9 +149,17 @@ _This is now handled by the plex\_autoscan.py' script._
 
    1. On Grab: `No`
 
-   1. On Download: `No`
+   1. On Download: `Yes`
+
+   1. On Upgrade: `No`
+
+   1. On Rename: `Yes`
+
+   1. On Download: `No` (this is important)
 
 1. Click "Save"
+
+   ![](https://i.imgur.com/aa1nt0Z.png)
 
 
 ### ii. Add 'Sickbeard MP4 Automator'
