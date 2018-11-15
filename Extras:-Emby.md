@@ -8,8 +8,9 @@
 	 2. [Install](#ii-install)
 4. [Setup Wizard](#4-setup-wizard)
 5. [Settings](#5-settings)
-	 1. [Transcoding](#i-transcoding)
-	 2. [Libraries](#ii-libraries)
+	 1. [Users](#i-users)
+	 2. [Transcoding](#ii-transcoding)
+	 3. [Libraries](#iii-libraries)
   	     - [Add Movie Library](#add-movie-library)
   	     - [Add TV Shows Library](#add-tv-shows-library)
 5. [API Key](#5-api-key)
@@ -95,10 +96,27 @@
 1. You will now be taken to the **Dashboard** view.
 
 
-<!-- ### 5. Settings -->
+
 # 5. Settings
 
-## i. Transcoding
+## i. Users
+
+1. Go to **Settings**.
+
+1. Go to **Users**.
+
+1. Click the **Password** tab at the top.
+
+1. Type in your password in **New password** and **New password confirm**. Click **Save**. 
+
+   ![](https://i.imgur.com/PUTS7AX.png)
+
+1. Click **Save** again.
+
+   ![](https://i.imgur.com/XG8A70a.png)
+
+
+## ii. Transcoding
 
 1. Go to **Settings**.
 
@@ -121,7 +139,7 @@
 1. Click **Save**.
 
 
-## ii. Libraries
+## iii. Libraries
 
 In this section, we will add two libraries: one for Movies and one for TV Shows.
 
