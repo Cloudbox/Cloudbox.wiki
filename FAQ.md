@@ -94,7 +94,6 @@ ARM is not supported.
 
 1. Start the server.
 
-1. You can now skip [[Kernel|Install: Kernel]].
 
 Reference: https://www.scaleway.com/docs/bootscript-and-how-to-use-it/
 
