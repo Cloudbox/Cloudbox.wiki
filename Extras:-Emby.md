@@ -71,7 +71,7 @@
 
    ![](https://i.imgur.com/8kB6UVI.png)
 
-1. Skip the adding of the libraries and click **Next**.
+1. Skip the adding of the libraries. Click **Next**.
 
    ![](https://i.imgur.com/76WN7KQ.png)
 
