@@ -174,7 +174,7 @@ _Note 2: The path used here have to be exactly what Plex uses for it's library._
 _Note 3: This method does not use Plex Autoscan. Therefore, Plex will immediately start scanning the given paths._
 
 
-### Format
+### Command
 
 _Note: Replace `<section ID>` ([[Plex Library Section IDs]]) and `<movie or tv show path>` with yours._
 
