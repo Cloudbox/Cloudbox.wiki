@@ -809,7 +809,7 @@ Possible Issues:
 
 - Permission issues (see [[here|FAQ#how-to-fix-permission-issues]]).
 
-Fix:
+Solution 1:
 
 1. Make sure Plexdrive and Unionfs are working ok
    ```
@@ -823,6 +823,29 @@ Fix:
    ```
    docker stop plex && docker start plex
    ```
+
+Solution 2:
+
+If all else fails, disable analyze in config.
+
+1. Open `/opt/plex_autoscan/config/config.json`
+
+   ```
+   nano /opt/plex_autoscan/config/config.json
+   ```
+
+1. Make the following edit:
+
+   ```
+   "PLEX_ANALYZE_TYPE": "off",
+   ```
+
+1. Restart Plex Autoscan
+
+   ```
+   sudo systemctl restart plex_autoscan
+   ```
+
 
 ## Purpose of a Control File in Plex Autoscan
 
@@ -859,7 +882,11 @@ sudo ufw allow proto tcp from  172.17.0.1/27 to 172.17.0.31 port 3468
 
 **Plex Autoscan:** (only if changed from default)
 
-1. Edit `/opt/plex_autoscan/config/config.json`.
+1. Open `/opt/plex_autoscan/config/config.json`
+
+   ```
+   nano /opt/plex_autoscan/config/config.json
+   ```
 
 1. Make the following edit:
 
@@ -869,6 +896,11 @@ sudo ufw allow proto tcp from  172.17.0.1/27 to 172.17.0.31 port 3468
 
    _Note: This is the default config._
 
+1. Restart Plex Autoscan
+
+   ```
+   sudo systemctl restart plex_autoscan
+   ```
 
 **Sonarr/Radarr:**
 
@@ -913,7 +945,11 @@ sudo ufw allow proto tcp from  172.17.0.1/27 to 172.17.0.31 port 3468
    docker inspect -f '{{ .NetworkSettings.Networks.cloudbox.Gateway }}' sonarr
    ```
 
-1. Edit `/opt/plex_autoscan/config/config.json`.
+1. Open `/opt/plex_autoscan/config/config.json`
+
+   ```
+   nano /opt/plex_autoscan/config/config.json
+   ```
 
 1. Make the following edit:
 
@@ -925,6 +961,12 @@ sudo ufw allow proto tcp from  172.17.0.1/27 to 172.17.0.31 port 3468
 
    ```
    "SERVER_IP": "172.18.0.1",
+   ```
+
+1. Restart Plex Autoscan
+
+   ```
+   sudo systemctl restart plex_autoscan
    ```
 
 **Sonarr/Radarr:**
