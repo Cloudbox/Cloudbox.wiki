@@ -174,7 +174,7 @@ _Note 2: The path used here have to be exactly what Plex uses for it's library._
 _Note 3: This method does not use Plex Autoscan. Therefore, Plex will immediately start scanning the given paths._
 
 
-Format:
+### Format
 
 _Note: Replace `<section ID>` ([[Plex Library Section IDs]]) and `<movie or tv show path>` with yours._
 
@@ -182,17 +182,22 @@ _Note: Replace `<section ID>` ([[Plex Library Section IDs]]) and `<movie or tv s
 docker exec -u plex -i plex bash -c 'export LD_LIBRARY_PATH=/usr/lib/plexmediaserver;/usr/lib/plexmediaserver/Plex\ Media\ Scanner --scan --refresh --section <section ID> --directory '"'"'<movie or tv show path>'"'"''
 ```
 
-Example: Movie (Section ID 1)
+### Examples
+
+Movie (Section ID 1)
+
 ```
 docker exec -u plex -i plex bash -c 'export LD_LIBRARY_PATH=/usr/lib/plexmediaserver;/usr/lib/plexmediaserver/Plex\ Media\ Scanner --scan --refresh --section 1 --directory '"'"'/Movies/Movies/The Predator (2018)/'"'"''
 ```
 
-Example: TV Show (Section ID 2)
+TV Show (Section ID 2)
+
 ```
 docker exec -u plex -i plex bash -c 'export LD_LIBRARY_PATH=/usr/lib/plexmediaserver;/usr/lib/plexmediaserver/Plex\ Media\ Scanner --scan --refresh --section 2 --directory '"'"'/data/TV/TV/The Walking Dead/'"'"''
 ```
 
-Example: TV Show with specific season scanned (Section ID 2)
+TV Show with specific season scanned (Section ID 2)
+
 ```
 docker exec -u plex -i plex bash -c 'export LD_LIBRARY_PATH=/usr/lib/plexmediaserver;/usr/lib/plexmediaserver/Plex\ Media\ Scanner --scan --refresh --section 2 --directory '"'"'/data/TV/TV/Marvels Daredevil/Season 03/'"'"''
 ```
