@@ -190,7 +190,9 @@ _Note: Do not modify `SERVER_PATH_MAPPINGS` as this does not require any changes
 
 ## 5. Modify Cloudplow Config
 
-_Note: For Mediabox / Feederbox setup, this will be done on the Feederbox._
+_Note 1: For Mediabox / Feederbox setup, this will be done on the Feederbox._
+
+_Note 2: This is the default setting and may be skipped if you haven't changed it before._
 
 1. On the server's shell, run the following command:
 
