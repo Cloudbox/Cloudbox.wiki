@@ -62,7 +62,7 @@
 
     - Options are `absent` or `present`. Default is `absent`.
 
-- **vault_service** 
+- **vault service** 
 
   - Uploads config files to [[Cloudbox Restore Vault Service|FAQ#what-is-cloudbox-restore-vault-service]]. If any of the fields below are blank, the Vault Service will be disabled. For more details, see [[here|FAQ#what-is-cloudbox-restore-vault-service]].
 
