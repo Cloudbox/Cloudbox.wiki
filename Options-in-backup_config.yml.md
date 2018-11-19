@@ -1,5 +1,5 @@
 
-- `local`
+- **local**
 
    - `keep_local_copy`: Option to keep the most recent backup, locally. Default is `true`.
 
@@ -7,7 +7,7 @@
 
     - Note: Having `{{user}}` in the path tells Ansible to fill in the username, automatically. You do not need to fill in your actual username.
 
-- `rclone`
+- **rclone**
 
    - `enabled`: Option to enable/disable cloud backups. Options are `true` or `false`. Default is `false`.
 
@@ -15,13 +15,13 @@
 
      Note: If you use a Feederbox/Mediabox setup, you may want to change your paths to `google:/Backups/Feederbox` and `google:/Backups/Mediabox`, respectively, 
 
-- `rsync`
+- **rsync**
 
    - `enabled`: Option to enable/disable Rsync backups. Options are `true` or `false`. Default is `false`.
 
   - `desination`: Path for Rsync backups. Only the most recent backup is kept.
 
-- `cron`
+- **cron**
 
   - `cron_time`: How often to backup should run (when `cron_state` is set to `absent`). Options are `reboot`, `yearly`, `annually`, `weekly`, `daily`, or `hourly`. Default is `weekly`.
 
