@@ -346,7 +346,7 @@ Nice table to see what is restored during simple backup/restore:
 
 ## What is Cloudbox Restore Vault Service?
 
-An optional, premium level service we are giving offering for FREE. It allows for easy backing up and restoring of CLIENT-SIDE ENCRYPTED config files.
+An optional, premium level service we are offering our users for FREE. It allows for easy backing up and restoring of CLIENT-SIDE ENCRYPTED config files.
 
 The config files that are backed up are: 
 
