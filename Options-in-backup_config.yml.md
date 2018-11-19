@@ -23,7 +23,7 @@
 
      - Options are `true` or `false`. Default is `false`.
 
-  - `desination`: 
+  - `desination`
 
     - Path for cloud backups (e.g. Google Drive). Older backups are stored in the `archived` folder. 
 
@@ -34,7 +34,7 @@
 
 - **rsync**
 
-   - `enabled`: 
+   - `enabled`
 
      - Enable/disable Rsync backups. 
 
@@ -42,13 +42,13 @@
 
      - Default is `false`.
 
-  - `desination`: 
+  - `desination`
 
     - Path for Rsync backups. Only the most recent backup is kept.
 
 - **cron**
 
-  - `cron_time`: 
+  - `cron_time`
 
     - How often to backup should run (when `cron_state` is set to `present`). 
 
@@ -56,7 +56,7 @@
 
     - Default is `weekly`.
 
-  - `cron_state`: 
+  - `cron_state`
 
     - Enable/disable automatic backups. 
 
@@ -66,7 +66,7 @@
 
   - Uploads config files to [[Cloudbox Restore Vault Service|FAQ#what-is-cloudbox-restore-vault-service]]. If any of the fields below are blank, the Vault Service will be disabled. For more details, see [[here|FAQ#what-is-cloudbox-restore-vault-service]].
 
-  - `user `: 
+  - `user`
 
     - Username for Vault Service.
 
@@ -74,6 +74,6 @@
 
     - Note: This username is hashed on the client-side and never sent to the Vault Service in raw format.
 
-  - `pass`: 
+  - `pass`
 
     - Password for Vault Service.
