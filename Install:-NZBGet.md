@@ -27,6 +27,13 @@
 
   - By default, minimum disk space is set at 100000 (100GB). When space goes lower than this, NZBGet will pause the queue. If you have a smaller hard drive, you will need to lower this setting. 
 
+### Connection
+
+- DailyQuota
+
+  - Recommend you set this to `750000` (i.e. 750GB), to coincide with the Google Drive daily upload limit.  
+
+
 ## 3. Extensions
 
 - Location on server: `/opt/scripts/nzb`. 
