@@ -17,6 +17,7 @@
 	- [Does Cloudbox support any other cloud storage provider other than Google Drive?](#does-cloudbox-support-any-other-cloud-storage-provider-other-than-google-drive)
 - [Cloudbox Backup and Restore](#cloudbox-backup-and-restore)
    - [What is backed up?](#what-is-backed-up)
+   - [What is Cloudbox Restore Vault Service?](#what-is-cloudbox-restore-vault-service)
 - [Cloudbox Install](#cloudbox-install)
    - [Skip Tags](#skip-tags)
 	- [Error while fetching server API version](#error-while-fetching-server-api-version)
@@ -308,6 +309,8 @@ Not OOB. But you can use Rclone mount instead of Plexdrive, which is Google Driv
 
 Only app data located in '/opt and relevant config files are backed up.  It does this by creating tarball files (*.tar) for each folder in `/opt`/ and placing them into your backup folder (as set in `backup_config.yml`). 
 
+Torrent seeding content, NZBGet queue, anything in `/mnt/`, `/home/`, or anywhere else other than the `/opt/` folder, will **NOT** be backed up (media files are moved to the cloud via [[Cloudplow]], anyway)._
+
 If Rclone/Rsync are enabled, they will be uploaded there as well. 
 
 If `keep_local_copy` is enabled, the backup will remain locally in the backup folder, or else they will be deleted. If you decide to disable Rclone/Sync, then at least have `keep_local_copy` enabled, or else the backup will be mae and then deleted right after. 
@@ -328,8 +331,8 @@ The config files that are backed up are:
 - `backup_excludes.txt` (if one exists in the `cloudbox` folder).
 
 These files are kept separately from the backup tarball files to allow for easy access.
-<br />
 
+Nice table to see what is restored during simple backup/restore:
 
 | <pre>                         </pre> Items Backed UP              | <pre>     </pre> Backed Up From                   | <pre>     </pre> Restored To |
 |:----------------------------- |:-------------------------------- |:----------- |
@@ -342,7 +345,9 @@ These files are kept separately from the backup tarball files to allow for easy 
 | Rclone Config                 | `~/.config/rclone/rclone.conf`   | `~/.config/rclone/rclone.conf`            |
 
 
-Torrent seeding content, NZBGet queue, anything in `/mnt/`, `/home/`, or anywhere else other than the `/opt/` folder, will **NOT** be backed up (media files are moved to the cloud via [[Cloudplow]], anyway)._
+
+
+What is Cloudbox Restore Vault Service?
 
 # Cloudbox Install
 
