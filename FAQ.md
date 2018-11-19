@@ -305,8 +305,29 @@ Not OOB. But you can use Rclone mount instead of Plexdrive, which is Google Driv
 
 ## What is backed up?
 
-Only app data located in '/opt and relevant config files are backed up. 
 
+Only app data located in '/opt and relevant config files are backed up.  It does this by creating tarball files (*.tar) for each folder in `/opt`/ and placing them into your backup folder (as set in `backup_config.yml`). 
+
+If Rclone/Rsync are enabled, they will be uploaded there as well. 
+
+If `keep_local_copy` is enabled, the backup will remain locally in the backup folder, or else they will be deleted. If you decide to disable Rclone/Sync, then at least have `keep_local_copy` enabled, or else the backup will be mae and then deleted right after. 
+
+
+The config files that are backed up are: 
+
+- `ansible.cfg`
+
+- `accounts.yml`
+
+- `settings.yml`
+
+- `adv_settings.yml`
+
+- `rclone.conf`
+
+- `backup_excludes.txt` (if one exists in the `cloudbox` folder).
+
+These files are kept separately from the backup tarball files to allow for easy access.
 <br />
 
 
