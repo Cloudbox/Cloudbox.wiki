@@ -10,7 +10,7 @@ There are 2 ways to set this up:
 
 1. Make sure settings are filled out, see the [[here|Cloudbox Backup and Restore Settings]].
 
-1. Set the backup into cron:
+1. Set the schedule:
 
    1. Go into your Cloudbox folder.
 
