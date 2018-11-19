@@ -5,7 +5,7 @@
 
   - `desination`: Path for local backups (tarballs). Default is `/home/{{user}}/Backups`.
 
-    - Note: Having `{{user}}` in the path tells Ansible to fill in the username, automatically. You do not need to fill in your actual username.
+     _Note: Having `{{user}}` in the path tells Ansible to fill in the username, automatically. You do not need to fill in your actual username._
 
 - **rclone**
 
@@ -13,7 +13,7 @@
 
   - `desination`: Path for cloud backups (e.g. Google Drive). Older backups are stored in the `archived` folder. Default is `google:/Backups/Cloudbox`.
 
-     Note: If you use a Feederbox/Mediabox setup, you may want to change your paths to `google:/Backups/Feederbox` and `google:/Backups/Mediabox`, respectively, 
+     _Note: If you use a Feederbox/Mediabox setup, you may want to change your paths to `google:/Backups/Feederbox` and `google:/Backups/Mediabox`, respectively._ 
 
 - **rsync**
 
