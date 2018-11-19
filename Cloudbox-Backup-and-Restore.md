@@ -28,7 +28,7 @@ _Note 2: If you wish to move your Cloudbox to another server via Backup / Restor
 
 Backup can be ran manually, for an immediate, one-time backup, or scheduled to run periodically.
 
-_Note: During backup, all Cloudbox managed Docker containers will be shut down  (i.e. Plex will be unavailable) while the tarball files are being made.
+_Note: During backup, all Cloudbox managed Docker containers will be shut down  (i.e. Plex will be unavailable) while the tarball files are being made._
 
 
 ## Manual Backup
