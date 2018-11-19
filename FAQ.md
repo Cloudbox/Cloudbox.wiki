@@ -306,12 +306,11 @@ Not OOB. But you can use Rclone mount instead of Plexdrive, which is Google Driv
 
 ## What is backed up?
 
-
 Only app data located in '/opt and relevant config files are backed up.  It does this by creating tarball files (*.tar) for each folder in `/opt`/ and placing them into your backup folder (as set in `backup_config.yml`). 
 
-Torrent seeding content, NZBGet queue, anything in `/mnt/`, `/home/`, or anywhere else other than the `/opt/` folder, will **NOT** be backed up (media files are moved to the cloud via [[Cloudplow]], anyway)._
+Torrent seeding content, NZBGet queue, anything in `/mnt/`, `/home/`, or anywhere else other than the `/opt/` folder, will **NOT** be backed up (media files are moved to the cloud via [[Cloudplow]], anyway). If you do want to backup your seeding data, checkout the scripts located in `/opt/scripts/rclone/` folder.
 
-If Rclone/Rsync are enabled, they will be uploaded there as well. 
+If Rclone/Rsync are enabled, the backup will be uploaded to a remote destination. 
 
 If `keep_local_copy` is enabled, the backup will remain locally in the backup folder, or else they will be deleted. If you decide to disable Rclone/Sync, then at least have `keep_local_copy` enabled, or else the backup will be mae and then deleted right after. 
 
@@ -341,13 +340,38 @@ Nice table to see what is restored during simple backup/restore:
 | Account Settings              | `~/cloudbox/accounts.yml`        |             |
 | Cloudbox Settings             | `~/cloudbox/settings.yml`        |             |
 | Cloudbox Advanced Settings    | `~/cloudbox/adv_settings.yml`    |             |
-| (Custom) Backup Excludes List | `~/cloudbox/backup_excludes.txt` |             |
+| Backup Excludes List (custom) | `~/cloudbox/backup_excludes_list.txt` |             |
 | Rclone Config                 | `~/.config/rclone/rclone.conf`   | `~/.config/rclone/rclone.conf`            |
 
 
+## What is Cloudbox Restore Vault Service?
 
+An optional, premium level service we are giving offering for FREE. It allows for easy backing up and restoring of CLIENT-SIDE ENCRYPTED config files.
 
-What is Cloudbox Restore Vault Service?
+The config files that are backed up are: 
+
+- `ansible.cfg`
+
+- `accounts.yml`
+
+- `settings.yml`
+
+- `adv_settings.yml`
+
+- `rclone.conf`
+
+These files are the ones needed to run a successful restore. 
+
+_Note: `backup_excludes_list.txt` are not backed up into the Vault Service, simply because it is not important for a restore to work and also because it IS automatically restored in the restore process itself._
+
+How does this work?
+
+1. User fills in a username and password for Vault Service in the backup config [settings|https://github.com/Cloudbox/Cloudbox/wiki/Cloudbox-Backup-and-Restore-Settings]]. 
+
+2. During backup, config files are encrypted on the client side, using a hashed version of the username and password (your (raw) username is never sent to the Vault Service), and then uploaded to the Vault Service.
+
+3. When a user needs to restore their backup on a new box, they can pull their backed up config files from the Vault Service with a single command.
+
 
 # Cloudbox Install
 
