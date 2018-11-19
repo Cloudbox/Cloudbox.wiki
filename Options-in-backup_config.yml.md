@@ -62,14 +62,16 @@
 
     - Options are `absent` or `present`. Default is `absent`.
 
-- ** vault_service** - Uploads config files to [[Cloudbox Restore Vault Service]]. If any of the fields below are blank, the vault service will be disabled.
+- ** vault_service** - Uploads config files to [[Cloudbox Restore Vault Service|FAQ#what-is-cloudbox-restore-vault-service]]. If any of the fields below are blank, the Vault Service will be disabled. For more details, see [here|FAQ#what-is-cloudbox-restore-vault-service]]
 
   - `user `: 
 
-    - Username for vault service.
+    - Username for Vault Service.
 
     - Tip: Use something like `domain.com` or `feederbox.domain.com`/`mediabox.domain.com` for easy to remember username. 
 
+    - Note: This username is hashed on the client-side and never sent to the Vault Service in raw format.
+
   - `pass`: 
 
-    - Pass for vault service.
+    - Pass for Vault Service.
