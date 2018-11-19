@@ -17,23 +17,9 @@
 
 Backup and Restore is a built-in feature of Cloudbox that makes it easy to back-up your entire Cloudbox setup, with the ability to restore it anywhere.
 
-_Note 1: Torrent seeding content, anything in `/mnt/`, `/home/`, or anywhere else other than the `/opt/` folder, will **NOT** be backed up (media files are moved to the cloud via [[Cloudplow]], anyway)._
+_Note 1: Only app data located in '/opt' and relevant config files are backed up. More more details, see here [here](FAQ#what-is-backed-up)._
 
-
-_Note 2: If you wish to move your Cloudbox to another server, see [[Migrating Cloudbox]]._
-
-<br />
-
-
-| <pre>                         </pre> Items Backed UP              | <pre>     </pre> Backed Up From                   | <pre>     </pre> Restored To |
-|:----------------------------- |:-------------------------------- |:----------- |
-| Application Data              | `/opt/`                          | `/opt/`     |
-| Ansible Config                | `~/cloudbox/ansible.cfg`         |             |
-| Account Settings              | `~/cloudbox/accounts.yml`        |             |
-| Cloudbox Settings             | `~/cloudbox/settings.yml`        |             |
-| Cloudbox Advanced Settings    | `~/cloudbox/adv_settings.yml`    |             |
-| (Custom) Backup Excludes List | `~/cloudbox/backup_excludes.txt` |             |
-| Rclone Config                 | `~/.config/rclone/rclone.conf`   | `~/.config/rclone/rclone.conf`            |
+_Note 2: If you wish to move your Cloudbox to another server via Backup / Restore, see [[Migrating Cloudbox]]._
 
 # Cloudbox Backup
 
