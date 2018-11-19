@@ -126,6 +126,13 @@ Steps below assume you are restoring to a new / wiped server.
 
 1. [[Install dependencies and download the Cloudbox project folder|Install: Dependencies]].
 
+1. <details><summary>[[Settings|Install: Settings]]</summary> 
+   <ul>
+     <li>[[accounts.yml|Install: accounts.yml]]
+     <li>[[settings.yml|Install: settings.yml]]
+   </ul>
+   </details>
+
 1. If you had the Vault Service enabled in [[settings|Cloudbox-Backup-and-Restore-Settings]], restore the config files into `~/cloudbox` folder.
 
    ```
