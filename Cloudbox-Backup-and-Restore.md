@@ -24,14 +24,12 @@ _Note 2: If you wish to move your Cloudbox to another server via Backup / Restor
 **Cloudbox Backup** backs up the Docker container app data (i.e. `/opt`), and all relevant config files, and uploads it to an Rclone or Rsync remote (if they are enabled).
 
 
-Backup can be ran manually, for an immediate, one-time backup, or [[scheduled|Cloudbox Backup and Restore Scheduling]] to run periodically.
+Backup can be ran manually (steps below), for an immediate, one-time backup, or [[scheduled|Cloudbox Backup and Restore Scheduling]] to run periodically.
 
 _Note: During backup, all Cloudbox managed Docker containers will be shut down  (i.e. Plex will be unavailable) while the tarball files are being made._
 
-Manual backups are handy for times when you just need to make an immediate, one-time backup of your server, regardless of whether you have backup [[scheduler|Cloudbox Backup and Restore Scheduling]] enabled or not.
 
-## To run a Manual Backup
-
+Steps to run a manual backup:
 
 1. Go into your Cloudbox folder
 
