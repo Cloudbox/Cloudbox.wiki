@@ -126,8 +126,17 @@ Steps below assume you are restoring to a new / wiped server.
 
 1. [[Install dependencies and download the Cloudbox project folder|Install: Dependencies]].
 
-1. Drop in the following files, into the `~/cloudbox` folder:
+1. If you had the Vault Service enabled in [[settings|Cloudbox-Backup-and-Restore-Settings]], restore the config files into `~/cloudbox` folder.
 
+   ```
+   curl -s https://cloudbox.works/vault.sh | bash -s 'VAULT USERNAME' 'VAULT PASSWORD'
+   ```
+
+1. <details><summary>If you did not enable the Vault Service</summary>
+<ul>
+<li>Drop in the following files, into the `~/cloudbox` folder:
+</ul>
+</details>
    - `ansible.cfg`
 
    - `accounts.yml`
@@ -145,6 +154,8 @@ Steps below assume you are restoring to a new / wiped server.
    _Note 2: During the restore process, the `rclone.conf` file will be moved to `~/.config/rclone/rclone.conf`._
 
    _Note 3: The `/opt` folder gets downloaded/restored automatically in the next step, and requires no manual intervention._
+
+</details>
 
 1. Run the restore command (in `~/cloudbox`).
 
