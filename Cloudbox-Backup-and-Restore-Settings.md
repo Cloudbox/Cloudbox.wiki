@@ -49,7 +49,7 @@ vault_service:
 
 Choose one of the following:
 
-  - [[HTML Page|https://cloudbox.works/wiki/backup_config_yml.html]] (better format)
+  - [[HTML Page|https://cloudbox.works/wiki/backup_config_yml.html]] (better format) <-- coming soon
   - [[Wiki Page|Options in backup_config.yml]]
 
 
