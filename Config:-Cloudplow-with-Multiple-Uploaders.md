@@ -44,7 +44,7 @@
     },
     "remotes": {
         "google": {
-            "hidden_remote": "google:",
+            "hidden_remote": "",
             "rclone_excludes": [
                 "**partial~",
                 "**_HIDDEN~",
