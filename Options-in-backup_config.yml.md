@@ -74,4 +74,4 @@
 
   - `pass`: 
 
-    - Pass for Vault Service.
+    - Password for Vault Service.
