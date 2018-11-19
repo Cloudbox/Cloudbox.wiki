@@ -340,7 +340,7 @@ Nice table to see what is restored during simple backup/restore:
 | Account Settings              | `~/cloudbox/accounts.yml`        |             |
 | Cloudbox Settings             | `~/cloudbox/settings.yml`        |             |
 | Cloudbox Advanced Settings    | `~/cloudbox/adv_settings.yml`    |             |
-| Backup Excludes List (custom) | `~/cloudbox/backup_excludes_list.txt` |             |
+| Backup Excludes List (custom) | `~/cloudbox/backup_excludes_list.txt` |  `~/cloudbox/backup_excludes_list.txt`           |
 | Rclone Config                 | `~/.config/rclone/rclone.conf`   | `~/.config/rclone/rclone.conf`            |
 
 
