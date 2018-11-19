@@ -126,43 +126,27 @@ Steps below assume you are restoring to a new / wiped server.
 
 1. [[Install dependencies and download the Cloudbox project folder|Install: Dependencies]].
 
-1. <details><summary>[[Settings|Install: Settings]]</summary> 
-   <ul>
-     <li>[[accounts.yml|Install: accounts.yml]]
-     <li>[[settings.yml|Install: settings.yml]]
-   </ul>
-   </details>
-
 1. If you had the Vault Service enabled in [[settings|Cloudbox-Backup-and-Restore-Settings]], restore the config files into `~/cloudbox` folder.
 
    ```
    curl -s https://cloudbox.works/vault.sh | bash -s 'VAULT USERNAME' 'VAULT PASSWORD'
    ```
+1. <details><summary>If you did not enable the Vault Service (i.e. left <code>user</code> and <code>pass</code> fields blank in [[settings|Cloudbox-Backup-and-Restore-Settings]])...</summary> <br/>
+   <ul>
+     <li>Find the following files in your backup and drop them into the <code>~/cloudbox</code> folder:</li> <br/>
+         <ul>
+         <li><code>ansible.cfg</code></li> <br/>
+         <li><code>accounts.yml</code></li> <br/>
+         <li><code>adv_settings.yml</code></li> <br/>
+         <li><code>rclone.conf</code></li> <br/>
+         <li><code>ansible.cfg</code></li> <br/>
+         </ul>
+   <li><i>Note 1: These files were backed up separately from the backup tarball files so they can easily be copied here.</i></li> <br/>
+   <li><i>Note 2: During the restore process, the <code>rclone.conf</code> file will be moved to <code>~/.config/rclone/rclone.conf</code>.</i></li> <br/>
+   <li><i>Note 3: The <code>/opt</code> folder gets downloaded/restored automatically in the next step, and requires no manual intervention.</i></li> <br/>
+   </ul>
+   <br/></details>
 
-1. <details><summary>If you did not enable the Vault Service</summary>
-<ul>
-<li>Drop in the following files, into the `~/cloudbox` folder:
-</ul>
-</details>
-   - `ansible.cfg`
-
-   - `accounts.yml`
-
-   - `settings.yml`
-   
-   - `adv_settings.yml`
-
-   - `rclone.conf`
-
-   - `backup_exludes.txt` (if you had a custom one)
-
-   _Note 1: These files were backed up separately from the backup tarball files so they can easily be copied here._
-
-   _Note 2: During the restore process, the `rclone.conf` file will be moved to `~/.config/rclone/rclone.conf`._
-
-   _Note 3: The `/opt` folder gets downloaded/restored automatically in the next step, and requires no manual intervention._
-
-</details>
 
 1. Run the restore command (in `~/cloudbox`).
 
@@ -171,8 +155,8 @@ Steps below assume you are restoring to a new / wiped server.
    ```
 
 
-1. Install [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]].
+1. Install the relevant Cloudbox type: [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]].
 
-1. Install any extra containers you had previously.
+1. Install any extra (i.e. not-default) containers you had installed previously.
 
-1. All application data will be restored, just as it was before the backup was made. 
+1. All applications and their data will now be restored.
