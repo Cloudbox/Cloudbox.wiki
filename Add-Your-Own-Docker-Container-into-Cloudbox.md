@@ -163,10 +163,16 @@ Note: These are important, but leave them out if your docker run command require
 
   Ports are in the format of `host_port:container_port`.
 
-  - For the main, web admin/page port (e.g. 32400 in Plex), you do not need to do anything. The port will not be accessible over the net or from the host. Instead, Nginx-Proxy will redirect the subdomain to it.
+  - For the main, web admin/page port (e.g. 32400 in Plex):
+
+    - You do not need to do anything. The port will not be accessible over the net or from the host. Instead, Nginx-Proxy will redirect the subdomain to it.
 
 
-    _Note: If you do want the port accessible from the host (but not from the net), simply add `127.0.0.1:` to the left port (i.e. `-p 127.0.0.1:<host_port>:<container_webadmin_port>`). If you expose ports to the host like this, make sure they don't conflict with another one on that host._
+    - If you do want the port accessible from the host (but not from the net), simply add `127.0.0.1:` to the left port. 
+
+      `-p 127.0.0.1:<host_port>:<container_webadmin_port>`
+
+      If you expose ports to the host like this, make sure they don't conflict with another one on that host.
 
   - For all other ports:
 
