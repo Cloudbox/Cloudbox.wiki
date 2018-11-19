@@ -23,14 +23,14 @@ _Note 2: If you wish to move your Cloudbox to another server via Backup / Restor
 
 # Cloudbox Backup
 
-**Cloudbox Backup** creates a backup tarball (.tar) files for every folder in `/opt`, where all settings and configuration files are located, and uploads it to an Rclone or Rsync remote. 
+**Cloudbox Backup** backs up the Docker container app data (i.e. `/opt`), and all relevant config files, and uploads it to an Rclone or Rsync remote (if they are enabled).
 
-Note: The following files are  are kept separately from the backup tars files for easy access:   `ansible.cfg`, `accounts.yml`, `settings.yml`, `adv_settings.yml`, `rclone.conf`, and `backup_excludes.txt` (if you had a custom one).
 
-Backup can be ran manually, for an immediate backup, or scheduled to run periodically.
+Backup can be ran manually, for an immediate, one-time backup, or scheduled to run periodically.
 
-_Note: During backup, all Cloudbox managed Docker containers will shut down, i.e. Plex will be unavailable until the tar-ing up of the '/opt' folder is complete._
- 
+_Note: During backup, all Cloudbox managed Docker containers will be shut down  (i.e. Plex will be unavailable) while the tarball files are being made.
+
+
 ## Manual Backup
 
 This is handy for times when you just need to make an immediate backup of your server, regardless of whether you have backup scheduler enabled or not.
@@ -41,12 +41,12 @@ This is handy for times when you just need to make an immediate backup of your s
    cd ~/cloudbox
    ```
 
-2. Make sure settings are filled out, see the [[here|Cloudbox Backup and Restore - Settings]] and [[here|Install: Settings]].
+2. Make sure settings are filled out, see the [[here|Cloudbox Backup and Restore - Settings]].
 
 3. Run the backup command
 
    ```shell
-   sudo ansible-playbook cloudbox.yml --tags backup
+   sudo ansible-playbook backup.yml
    ```
 
 ## Scheduled Backup
