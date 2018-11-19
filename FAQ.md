@@ -15,6 +15,8 @@
 	- [Does Cloudbox support encryption data on Google Drive?](#does-cloudbox-support-encryption-data-on-google-drive)
 	- [Why does Cloudbox not support encryption data on Google Drive?](#why-does-cloudbox-not-support-encryption-data-on-google-drive)
 	- [Does Cloudbox support any other cloud storage provider other than Google Drive?](#does-cloudbox-support-any-other-cloud-storage-provider-other-than-google-drive)
+- [Cloudbox Backup and Restore](#cloudbox-backup-and-restore)
+   - [What is backed up?](#what-is-backed-up)
 - [Cloudbox Install](#cloudbox-install)
    - [Skip Tags](#skip-tags)
 	- [Error while fetching server API version](#error-while-fetching-server-api-version)
@@ -299,6 +301,27 @@ Note: You may be able to modify Cloudbox to use encrypted data stored on the clo
 
 Not OOB. But you can use Rclone mount instead of Plexdrive, which is Google Drive only, for your cloud storage provider.
 
+# Cloudbox Backup and Restore
+
+## What is backed up?
+
+Only app data located in '/opt and relevant config files are backed up. 
+
+<br />
+
+
+| <pre>                         </pre> Items Backed UP              | <pre>     </pre> Backed Up From                   | <pre>     </pre> Restored To |
+|:----------------------------- |:-------------------------------- |:----------- |
+| Application Data              | `/opt/`                          | `/opt/`     |
+| Ansible Config                | `~/cloudbox/ansible.cfg`         |             |
+| Account Settings              | `~/cloudbox/accounts.yml`        |             |
+| Cloudbox Settings             | `~/cloudbox/settings.yml`        |             |
+| Cloudbox Advanced Settings    | `~/cloudbox/adv_settings.yml`    |             |
+| (Custom) Backup Excludes List | `~/cloudbox/backup_excludes.txt` |             |
+| Rclone Config                 | `~/.config/rclone/rclone.conf`   | `~/.config/rclone/rclone.conf`            |
+
+
+Torrent seeding content, NZBGet queue, anything in `/mnt/`, `/home/`, or anywhere else other than the `/opt/` folder, will **NOT** be backed up (media files are moved to the cloud via [[Cloudplow]], anyway)._
 
 # Cloudbox Install
 
