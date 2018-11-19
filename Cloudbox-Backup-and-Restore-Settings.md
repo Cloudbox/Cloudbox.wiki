@@ -1,3 +1,6 @@
+Cloudbox Backup and Restore Settings are saved in the file `backup_config.yml`.
+
+
 ##  Location of backup_config.yml ##
 
 ```
@@ -45,7 +48,7 @@ vault_service:
 
 
 
-##  Options in backup_config.yml.yml
+##  Options in backup_config.yml
 
 Choose one of the following:
 
