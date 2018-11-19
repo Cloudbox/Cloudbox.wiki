@@ -2,8 +2,6 @@
 
 - [Intro](#intro)
 - [Cloudbox Backup](#cloudbox-backup)
-	- [Manual Backup](#manual-backup)
-	- [Scheduled Backup](#scheduled-backup)
 - [Cloudbox Restore](#cloudbox-restore)
 
 
@@ -26,14 +24,14 @@ _Note 2: If you wish to move your Cloudbox to another server via Backup / Restor
 **Cloudbox Backup** backs up the Docker container app data (i.e. `/opt`), and all relevant config files, and uploads it to an Rclone or Rsync remote (if they are enabled).
 
 
-Backup can be ran manually, for an immediate, one-time backup, or scheduled to run periodically.
+Backup can be ran manually, for an immediate, one-time backup, or [[scheduled|Cloudbox Backup and Restore Scheduling]] to run periodically.
 
 _Note: During backup, all Cloudbox managed Docker containers will be shut down  (i.e. Plex will be unavailable) while the tarball files are being made._
 
+Manual backups are handy for times when you just need to make an immediate, one-time backup of your server, regardless of whether you have backup [[scheduler|Cloudbox Backup and Restore Scheduling]] enabled or not.
 
-## Manual Backup
+## To run a Manual Backup
 
-This is handy for times when you just need to make an immediate backup of your server, regardless of whether you have backup scheduler enabled or not.
 
 1. Go into your Cloudbox folder
 
@@ -48,68 +46,6 @@ This is handy for times when you just need to make an immediate backup of your s
    ```shell
    sudo ansible-playbook backup.yml
    ```
-
-## Scheduled Backup
-
-This will schedule Cloudbox backups to run periodically. This is set Cron.
-
-There are 2 ways to set this up:
-
-1. [Have Cloudbox setup it up for you](#scheduling-backup-via-cloudbox), or
-
-2. [Create a Cron task, manually](#scheduling-backup-manually-via-cron).
-
-### Scheduling Backup via Cloudbox
-
-1. Make sure settings are filled out, see the [[here|Cloudbox Backup and Restore Settings]].
-
-1. Set the backup into cron:
-
-   1. Go into your Cloudbox folder.
-
-      ```shell
-      cd ~/cloudbox
-      ```
-
-   2. Run the backup command.
-
-      ```shell
-      sudo ansible-playbook backup.yml --tags set-backup
-      ```
-
-
-### Scheduling Backup Manually via Cron
-
-1. Edit the crontab for the user.
-
-   ```bash
-   crontab -e
-   ```
-
-2. To add in your cron task, add the following after your desired cron schedule (replace `seed` with your user name):
-
-   ```
-   sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/backup.yml' >> '/home/seed/logs/cloudbox_backup.log' 2>&1
-   ```
- 
-   **Note**: If you modify the one that Ansible creates [automatically](#scheduling-backup-via-cloudbox), you must remove/replace the comment header: (`#Ansible: Cloudbox Backup`), or else Ansible will keep resetting it.
-
-3. Examples:
-
-   -  Weekly (At Midnight Every Sunday):
-   
-      ```
-      @weekly sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/backup.yml' >> '/home/seed/logs/cloudbox_backup.log' 2>&1
-      ```
-
-   - At 6:00 AM Every Morning:
-     ```
-     0 6 * * * sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/backup.yml' >> '/home/seed/logs/cloudbox_backup.log' 2>&1
-     ```
-
-   - For more scheduling examples, visit https://crontab.guru/.
-
-  
 
 
 # Cloudbox Restore
