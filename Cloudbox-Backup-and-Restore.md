@@ -79,7 +79,7 @@ Steps below assume you are restoring to a new / wiped server.
    <li><i>Note 2: During the restore process, the <code>rclone.conf</code> file will be moved to <code>~/.config/rclone/rclone.conf</code>.</i></li> <br/>
    <li><i>Note 3: The <code>/opt</code> folder gets downloaded/restored automatically in the next step, and requires no manual intervention.</i></li> <br/>
    </ul>
-   <br/></details>
+   </details>
 
 
 1. Run the restore command (in `~/cloudbox`).
