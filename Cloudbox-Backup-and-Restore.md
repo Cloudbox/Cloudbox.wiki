@@ -17,7 +17,7 @@
 
 Backup and Restore is a built-in feature of Cloudbox that makes it easy to back-up your entire Cloudbox setup, with the ability to restore it anywhere.
 
-_Note 1: Only app data located in '/opt' and relevant config files are backed up. More more details, see here [here](FAQ#what-is-backed-up)._
+_Note 1: Only app data located in '/opt' and relevant config files are backed up. More more details, see [here](FAQ#what-is-backed-up)._
 
 _Note 2: If you wish to move your Cloudbox to another server via Backup / Restore, see [[Migrating Cloudbox]]._
 
