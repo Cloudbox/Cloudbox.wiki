@@ -1,3 +1,3 @@
-- [[Config: Cloudplow Default]]
+- [[Config: Cloudplow with Default Config]]
 - [[Config: Cloudplow With Multiple Uploaders]]
 - [[Config: Cloudplow With Notifications]]
