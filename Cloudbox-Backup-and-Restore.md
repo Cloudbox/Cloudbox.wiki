@@ -61,9 +61,9 @@ There are 2 ways to set this up:
 
 ### Scheduling Backup via Cloudbox
 
-1. Make sure settings are filled out, see the [[here|Cloudbox Backup and Restore - Settings]] and [[here|Install: Settings]].
+1. Make sure settings are filled out, see the [[here|Cloudbox Backup and Restore Settings]].
 
-1. Run a manual backup once:
+1. Set the backup into cron:
 
    1. Go into your Cloudbox folder.
 
@@ -74,7 +74,7 @@ There are 2 ways to set this up:
    2. Run the backup command.
 
       ```shell
-      sudo ansible-playbook cloudbox.yml --tags set-backup
+      sudo ansible-playbook backup.yml --tags set-backup
       ```
 
 
@@ -89,40 +89,42 @@ There are 2 ways to set this up:
 2. To add in your cron task, add the following after your desired cron schedule (replace `seed` with your user name):
 
    ```
-   sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/cloudbox.yml' --tags backup --skip-tags settings >> '/home/seed/logs/cloudbox_backup.log' 2>&1
+   sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/backup.yml' >> '/home/seed/logs/cloudbox_backup.log' 2>&1
    ```
+ 
+   **Note**: If you modify the one that Ansible creates [automatically](#scheduling-backup-via-cloudbox), you must remove/replace the comment header: (`#Ansible: Cloudbox Backup`), or else Ansible will keep resetting it.
 
 3. Examples:
 
    -  Weekly (At Midnight Every Sunday):
    
       ```
-      @weekly sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/cloudbox.yml' --tags backup --skip-tags settings >> '/home/seed/logs/cloudbox_backup.log' 2>&1
+      @weekly sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/backup.yml' >> '/home/seed/logs/cloudbox_backup.log' 2>&1
       ```
 
    - At 6:00 AM Every Morning:
      ```
-     0 6 * * * sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/cloudbox.yml' --tags backup --skip-tags settings >> '/home/seed/logs/cloudbox_backup.log' 2>&1
+     0 6 * * * sudo PATH='/usr/bin:/bin:/usr/local/bin' env ANSIBLE_CONFIG='/home/seed/cloudbox/ansible.cfg' '/usr/local/bin/ansible-playbook' '/home/seed/cloudbox/backup.yml' >> '/home/seed/logs/cloudbox_backup.log' 2>&1
      ```
 
    - For more scheduling examples, visit https://crontab.guru/.
 
-- **Note**: If you modify the one that Ansible creates [automatically](#scheduling-backup-via-cloudbox), you must remove/replace the comment header (`#Ansible: Backup Cloudbox`), or else Ansible will reset it back to what [[settings.yml|Install: Settings]] is set to.
-
-   
+  
 
 
 # Cloudbox Restore
 
-**Cloudbox Restore** downloads the backup tarball files and and restores it to the `/opt` folder (this is done automatically and requires no manual intervention). Backup can be restored on the same server or brand new one, with everything exactly as you left it at the time of backup.
+**Cloudbox Restore** downloads the backup from the cloud (if Rclone or Rsync were enabled) and restores it to the `/opt` folder (this is done automatically and requires no manual intervention). 
+
+If a local backup (e.g. `/opt` tarball files) already exists in the backup folder, those tarball files will be used instead. 
+
+Backup can be restored on the same server or brand new one, with everything exactly as you left it at the time of backup. See [[Migrating Cloudbox]] for more info._
 
 Steps below assume you are restoring to a new / wiped server.
 
 1. [[Create a user account|Install: User Account]] and login as that user.
 
 1. [[Install dependencies and download the Cloudbox project folder|Install: Dependencies]].
-
-1. [[Update the kernel|Install: Kernel]] (if required).
 
 1. Drop in the following files, into the `~/cloudbox` folder:
 
