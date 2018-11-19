@@ -43,8 +43,8 @@
         "verbose_notifications": false
     },
     "remotes": {
-        "google": {
-            "hidden_remote": "",
+        "media_to_google": {
+            "hidden_remote": "google:",
             "rclone_excludes": [
                 "**partial~",
                 "**_HIDDEN~",
@@ -69,8 +69,8 @@
             "upload_folder": "/mnt/local/Media/",
             "upload_remote": "google:/Media/"
         },
-        "google2": {
-            "hidden_remote": "google:",
+        "downloads_to_google": {
+            "hidden_remote": "",
             "rclone_excludes": [
                 "**partial~",
                 "**_HIDDEN~",
@@ -98,7 +98,7 @@
     },
     "syncer": {},
     "uploader": {
-        "google": {
+        "media_to_google": {
             "check_interval": 30,
             "exclude_open_files": true,
             "max_size_gb": 100,
@@ -109,7 +109,7 @@
                 "downloads/*"
             ]
         },
-        "google2": {
+        "downloads_to_google": {
             "check_interval": 30,
             "exclude_open_files": true,
             "max_size_gb": 50,
