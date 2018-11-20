@@ -21,7 +21,7 @@ _Note: The following steps are for full "Cloudbox" installs and can be modified 
 
 1. Install the relevant Cloudbox type: [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]] (Step #6 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
 
-1. Install any extra (i.e. not-default) containers you had installed previously Step #7 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
+1. Install any extra, not-default containers you had installed previously (Step #7 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
 
 1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Install: Lidarr#plex-autoscan]].
 
@@ -70,7 +70,7 @@ _Note: The following steps are for full "Cloudbox" installs and can be modified 
 
 1. Install the relevant Cloudbox type: [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]] (Step #6 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
 
-1. Install any extra (i.e. not-default) containers you had installed previously Step #7 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
+1. Install any extra, not-default containers you had installed previously (Step #7 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
 
 1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Install: Lidarr#plex-autoscan]].
 
@@ -110,7 +110,7 @@ _Note: The following steps are for full "Cloudbox" installs and can be modified 
 
 1. Install the relevant Cloudbox type: [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]] (Step #6 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
 
-1. Install any extra (i.e. not-default) containers you had installed previously Step #7 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
+1. Install any extra, not-default containers you had installed previously (Step #7 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
 
 1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Install: Lidarr#plex-autoscan]].
 
