@@ -96,4 +96,4 @@ Steps below assume you are restoring to a new / wiped server.
 
 1. Install any extra (i.e. not-default) containers you had installed previously.
 
-1. All applications and their data will now be restored.
+All applications, and their data, will now be restored.
