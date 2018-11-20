@@ -13,7 +13,7 @@ _Note: The following steps are for full "Cloudbox" installs and can be modified 
 
 ### New Server
 
-1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip steps #6 and #7).
+1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip steps #6 and #7 for now).
 
 1. If you are not using Cloudflare: 
 
@@ -38,7 +38,7 @@ _Note: The following steps are for full "Cloudbox" installs and can be modified 
 
 ### New Server 
 
-1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip steps #6 and #7).
+1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip steps #6 and #7 for now).
 
 1. Add in your new domain name into [[settings|Install: Settings]].
 
