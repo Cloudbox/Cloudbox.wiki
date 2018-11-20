@@ -54,7 +54,7 @@ For scheduled backups, see [[here|Cloudbox Backup and Restore Scheduling]].
 
 If a local backup (e.g. `/opt` tarball files) already exists in the backup folder, those tarball files will be used instead. 
 
-Backup can be restored on the same server or brand new one, with everything exactly as you left it at the time of backup. See [[Migrating Cloudbox]] for more info._
+Backup can be restored on the same server or brand new one, with everything exactly as you left it at the time of backup. See [[Migrating Cloudbox]] for more info.
 
 Steps below assume you are restoring to a new / wiped server.
 
