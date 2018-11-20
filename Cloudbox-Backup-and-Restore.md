@@ -62,7 +62,7 @@ Steps below assume you are restoring to a new / wiped server.
 
 1. [[Install dependencies and download the Cloudbox project folder|Install: Dependencies]].
 
-1. If the Vault Service was enabled in [[settings|Cloudbox-Backup-and-Restore-Settings]], restore the config files into `~/cloudbox` folder (replace `VAULT USERNAME` and `VAULT PASSWORD` with yours).
+1. If the Vault Service was enabled in [[settings|Cloudbox-Backup-and-Restore-Settings]], you can restore the config files into the `~/cloudbox` folder. Replace `VAULT USERNAME` and `VAULT PASSWORD` with yours.
 
    ```
    curl -s https://cloudbox.works/vault.sh | bash -s 'VAULT USERNAME' 'VAULT PASSWORD'
