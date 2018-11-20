@@ -23,10 +23,7 @@ _Note: The following steps are for full "Cloudbox" installs and can be modified 
 
 1. Install any extra, not-default containers you had installed previously (Step #7 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
 
-1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Install: Lidarr#plex-autoscan]].
-
-
-
+1. Check to see if your [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] has changed and update [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Install: Lidarr#plex-autoscan]], accordingly. 
 
 ## Move Cloudbox to Another Server and Change the Domain Name
 
@@ -72,8 +69,7 @@ _Note: The following steps are for full "Cloudbox" installs and can be modified 
 
 1. Install any extra, not-default containers you had installed previously (Step #7 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
 
-1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Install: Lidarr#plex-autoscan]].
-
+1. Check to see if your [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] has changed and update [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Install: Lidarr#plex-autoscan]], accordingly. 
 
 
 ## Keep Cloudbox on the Same Server but Change the Domain Name
@@ -112,9 +108,7 @@ _Note: The following steps are for full "Cloudbox" installs and can be modified 
 
 1. Install any extra, not-default containers you had installed previously (Step #7 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
 
-1. Update [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] in [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Install: Lidarr#plex-autoscan]].
-
-
+1. Check to see if your [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] has changed and update [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Install: Lidarr#plex-autoscan]], accordingly. 
 
 
 
