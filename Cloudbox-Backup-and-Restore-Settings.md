@@ -41,7 +41,7 @@ vault_service:
 1. Open the file in nano:
 
    ```bash
-   nano backup_config.yml.yml
+   nano backup_config.yml
    ```
 
 1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
