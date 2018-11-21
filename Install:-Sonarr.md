@@ -151,14 +151,14 @@
 
 
    <details>
-   <summary>Desimaniac's Naming Preference</summary> <br />
+   <summary>Desimaniac's Naming Guide</summary> <br />
 
     Example:  <br />
     ```
     /Gotham/Season 01/Gotham.S01E01.1080p.BluRay.x264-DEMAND.mkv
     ```
 
-    Reference: https://github.com/desimaniac/docs/blob/master/my_sonarr_and_radarr_naming_preferences.md
+    Reference: https://github.com/desimaniac/docs/blob/master/my_sonarr_and_radarr_naming_guide.md
    </details>
 
 
