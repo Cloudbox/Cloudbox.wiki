@@ -42,12 +42,16 @@ _Note: If your server has < 16GB of RAM, give [[this|FAQ#server-ram-is-being-max
 
     Note: Any errors, such as, `WARNING: Could not get object root from API` or `mount helper error`, means this failed somewhere and you need to figure out why.
 
-1. Run the following commands (one by one):
+1. Enable Plexdrive service and start it (run the following commands one by one):
 
     ```bash
     sudo systemctl enable plexdrive
+    ```
+
+    ```bash
     sudo systemctl start plexdrive
     ```
+
 1. Verify Plexdrive is running ok:
 
     ```bash
@@ -72,6 +76,12 @@ _Note: If your server has < 16GB of RAM, give [[this|FAQ#server-ram-is-being-max
 
     If you see an error here, check the [[FAQ|FAQ#plexdrive]] for possible solutions.
 
-1. After the cache is built (see [[log|Logs#plexdrive]]), all your media files (on the server and on Google Drive - combined) will show up in `/mnt/unionfs/Media/`.
+1. Restart Unionfs:
+
+    ```bash
+    sudo systemctl restart unionfs
+    ```
+
+1. After the cache is built (see [[log|Logs#plexdrive]]), all your media files (on the server and on Google Drive - combined) will start showing up under `/mnt/unionfs/Media/`.
 
    If your media files are not showing up, then either something went wrong during the setup of Plexdrive (i.e. this page) or your media is not located in the correct folder in Google Drive (see [[Prerequisites|Prerequisites: Cloud Storage]] and [[Paths|Basics: Cloudbox Paths#google-drive-paths]]).
