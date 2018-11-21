@@ -5,7 +5,7 @@ _Note: If your server has < 16GB of RAM, give [[this|FAQ#server-ram-is-being-max
 
 1. Create a [[Google Drive API Client ID and Client Secret]] for Plexdrive.
 
-    Note: this will be different from the Rclone one. You can use the same Google account; but just create a different project for Plexdrive.
+    _Note: this will be different from the Rclone one. You can use the same Google account; but just create a different project for Plexdrive._
 
 1. Run the following command:
 
@@ -74,7 +74,7 @@ _Note: If your server has < 16GB of RAM, give [[this|FAQ#server-ram-is-being-max
            └─1025 /opt/plexdrive/plexdrive mount -v 3 --refresh-interval=1m --chunk-check-threads=8 --chunk-load-threads=8 --chunk-
     ```
 
-    If you see an error here, check the [[FAQ|FAQ#plexdrive]] for possible solutions.
+    _Note: If you see an error here, check the [[FAQ|FAQ#plexdrive]] for possible solutions._
 
 1. Restart Unionfs:
 
@@ -84,4 +84,4 @@ _Note: If your server has < 16GB of RAM, give [[this|FAQ#server-ram-is-being-max
 
 1. After the cache is built (see [[log|Logs#plexdrive]]), all your media files (on the server and on Google Drive - combined) will start showing up under `/mnt/unionfs/Media/`.
 
-   If your media files are not showing up, then either something went wrong during the setup of Plexdrive (i.e. this page) or your media is not located in the correct folder in Google Drive (see [[Prerequisites|Prerequisites: Cloud Storage]] and [[Paths|Basics: Cloudbox Paths#google-drive-paths]]).
+   _Note: If your media files are not showing up, then either something went wrong during the setup of Plexdrive (i.e. this page) or your media is not located in the correct folder in Google Drive (see [[Prerequisites|Prerequisites: Cloud Storage]] and [[Paths|Basics: Cloudbox Paths#google-drive-paths]])._
