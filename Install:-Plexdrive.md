@@ -42,11 +42,13 @@ _Note: If your server has < 16GB of RAM, give [[this|FAQ#server-ram-is-being-max
 
     Note: Any errors, such as, `WARNING: Could not get object root from API` or `mount helper error`, means this failed somewhere and you need to figure out why.
 
-1. Enable Plexdrive service and start it (run the following commands one by one):
+1. Enable the Plexdrive service:
 
     ```bash
     sudo systemctl enable plexdrive
     ```
+
+1. Start the Plexdrive service:
 
     ```bash
     sudo systemctl start plexdrive
