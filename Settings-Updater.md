@@ -1,15 +1,9 @@
 
-Cloudbox now comes with a _Settings (Updater)_ role, which updates your `accounts.yml`, `settings.yml`, and `adv_settings.yml` file when updates are made to the default settings file (e.g. `settings.yml.default`).
+- Each time the Cloudbox Installer runs, the Settings Updater checks to see if new updates are to be added to your config files (i.e. `accounts.yml`, `settings.yml`, and `adv_settings.yml`). 
 
-This allows new features and variable changes to be added directly into your settings file so that Cloudbox continues to function properly.
+- This allows new features and variable changes to be added directly into your settings file so that Cloudbox continues to function properly.
 
-Few points regarding this:
-
-- Cloudbox project files will now come with a `.default` settings file (e.g. `settings.yml.default`), in lieu of a `.yml` (e.g. `settings.yml`) one.
-
-- Doing a git pull/hard reset will no longer wipe out a one's `.yml` files.
-
-- When the Cloudbox install/update command is run, any new additions to `.default` files (e.g. new variables) will be added into the user's `.yml` ones, automatically. The install/update will then immediately exit and show this message:
+- When a new entry is added, the install will then immediately exit (as a FAIL) and show this message:
 
 
       TASK [settings : Check 'settings-updater.py' run status for new settings] **********************************************************************************************************************************************************
@@ -22,8 +16,8 @@ Few points regarding this:
 
 
 
-- User can then take a look at `.yml` or the `settings_updater.log` file to see what was added.
+- User can then take a look at their config files or the `settings_updater.log` file to see what was added.
 
-- After making any necessary changes to the `.yml` file, user can re-run the Cloudbox install/update.
+- After reviewing and making any necessary changes to the config file, the user can re- un the Cloudbox install.
 
 
