@@ -55,17 +55,17 @@ Here is a simplified version of my library setup, which is based on [Scenario 1]
  ```
  Media
  ├── Movies
- │   ├── Movies-All
  │   ├── Movies-4K
  │   ├── Movies-Anime
- │   └── Movies-Kids
+ │   ├── Movies-Kids
+ │   └── Movies-Main
  ├── Music
  └── TV
-     ├── TV-All
-     └── TV-4K
+     ├── TV-4K
+     └── TV-Main
  ```
 
-- `Movies/Movies-All/` is my main movies folder with mostly Hollywood films and a few misc foreign ones (I could have also called this `Movies-All` or `Movies-Main` etc) <br />
+- `Movies/Movies-Main/` is my main movies folder with mostly Hollywood films and a few misc foreign ones (I could have also called this `Movies-All`) <br />
 - `Movies/Movies-Kids/` folder is for family rated, animated films.
 - `Movies/Movies-Anime/` folder is for Japanese, animated films.
 - Both Kids and Anime libraries are generated dynamically via the [[Python-PlexLibrary|https://github.com/adamgot/python-plexlibrary]] script.
