@@ -138,14 +138,14 @@
 
 
    <details>
-   <summary>Desimaniac's Naming Preference</summary> <br />
+   <summary>Desimaniac's Naming Guide</summary> <br />
 
     Example:  <br />
     ```
     /Guardians of the Galaxy (2014)/Guardians.of.the.Galaxy.2014.1080p.BluRay.x264-SPARKS.mkv
     ```
 
-    Reference: https://github.com/desimaniac/docs/blob/master/my_sonarr_and_radarr_naming_preferences.md
+    Reference: https://github.com/desimaniac/docs/blob/master/my_sonarr_and_radarr_naming_guide.md
    </details>
 
 
