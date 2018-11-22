@@ -41,7 +41,9 @@ To set this up:
     },
    ```
 
-1. Google Drive paths (e.g. `"My Drive/Media/Movies/"`) go under `SERVER_PATH_MAPPINGS` and should look like this (pre-filled by default):
+1. Google Drive paths (e.g. `"My Drive/Media/Movies/"`) go under `SERVER_PATH_MAPPINGS` and should look like this:
+
+   _Note: This is usually set pre-filled by default._
 
     ```json
      "SERVER_PATH_MAPPINGS": {
