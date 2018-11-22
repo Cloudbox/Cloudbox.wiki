@@ -49,6 +49,7 @@
 	- [Plex Autoscan error with metadata item id](#plex-autoscan-error-with-metadata-item-id)
 	- [Purpose of a Control File in Plex Autoscan](#purpose-of-a-control-file-in-plex-autoscan)
 	- [Plex Autoscan Localhost Setup](#plex-autoscan-localhost-setup)
+	- [Why is SERVER_SCAN_DELAY set to 180 seconds by default?](#why-is-server_scan_delay-set-to-180-seconds-by-default)
 - [Cloudplow](#cloudplow)
 	- [Stuck on "Waiting for running upload to finish before proceeding..."](#stuck-on-waiting-for-running-upload-to-finish-before-proceeding)
 - [Sonarr / Radarr](#sonarr-radarr)
@@ -1046,6 +1047,18 @@ sudo ufw allow proto tcp from  172.17.0.1/27 to 172.17.0.31 port 3468
   http://172.18.0.1:3468/yourserverpass
   ```
 
+
+## Why is SERVER_SCAN_DELAY set to 180 seconds by default?
+
+When Plex Autoscan gets a scan request from Sonarr, it tells Plex to scan the relevant TV Show season folder. So to avoid multiple Plex scans of the same season when more episodes of that same season come in, Plex Autoscan can wait (ala SERVER_SCAN_DELAY) and merge multiple scan requests into a single one. This is particularly noticeable when consecutive episodes are being downloaded/imported into Sonarr. 
+
+During this SERVER_SCAN_DELAY, if another request comes in for the same season folder, it will restart the delay timer again, thus allowing for even more time for new items to come in. 
+
+SERVER_SCAN_DELAY of 180 seconds was calculated with an average episode download time of a few minutes each. 
+
+There is no harm in multiple Plex scans of the same season folder, except for more busyness of Plex, and perhaps more stress to it, so this delay will try to alleviate that. 
+
+Alternative recommended settings are: 120 and 90 seconds. 
 
 # Cloudplow
 
