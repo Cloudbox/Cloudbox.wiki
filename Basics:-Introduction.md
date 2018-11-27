@@ -53,20 +53,15 @@
 
 # How does Cloudbox function ?
 
-[Plexdrive](https://github.com/dweidenfeld/plexdrive) (or [Rclone](https://rclone.org/)) will mount your cloud storage provider (e.g. Google Drive) on to the server.
+[Sonarr](https://sonarr.tv/) downloads your favorite TV Shows and [Radarr](https://radarr.video/) downloads your favorite movies. Both use either Usenet (via [NZBGet](https://nzbget.net/)) and/or Torrents (via [ruTorrent](https://github.com/Novik/ruTorrent)) to do this.<sup name="a1">[\[1\]](#f1) </sup><sup name="a2">[\[2\]](#f2)</sup>
 
-UnionFS will merge this mounted cloud storage path, with your server's local folder, and this will be accessible by the media server application (e.g. Plex).
-
-[Sonarr](https://sonarr.tv/) will download your favorite TV Shows. [Radarr](https://radarr.video/) will download favorite movies. Both do this by utilizing either Usenet (via [NZBGet](https://nzbget.net/)) and/or Torrents (via [ruTorrent](https://github.com/Novik/ruTorrent)).<sup name="a1">[\[1\]](#f1) </sup><sup name="a2">[\[2\]](#f2)</sup>
-
-Sonarr / Radarr will move these downloads to your server's `/mnt/local/Media/` folder and send a notification to _Plex Autoscan_.
+Once the downloads are complete, Sonarr & Radarr will move these downloads to your server's `/mnt/local/Media/` folder and send a notification to _Plex Autoscan_.
 
 [Plex AutoScan](https://github.com/l3uddz/plex_autoscan/) will, in turn, tell Plex to scan for the newly downloaded TV Show or Movie, by only scanning the specific season or movie folder. This will (1), make the media appear in Plex sooner than what a full library scan would have been able to do, and (2), reduce the chances of Cloud Storage API bans.
 
-[Cloudplow](https://github.com/l3uddz/cloudplow/) will eventually move everything from `/mnt/local/Media/` to a folder named `Media` on the remote cloud storage, thereby, reducing the storage spaced on the (local) server. During this migration, the media files will continue to be accessible to Media Servers (e.g. Plex) via UnionFS (Plexdrive or Rclone mount).
+[Cloudplow](https://github.com/l3uddz/cloudplow/) will eventually move everything from `/mnt/local/Media/` to a folder named `Media` on the remote cloud storage, thereby, reducing the storage spaced on the (local) server. 
 
-
-
+During this migration, the media files will continue to be accessible to Media Servers (e.g. Plex) because the remote cloud storage (e.g. Google Drive) will be mounted on to the server as if it were a local drive. This is accomplished with a [Plexdrive](https://github.com/dweidenfeld/plexdrive) or [Rclone](https://rclone.org/)) mount pointing to the cloud storage and a union of that mount with the server’s own local storage via UnionFS.
 
 ![](https://i.imgur.com/pr6sKtr.png)
 
