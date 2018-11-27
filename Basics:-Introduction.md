@@ -63,7 +63,7 @@ Sonarr / Radarr will move these downloads to your server's `/mnt/local/Media/` f
 
 [Plex AutoScan](https://github.com/l3uddz/plex_autoscan/) will, in turn, tell Plex to scan for the newly downloaded TV Show or Movie, by only scanning the specific season or movie folder. This will (1), make the media appear in Plex sooner than what a full library scan would have been able to do, and (2), reduce the chances of Cloud Storage API bans.
 
-[Cloudplow](https://github.com/l3uddz/cloudplow/) will eventually move everything from `/mnt/local/Media/` to the cloud, under a folder called `Media`. The media files will still be accessible to Plex/Emby via UnionFS/Plexdrive/Rclone.
+[Cloudplow](https://github.com/l3uddz/cloudplow/) will eventually move everything from `/mnt/local/Media/` to a folder named `Media` on the remote cloud storage, thereby, reducing the storage spaced on the (local) server. During this migration, the media files will continue to be accessible to Media Servers (e.g. Plex) via UnionFS (Plexdrive or Rclone mount).
 
 
 
