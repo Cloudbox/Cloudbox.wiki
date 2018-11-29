@@ -81,7 +81,7 @@
    ![](https://i.imgur.com/YPFIbfH.png)
 
 
-1. Uncheck **Enable automatic port mapping**. Click **Next**.
+1. Check **Allow remote connections to this Emby Server**. Uncheck **Enable automatic port mapping**. Click **Next**.
 
    ![](https://i.imgur.com/fD1AknT.png)
 
