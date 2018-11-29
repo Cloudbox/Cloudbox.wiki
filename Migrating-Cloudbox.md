@@ -57,6 +57,8 @@ Listed below are some common scenarios and their migration instructions.
 
    - `/opt/motd/config.json`
 
+   - `/opt/traktarr/config.json` (only if installed)
+
    - `/opt/plex_dupefinder/config.json` (only if installed)
 
    - `/opt/plex_patrol/settings.ini` (only if installed)
@@ -95,6 +97,8 @@ Listed below are some common scenarios and their migration instructions.
    - `/opt/emby/config/system.xml` (only if installed)
 
    - `/opt/motd/config.json`
+
+   - `/opt/traktarr/config.json` (only if installed)
 
    - `/opt/plex_dupefinder/config.json` (only if installed)
 
