@@ -74,10 +74,9 @@ Steps below assume you are restoring to a new / wiped server.
          <ul>
          <li><code>ansible.cfg</code></li> <br/>
          <li><code>accounts.yml</code></li> <br/>
+         <li><code>settings.yml</code></li> <br/>
          <li><code>adv_settings.yml</code></li> <br/>
-         <li><code>rclone.conf</code></li> <br/>
-         <li><code>ansible.cfg</code></li> <br/>
-         </ul>
+         <li><code>rclone.conf</code></li> </ul><br/>
    <li><i>Note 1: These files were backed up separately from the backup tarball files so they can easily be copied here.</i></li> <br/>
    <li><i>Note 2: During the restore process, the <code>rclone.conf</code> file will be moved to <code>~/.config/rclone/rclone.conf</code>.</i></li> <br/>
    <li><i>Note 3: The <code>/opt</code> folder gets downloaded/restored automatically in the next step, and requires no manual intervention.</i></li> <br/>
