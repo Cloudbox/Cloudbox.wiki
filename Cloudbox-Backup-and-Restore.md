@@ -68,7 +68,7 @@ Steps below assume you are restoring to a new / wiped server.
    curl -s https://cloudbox.works/vault.sh | bash -s 'VAULT USERNAME' 'VAULT PASSWORD'
    ```
 
-1. <details><summary>If the Vault Service was not enabled (i.e. left <code>user</code> and <code>pass</code> fields in [[settings|Cloudbox-Backup-and-Restore-Settings]] blank)... (CLICK TO EXPAND)</summary> <br/>
+1. <details><summary>If the Vault Service was not enabled (i.e. left <code>user</code> and <code>pass</code> fields for <code>vault_service</code> blank; see [[settings|Cloudbox-Backup-and-Restore-Settings]])... (CLICK TO EXPAND)</summary> <br/>
    <ul>
      <li>Find the following files in your backup and drop them into the <code>~/cloudbox</code> folder:</li> <br/>
          <ul>
