@@ -16,11 +16,11 @@ wget -qO- https://cloudbox.works/dep.sh | sudo -H sh
 ## 2. Download Cloudbox Repository
 
 ```
-curl -s https://cloudbox.works/repo.sh | bash >/dev/null; export EDITOR=nano; cd ~/cloudbox
+curl -s https://cloudbox.works/repo.sh | bash >/dev/null 2>&1; export EDITOR=nano; cd ~/cloudbox
 ```
 
   or
 
 ```
-wget -qO- https://cloudbox.works/repo.sh | bash >/dev/null; export EDITOR=nano; cd ~/cloudbox
+wget -qO- https://cloudbox.works/repo.sh | bash >/dev/null 2>&1; export EDITOR=nano; cd ~/cloudbox
 ```
