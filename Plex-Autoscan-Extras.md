@@ -139,7 +139,9 @@ Setup instructions:
 
 2. Visit your [[Plex Autoscan URL|Install: Plex-Autoscan#4-obtaining-the-plex-autoscan-url]] webpage. 
 
-3. Enter in the path to scan. This can be in any form (e.g. `/data/Media/...`, `/mnt/unionfs/Media/...`, `My Drive/Media/....`). The 'Server Path Mappings' will redirect the scan to the correct location.
+3. Enter in the path to scan. 
+
+   _Note: The path can be in any form (e.g. `/data/Media/...`, `/mnt/unionfs/Media/...`, `My Drive/Media/....`). The 'Server Path Mappings' will redirect the scan to the correct location._
 
 4. The request will now show up under Plex Autoscan logs. 
 
