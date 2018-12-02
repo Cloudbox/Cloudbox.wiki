@@ -166,7 +166,7 @@ Setup instructions:
  
 4. The request will now show up under Plex Autoscan logs. 
 
-For more details on both options, [[here|https://github.com/l3uddz/plex_autoscan#misc]]. 
+For more details on both options, see [[here|https://github.com/l3uddz/plex_autoscan#misc]]. 
 
 
 ## CLI
