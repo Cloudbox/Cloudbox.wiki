@@ -171,9 +171,9 @@ For more details on both options, [[here|https://github.com/l3uddz/plex_autoscan
 
 _Note 1: This is only done on the box where Plex is installed._
 
-_Note 2: The path used here have to be exactly what Plex uses for it's library._
+_Note 2: The path used here has to be exactly what Plex uses for its library._
 
-_Note 3: This method does not use Plex Autoscan. Therefore, Plex will immediately start scanning the given paths._
+_Note 3: This method does not use Plex Autoscan, and therefore, Plex will immediately start scanning the given paths._
 
 
 ### Command
