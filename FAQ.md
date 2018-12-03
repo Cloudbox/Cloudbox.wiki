@@ -450,8 +450,7 @@ skip = rutorrent,jackett
 sudo ansible-playbook cloudbox.yml --tags cloudbox,sonarr4k,radarr4k
 ```
 
-In this example, the Cloudbox installer will install with all the default items, except for rutorrent and jackett, but it will install sonarr4k and radarr4k. 
-
+In this example, the Cloudbox installer will install with all the default items, sonarr4k, and radarr4k, but will not install rutorrent and jackett.
 
 ## Error while fetching server API version
 
