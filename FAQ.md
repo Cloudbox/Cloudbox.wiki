@@ -19,7 +19,7 @@
    - [What is backed up?](#what-is-backed-up)
    - [What is Cloudbox Restore Vault Service?](#what-is-cloudbox-restore-vault-service)
 - [Cloudbox Install](#cloudbox-install)
-   - [Skip Tags](#skip-tags)
+   - [Tags](#tags)
 	- [Error while fetching server API version](#error-while-fetching-server-api-version)
 	- [403 Client Error: Forbidden: endpoint with name \<container name\> already exists in network \<network name\>](#403-client-error-forbidden-endpoint-with-name-container-name-already-exists-in-network-network-name)
 	- [500 Server Error: Internal Server Error: driver failed programming external connectivity on endpoint \<container name\> bind for 0.0.0.0:\<port number\> failed: port is already allocated](#500-server-error-internal-server-error-driver-failed-programming-external-connectivity-on-endpoint-container-name-bind-for-0000port-number-failed-port-is-already-allocated)
@@ -377,22 +377,80 @@ How does this work?
 # Cloudbox Install
 
 
-## Skip Tags
+## Tags
 
-Say you want to skip installing something, you can skip them with `--skip-tags TAG`.
+### Multiple Tags
 
-For example, if you wanted to skip install MOTD, you could use:
+Run multiple tags together by separating them with commas, no spaces. Quotes are optional. Order is not important.
+
+Use this to install containers or roles that are not included in "default" install types.  
+
+Example:
 
 ```
-sudo ansible-playblook cloudbox.yml --tags cloudbox --skip-tags motd
+sudo ansible-playbook cloudbox.yml --tags core,emby,sonarr,radarr,sonarr4k,radarr4k,nzbget,nzbhydra2
 ```
 
-But be careful on what you skip, as some things are needed by Cloudbox to install/function properly.
+### Skip Tags
 
+Skip tags you dont want to run by listing them with `--skip-tags` and separated by commas. Quotes are optional. Order is not important.
 
+Use this to skip containers or roles that are included in the "default" install types. 
 
+Example:
 
+```
+sudo ansible-playbook cloudbox.yml --skip-tags rutorrent,jackett
+```
 
+_Note: But be careful on what you skip, as some things are needed by Cloudbox to function properly._
+
+### Merging Tags and Skip-Tags
+
+You can even merge `--tags` and `--skip-tags` into one command. Order is not important (e.g. skip tags can come before tags). 
+
+Example:
+
+```
+sudo ansible-playbook cloudbox.yml --tags core,emby,sonarr,radarr,sonarr4k,radarr4k,nzbget,nzbhydra2 --skip-tags rutorrent,jackett
+```
+
+Can also be used along with one of the "default" tags (e.g. `cloudbox`).
+
+Example:
+
+```
+sudo ansible-playbook cloudbox.yml --tags cloudbox,sonarr4k,radarr4k --skip-tags rutorrent,jackett
+```
+
+### Persistent Skip Tags
+
+You can "permanently" skip tags by adding the following lines to `~/cloudbox/ansible.cfg`.
+
+Format: 
+
+```ini
+[tags]
+skip = TAG1,TAG2,etc
+```
+And then continue to install with the normal `--tags` command. 
+
+Example:
+
+```
+cat ~/cloudbox/ansible.cfg
+```
+
+```ini
+[tags]
+skip = rutorrent,jackett
+```
+
+```
+sudo ansible-playbook cloudbox.yml --tags cloudbox,sonarr4k,radarr4k
+```
+
+In this example, the Cloudbox installer will install with all the default items, except for rutorrent and jackett, but it will install sonarr4k and radarr4k. 
 
 
 ## Error while fetching server API version
