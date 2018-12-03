@@ -62,6 +62,8 @@
 
    [![](https://i.imgur.com/HFihFVO.png)](https://i.imgur.com/HFihFVO.png)
 
+   [![](https://i.imgur.com/1p0oUno.png)](https://i.imgur.com/1p0oUno.png)
+
     ```bash
    plexdrive.service - Plexdrive
    Loaded: loaded (/etc/systemd/system/plexdrive.service; enabled; vendor preset: enabled)
