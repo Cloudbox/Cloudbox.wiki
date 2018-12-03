@@ -60,7 +60,6 @@
 
     You should see it as being `Active: active (running)`.
 
-   [![](https://i.imgur.com/HFihFVO.png)](https://i.imgur.com/HFihFVO.png)
 
    [![](https://i.imgur.com/1p0oUno.png)](https://i.imgur.com/1p0oUno.png)
 
