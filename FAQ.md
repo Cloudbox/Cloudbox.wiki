@@ -62,7 +62,7 @@
 	- [Backup/Restore DB](#backuprestore-db)
 - [Misc](#misc)
    - [JSON Format Errors](#json-format-errors)
-
+   - [Suitarr Version](#suitarr-versions)
 <!-- /TOC -->
 
 
