@@ -15,12 +15,12 @@
 
 ## Basics
 
-In the default Cloudbox install, there only two main Plex libraries: one for Movies and one for TV Shows. With the idea that all movies are to be placed within the `/Media/Movies` folder in Google Drive.
+In the default Cloudbox install, there only two main Plex libraries: one for Movies and one for TV Shows. 
+
+The idea being that all movies are to be placed within the `/Media/Movies` folder in Google Drive. and all TV shows under `/Media/TV`.
 
 
 Default Paths:
-
-
 
    ```
    Media
@@ -29,9 +29,13 @@ Default Paths:
    └── TV
    ```
 
+![](https://i.imgur.com/kwnNjni.png)
 
 
-If you would like to have custom libraries in Plex, you may do so with this guide. But regardless of what scenario you choose below, the media folders will always be located within the `Media/` folder (`/Media/` on Google Drive and `/mnt/unionfs/Media/` on the server).
+
+If you would like to have custom libraries in Plex, you may do so with this guide. 
+
+But regardless of whatever scenario you choose below, the media folders will ALWAYS be located within the `Media` folder (`/Media/` on Google Drive and `/mnt/unionfs/Media/` on the server).
 
 
 
@@ -65,9 +69,14 @@ Here is a simplified version of my library setup, which is based on [Scenario 1]
      └── TV-4K
  ```
 
-- The general location movies in this example is `/Movies/Movies`. But this can be called anything (e.g. `/Movies/Movies-Main/`, `Movies/Movies-All/`).
+- The general location movies in this example is `/Movies/Movies`. 
+
+  _Note: This can be called anything else, such as `/Movies/Movies-Main` or `/Movies/Movies-All`._
+
 - `/Movies/Movies-Kids/` folder is for family rated, animated films.
+
 - `/Movies/Movies-Anime/` folder is for Japanese, animated films.
+
 - Kids and Anime libraries are generated via [[Python-PlexLibrary|https://github.com/adamgot/python-plexlibrary]] - a script that builds virtual libraries using symlinks that point to the main Movies library path.
 
 
@@ -97,8 +106,9 @@ Media
 │   └── Movies-Kids
 ├── Music
 └── TV
-
 ```
+
+
 
 <details><summary>Another example of this ... (click to expand) </summary> <br/>
 <pre>
@@ -118,30 +128,85 @@ Media
 ## 1. Create Folders in Google Drive
 
 
-Let's say you wanted to have separate movie libraries for: 3D, 4K, Foreign, Hollywood, and Kids. You would first have to create these folders within the `/Media/Movies` path in Google Drive. `/Media/Movies` folder will contain nothing but these folders.
+Let's say you wanted to have separate movie libraries for: 
+ 
+- General Movies
+- 4K Movies
+- Anime
+- Foreign Films
+- Movies for Kids
+
+You would first have to create these folders within the `/Media/Movies` path in Google Drive. 
+
+However, the root folder of `/Media/Movies` will NOT contain anything but these folders.
 
 _Note: Remember, folders are case sensitive in Google Drive and in Linux (e.g. `4K` and `4k` are 2 different folders)._
 
-In our example, we will create the following folders: `/Media/Movies/3D`, `/Media/Movies/4K`, `/Media/Movies/Foreign`, `/Media/Movies/Hollywood`, and `/Media/Movies/Kids`.
+For our example, we will create the following folders in Google Drive: 
 
-![](https://i.imgur.com/uze7hRK.png)
+- `/Media/Movies/Movies`
+
+- `/Media/Movies/Movies-4K`
+
+- `/Media/Movies/Movies-Anime`
+
+- `/Media/Movies/Movies-Foreign`
+
+- `/Media/Movies/Movies-Kids`
+
+Screenshots:
+
+  ![](https://i.imgur.com/kwnNjni.png)
+
+  ![](https://i.imgur.com/VG5zT7y.png)
+
 
 ## 2. Add Libraries to Plex
 
-You will add each of these folders as separate libraries within Plex (see [[example|Install: Plex-Media-Server#adding-the-movie-library]]). You may name these libraries as whatever you want. The folders will be located in the `/data/Movies` folder.
+You will add each of these folders as separate libraries within Plex (see [[example|Install: Plex-Media-Server#adding-the-movie-library]]). You may name these libraries as whatever you want. 
 
-In our example, this will be: `/data/Movies/3D`, `/data/Movies/4K`, `/data/Movies/Foreign`, `/data/Movies/Hollywood`, and `/data/Movies/Kids`.
+The folders will be located under `/data/Movies` folder within Plex (see [[Paths|Basics: Cloudbox Paths#plex]]).
+
+In our example, this will be: 
+
+- `/data/Movies/Movies`
+
+- `/data/Movies/Movies-4K`
+
+- `/data/Movies/Movies-Anime`
+
+- `/data/Movies/Movies-Foreign`
+
+- `/data/Movies/Movies-Kids`
+
 
 ## 3. Retrieve Plex Library Section IDs
 
- - See [[Plex Library Section IDs]].
+You are going to need to retrieve the section IDs for all these libraries you added (which may or may not be in order). 
+
+To get the Section IDs, go [[here|Plex Library Section IDs]].
+
+For our example, it would look like this:
+
+```
+ 2018-12-04 05:21:39,590 -     INFO -      PLEX [140360038001904]: Using Plex Scanner
+  4: Anime
+  5: Foreign Films
+  6: Movies for Kids
+  1: Movies
+  3: Movies 4K
+  2: TV Shows
+```
+
+_Note: TV Shows has the section ID of 2 because it was added second, after Movies, during initial setup._
+
 
 
 ## 4. Modify Plex Autoscan Config
 
-_Note: For Mediabox / Feederbox setup, this will be done on the Mediabox._
+_Note: For Mediabox / Feederbox setup, the following steps will be done on the Mediabox._
 
-1. On the server's shell, run the following command:
+1. Open the Plex Autoscan Config file in your favorite editor (e.g. nano).
 
     ```
     nano /opt/plex_autoscan/config/config.json
@@ -149,35 +214,38 @@ _Note: For Mediabox / Feederbox setup, this will be done on the Mediabox._
 
 1. Scroll down to the `PLEX_SECTION_PATH_MAPPINGS` section.
 
-    1. Under this section, you will need to add your section IDs and the library paths (as located within the `/Media` folder in Google Drive).
+    1. Under this section, you will need to add your section IDs and the library paths (as they appear in Plex).
 
        The format will look like:
 
        ```json
        "SECTION_NUMBER": [
-           "/Movies/<folderpath>/"
+           "/data/Movies/<folderpath>/"
        ],
        ```
 
        Note 1: Make sure the folder paths are within quotes (e.g. `"/Movies/3D"`) and there is a comma (`,`) after the close bracket (`]`) - all except the last one (see example below).
 
-       Note 2: Since folders are case sensitive, make sure the folder path matches the same case as the folders you created in Google Drive (e.g. `"/Movies/4K"` is not the same as `"/Movies/4k"`).
+       Note 2: Since folders ARE case sensitive, make sure the folder path matches the same case as the folders you created in Google Drive (e.g. `"/Movies/Movies-4K"` is NOT the same as `"/Movies/Movies4k"`).
 
     1. After the changes, the section will now look similar to this:
 
        ```json
        "PLEX_SECTION_PATH_MAPPINGS": {
           "1": [
-              "/Movies/3D/"
+              "/data/Movies/Movies/"
           ],
           "2": [
-              "/Movies/4K/"
+              "/data/TV/"
           ],
           "3": [
-              "/Movies/Foreign/"
+              "/data/Movies/4K/"
+          ],
+          "3": [
+              "/data/Movies/Foreign/"
           ],
           "4": [
-              "/Movies/Hollywood/"
+              "/data/Movies/Hollywood/"
           ],
           "5": [
               "/Movies/Kids/"
