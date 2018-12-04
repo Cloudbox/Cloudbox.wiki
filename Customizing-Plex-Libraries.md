@@ -55,20 +55,20 @@ Here is a simplified version of my library setup, which is based on [Scenario 1]
  ```
  Media
  ├── Movies
+ │   ├── Movies
  │   ├── Movies-4K
  │   ├── Movies-Anime
- │   ├── Movies-Kids
- │   └── Movies-Main
+ │   └── Movies-Kids
  ├── Music
  └── TV
-     ├── TV-4K
-     └── TV-Main
+     ├── TV
+     └── TV-4K
  ```
 
-- `Movies/Movies-Main/` is my main movies folder with mostly Hollywood films and a few misc foreign ones (I could have also called this `Movies-All`) <br />
-- `Movies/Movies-Kids/` folder is for family rated, animated films.
-- `Movies/Movies-Anime/` folder is for Japanese, animated films.
-- Both Kids and Anime libraries are generated dynamically via the [[Python-PlexLibrary|https://github.com/adamgot/python-plexlibrary]] script.
+- The general location movies in this example is `/Movies/Movies`. But this can be called anything (e.g. `/Movies/Movies-Main/`, `Movies/Movies-All/`).
+- `/Movies/Movies-Kids/` folder is for family rated, animated films.
+- `/Movies/Movies-Anime/` folder is for Japanese, animated films.
+- Kids and Anime libraries are generated via [[Python-PlexLibrary|https://github.com/adamgot/python-plexlibrary]] - a script that builds virtual libraries using symlinks that point to the main Movies library path.
 
 
 
@@ -82,25 +82,36 @@ Movie libraries under `/Media/Movies`.
 
 This setup is recommended over Scenario 2 as it is somewhat user-friendly and requires a lot less setup.
 
+_Note: You could do the same to TV shows (i.e. have multiple sub-dirs within `TV`), but this guide will not go over that. However, the steps are similar to the ones below._
+
+
 Example:
 
 ```
 Media
 ├── Movies
-│   ├── 3D
-│   ├── 4K
-│   ├── Foreign
-│   ├── Hollywood
-│   └── Kids
+│   ├── Movies
+│   ├── Movies-4K
+│   ├── Movies-Anime
+│   ├── Movies-Foreign
+│   └── Movies-Kids
 ├── Music
 └── TV
 
 ```
 
-
-
-
-_Note: You could do the same to TV shows (i.e. have multiple sub-dirs within `TV`), but this guide will not go over that. However, the steps are similar to the ones below._
+<details><summary>Another example of this ... (click to expand) </summary> <br/>
+<pre>
+ Media
+├── Movies
+│   ├── 4k
+│   ├── All
+│   ├── Foreign
+│   └── Kids
+├── Music
+└── TV
+</pre>
+</details>
 
 
 
