@@ -4,6 +4,6 @@ You can also find these on the Github Repo or in your Cloudbox project files.
 
 
 - [[Cloudplow|Cloudplow Config]]
-- [[NZBGet|Config: NZBGet]]
+- [[NZBGet|NZBGet Config]]
 - [[ruTorrent|Config: ruTorrent]]
 - [[Plex Autoscan|Config: Plex Autoscan]]
