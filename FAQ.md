@@ -19,7 +19,7 @@
    - [What is backed up?](#what-is-backed-up)
    - [What is Cloudbox Restore Vault Service?](#what-is-cloudbox-restore-vault-service)
 - [Cloudbox Install](#cloudbox-install)
-   - [Tags](#tags)
+   - [Ansible Tags](#Ansible tags)
 	- [Error while fetching server API version](#error-while-fetching-server-api-version)
 	- [403 Client Error: Forbidden: endpoint with name \<container name\> already exists in network \<network name\>](#403-client-error-forbidden-endpoint-with-name-container-name-already-exists-in-network-network-name)
 	- [500 Server Error: Internal Server Error: driver failed programming external connectivity on endpoint \<container name\> bind for 0.0.0.0:\<port number\> failed: port is already allocated](#500-server-error-internal-server-error-driver-failed-programming-external-connectivity-on-endpoint-container-name-bind-for-0000port-number-failed-port-is-already-allocated)
@@ -62,7 +62,7 @@
 	- [Backup/Restore DB](#backuprestore-db)
 - [Misc](#misc)
    - [JSON Format Errors](#json-format-errors)
-   - [Suitarr Version](#suitarr-versions)
+   - [Suitarr Image Versions](#suitarr-image-versions)
 <!-- /TOC -->
 
 
@@ -377,7 +377,7 @@ How does this work?
 # Cloudbox Install
 
 
-## Tags
+## Ansible Tags
 
 ### Multiple Tags
 
@@ -1365,9 +1365,9 @@ Fixes:
    ```
 
 
-## Suitarr Versions
+## Suitarr Image Versions
 
-### Versions: 
+### Image Versions: 
 
 - `image` downloads the stable release via a hardcoded URL at container build and remains in the container even after reboot.
 
@@ -1381,7 +1381,7 @@ Fixes:
 
 |         | `image` | `stable` | `unstable` |
 |:--------|:--------|:---------|:-----------|
-| Version: | stable | stable | unstable |
+| Build: | stable | stable | unstable |
 | URL:    | Hardcoded | Fetched via GitHub API. |Fetched via GitHub API.|
 | Updated: | At container rebuild. | At restart. | At restart. |
 | Pros:    | - Immune to GitHub API going down.<br> <br> - Stable Release - fewer bugs.  | - Latest release is downloaded on every container restart. <br><br>  - Stable Release - fewer bugs. | - Latest release is downloaded on every container restart.<br> <br> - Beta Release - latest and greatest features.|
