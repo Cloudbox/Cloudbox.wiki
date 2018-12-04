@@ -19,7 +19,7 @@
    - [What is backed up?](#what-is-backed-up)
    - [What is Cloudbox Restore Vault Service?](#what-is-cloudbox-restore-vault-service)
 - [Cloudbox Install](#cloudbox-install)
-   - [Ansible Tags](#Ansible tags)
+   - [Ansible Tags](#ansible-tags)
 	- [Error while fetching server API version](#error-while-fetching-server-api-version)
 	- [403 Client Error: Forbidden: endpoint with name \<container name\> already exists in network \<network name\>](#403-client-error-forbidden-endpoint-with-name-container-name-already-exists-in-network-network-name)
 	- [500 Server Error: Internal Server Error: driver failed programming external connectivity on endpoint \<container name\> bind for 0.0.0.0:\<port number\> failed: port is already allocated](#500-server-error-internal-server-error-driver-failed-programming-external-connectivity-on-endpoint-container-name-bind-for-0000port-number-failed-port-is-already-allocated)
@@ -1381,10 +1381,10 @@ Fixes:
 
 |         | `image` | `stable` | `unstable` |
 |:--------|:--------|:---------|:-----------|
-| Build: | stable | stable | unstable |
-| URL:    | Hardcoded | Fetched via GitHub API. |Fetched via GitHub API.|
-| Updated: | At container rebuild. | At restart. | At restart. |
-| Pros:    | - Immune to GitHub API going down.<br> <br> - Stable Release - fewer bugs.  | - Latest release is downloaded on every container restart. <br><br>  - Stable Release - fewer bugs. | - Latest release is downloaded on every container restart.<br> <br> - Beta Release - latest and greatest features.|
+| Build: |stable | stable | unstable |
+| URL:    |Hardcoded | Fetched via GitHub API. |Fetched via GitHub API.|
+| Updated: |At container rebuild. | At restart. | At restart. |
+| Pros:    |- Immune to GitHub API going down.<br> <br> - Stable Release - fewer bugs.|- Latest release is downloaded on every container restart. <br><br>  - Stable Release - fewer bugs. | - Latest release is downloaded on every container restart.<br> <br> - Beta Release - latest and greatest features.|
 | Cons:    | - Requires dev (i.e Hotio) to update the hardcoded URL to the release manually in the image and then a container rebuild to update. <br> <br> - Stable Release - fewer features; slower updates.  | - GitHub API issues can cause container restart/build to fail. <br><br>  - Stable Release - fewer features; slower updates. | - GitHub API issues can cause container restart/build to fail.<br> <br> - Beta Release - risk of bugs and untested features.|
 
 
