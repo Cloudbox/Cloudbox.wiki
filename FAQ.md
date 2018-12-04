@@ -1369,7 +1369,7 @@ Fixes:
 
 ### Versions: 
 
-- `image` downloads the stable release via a hardcoded URL. 
+- `image` downloads the stable release via a hardcoded URL at container build and remains in the container even after reboot.
 
 - `stable` - downloads the latest stable release at each container start/restart. 
 
