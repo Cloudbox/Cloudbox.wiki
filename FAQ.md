@@ -1363,3 +1363,29 @@ Fixes:
    ```
    parse error: Expected separator between values at line 7, column 10
    ```
+
+
+## Suitarr Versions
+
+### Versions: 
+
+- `image` downloads the stable release via a hardcoded URL. 
+
+- `stable` - downloads the latest stable release at each container start/restart. 
+
+- `unstable` - downloads the latest unstable (i.e. beta) release at each start/restart. 
+
+- `default` - points to `image` in Master branch (`unstable` in dev branch). 
+
+### Comparison
+
+|         | `image` | `stable` | `unstable` |
+|:--------|:--------|:---------|:-----------|
+| Version: | stable | stable | unstable |
+| URL:    | Hardcoded | Fetched via GitHub API. |Fetched via GitHub API.|
+| Updated: | At container rebuild. | At restart. | At restart. |
+| Pros:    | - Immune to GitHub API going down.<br> <br> - Stable Release - fewer bugs.  | - Latest release is downloaded on every container restart. <br><br>  - Stable Release - fewer bugs. | - Latest release is downloaded on every container restart.<br> <br> - Beta Release - latest and greatest features.|
+| Cons:    | - Requires dev (i.e Hotio) to update the hardcoded URL to the release manually in the image and then a container rebuild to update. <br> <br> - Stable Release - fewer features; slower updates.  | - GitHub API issues can cause container restart/build to fail. <br><br>  - Stable Release - fewer features; slower updates. | - GitHub API issues can cause container restart/build to fail.<br> <br> - Beta Release - risk of bugs and untested features.|
+
+
+
