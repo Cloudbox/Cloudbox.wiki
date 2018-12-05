@@ -79,7 +79,7 @@ Steps below assume you are restoring to a new / wiped server.
          <li><code>rclone.conf</code></li> </ul><br/>
    <li><i>Note 1: These files were backed up separately from the backup tarball files so they can easily be copied here.</i></li> <br/>
    <li><i>Note 2: During the restore process, the <code>rclone.conf</code> file will be moved to <code>~/.config/rclone/rclone.conf</code>.</i></li> <br/>
-   <li><i>Note 3: The <code>/opt</code> folder gets downloaded/restored automatically in the next step, and requires no manual intervention.</i></li> <br/>
+   <li><i>Note 3: The <code>/opt</code> folder gets downloaded/restored automatically in the next step, and doesn’t require manual downloading or unpacking.</i></li> <br/>
    </ul>
    </details>
 
