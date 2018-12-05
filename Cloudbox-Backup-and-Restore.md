@@ -93,6 +93,6 @@ Steps below assume you are restoring to a new / wiped server.
 
 1. Install the relevant Cloudbox type: [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]].
 
-1. If you had any extra or non-default containers previously (e.g Community Roles), you can install those now.
+1. If you had any extra, or non-default, containers previously (e.g Community Roles), you can install those now.
 
 All applications, and their data, will now be restored.
