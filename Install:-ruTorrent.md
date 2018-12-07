@@ -38,7 +38,7 @@ To enable AutoUnpack:
 
 1. Leave the other fields blank. 
 
-1. Your settings will look like this:
+1. Your settings will now look like this:
 
    ![](https://i.imgur.com/LqE16E1.png)
 
