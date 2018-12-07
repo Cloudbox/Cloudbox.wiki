@@ -16,7 +16,7 @@ _Note: If you need to change the password after installing Cloudbox, see the [[F
 
 ### Setup
 
-The setup for [[Sonarr|Install: Sonarr#rutorrent]] and [[Radarr|Install: Radarr#rutorrent]] are done on their respective wiki pages.
+The setup for [[Sonarr|Install: Sonarr#rutorrent]], [[Radarr|Install: Radarr#rutorrent]], and [[Liddarr|Install: Lidarr#rutorrent]] are done on their respective wiki pages.
 
 ## 3. Enable AutoUnpack
 
