@@ -36,6 +36,6 @@ To enable AutoUnpack:
 
 1. Your settings will look like this:
 
-  ![](https://i.imgur.com/LqE16E1.png)
+   ![](https://i.imgur.com/LqE16E1.png)
 
 1. Click "OK". 
