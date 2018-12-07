@@ -30,10 +30,12 @@ To enable AutoUnpack:
 
 1. Go to "Unpack" on the left. 
 
-1. Check "Enable autounpacking if torrents label matches filter": `/.*/`
+1. Check "Enable autounpacking if torrents label matches filter": `/(radarr|sonarr|lidarr)/i`
 
 1. Leave the other fields blank. 
 
-1. Click "OK". 
+1. Your settings will look like this:
 
- ![](https://i.imgur.com/YzkJRyf.png)
+  ![](https://i.imgur.com/LqE16E1.png)
+
+1. Click "OK". 
