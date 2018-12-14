@@ -15,7 +15,7 @@ _Note: For more information on Ansible Vault, checkout the [[Ansible Vault Prime
 1. Type in your password:
 
    ```
-   password321
+   yourpassword
    ```
 
 1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
