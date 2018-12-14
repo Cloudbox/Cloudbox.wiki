@@ -36,5 +36,5 @@ Run the following command (just paste the whole thing and press enter:
 
 
 ```
-if [ $SHELL == '/bin/bash' ]; then DOTFILE='.bashrc'; else DOTFILE='.zshrc'; fi && sed -i '/^[ \t]*export EDITOR=/{h;s/=.*/=nano/};${x;/^$/{s//export EDITOR=nano/;H};x}' $HOME/$DOTFILE && source $HOME/$DOTFILE
+if [ $SHELL == '/bin/bash' ]; then DOTFILE='.bashrc'; else DOTFILE='.zshrc'; fi && source $HOME/$DOTFILE
 ```
