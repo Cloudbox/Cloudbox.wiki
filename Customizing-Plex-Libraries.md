@@ -259,7 +259,7 @@ Set the default "Root save directory for movies" on the Radarr setup page of [[P
 
 Movie libraries under `/Media`.
 
-This setup is not recommended as there are more chances of making mistakes and it not working as desired. It also requires a lot more customizing and changing of Sonarr/Radarr root paths. 
+This setup is not recommended as it requires more config setup than Scenario 2. It also the changing of Sonarr/Radarr root paths and updating of those root paths for existing movies.
 
 Example:
 
