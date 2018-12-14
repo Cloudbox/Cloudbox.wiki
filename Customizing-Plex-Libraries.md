@@ -206,13 +206,14 @@ _Note: TV Shows has the section ID of 2 because it was added second, after Movie
 
 _Note: For Mediabox / Feederbox setup, the following will be done on the Mediabox._
 
-- Run the following command:
+1. Run the following command:
 
- _Note: This only updates `Plex_Section_Mappings` part of the config._
+   ```
+   /opt/plex_autoscan/scan.py update_sections
+   ```
 
-  ```
-  /opt/plex_autoscan/scan.py update_sections
-  ```
+   _Note: This only updates `Plex_Section_Mappings` part of the config._
+
 
 1. Restart Plex Autoscan: `sudo systemctl restart plex_autoscan`
 
@@ -310,11 +311,12 @@ _Note: For Mediabox / Feederbox setup, the following will be done on the Mediabo
 
 - Run the following command:
 
- _Note: This only updates `Plex_Section_Mappings` part of the config._
-
   ```
   /opt/plex_autoscan/scan.py update_sections
   ```
+
+  _Note: This only updates `Plex_Section_Mappings` part of the config._
+
 
 ## 5. Modify Plex Autoscan Config
 
