@@ -261,6 +261,9 @@ Movie libraries under `/Media`.
 
 This setup is not recommended as it requires more config setup than Scenario 2. It also the changing of Sonarr/Radarr root paths and updating of those root paths for existing movies.
 
+_Note: You could do the same to TV shows (i.e. have multiple sub-dirs within `TV`), but this guide will not go over that. However, the steps are similar to the ones below._
+
+
 Example:
 
 ```
