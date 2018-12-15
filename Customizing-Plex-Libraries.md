@@ -328,7 +328,7 @@ _Note: For Mediabox / Feederbox setup, this will be done on the Mediabox._
 
         ```
         "/data/<folder>": [                <----- Plex Library Path
-          "/mnt/unionfs/Media/<folder>"    <----- Incoming folder paths from webhooks (e.g. Radarr root path)
+          "/mnt/unionfs/Media/<folder>"    <----- Incoming folder path from webhooks (e.g. Radarr root path)
           "My Drive/Media/<folder>/"       <----- Incoming folder path from Google Drive Monitoring (optional)
         ],
         ```
