@@ -1,6 +1,6 @@
-## Scenario 1
+# Scenario 1
 
-## 3. Retrieve Plex Library Section IDs
+## 1. Retrieve Plex Library Section IDs
 
 You are going to need to retrieve the section IDs for all these libraries you added (which may or may not be in order). 
 
@@ -20,7 +20,7 @@ For our example, it would look like this:
 
 _Note: TV Shows has the section ID of 2 because it was added second, after Movies, during initial setup._
 
-## 3. Update config
+## 2. Update config
 
 
 _Note: For Mediabox / Feederbox setup, the following steps will be done on the Mediabox._
