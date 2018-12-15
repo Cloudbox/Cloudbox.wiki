@@ -110,21 +110,6 @@ Media
 
 
 
-<details><summary>Another example of this ... (click to expand) </summary> <br/>
-<pre>
- Media
-├── Movies
-│   ├── 4k
-│   ├── All
-│   ├── Foreign
-│   └── Kids
-├── Music
-└── TV
-</pre>
-</details>
-
-
-
 ## 1. Create Folders in Google Drive
 
 
