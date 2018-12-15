@@ -1,4 +1,4 @@
-_The following instructions have been replaced with the `update_sections` command._
+_Note: The following instructions have been replaced with the `update_sections` command._
 
 # Scenario 1
 
