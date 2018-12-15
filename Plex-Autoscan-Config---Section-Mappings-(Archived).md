@@ -45,9 +45,9 @@ _Note: For Mediabox / Feederbox setup, the following steps will be done on the M
        ],
        ```
 
-       Note 1: Make sure the folder paths are within quotes (e.g. `"/Movies/3D"`) and there is a comma (`,`) after the close bracket (`]`) - all except the last one (see example below).
+       Note 1: Make sure the folder paths are within quotes (e.g. `"/Movies/"`) and there is a comma (`,`) after the close bracket (`]`) - all except the last one (see example below).
 
-       Note 2: Since folders ARE case sensitive, make sure the folder path matches the same case as the folders you created in Google Drive (e.g. `"/Movies/Movies-4K"` is NOT the same as `"/Movies/Movies4k"`).
+       Note 2: Since folders ARE case sensitive, make sure the folder path matches the same case as the folders you created in Google Drive (e.g. `"/Movies/Movies-4K/"` is NOT the same as `"/Movies/Movies4k/"`).
 
     1. After the changes, the section will now look similar to this:
 
