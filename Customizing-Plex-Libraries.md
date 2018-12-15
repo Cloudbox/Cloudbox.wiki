@@ -277,7 +277,10 @@ For our example, we will create the following folders in Google Drive:
 - `/Media/Movies-Foreign`
 - `/Media/Movies-Kids`
 
-![](https://i.imgur.com/iuRepcO.png)
+
+Screenshot:
+
+![](https://i.imgur.com/2MlgwFc.png)
 
 ## 2. Add Libraries to Plex
 
@@ -336,22 +339,22 @@ _Note: For Mediabox / Feederbox setup, this will be done on the Mediabox._
         ```json
         "SERVER_PATH_MAPPINGS": {
           "/data/Movies-3D/": [
-            "/mnt/unionfs/Media/Movies-3D/",
-            "My Drive/Media/Movies-3D/"
+            "/mnt/unionfs/Media/Movies/",
+            "My Drive/Media/Movies/"
           ],
           "/data/Movies-4K/": [
             "/mnt/unionfs/Media/Movies-4K/",
             "My Drive/Media/Movies-4K/"
           ],
+          "/data/Movies-Anime/": [
+            "/mnt/unionfs/Media/Movies-Anime/",
+            "My Drive/Media/Movies-Anime/"
+          ],
           "/data/Movies-Foreign/": [
             "/mnt/unionfs/Media/Movies-Foreign/",
             "My Drive/Media/Movies-Foreign/"
           ],
-          "/data/Movies-Hollywood/": [
-            "/mnt/unionfs/Media/Movies-Hollywood/",
-            "My Drive/Media/Movies-Hollywood/"
-          ],
-          "/data/Movies-Kids/": [
+         "/data/Movies-Kids/": [
             "/mnt/unionfs/Media/Movies-Kids/",
             "My Drive/Media/Movies-Kids/"
           ],
