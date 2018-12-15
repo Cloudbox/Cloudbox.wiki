@@ -86,8 +86,29 @@ _Note: For Mediabox / Feederbox setup, the following steps will be done on the M
 
 _Note: Do not modify `SERVER_PATH_MAPPINGS` as this does not require any changes._
 
-## Scenario 2
+# Scenario 2
 
+## 1. Retrieve Plex Library Section IDs
+
+You are going to need to retrieve the section IDs for all these libraries you added (which may or may not be in order). 
+
+To get the Section IDs, go [[here|Plex Library Section IDs]].
+
+For our example, it would look like this:
+
+```
+ 2018-12-04 05:21:39,590 -     INFO -      PLEX [140360038001904]: Using Plex Scanner
+  4: Anime
+  5: Foreign Films
+  6: Movies for Kids
+  1: Movies
+  3: Movies 4K
+  2: TV Shows
+```
+
+_Note: TV Shows has the section ID of 2 because it was added second, after Movies, during initial setup._
+
+## 2. Update config
 
 _Note: For Mediabox / Feederbox setup, this will be done on the Mediabox._
 
