@@ -327,8 +327,9 @@ _Note: For Mediabox / Feederbox setup, this will be done on the Mediabox._
         The format will look like:
 
         ```json
-        "/data/<folder>": [
-          "/mnt/unionfs/Media/<folder>"
+        "/data/<folder>": [                <----- Plex Library Path
+          "/mnt/unionfs/Media/<folder>"    <----- Incoming folder paths from webhooks (e.g. Radarr root path)
+          "My Drive/Media/<folder>/"       <----- Incoming folder path from Google Drive Monitoring (optional)
         ],
         ```
 
@@ -338,7 +339,7 @@ _Note: For Mediabox / Feederbox setup, this will be done on the Mediabox._
 
         ```json
         "SERVER_PATH_MAPPINGS": {
-          "/data/Movies-3D/": [
+          "/data/Movies/": [
             "/mnt/unionfs/Media/Movies/",
             "My Drive/Media/Movies/"
           ],
