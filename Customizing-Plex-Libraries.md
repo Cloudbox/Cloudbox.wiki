@@ -182,8 +182,7 @@ _Note: For Mediabox / Feederbox setup, the following will be done on the Mediabo
    /opt/plex_autoscan/scan.py update_sections
    ```
 
-   _Note: This only updates `Plex_Section_Mappings` part of the config._
-
+   _Note: This only updates `Plex_Section_Mappings` part of the config. `Plex_Server_Mappings` does not need modifying in Scenario 1._
 
 1. Restart Plex Autoscan: `sudo systemctl restart plex_autoscan`
 
