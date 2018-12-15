@@ -312,12 +312,12 @@ _Note: For Mediabox / Feederbox setup, this will be done on the Mediabox._
 
         ```
         "/data/<folder>": [                <----- Plex Library Path
-          "/mnt/unionfs/Media/<folder>"    <----- Incoming folder path from webhooks (e.g. Radarr root path)
+          "/mnt/unionfs/Media/<folder>",   <----- Incoming folder path from webhooks (e.g. Radarr root path)
           "My Drive/Media/<folder>/"       <----- Incoming folder path from Google Drive Monitoring (optional)
         ],
         ```
 
-       Note: Make sure the folder paths are within quotes (e.g. `"/data/Movies-3D/"`) and there is a comma (`,`) after the close bracket (`]`) - all except the last one (see example below).
+       Note: Make sure the folder paths are within quotes (e.g. `"/data/Movies/"`) and there is a comma (`,`) after the close bracket (`]`) - all except the last one (see example below).
 
     1. After the changes, the section will now look similar to this:
 
