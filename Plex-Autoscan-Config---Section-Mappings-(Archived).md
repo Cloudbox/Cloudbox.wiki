@@ -1,3 +1,5 @@
+_The following instructions have been replaced with the `update_sections` command._
+
 # Scenario 1
 
 ## 1. Retrieve Plex Library Section IDs
