@@ -83,7 +83,7 @@ Steps below assume you are restoring to a new / wiped server.
    </ul>
    </details>
 
-1. If you had Ansible Vault set up before, you'll need to create a [[password file|Install: Ansible-Vault#password-file]] using the same vault password as last time. 
+1. If you had Ansible Vault set up before, you'll need to create a [[Ansible Vault password file|Install: Ansible-Vault#password-file]] using the same vault password as last time. 
  
 1. Run the restore command (in `~/cloudbox`).
 
