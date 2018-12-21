@@ -10,14 +10,11 @@
 
 # Intro
 
-[Cloudplow](https://github.com/l3uddz/cloudplow) (CP) is a script by [l3uddz](https://github.com/l3uddz) that has three main components. 
+[Cloudplow](https://github.com/l3uddz/cloudplow) (CP) is a script by [l3uddz](https://github.com/l3uddz) that, for Cloudbox purposes, has two main components. 
 
-  - Uploader to Rclone remote: Files are moved off local storage. With support for multiple uploaders (i.e. remote/folder pairings).
+  1. Uploader to Rclone remote: Files are moved off local storage. With support for multiple uploaders (i.e. remote/folder pairings).
 
-  - UnionFS Cleaner functionality: Deletion of UnionFS-Fuse whiteout files (`*_HIDDEN~`) and their corresponding "whited-out" files on Rclone remotes. With support for multiple remotes (useful if you have multiple Rclone remotes mounted).
-
-  - Automatic remote syncer: Sync between two different Rclone remotes using Scaleway Instances (with support for other VM/server providers in the future). With support for multiple remote/folder pairings. With support for multiple syncers (i.e. remote/remote pairings).
-
+  2. UnionFS Cleaner functionality: Deletion of UnionFS-Fuse whiteout files (`*_HIDDEN~`) and their corresponding "whited-out" files on Rclone remotes. With support for multiple remotes (useful if you have multiple Rclone remotes mounted).
 
 ## Remote Uploader Function
 
