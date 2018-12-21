@@ -2,62 +2,96 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:1 -->
 
 1. [URL](#1-url)
-2. [Initial Setup](#2-initial-setup)
-3. [Settings](#3-settings)
-4. [Plex Settings](#4-plex-settings)
-5. [Radarr Settings](#5-radarr-settings)
-6. [Sonarr Settings](#6-sonarr-settings)
+1. [Initial Setup](#2-initial-setup)
+1. [Settings](#3-settings)
+   1. [Configuration](boo)
+1. [Plex Settings](#4-plex-settings)
+1. [Radarr Settings](#5-radarr-settings)
+1. [Sonarr Settings](#6-sonarr-settings)
 
 <!-- /TOC -->
 ---
-## 1. URL
+# 1. URL
 
  - To access Ombi, visit https://ombi._yourdomain_.com
 
 
-## 2. Initial Setup
+# 2. Initial Setup
 
-1. First time you go to the Ombi page, you will be presented with the "Welcome to Ombi" screen. Click the orange-colored `Next` link to be taken to the "Media Server Selection" page.
+1. First time you go to the Ombi page, you will be presented with the "Welcome to Ombi" screen. Click the  **Next** button to continue.
 
    [![](https://i.imgur.com/w6r1vfP.png)](https://i.imgur.com/w6r1vfP.png)
 
-1. Select the media server of your choice `Emby` or `Plex` by clicking the respected logo (you may also `Skip` this step for now). Both setups are shown below.
+1. On the "Media Server Selection" page, select the media server of your choice (either **Emby** or **Plex**). by Information on both setups are mentioned below. 
 
    [![](https://i.imgur.com/tbLysFM.png)](https://i.imgur.com/tbLysFM.png)
 
+
+   _Note: You can skip this page if you want to set your preferred media server later._
+
    1. **Plex:**
 
-      Enter your Plex username and password and click the `Request Token` button.
+
+      - Click **Continue With Plex** to login through Plex's site.
+
+        OR
+
+      - Enter your Plex username and password and click the **Request Token** button. 
 
       [![](https://i.imgur.com/KLrjDTU.png)](https://i.imgur.com/KLrjDTU.png)
 
    1. **Emby:**
 
-      1. Fill in the following:
-         1. Emby Hostname or IP Address: `emby`
-         1. Port: `8096`
-         1. Api Key: Emby Api Key (Settings -> Expert -> Advanced -> Security (tab) -> Api Keys -> Add one in for Ombi).  Tic the SSL box if you are using https://emby._mydomain_.com
+      - Fill in the following:
 
-      [![](https://i.imgur.com/fWr5UhM.png)](https://i.imgur.com/fWr5UhM.png)
+         - Emby Hostname or IP Address: `emby`
 
-5. Whether you selected `Plex` or `emby` once you enter the proper authentication info and all goes well you will see the "Sign in" prompt asking you for a Username and Password, simply enter your credentials from the previous screen in order to sign in.
+         - Port: `8096`
+
+         - Api Key: [[Your Emby Api Key|Extras: Emby#6-api-key]]
+
+      - Click the  **Next** button to continue.
+
+      [![](https://i.imgur.com/8nGz8OT.png)](https://i.imgur.com/8nGz8OT.png)
+
+5. Next screen will ask you to login to Ombi. Use the credentials from the previous screen to sign in (either the Plex or Emby account login). 
 
     [![](https://i.imgur.com/e7dkVAd.png)](https://i.imgur.com/e7dkVAd.png)
 
 
-## 3. Settings
+# 3. Settings
 
-1. Once logged in, find the `Settings` menu button in the upper right corner and click it. now be taken to the "General" settings page. You may select whatever options you like here. Click `Update Settings` to save changes.
+Once logged in, click the **Settings** link at the top to be taken to the Settings page.
 
-    ![](https://i.imgur.com/zw5K5z3.png)
+![](https://i.imgur.com/rrthXbP.png)
 
-1. On the "Configuration" settings page, find the Authentication section.
-
-    - It is advised to have both `Enable Plex OAuth` and leave `Allow users to login without a password` disabled.
-    ![](https://i.imgur.com/XHXc1Wx.png)
+![](https://i.imgur.com/3kUc4iJ.png)
 
 
-## 4. Plex Settings
+## i. Configuration
+
+
+1. Select **Configuration** and then **Authentication**.
+
+   ![](https://i.imgur.com/PNI5ywv.png)
+
+   ![](https://i.imgur.com/E3ClVA5.png)
+
+
+1. Set the following options:
+
+   - Enable Plex OAuth: `enabled` (recommended) 
+
+   - Allow users to login without a password: `disabled` (your preference)
+    
+   ![](https://i.imgur.com/P6kBXXi.png)
+
+1. Click **Submit** to save.
+
+
+## i. Configuration
+
+# 4. Plex Settings
 
 Find the Media Server menu and select `Plex`.  Enter your Plex username and password, then his the `Load Servers` button.  This will scan for all of the Plex servers associated with the credentials you entered. Use the `Servers` button to hightlight the server you wish to configure Ombi with. While doing this will fill in the local hostname or IP section, it's best practice to use the dynamic name of `plex` in the Hostname field as seen in the image:
 
@@ -66,7 +100,7 @@ Find the Media Server menu and select `Plex`.  Enter your Plex username and pass
 - Hit the `Submit` button and then `Test Connectivity` button to verify Ombi is able to connect to your Plex instance.
 
 
-## 5. Radarr Settings
+# 5. Radarr Settings
 
 1. Under Movies menu section you will find the "Radarr" settings page:
 
@@ -107,7 +141,7 @@ Find the Media Server menu and select `Plex`.  Enter your Plex username and pass
 
      ![](https://i.imgur.com/J7MTPaz.png)
 
-## 6. Sonarr Settings
+# 6. Sonarr Settings
 
 1. Under TV menu section you will find the "Sonarr" settings page:
 
