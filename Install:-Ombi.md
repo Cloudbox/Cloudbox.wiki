@@ -58,7 +58,7 @@
 
       [![](https://i.imgur.com/8nGz8OT.png)](https://i.imgur.com/8nGz8OT.png)
 
-5. Next screen will ask you to login to Ombi. Use the credentials from the previous screen to sign in (either the Plex or Emby account login). 
+5. Next screen will ask you to login to Ombi. Use the credentials from the previous screen to sign in (either the Plex account login or the Emby one). 
 
     [![](https://i.imgur.com/e7dkVAd.png)](https://i.imgur.com/e7dkVAd.png)
 
