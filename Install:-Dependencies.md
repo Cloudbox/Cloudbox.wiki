@@ -29,12 +29,3 @@ curl -s https://cloudbox.works/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
 wget -qO- https://cloudbox.works/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
-
-## 3. Set Nano As Your Default Editor
-
-Run the following command (just paste the whole thing and press enter:
-
-
-```
-export EDITOR=nano
-```
