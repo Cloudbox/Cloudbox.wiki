@@ -33,10 +33,11 @@ _Note: By default, Cloudbox will install NZBHydra2, as NZBHydra v1 is no longer 
 
 Two Ways to setup NZB indexers: 
 
-1) Setup your NZB indexers here and then just add NZBHydra into Sonarr/Radarr/Lidarr. Benefit from having to enter all the indexers in only place.
+1) Add all your NZB indexers in NZBHydra and then just add NZBHydra into Sonarr/Radarr/Lidarr. Benefit from having to enter all the indexers in only place. Can be used as separate tool for searching and downloading NZBs. And also allows sending NZBs directly to NZBGet.
 
-2) Skip this page and setup all your NZB Indexers directly into Sonarr/Radarr/Lidarr. Benefit from the seeing indexer sources during manual lookups in Sonarr/Radarr/Lidarr. This method is also helpful in diagnosing issues during failed searches. In addition to this, you can also add your indexers into NZBHydra, and use it as separate tool for searching and downloading, by sending NZBs directly to NZBGet. **RECOMMENDED**.
+2) Skip this page and add all your NZB Indexers directly into Sonarr/Radarr/Lidarr. Benefit from the seeing indexer sources during manual lookups in Sonarr/Radarr/Lidarr. This method is also useful when diagnosing issues with indexers during failed searches.
 
+3) Add all your NZB Indexers directly into Sonarr/Radarr/Lidarr, but also add them in NZBHydra. You'll get the benefits of both above-mentioned options. **RECOMMENDED**.
 
 ---
 
