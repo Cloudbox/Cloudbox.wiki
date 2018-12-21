@@ -1,4 +1,15 @@
-passwd: `mkpasswd --method=SHA-512 --rounds=4096`
+# Cloud-Config
+
+Can use this to create new user accounts (e.g. Hetzner Cloud). 
+
+## Password Login (Less Secure)
+
+
+`passwd` hash: 
+
+```
+mkpasswd --method=SHA-512 --rounds=4096
+```
 
 
 ```yaml
@@ -16,7 +27,7 @@ users:
     passwd: $6$rounds=4096$a/9BYJmHI1c0KhYi$zKHWPZzynckUSzS3lLCjpvjhRR.nn.ManqqPDo4OnjFMmXMfAfhopHb8sv9AtsOFQEYu4k4m.eT90HuT2oO.P1
 ```
 
-or more secure version:
+## SSH Key Login (More Secure)
 
 
 (replace `<ssh pub key 1>` with your ssh pub key)
