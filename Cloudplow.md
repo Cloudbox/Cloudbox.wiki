@@ -24,7 +24,7 @@ _Note: The size threshold and the check interval can be changed via steps mentio
 
 
 <details>
-<summary>Google Drive Daily Upload Limit</summary><br />
+<summary>Google Drive Daily Upload Limit (click to expand)</summary><br />
 
 Recently, Google Drive has a max upload limit of about 750GB per day. When this limit is reached, Google Drive will put you in a 24 hour soft ban. When Cloudplow detects this (with the phrase `Failed to copy: googleapi: Error 403: User rate limit exceeded`), uploading will be suspended for 25 hours (i.e. a 25 hour ban sleep), and upon waking up, it will resume its checking and uploading tasks. This feature is enabled by default. This method is better than running Rclone task with a bwlimit, becasuse you can just upload in bursts when the uploading resumes.
 
@@ -39,7 +39,7 @@ _Note: The keywords or phrases that are used to monitor the ban, and the duratio
 On top of uploading your media files to the cloud storage, Cloudplow also functions as a UnionFS whiteout cleaner (i.e. `*_HIDDEN~` files).
 
 <details>
-<summary>What are <code>*_HIDDEN~</code> files?</summary><br />
+<summary>What are <code>*_HIDDEN~</code> files? (click to expand)</summary><br />
 
 When Sonarr & Radarr upgrade your media files, they attempt delete the previous ones. When that data is still on the local server, it is deleted immediately, but when it has been moved to the cloud storage provider, for example Google Drive, it is unable to do so because the Google Drive mount is set as read-only (via Plexdrive). 
 
