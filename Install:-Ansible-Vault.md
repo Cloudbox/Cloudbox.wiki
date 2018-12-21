@@ -4,7 +4,19 @@ We will use this to encrypt [[accounts.yml|Install: accounts.yml]], where all th
 
 _Note: For more information on Ansible Vault, checkout the [[Ansible Vault Primer]]._
 
-## Password File
+##
+
+## 1. Set Nano As Your Default Editor
+
+Run the following command (just paste the whole thing and press enter:
+
+
+```
+export EDITOR=nano
+```
+
+
+## 2. Create a Password File
 
 1. First we need to create a password file (the filename and location is up to you). In this example, we will save the password to `~/.ansible_vault`. 
 
@@ -20,7 +32,7 @@ _Note: For more information on Ansible Vault, checkout the [[Ansible Vault Prime
 
 1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
 
-## Ansible Config
+## 3. Edit Ansible Config
 
 We will now need to add the location of the password file into `ansible.cfg`, in the format of:
 
@@ -50,7 +62,7 @@ We will now need to add the location of the password file into `ansible.cfg`, in
 
 1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
 
-## Encrypt accounts.yml
+## 4. Encrypt accounts.yml
 
 1. Run the following command:
 
