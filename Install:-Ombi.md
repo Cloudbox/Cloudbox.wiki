@@ -28,7 +28,7 @@
 
 1. On the "Media Server Selection" page, select the media server of your choice (either **Emby** or **Plex**). Information on both setups are mentioned below. 
 
-   ![](https://i.imgur.com/tbLysFM.png)]
+   ![](https://i.imgur.com/tbLysFM.png)
 
 
    _Note: You can skip this page if you want to set your preferred media server later._
