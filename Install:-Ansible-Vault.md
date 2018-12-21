@@ -8,11 +8,12 @@ _Note: For more information on Ansible Vault, checkout the [[Ansible Vault Prime
 
 ## 1. Set Nano As Your Default Editor 
 
-Note: This is only needed for new installs as Cloudbox installer will set this as well.
 
 ```
 export EDITOR=nano
 ```
+
+_Note: This is only needed for new installs as Cloudbox installer will set this as well._
 
 
 ## 2. Create a Password File
