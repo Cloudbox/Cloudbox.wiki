@@ -13,7 +13,7 @@
 	 3. [Libraries](#iii-libraries)
   	     - [Add Movie Library](#add-movie-library)
   	     - [Add TV Shows Library](#add-tv-shows-library)
-5. [API Key](#5-api-key)
+5. [API Key](#6-api-key)
 
 <!-- /TOC -->
 
