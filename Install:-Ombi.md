@@ -93,9 +93,16 @@ Once logged in, click the **Settings** link at the top to be taken to the Settin
 1. Click **Submit** to save.
 
 
-## i. Configuration
+##  ii. Media Servers
 
-# 4. Plex Settings
+### Plex
+
+1. Select **Media Server** and then **Plex**.
+
+   ![](https://i.imgur.com/kyr9O4g.png)
+
+   ![](https://i.imgur.com/1kiDYnR.png)
+
 
 Find the Media Server menu and select `Plex`.  Enter your Plex username and password, then his the `Load Servers` button.  This will scan for all of the Plex servers associated with the credentials you entered. Use the `Servers` button to hightlight the server you wish to configure Ombi with. While doing this will fill in the local hostname or IP section, it's best practice to use the dynamic name of `plex` in the Hostname field as seen in the image:
 
@@ -103,8 +110,22 @@ Find the Media Server menu and select `Plex`.  Enter your Plex username and pass
 
 - Hit the `Submit` button and then `Test Connectivity` button to verify Ombi is able to connect to your Plex instance.
 
+### Emby
 
-# 5. Radarr Settings
+1. Select **Media Server** and then **Emby**.
+
+   ![](https://i.imgur.com/kyr9O4g.png)
+
+   ![](https://i.imgur.com/5jmdjqG.png)
+
+
+##  iii. TV
+
+##  iv. Movies
+
+
+
+5. Radarr Settings
 
 1. Under Movies menu section you will find the "Radarr" settings page:
 
@@ -145,7 +166,7 @@ Find the Media Server menu and select `Plex`.  Enter your Plex username and pass
 
      ![](https://i.imgur.com/J7MTPaz.png)
 
-# 6. Sonarr Settings
+6. Sonarr Settings
 
 1. Under TV menu section you will find the "Sonarr" settings page:
 
