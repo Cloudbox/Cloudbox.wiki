@@ -24,11 +24,11 @@
 
 1. First time you go to the Ombi page, you will be presented with the "Welcome to Ombi" screen. Click the  **Next** button to continue.
 
-   [![](https://i.imgur.com/w6r1vfP.png)](https://i.imgur.com/w6r1vfP.png)
+   ![](https://i.imgur.com/w6r1vfP.png)
 
 1. On the "Media Server Selection" page, select the media server of your choice (either **Emby** or **Plex**). Information on both setups are mentioned below. 
 
-   [![](https://i.imgur.com/tbLysFM.png)](https://i.imgur.com/tbLysFM.png)
+   ![](https://i.imgur.com/tbLysFM.png)]
 
 
    _Note: You can skip this page if you want to set your preferred media server later._
@@ -42,7 +42,7 @@
 
       - Enter your Plex username and password and click the **Request Token** button. 
 
-      [![](https://i.imgur.com/KLrjDTU.png)](https://i.imgur.com/KLrjDTU.png)
+      ![](https://i.imgur.com/KLrjDTU.png)
 
    1. **Emby:**
 
@@ -56,11 +56,11 @@
 
       - Click the  **Next** button to continue.
 
-      [![](https://i.imgur.com/8nGz8OT.png)](https://i.imgur.com/8nGz8OT.png)
+      ![](https://i.imgur.com/8nGz8OT.png)
 
 5. Next screen will ask you to login to Ombi. Use the credentials from the previous screen to sign in (either the Plex account login or the Emby one). 
 
-    [![](https://i.imgur.com/e7dkVAd.png)](https://i.imgur.com/e7dkVAd.png)
+    ![](https://i.imgur.com/e7dkVAd.png)
 
 
 # 3. Settings
