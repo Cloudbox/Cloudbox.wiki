@@ -57,6 +57,8 @@ To update Cloudbox as a whole (i.e. the core part and all the default roles), se
 
 ## Ansible tags to update apps
 
+When in doubt, you can always rerun the relevant Ansible tag to update the app. 
+
 
 | Apps                        | Ansible Tags   |
 |:--------------------------- |:-------------- |
