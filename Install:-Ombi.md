@@ -26,7 +26,7 @@
 
    [![](https://i.imgur.com/w6r1vfP.png)](https://i.imgur.com/w6r1vfP.png)
 
-1. On the "Media Server Selection" page, select the media server of your choice (either **Emby** or **Plex**). by Information on both setups are mentioned below. 
+1. On the "Media Server Selection" page, select the media server of your choice (either **Emby** or **Plex**). Information on both setups are mentioned below. 
 
    [![](https://i.imgur.com/tbLysFM.png)](https://i.imgur.com/tbLysFM.png)
 
