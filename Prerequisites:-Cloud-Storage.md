@@ -8,13 +8,14 @@ Cloudbox stores the media unencrypted in Google Drive and utilizes Plexdrive to 
 Media will be stored in `Movies` and `TV` folders, all within a `Media` folder in root (i.e. `/Media`). <a href="#note1" id="note1ref"><sup>[1]</sup></a>  
 
 
-   ```
-   Media
-   ├── Movies
-   └── TV
-   ```
+```
+Media
+├── Movies
+├── Music
+└── TV
+```
 
-  ![](https://i.imgur.com/Q8cxZW4.png)
+![](https://i.imgur.com/kwnNjni.png)
 
 If you have media in other folders, simply move them into these folders via the [Google Drive website](https://www.google.com/drive/).
 
