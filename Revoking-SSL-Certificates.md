@@ -20,5 +20,5 @@ Revoking keys for the domain:
    -------------------------------------------------------------------------------
    Would you like to delete the cert(s) you just revoked?
    -------------------------------------------------------------------------------
-   (Y)es (recommended)/(N)o: 
+   (Y)es (recommended)/(N)o: Y
    ```
