@@ -4,7 +4,14 @@ You can use this guide to keep up with new additions/changes with Cloudbox.
 
 - You will not lose your existing data (e.g. Plex libraries, Sonarr/Radarr db, configs, etc) as that is stored in `/opt`.
 
-- The follow settings files will remain intact: `ansible.cfg`, `accounts.yml`, `settings.yml`, `adv_settings.yml`,  `backup_config.yml`, and `backup_excludes.txt` (if it exists).
+- The follow settings files will remain intact: 
+
+  - `ansible.cfg`
+  - `accounts.yml`
+  - `settings.yml`
+  - `adv_settings.yml`
+  - `backup_config.yml`
+  - `backup_excludes.txt` (if it exists)
 
 - Since Docker itself may be updated during this process, some non-Cloudbox docker containers _may_ either get stopped or removed during this process, but their persistent config data should remain intact. 
 
