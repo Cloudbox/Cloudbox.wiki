@@ -26,11 +26,13 @@ ExecStart=/usr/local/bin/rclone mount \
   --buffer-size=64M \
   --max-read-ahead=256M \
   --poll-interval=1m \
-  --dir-cache-time=72h \
+  --dir-cache-time=168h \
   --timeout=10m \
   --transfers=16 \
-  --checkers=8 \
+  --checkers=12 \
   --drive-chunk-size=64M \
+  --fuse-flag=sync_read \
+  --fuse-flag=auto_cache \
   --umask=002 \
   --syslog \
   -v \
@@ -62,7 +64,7 @@ AssertPathExists=<rclone_mount_path>/<check_file>
 What=<local_mount>:<rclone_mount_path>
 Where=<overlay_mount>
 Type=fuse.mergerfs
-Options=defaults,category.create=ff,allow_other,dropcacheonclose=true,use_ino,hard_remove,auto_cache,sync_read,umask=0002,noatime
+Options=defaults,category.create=ff,minfreespace=0,allow_other,dropcacheonclose=true,security_capability=false,xattr=nosys,statfs_ignore=ro,use_ino,hard_remove,auto_cache,sync_read,umask=0002,noatime
 
 [Install]
 WantedBy=default.target
