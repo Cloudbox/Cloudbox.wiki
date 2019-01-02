@@ -85,6 +85,7 @@
                 "--transfers": 8,
                 "--verbose": 1
             },
+            "rclone_sleeps": {
             },
             "remove_empty_dir_depth": 1,
             "upload_folder": "/mnt/local/downloads/torrents/rutorrent/completed/",
