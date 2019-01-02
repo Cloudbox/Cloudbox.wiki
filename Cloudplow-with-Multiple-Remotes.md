@@ -66,7 +66,8 @@
                     "timeout": 7200
                 }
             },
-            "remove_empty_dir_depth": 1,
+            "rclone_command": "copy",
+           "remove_empty_dir_depth": 1,
             "upload_folder": "/mnt/local/Media/",
             "upload_remote": "google:/Media/"
         },
@@ -87,6 +88,7 @@
             },
             "rclone_sleeps": {
             },
+            "rclone_command": "move",
             "remove_empty_dir_depth": 1,
             "upload_folder": "/mnt/local/downloads/torrents/rutorrent/completed/",
             "upload_remote": "google:/Downloads/"
