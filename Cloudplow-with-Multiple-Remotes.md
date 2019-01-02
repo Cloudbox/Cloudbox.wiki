@@ -90,8 +90,8 @@
             },
             "rclone_command": "move",
             "remove_empty_dir_depth": 1,
-            "upload_folder": "/mnt/local/downloads/torrents/rutorrent/completed/",
-            "upload_remote": "google:/Downloads/"
+            "upload_folder": "/mnt/local/Media/",
+            "upload_remote": "dropbox:/Media/"
         }
     },
     "syncer": {},
