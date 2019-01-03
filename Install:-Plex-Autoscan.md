@@ -9,9 +9,9 @@ _If you would like to learn more about what Plex Autoscan does and all the optio
 
  - For Plex Autoscan to work, at least one item needs to exist in each library before new items can show up. 
 
- - If you already have media, simply add it to the library and perform a (single) manual scan to build the db.  
+ - If you already have media, simply add it to the library and perform a (single) manual scan (for each library) to build the db.  
 
- - If you currently don’t have any media, continue on with the setup, and when you have acquired some media, you will then perform a (single) manual scan in Plex to build the db.  
+ - If you currently don’t have any media, continue on with the setup, and when you have acquired some media, you will then perform a (single) manual scan in Plex (for each library) to build the db.  
 
  - For more info, see [[this|Install: Plex-Media-Server#5-scan-media-libraries]]. 
 
