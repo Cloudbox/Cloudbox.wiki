@@ -15,7 +15,7 @@ _If you would like to learn more about what Plex Autoscan does and all the optio
 
  - For more info, see [[this|Install: Plex-Media-Server#5-scan-media-libraries]]. 
 
-## 2. Add Plex Access Token into Plex Autoscan
+## 2. Add Your Plex Access Token into Plex Autoscan
 
 _You can skip this step if you entered in your Plex credentials in [[accounts.yml|Install: accounts.yml]] during setup._
  
