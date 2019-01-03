@@ -15,14 +15,11 @@ _If you would like to learn more about what Plex Autoscan does and all the optio
 
  - For more info, see [[this|Install: Plex-Media-Server#5-scan-media-libraries]]. 
 
-## 2. Obtain a Plex Access Token
+## 2. Add Plex Access Token into Plex Autoscan
 
 _You can skip this step if you entered in your Plex credentials in [[accounts.yml|Install: accounts.yml]] during setup._
- - See [[here|Plex Access Token]].
-
-## 3. Add the Plex Access Token into Plex Autoscan
-
-_You can skip this step if you entered in your Plex credentials in [[accounts.yml|Install: accounts.yml]] during setup._
+ 
+   1. Get your Plex Autoscan Token [[here|Plex Access Token]].
 
    1. On the server's shell, run the following command:
 
@@ -42,6 +39,19 @@ _You can skip this step if you entered in your Plex credentials in [[accounts.ym
 
 _Note: For Mediabox/Feederbox setups, do this on the Mediabox._
 
+## 3. Update Plex Autoscan Sections
+
+_Note: For Mediabox / Feederbox setup, the following will be done on the Mediabox._
+
+1. Run the following command:
+
+   ```
+   /opt/plex_autoscan/scan.py update_sections
+   ```
+
+   _Note: This only updates `PLEX_SECTION_PATH_MAPPINGS` part of the config. `SERVER_PATH_MAPPINGS` does not need modifying in Scenario 1._
+
+1. Restart Plex Autoscan: `sudo systemctl restart plex_autoscan`
 
 ## 4. Obtaining the Plex Autoscan URL
 
