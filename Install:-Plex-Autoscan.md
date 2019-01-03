@@ -49,7 +49,7 @@ _Note: For Mediabox / Feederbox setup, the following will be done on the Mediabo
    /opt/plex_autoscan/scan.py update_sections
    ```
 
-   _Note: This only updates `PLEX_SECTION_PATH_MAPPINGS` part of the config. `SERVER_PATH_MAPPINGS` does not need modifying in Scenario 1._
+   _Note: This updates the `PLEX_SECTION_PATH_MAPPINGS` part of the `config.json` file._
 
 1. Restart Plex Autoscan: `sudo systemctl restart plex_autoscan`
 
