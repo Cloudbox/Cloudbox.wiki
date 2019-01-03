@@ -55,6 +55,8 @@ _Note: For Mediabox / Feederbox setup, the following will be done on the Mediabo
 
 ## 4. Obtaining the Plex Autoscan URL
 
+_Note: For Mediabox / Feederbox setup, the following will be done on the Mediabox._
+
 The Plex Autoscan URL is needed during the setup of [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Install: Lidarr#plex-autoscan]].
 
 
@@ -83,7 +85,7 @@ _Note 1: The url will not use _plex.domain.com_ if the IP address it points to d
 
 _Note 2: If the url is _plex.domain.com_, but you decide to enable Cloudflare proxy for the `plex` subdomain later, you will need to generate another Plex Autoscan URL and add that into Sonarr/Radarr/Lidarr instead, as the scan request will need to go to you server's actual IP and not a Cloudflare one._
 
-_Note 3: For Mediabox/Feederbox setups, do this on the Mediabox. Also make sure that the port is open in the Mediabox's firewall and/or router._
+_Note 3: For Mediabox setups, make sure that the port is open in the firewall and/or router._
 
 
 
