@@ -42,7 +42,9 @@ _Note: For Mediabox / Feederbox setup, the following will be done on the Mediabo
 
 ## 3. Update Plex Autoscan Sections
 
-_Note: For Mediabox / Feederbox setup, the following will be done on the Mediabox._
+_Note 1: For Mediabox / Feederbox setup, the following will be done on the Mediabox._
+
+_Note 2: You should also do this whenever you add more libraries into Plex._
 
 1. Run the following command:
 
