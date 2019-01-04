@@ -44,7 +44,11 @@
    "PLEX_WAIT_FOR_EXTERNAL_SCANNERS":true,
    "RCLONE_RC_CACHE_EXPIRE":{
       "ENABLED":false,
-      "MOUNT_FOLDER":"/mnt/rclone",
+      "FILE_EXISTS_TO_REMOTE_MAPPINGS": {
+        "Media": [
+          "/mnt/unionfs/media"
+        ]
+      },      
       "RC_URL":"http://localhost:5572"
    },
    "RUN_COMMAND_BEFORE_SCAN":"",
