@@ -117,8 +117,8 @@ Let's say you wanted to have separate movie libraries for:
  
 - General Movies
 - 4K Movies
-- Anime
-- Foreign Films
+- Anime Movies
+- Foreign Movies
 - Movies for Kids
 
 You would first have to create these folders within the `/Media/Movies` path in Google Drive. 
@@ -129,11 +129,13 @@ _Note: Remember, folders are case sensitive in Google Drive and in Linux (e.g. `
 
 For our example, we will create the following folders in Google Drive: 
 
-- `/Media/Movies/Movies`
+- `/Media/Movies/Movies`*
 - `/Media/Movies/Movies-4K`
 - `/Media/Movies/Movies-Anime`
 - `/Media/Movies/Movies-Foreign`
 - `/Media/Movies/Movies-Kids`
+
+*_Note: This can be called anything else, such as `/Media/Movies/Movies-Main` or `/Media/Movies/Movies-All`._
 
 Screenshots:
 
@@ -150,12 +152,13 @@ The folders will be located under `/data/Movies` folder within Plex (see [[Paths
 
 In our example, this will be: 
 
-- `/data/Movies/Movies`
+- `/data/Movies/Movies`*
 - `/data/Movies/Movies-4K`
 - `/data/Movies/Movies-Anime`
 - `/data/Movies/Movies-Foreign`
 - `/data/Movies/Movies-Kids`
 
+*_Note: This can be called anything else, such as `/data/Movies-Main` or `/data/Movies-All`._
 
 ## 3. Update Plex Autoscan Config
 
@@ -243,8 +246,8 @@ Let's say you wanted to have separate movie libraries for:
  
 - General Movies
 - 4K Movies
-- Anime
-- Foreign Films
+- Anime Movies
+- Foreign Movies
 - Movies for Kids
 
 You would first have to create these folders within the `/Media/` path in Google Drive. 
@@ -255,12 +258,13 @@ _Note: Remember, folders are case sensitive in Google Drive and in Linux (e.g. `
 
 For our example, we will create the following folders in Google Drive: 
 
-- `/Media/Movies`
+- `/Media/Movies`*
 - `/Media/Movies-4K`
 - `/Media/Movies-Anime`
 - `/Media/Movies-Foreign`
 - `/Media/Movies-Kids`
 
+*_Note: This can be called anything else, such as `/Media/Movies-Main` or `/Media/Movies-All`._
 
 Screenshot:
 
@@ -274,11 +278,13 @@ The folders will be located under `/data` folder within Plex (see [[Paths|Basics
 
 In our example, this will be: 
 
-- `/data/Movies`
+- `/data/Movies`*
 - `/data/Movies-4K`
 - `/data/Movies-Anime`
 - `/data/Movies-Foreign`
 - `/data/Movies-Kids`
+
+*_Note: This can be called anything else, such as `/data/Movies-Main` or `/data/Movies-All`._
 
 
 ## 3. Update Plex Autoscan Config
