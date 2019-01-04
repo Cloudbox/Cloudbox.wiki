@@ -18,6 +18,9 @@ _If you would like to learn more about what Plex Autoscan does and all the optio
 ## 2. Add Your Plex Access Token into Plex Autoscan
 
 _You can skip this step if you entered in your Plex credentials in [[accounts.yml|Install: accounts.yml]] during setup._
+
+_Note: For Mediabox / Feederbox setup, the following will be done on the Mediabox._
+
  
    1. Get your Plex Autoscan Token [[here|Plex Access Token]].
 
@@ -36,8 +39,6 @@ _You can skip this step if you entered in your Plex credentials in [[accounts.ym
 
    1. <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
 
-
-_Note: For Mediabox/Feederbox setups, do this on the Mediabox._
 
 ## 3. Update Plex Autoscan Sections
 
