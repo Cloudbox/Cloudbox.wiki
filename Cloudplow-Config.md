@@ -1,4 +1,0 @@
-- [[Cloudplow with Default Config]]
-- [[Cloudplow with Multiple Remotes]]
-- [[Cloudplow with Multiple Folders]]
-- [[Cloudplow with Notifications Enabled]]
