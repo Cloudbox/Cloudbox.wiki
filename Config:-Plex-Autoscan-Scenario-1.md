@@ -47,8 +47,8 @@ _Note: Server Path Mappings are the exact same as default config - that is on pu
    "RCLONE_RC_CACHE_EXPIRE":{
       "ENABLED":false,
       "FILE_EXISTS_TO_REMOTE_MAPPINGS": {
-        "Media": [
-          "/mnt/unionfs/media"
+        "Media/": [
+          "/mnt/unionfs/Media/"
         ]
       },      
       "RC_URL":"http://localhost:5572"
