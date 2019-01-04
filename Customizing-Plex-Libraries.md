@@ -162,7 +162,7 @@ In our example, this will be:
 
 ## 3. Update Plex Autoscan Config
 
-_Note: For Mediabox / Feederbox setup, the following will be done on the Mediabox._
+_Note: For Mediabox / Feederbox setups, the following will be done on the Mediabox._
 
 1. Run the following command:
 
@@ -178,7 +178,7 @@ _Note: For Mediabox / Feederbox setup, the following will be done on the Mediabo
 
 ## 4. Modify Cloudplow Config
 
-_Note 1: For Mediabox / Feederbox setup, this will be done on the Feederbox._
+_Note 1: For Mediabox / Feederbox setups, this will be done on the Feederbox._
 
 _Note 2: This is the default setting and may be skipped if you haven't changed it before._
 
@@ -289,7 +289,7 @@ In our example, this will be:
 
 ## 3. Update Plex Autoscan Config
 
-_Note: For Mediabox / Feederbox setup, the following will be done on the Mediabox._
+_Note: For Mediabox / Feederbox setups, the following will be done on the Mediabox._
 
 - Run the following command:
 
@@ -302,7 +302,7 @@ _Note: For Mediabox / Feederbox setup, the following will be done on the Mediabo
 
 ## 4. Modify Plex Autoscan Config
 
-_Note: For Mediabox / Feederbox setup, this will be done on the Mediabox._
+_Note: For Mediabox / Feederbox setups, this will be done on the Mediabox._
 
 1. On the server's shell, run the following command:
 
@@ -371,7 +371,7 @@ _Note: For Mediabox / Feederbox setup, this will be done on the Mediabox._
 
 ## 5. Modify Cloudplow Config
 
-_Note: For Mediabox / Feederbox, this will be done on the Feederbox._
+_Note: For Mediabox / Feederbox setups, this will be done on the Feederbox._
 
 1. On the server's shell, run the following command:
 
