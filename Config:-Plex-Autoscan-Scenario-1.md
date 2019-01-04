@@ -1,3 +1,5 @@
+_Note: Server Path Mappings are the exact same as default config - that is on purpose._
+
 ```json
 {
    "DOCKER_NAME":"plex",
