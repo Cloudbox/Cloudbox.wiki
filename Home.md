@@ -20,7 +20,7 @@ _Last updated on Dec 14, 2018._
 1. [[Usenet vs. BitTorrent|Prerequisites: Usenet vs BitTorrent]]
 
 
-## Install ##
+## Install Cloudbox ##
 
 
 <details open><summary><strong>Cloudbox</strong></summary>
@@ -49,9 +49,10 @@ _Last updated on Dec 14, 2018._
     1. [[Organizr|Install: Organizr]]
 </details>
 
-<br />
 
-<details><summary><strong>Mediabox</strong></summary>
+## Install Mediabox / Feederbox ##
+
+<details><summary><strong>Mediabox</strong> (do this first)</summary>
 
 1. [[User Account|Install: User Account]]
 1. [[Dependencies|Install: Dependencies]]
