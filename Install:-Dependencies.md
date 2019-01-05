@@ -4,13 +4,13 @@
 Run the following command:
 
 ```
-curl -s https://cloudbox.works/dep.sh | sudo -H sh
+curl -s https://cloudbox.works/scripts/dep.sh | sudo -H sh
 ```
 
   or
 
 ```
-wget -qO- https://cloudbox.works/dep.sh | sudo -H sh
+wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H sh
 ```
 
 **Ansible Version Installed: `2.5.8`** 
