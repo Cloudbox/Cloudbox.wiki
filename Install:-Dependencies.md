@@ -21,11 +21,11 @@ Run the following command:
 
 
 ```
-curl -s https://cloudbox.works/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
+curl -s https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
 
   or
 
 ```
-wget -qO- https://cloudbox.works/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
+wget -qO- https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
