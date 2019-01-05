@@ -1,3 +1,4 @@
+```
 {
   "DOCKER_NAME": "plex",
   "GDRIVE": {
@@ -164,3 +165,4 @@
   "USE_DOCKER": true,
   "USE_SUDO": false
 }
+```
