@@ -50,7 +50,7 @@ _Last updated on Dec 14, 2018._
 </details>
 
 
-## Install Mediabox / Feederbox ##
+## Install Feederbox / Mediabox  ##
 
 <details><summary><strong>Feederbox</strong> (do this first)</summary>
 
