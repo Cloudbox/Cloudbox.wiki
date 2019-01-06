@@ -58,7 +58,7 @@
 
 1. Type in your **name** in the first field. Type in your **Emby connect username** in the second one. Click **Next**.
 
-   _Note: If you haven't already signed up for Emby Connect, please visit https://emby.media/connect to do so._ 
+   _Note: If you haven't already signed up for Emby Connect, visit https://emby.media/connect to do so._ 
 
    ![](https://i.imgur.com/IdAHjqP.png)
 
