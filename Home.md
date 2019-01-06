@@ -52,29 +52,7 @@ _Last updated on Dec 14, 2018._
 
 ## Install Mediabox / Feederbox ##
 
-<details><summary><strong>Mediabox</strong> (do this first)</summary>
-
-1. [[User Account|Install: User Account]]
-1. [[Dependencies|Install: Dependencies]]
-1. [[Ansible Vault|Install: Ansible Vault]] (Optional, but recommended)
-1. [[Settings|Install: Settings]]
-   - [[accounts.yml|Install: accounts.yml]]
-   - [[settings.yml|Install: settings.yml]]
-1. [[Mediabox|Install: Mediabox]]
-1. Application Setup
-    1. [[Rclone|Install: Rclone]]
-    1. [[Feeder Mount]]
-    1. [[Plexdrive|Install: Plexdrive]]
-    1. [[Plex Media Server|Install: Plex Media Server]]
-    1. [[Plex Autoscan|Install: Plex Autoscan]]
-    1. [[PlexPy (Tautulli)|Install: PlexPy (Tautulli)]]
-    1. [[Ombi|Install: Ombi]]
-
-</details>
-
-<br />
-
-<details><summary><strong>Feederbox</strong></summary>
+<details><summary><strong>Feederbox</strong> (do this first)</summary>
 
 1. [[User Account|Install: User Account]]
 1. [[Dependencies|Install: Dependencies]]
@@ -96,6 +74,31 @@ _Last updated on Dec 14, 2018._
     1. [[Organizr|Install: Organizr]]
 
 </details>
+
+<br />
+
+
+<details><summary><strong>Mediabox</strong></summary>
+
+1. [[User Account|Install: User Account]]
+1. [[Dependencies|Install: Dependencies]]
+1. [[Ansible Vault|Install: Ansible Vault]] (Optional, but recommended)
+1. [[Settings|Install: Settings]]
+   - [[accounts.yml|Install: accounts.yml]]
+   - [[settings.yml|Install: settings.yml]]
+1. [[Mediabox|Install: Mediabox]]
+1. Application Setup
+    1. [[Rclone|Install: Rclone]]
+    1. [[Feeder Mount]]
+    1. [[Plexdrive|Install: Plexdrive]]
+    1. [[Plex Media Server|Install: Plex Media Server]]
+    1. [[Plex Autoscan|Install: Plex Autoscan]]
+    1. [[PlexPy (Tautulli)|Install: PlexPy (Tautulli)]]
+    1. [[Ombi|Install: Ombi]]
+
+</details>
+
+
 
 
 
