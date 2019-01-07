@@ -90,7 +90,7 @@ But do this AFTER all your certs have been assigned and you have confirmed that 
 
 _Note 1: Performance of your server may vary when CDN is enabled._
 
-_Note 2: Leave the subdomains `cloudbox`, `mediabox`, and `feederbox` as `DNS Only`, as they were created to reach your servers directly and not behind a CDN proxy._
+_Note 2: Leave the subdomains `cloudbox`, `mediabox`, and `feederbox` as `DNS Only`, as they were created to reach your servers directly and not behind a CDN proxy (i.e. they need to resolve to the server's IP and not Cloudflare's)._
 
 You can do this by:
 
