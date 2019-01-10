@@ -22,7 +22,7 @@
 
 ## 2. URL
 
- - To access Resilio Symc, visit http://resiliosync._yourdomain.com_
+ - To access Resilio Sync, visit http://resiliosync._yourdomain.com_
 
 ## 3. Initial Setup
 
