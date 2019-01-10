@@ -22,13 +22,13 @@
 
 ## 2. URL
 
- - To access Resilio, visit http://resilio._yourdomain.com_
+ - To access Resilio Symc, visit http://resiliosync._yourdomain.com_
 
 ## 3. Initial Setup
 
 ### i. Domain
 
-- See [[Adding a Subdomain|Adding a Subdomain]] on how to add the subdomain `resilio` to your DNS provider.
+- See [[Adding a Subdomain|Adding a Subdomain]] on how to add the subdomain `resiliosync` to your DNS provider.
 
 - _Note: You can skip this step if you are using [[Cloudflare|Prerequisites: Cloudflare]] with Cloudbox._
 
@@ -38,12 +38,12 @@
 
   ```bash
   cd ~/cloudbox/
-  sudo ansible-playbook cloudbox.yml --tags resilio
+  sudo ansible-playbook cloudbox.yml --tags resilio-sync
   ```
 
 ## 4. Setup Wizard
 
-1. Visit https://resilio._yourdomain.com_
+1. Visit https://resiliosync._yourdomain.com_
 
 1. First time you log in, you will be presented with a welcome screen.
 
