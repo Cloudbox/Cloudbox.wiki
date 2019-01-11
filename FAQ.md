@@ -6,6 +6,7 @@
 	- [If you are using an OVH server...](#if-you-are-using-an-ovh-server)
 	- [Server RAM is being maxed out](#server-ram-is-being-maxed-out)
 	- [Find your User ID (UID) and Group ID (GID)](#find-your-user-id-uid-and-group-id-gid)
+	- [How to create a user account](#how-to-create-a-user-account)
 	- [Change shell of user account to bash](#change-shell-of-user-account-to-bash)
 	- [How to fix permission issues](#how-to-fix-permission-issues)
 - [Domain Name](#domain-name)
@@ -151,6 +152,19 @@ You'll see a line like the following:
 uid=XXXX(yourusername) gid=XXXX(yourgroup) groups=XXXX(yourgroup)
 ```
 
+
+## How to create a user account
+
+
+- Run the following commands line by line:
+
+   ```bash
+   sudo useradd -m <username>
+   sudo usermod -aG sudo <username>
+   sudo passwd <username>
+   sudo chsh -s /bin/bash <username>
+   su <username>
+   ```
 
 
 ## Change shell of user account to bash
@@ -1386,6 +1400,5 @@ Fixes:
 | Updated: |At container rebuild. | At restart. | At restart. |
 | Pros:    |- Immune to GitHub API going down.<br> <br> - Stable Release - fewer bugs.|- Latest release is downloaded on every container restart. <br><br>  - Stable Release - fewer bugs. | - Latest release is downloaded on every container restart.<br> <br> - Beta Release - latest and greatest features.|
 | Cons:    | - Requires dev (i.e Hotio) to update the hardcoded URL to the release manually in the image and then a container rebuild to update. <br> <br> - Stable Release - fewer features; slower updates.  | - GitHub API issues can cause container restart/build to fail. <br><br>  - Stable Release - fewer features; slower updates. | - GitHub API issues can cause container restart/build to fail.<br> <br> - Beta Release - risk of bugs and untested features.|
-
 
 
