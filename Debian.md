@@ -1,5 +1,5 @@
 
-Differences from Ubuntu install
+Differences from an Ubuntu install
 
 - Install sudo
 
