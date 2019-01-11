@@ -1,3 +1,4 @@
+_Note: Source for these scripts can be found [here](https://github.com/Cloudbox/cloudbox.github.io/tree/master/scripts)._
 
 ## 1. Install Dependencies
 
