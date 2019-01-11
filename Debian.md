@@ -5,5 +5,5 @@ Differences from an Ubuntu install
 
   ```bash
   su -
-  apt-get install sudo -y
+  apt-get install -y sudo
   ```
