@@ -222,7 +222,7 @@
 
    1. Enable Search: _Your Preference_
 
-   1. URL: `http://nzbhydra:5075`
+   1. URL: `http://nzbhydra2:5076`
 
    1. API Path: `/api`
 
