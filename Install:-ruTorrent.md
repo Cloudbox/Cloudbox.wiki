@@ -33,7 +33,7 @@ To enable AutoUnpack:
 1. Check "Enable autounpacking if torrents label matches filter" and add the following:
 
    ```
-   /(radarr|sonarr|lidarr)/i
+   /.*(radarr|sonarr|lidarr).*/i
    ```
 
 1. Leave the other fields blank. 
