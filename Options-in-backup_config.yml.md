@@ -1,7 +1,7 @@
 
 - **local**
 
-   - `keep_local_copy` 
+   - `enable` 
 
      - Keep the most recent backup, locally. 
 
