@@ -1,4 +1,4 @@
-The following guide will take you through obtaining a Plex Access Token for your Plex account.
+The following guide mentions two ways of obtaining a Plex Access Token for your Plex account.
 
 ## Cloudbox Role
 
