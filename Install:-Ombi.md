@@ -93,7 +93,7 @@ Once logged in, click the **Settings** link at the top to be taken to the Settin
 1. Click **Submit** to save.
 
 
-##  ii. Media Servers
+##  ii. Media Server
 
 ### Plex
 
