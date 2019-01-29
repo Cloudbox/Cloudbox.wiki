@@ -53,7 +53,7 @@ Enter setup by clicking on "Config" at the top.
 ### Migration
 
  <details>
- <summary> You can migrate your previous NZBHydra 1 config by entering in the following:</summary>
+ <summary> You can migrate your previous NZBHydra 1 config by entering in the following: (click to expand)</summary> 
   <br />
   <img src="https://i.imgur.com/CneRSWw.png" alt="NZBHydra1 Migration"> 
  </details>
