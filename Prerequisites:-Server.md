@@ -9,7 +9,7 @@ Some points below:
 
 - Get a server with at least 100GB+ of hard disk space. Even media is uploaded to the cloud, there is still local spaced used for app data and temporary storage of backups. 
 
-  Also the default threshold to upload Media is set at 200GBs. To lower that, you'll need to go [[here|Cloudplow]]
+  Also the default threshold to upload Media is set at 200GBs. To lower that, you'll need to go [[here|Cloudplow#modify-upload-threshold-and-interval]]
 
 -  If you are setting this up on a home server, make sure you open the relevant [[ports|Reference: Cloudbox Ports]] (eg `80`, `443`, etc) in your [router](https://portforward.com/router.htm)/firewall, before installing Cloudbox.
 
