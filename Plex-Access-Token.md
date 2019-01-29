@@ -2,7 +2,7 @@ The following guide mentions two ways of obtaining a Plex Access Token for your 
 
 ## Cloudbox Role
 
-You will need your Plex credentials filled in `~/cloudbox/accounts.yml`. If you already do, skip to step #5.
+You will need your Plex credentials filled in `~/cloudbox/accounts.yml`. If you already do, skip steps 2-4.
 
 1. Go to the Cloudbox folder:
 
