@@ -58,7 +58,7 @@ To resolve this, on the next upload task (i.e. when size threshold is reached on
 
 ## Default config.json file
 
-See [[Cloudplow Config]].
+See [[Config: Cloudplow]].
 
 
 ## Location
