@@ -1,9 +1,10 @@
-This page will show you how setup Cloudbox so that it downloads into UnionFS and allows for instant moves from downloads to media folder. 
+This page will show you how setup Cloudbox so that it downloads into /mnt/unionfs/ and allows for instant moves from downloads to media folder. 
 
 The reason this is not done by default, are due to stability issues with using UnionFS with such intensive tasks (see warnings on this page).
 
-**Warning**: Downloading within UnionFS can cause a high disk IO within UnionFS and slow down any program that accesses it, causing issues such as slowing down of Sonarr/Radarr ("gray dots" issue), Error 502s, and even Sonarr/Radarr failing to import the downloads (leaving them behind in completed folders/"Success" Tab of NZBGet).  
+**Warning**: Downloading within /mnt/unionfs/, and the subsequent high disk IO, may cause stability issues with UnionFS, and may lead to slow down of any program that accesses it ("gray dots" in Sonarr/Radarr, failed imports, etc) or even a complete dismounting of the /mnt/unionfs path. 
 
+**Note**: MergerFS may handle this better than UnionFS (the binary).
 
 ## NZBGet
 
