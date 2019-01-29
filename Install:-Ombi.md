@@ -1,3 +1,5 @@
+# work in progress
+
 
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:1 -->
 
@@ -46,15 +48,15 @@
 
    1. **Emby:**
 
-      - Fill in the following:
+      i. **Fill** in the following:
 
-         - Emby Hostname or IP Address: `emby`
+         - **Emby Hostname or IP Address**: `emby`
 
-         - Port: `8096`
+         - **Port**: `8096`
 
-         - Api Key: [[Your Emby Api Key|Extras: Emby#6-api-key]]
+         - **Api Key**: [[Your Emby Api Key|Extras: Emby#6-api-key]]
 
-      - Click the  **Next** button to continue.
+      ii. Click the **Next** button to continue.
 
       ![](https://i.imgur.com/8nGz8OT.png)
 
@@ -82,12 +84,12 @@ Once logged in, click the **Settings** link at the top to be taken to the Settin
    ![](https://i.imgur.com/E3ClVA5.png)
 
 
-1. Set the following options:
+1. **Set** the following options:
 
-   - Enable Plex OAuth: `enabled` (recommended) 
+   - **Allow users to login without a password**: `unchecked` (_your preference_)
+   
+   - **Enable Plex OAuth**: `checked` (_recommended_) 
 
-   - Allow users to login without a password: `disabled` (your preference)
-    
    ![](https://i.imgur.com/P6kBXXi.png)
 
 1. Click **Submit** to save.
@@ -103,12 +105,37 @@ Once logged in, click the **Settings** link at the top to be taken to the Settin
 
    ![](https://i.imgur.com/1kiDYnR.png)
 
+1. **Fill** in the following settings:
+
+   _Note: The loading of servers does not work, which is why we are doing the steps below._
+
+   - **Server name**: `Plex` (_your preference_)
+   
+   - **Hostname or IP**: `plex`
+
+   - **Port**: `32400`
+
+   - **SSL**: `unchecked`
+
+   - **Plex Authorization Token**: 'pre-filled' (_if not see [[Plex Access Token]]_)
+
+   - **Machine Identifier**: Go to https://plex.yourdomain.com/identity and paste the `machineIdentifier` here.
+
+1. Click the **Submit** button.
+
+1. Now click the **Test Connectivity** button
+
+
+
+
+
+
 
 Find the Media Server menu and select `Plex`.  Enter your Plex username and password, then his the `Load Servers` button.  This will scan for all of the Plex servers associated with the credentials you entered. Use the `Servers` button to hightlight the server you wish to configure Ombi with. While doing this will fill in the local hostname or IP section, it's best practice to use the dynamic name of `plex` in the Hostname field as seen in the image:
 
 - ![](https://i.imgur.com/RUZW88d.png)
 
-- Hit the `Submit` button and then `Test Connectivity` button to verify Ombi is able to connect to your Plex instance.
+- Click the `Submit` button and then `Test Connectivity` button to verify Ombi is able to connect to your Plex instance.
 
 ### Emby
 
