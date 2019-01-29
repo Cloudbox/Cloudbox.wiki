@@ -35,12 +35,12 @@
 
    1. **Plex:**
 
-
-      - Click **Continue With Plex** to login through Plex's site.
+      - Enter your Plex username and password and click the **Request Token** button.
 
         OR
 
-      - Enter your Plex username and password and click the **Request Token** button. 
+      - Click **Continue With Plex** to login through Plex's site (_this doesn't work all the time_).
+
 
       ![](https://i.imgur.com/KLrjDTU.png)
 
