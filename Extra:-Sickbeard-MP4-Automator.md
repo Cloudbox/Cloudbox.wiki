@@ -85,7 +85,7 @@ _This is now handled by the 'plex\_autoscan.py' script._
 
 1. Click 'Plex Autoscan'.
 
-1. Set the following:
+1. Set the following (in order):
 
    1. Name: Plex Autoscan
 
@@ -97,7 +97,7 @@ _This is now handled by the 'plex\_autoscan.py' script._
 
    1. On Rename: `Yes`
 
-   1. On Download: `No` (this is important)
+   1. On Download: `No` (this is not a typo)
 
 1. Click "Save"
 
@@ -143,7 +143,7 @@ _This is now handled by the 'plex\_autoscan.py' script._
 
 1. Click 'Plex Autoscan'.
 
-1. Set the following:
+1. Set the following (in order):
 
    1. Name: Plex Autoscan
 
@@ -155,7 +155,7 @@ _This is now handled by the 'plex\_autoscan.py' script._
 
    1. On Rename: `Yes`
 
-   1. On Download: `No` (this is important)
+   1. On Download: `No` (this is not a typo)
 
 1. Click "Save"
 
