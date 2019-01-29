@@ -1,4 +1,4 @@
-_Last updated on Jan 5, 2019._
+_Last updated on Jan 29, 2019._
 
 **WARNING: The Wiki has not caught up yet with the latest release.**
 
