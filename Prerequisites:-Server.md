@@ -7,7 +7,7 @@ Some points below:
 
 - Cloudbox only supports x64 (i.e. Intel or AMD 64) machines. ARM based hardware is not supported.
 
-- Get a server with at least 100GB+ of hard disk space. Even media is uploaded to the cloud, there is still local spaced used for app data and temporary storage of backups. 
+- Get a server with at least 100GB+ of hard disk space. Even though media is uploaded to the cloud, there is still a need local storage for things like app data and backups. 
 
   Also the default threshold to upload Media is set at 200GBs. To lower that, you'll need to go [[here|Cloudplow#modify-upload-threshold-and-interval]]
 
