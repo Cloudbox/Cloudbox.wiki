@@ -1,4 +1,4 @@
-# work in progress
+# work in progress - redoing parts of this page and simplifying steps
 
 
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:1 -->
