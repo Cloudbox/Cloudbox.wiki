@@ -3,7 +3,7 @@ Find a list of default/sample config files so you can reference them in case you
 You can also find these on the Github Repo or in your Cloudbox project files.
 
 
-- [[Config: Cloudplow|Cloudplow Config]]
+- [[Cloudplow|Config:-Cloudplow]]
 - [[NZBGet|NZBGet Config]]
 - [[ruTorrent|Config: ruTorrent]]
 - [[Plex Autoscan|Config: Plex Autoscan]]
