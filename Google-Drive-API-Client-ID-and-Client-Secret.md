@@ -1,6 +1,6 @@
 The following guide will show you how to get a Google Drive API Client ID and Client Secret.
 
-_Note: You will need 2 separate sets of Client IDs and Secrets for [[Rclone|Install: Rclone]] and [[Plexdrive|Install: Plexdrive]]._ 
+_Note: It is recommended that you create 2 separate sets of Client IDs and Secrets for [[Rclone|Install: Rclone]] and [[Plexdrive|Install: Plexdrive]]._ 
 
 1. Open Google APIs Console site: https://console.developers.google.com and login with your Google account.
 
