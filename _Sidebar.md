@@ -106,14 +106,16 @@
 
 ## Recommended Reading ##
 - [[Cloudplow]] (Media Uploader)
-- [[Cloudbox Backup and Restore]]
 - [[Updating Cloudbox]]
 - [[Updating Cloudbox Apps]]
 - [[Migrating Cloudbox]]
 - [[Settings Updater]]
 
 
-
+## Backup and Restore  ##
+- [[ Backup and Restore | Cloudbox Backup and Restore]]
+- [[ Settings | Cloudbox Backup and Restore Settings]]
+- [[ Scheduling | Cloudbox Backup and Restore Scheduling]]
 
 ## More Information ##
 - [[Ansible Vault Primer]]
