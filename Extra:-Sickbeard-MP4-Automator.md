@@ -8,7 +8,8 @@
 4. [Setup](#4-setup)
 5. [Sonarr](#5-sonarr)
 6. [Radarr](#6-radarr)
-7. [User Submitted Configs](#7-user-submitted-configs)
+7. [Tips](#7-tips)
+8. [User Submitted Configs](#8-user-submitted-configs)
 
 <!-- /TOC -->
 
@@ -190,6 +191,18 @@ _This is now handled by the 'plex\_autoscan.py' script._
 
 1. Click "Save" to add the Sickbeard MP4 Automator script.
 
-## 7. User Submitted Configs
+## 7. Tips
+
+### Enable HW acceleration for supported Intel CPUs
+
+Set the following: 
+
+```ini
+use-qsv-decoder-with-encoder = True
+use-hevc-qsv-decoder = True
+video-codec = h264qsv, h264, x264
+```
+
+## 8. User Submitted Configs
 
 - [[Kinv|SMA Config by kinv]]
