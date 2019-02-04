@@ -37,7 +37,7 @@ Steps to run a manual backup:
    cd ~/cloudbox
    ```
 
-2. Make sure backup settings (i.e. [[backup_config.yml|Cloudbox Backup and Restore Settings]] are filled out.
+2. Make sure backup settings (i.e. [[backup_config.yml|Cloudbox Backup and Restore Settings]]) are filled out.
 
 3. Run the backup command
 
