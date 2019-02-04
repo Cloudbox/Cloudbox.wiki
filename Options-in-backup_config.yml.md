@@ -1,3 +1,9 @@
+## Notes
+
+- `yes` and `no` can be interchanged with `true` and `false, respectively.
+
+
+## Config
 
 - **local**
 
@@ -5,7 +11,7 @@
 
      - Keep the most recent backup, locally. 
 
-     - Default is `true`.
+     - Default is `yes`.
 
   - `desination` 
 
@@ -21,7 +27,7 @@
  
      - Enable/disable cloud backups. 
 
-     - Options are `true` or `false`. Default is `false`.
+     - Options are `yes` or `no`. Default is `no`.
 
   - `desination`
 
@@ -38,9 +44,9 @@
 
      - Enable/disable Rsync backups. 
 
-     - Options are `true` or `false`. 
+     - Options are `yes` or `no`. 
 
-     - Default is `false`.
+     - Default is `no`.
 
   - `desination`
 
