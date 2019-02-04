@@ -1,4 +1,4 @@
-Cloudbox Backup and Restore Settings are saved in the file `backup_config.yml`.
+Cloudbox Backup and Restore Settings are saved in the file `~/cloudbox/backup_config.yml`.
 
 
 ##  Location of backup_config.yml ##
