@@ -37,7 +37,7 @@ Steps to run a manual backup:
    cd ~/cloudbox
    ```
 
-2. Make sure settings are filled out, see [[here|Cloudbox Backup and Restore Settings]].
+2. Make sure backup settings (i.e. [[backup_config.yml|Cloudbox Backup and Restore Settings]] are filled out.
 
 3. Run the backup command
 
@@ -45,6 +45,9 @@ Steps to run a manual backup:
    sudo ansible-playbook backup.yml
    ```
 
+   ```shell
+   sudo ansible-playbook backup.yml
+   ```
 For scheduled backups, see [[here|Cloudbox Backup and Restore Scheduling]].
 
 
