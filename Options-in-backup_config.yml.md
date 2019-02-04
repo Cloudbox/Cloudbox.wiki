@@ -1,6 +1,6 @@
 ## Notes
 
-- `yes` and `no` can be interchanged with `true` and `false, respectively.
+- `yes` and `no` can be interchanged with `true` and `false`, respectively.
 
 
 ## Config
