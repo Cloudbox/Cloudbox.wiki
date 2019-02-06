@@ -31,8 +31,10 @@ curl -s https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/clou
 wget -qO- https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
 
+---
 
-## 3. Combined
+
+## All of the above - Combined
 
 
 ```
