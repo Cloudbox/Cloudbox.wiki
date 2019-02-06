@@ -14,7 +14,7 @@ curl -s https://cloudbox.works/scripts/dep.sh | sudo -H sh
 wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H sh
 ```
 
-**Ansible Version Installed: `2.5.8`** 
+**Ansible Version Installed: `2.5.14`** 
 
 ## 2. Download Cloudbox Repository
 
