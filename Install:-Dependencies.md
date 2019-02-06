@@ -32,7 +32,7 @@ wget -qO- https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cl
 ```
 
 
-## 3. Both of those combined
+## 3. Combined
 
 
 ```
