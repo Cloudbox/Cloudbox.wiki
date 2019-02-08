@@ -102,6 +102,8 @@ _This is now handled by the 'plex\_autoscan.py' script._
 
 1. Click "Save"
 
+1. The box will look like this:
+
    ![](https://i.imgur.com/aa1nt0Z.png)
 
 
@@ -160,7 +162,10 @@ _This is now handled by the 'plex\_autoscan.py' script._
 
 1. Click "Save"
 
+1. The box will look like this:
+
    ![](https://i.imgur.com/aa1nt0Z.png)
+
 
 
 ### ii. Add 'Sickbeard MP4 Automator'
