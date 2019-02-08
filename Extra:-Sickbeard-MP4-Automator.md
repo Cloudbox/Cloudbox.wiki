@@ -197,9 +197,21 @@ _This is now handled by the 'plex\_autoscan.py' script._
 
 Set the following: 
 
+1) 
 ```ini
 use-qsv-decoder-with-encoder = True
+```
+
+2)
+```ini
 use-hevc-qsv-decoder = True
+```
+
+Only use this if your server's CPU is capable of HW decoding HEVC. See [here](https://en.wikipedia.org/wiki/Intel_Quick_Sync_Video#Hardware_decoding_and_encoding).
+
+3)
+
+```ini
 video-codec = h264qsv, h264, x264
 ```
 
