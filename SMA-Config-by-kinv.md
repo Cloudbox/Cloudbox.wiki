@@ -6,7 +6,7 @@ threads = 20
 output_directory =
 copy_to =
 move_to =
-; 'output_extension' and under 'output_format' - Adding 'mkv' will stop mkv from converting to mp4, if it is anything other than mkv and mp4, it will still be converted to mp4.
+; 'output_extension' and under 'output_format' - These need to be mp4.
 output_extension = mp4
 output_format = mp4
 ; 'delete_original' - optional if you want a orignal version and a direct play friendly versions set to False
@@ -14,6 +14,7 @@ delete_original = True
 ; 'relocate_moov' - optional True (for "easier" streaming) makes conversion longer
 relocate_moov = False 
 video-codec = h264, x264, h265, x265, hevc, HEVC
+; 'video-bitrate' - is in bytes. For example, 4000 is 4mbps file.
 video-bitrate =
 video-crf =
 video-max-width =
