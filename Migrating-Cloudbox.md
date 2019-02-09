@@ -11,15 +11,15 @@ Listed below are some common scenarios and their migration instructions.
 
 ### New Server
 
-1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip steps #6 and #7 for now).
+1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip steps #7 and #8 for now).
 
 1. If you are not using Cloudflare: 
 
    - Point your domain's [[DNS|Prerequisites: Domain Name]] to the new server.
 
-1. Install the relevant Cloudbox type: [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]] (Step #6 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
+1. Install the relevant Cloudbox type: [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]] (step #7 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
 
-1. Install any extra, not-default containers you had installed previously (Step #7 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
+1. Install any extra, not-default containers you had installed previously (step #8 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
 
 1. Check to see if your [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] has changed and update [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Install: Lidarr#plex-autoscan]], accordingly. 
 
@@ -35,7 +35,7 @@ Listed below are some common scenarios and their migration instructions.
 
 ### New Server 
 
-1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip steps #6 and #7 for now).
+1. [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) Cloudbox to the new server (skip steps #7 and #8 for now).
 
 1. Add in your new domain name into [[settings|Install: Settings]].
 
@@ -65,9 +65,9 @@ Listed below are some common scenarios and their migration instructions.
 
    - `/opt/sabnzbd/app/sabnzbd.ini` (only if installed)
 
-1. Install the relevant Cloudbox type: [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]] (Step #6 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
+1. Install the relevant Cloudbox type: [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]] (step #7 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
 
-1. Install any extra, not-default containers you had installed previously (Step #7 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
+1. Install any extra, not-default containers you had installed previously (step #8 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
 
 1. Check to see if your [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] has changed and update [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Install: Lidarr#plex-autoscan]], accordingly. 
 
@@ -106,9 +106,9 @@ Listed below are some common scenarios and their migration instructions.
 
    - `/opt/sabnzbd/app/sabnzbd.ini` (only if installed)
 
-1. Install the relevant Cloudbox type: [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]] (Step #6 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
+1. Install the relevant Cloudbox type: [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]] (step #7 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
 
-1. Install any extra, not-default containers you had installed previously (Step #7 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
+1. Install any extra, not-default containers you had installed previously (step #8 of the [Restore](Cloudbox-Backup-and-Restore#cloudbox-restore) instructions).
 
 1. Check to see if your [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] has changed and update [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Install: Lidarr#plex-autoscan]], accordingly. 
 
