@@ -70,16 +70,16 @@
 
 - **vault service** 
 
-  - Uploads config files to [[Cloudbox Restore Vault Service|FAQ#what-is-cloudbox-restore-vault-service]]. If any of the fields below are blank, the Vault Service will be disabled. For more details, see [[here|FAQ#what-is-cloudbox-restore-vault-service]].
+  - Uploads config files to [[Cloudbox Restore Service|FAQ#what-is-cloudbox-restore-service]]. If any of the fields below are blank, the Restore Service will be disabled. For more details, see [[here|FAQ#what-is-cloudbox-restore-service]].
 
   - `user`
 
-    - Username for Vault Service.
+    - Username for Restore Service.
 
     - Tip: Use something like `domain.com` or `feederbox.domain.com`/`mediabox.domain.com` for easy to remember username. 
 
-    - Note: This username is hashed on the client-side and never sent to the Vault Service in raw format.
+    - Note: This username is hashed on the client-side and never sent to the Restore Service in raw format.
 
   - `pass`
 
-    - Password for Vault Service.
+    - Password for Restore Service.
