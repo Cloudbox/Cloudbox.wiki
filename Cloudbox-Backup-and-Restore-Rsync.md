@@ -44,7 +44,7 @@ ssh-keygen
 
 
 ```
-➜  cloudbox git:(develop) ✗ ssh-keygen
+➜ ssh-keygen
 Generating public/private rsa key pair.
 Enter file in which to save the key (/home/seed/.ssh/id_rsa):
 Created directory '/home/seed/.ssh'.
