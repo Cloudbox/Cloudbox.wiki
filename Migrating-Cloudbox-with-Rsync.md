@@ -44,7 +44,7 @@ sudo nano /etc/rsyncd.conf
 Format:
 ```
 [rsync_name]
-    path = /path/to/backups/as/specified/in/local/destination
+    path = /path/to/backups/as/specified/in/local/destination/in/backup_config.yml
     comment = Backup folder
     uid = seed
     gid = seed
@@ -57,7 +57,7 @@ Format:
 Example:
 ```
 [backup]
-    path = /home/seed/Backup/Cloudbox/Cloudbox
+    path = /home/seed/Backups/Cloudbox/Cloudbox
     comment = Backup folder
     uid = seed
     gid = seed
@@ -118,6 +118,20 @@ Now try logging into the machine, with:   "ssh 'seed@newserveripaddress'"
 and check to make sure that only the key(s) you wanted were added.
 ```
 
+
+## Test Rsync 
+
+Format
+```
+rsync -rdt rsync://user@newserveripaddress/rsync_name
+```
+
+
+Example:
+```
+rsync -rdt rsync://seed@1.2.3.4/backup
+```
+
 ## Backup Config 
 
 
@@ -127,7 +141,7 @@ Format:
 ```yaml
 rsync:
   enable: true
-  destination: rsync://seed@newserveripaddress/rsync_name
+  destination: rsync://user@newserveripaddress/rsync_name
 ```
 
 
@@ -143,6 +157,5 @@ rclone:
   destination: whatever
 rsync:
   enable: true
-  destination: rsync://seed@newserveripaddress/backup
+  destination: rsync://seed@1.2.3.4/backup
 ```
-
