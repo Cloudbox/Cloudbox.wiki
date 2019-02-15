@@ -52,9 +52,7 @@ Format:
     list = yes
 ```
 
-```
-sudo systemctl start rsync
-```
+
 
 Example:
 ```
@@ -67,6 +65,12 @@ Example:
     list = yes
 ```
 
+
+Start Rsync:
+
+```
+sudo systemctl start rsync
+```
 
 
 # 2. Source
