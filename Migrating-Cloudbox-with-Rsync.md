@@ -123,6 +123,18 @@ and check to make sure that only the key(s) you wanted were added.
 
 backup_config.yml
 
+Format:
+``
+```yaml
+rsync:
+  enable: true
+  destination: rsync://seed@newserveripaddress/rsync_name
+```
+
+
+
+Example:
+
 ```yaml
 local:
   enable: false
@@ -132,6 +144,6 @@ rclone:
   destination: whatever
 rsync:
   enable: true
-  destination: rsync://seed@newserveripaddress/rsync_name
+  destination: rsync://seed@newserveripaddress/backup
 ```
 
