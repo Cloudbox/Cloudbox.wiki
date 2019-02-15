@@ -33,6 +33,8 @@ Useful for migrating server to server.
    1. Run restore
 
 
+# 1. Destination
+
 
 # 2. Source
 
@@ -103,6 +105,5 @@ rsync:
 ```
 
 
-# Destination (New Server)
 
 
