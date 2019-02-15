@@ -124,7 +124,6 @@ and check to make sure that only the key(s) you wanted were added.
 backup_config.yml
 
 Format:
-``
 ```yaml
 rsync:
   enable: true
