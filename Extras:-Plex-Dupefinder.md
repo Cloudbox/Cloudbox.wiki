@@ -179,7 +179,9 @@ Run the following commands:
 
      ![](https://i.imgur.com/JFRTD1m.png)
 
-1. Under `PLEX_SECTIONS`, type in the Plex *Library Name* (exactly) and specify the *Library Type* (_this is not the same as the Section ID of that library_): `1` for movies or `2` for TV shows.
+1. Under `PLEX_SECTIONS`, type in the Plex *Library Name* (exactly) and specify the *Library Type*: `1` for movies or `2` for TV shows.
+
+   _Note: 'Library Type' is not the same as the 'Section ID' of a library._
 
    - Format:
 
