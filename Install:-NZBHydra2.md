@@ -25,7 +25,7 @@ Three Ways to setup NZB indexers with Sonarr/Radarr/Lidarr:
 
 2) Add all your NZB Indexers directly into Sonarr/Radarr/Lidarr, but also add them in NZBHydra2, so it could be used a tool for manual downloads; or
 
-3) Add all your NZB indexers in NZBHydra2 and then just add the one NZBHydra2 "indexer" into Sonarr/Radarr/Lidarr. This seems to be the most popular choice among users.
+3) Add all your NZB indexers in NZBHydra2 and then just add the one NZBHydra2 "indexer" into Sonarr/Radarr/Lidarr. This is the most popular choice among users.
 
 
 
