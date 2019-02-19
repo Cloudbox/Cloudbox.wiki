@@ -90,7 +90,7 @@ _Note: It is advised to leave at least 100GB free on `/opt` for the storage of D
 
 | Docker Path  <pre>                 </pre>          | Host Path <pre>                                     </pre>                        | Description <pre>                                                                                                                                                             </pre>                                                                |
 |:---------------------- |:--------------------------------- |:--------------------------------------------------------------------------- |
-| `/movies/`              | `/mnt/unionfs/Media/Movies/`       | Sonarr will import to `/movies/`, which is actually `/mnt/unionfs/Media/Movies/` on host system. |
+| `/tv/`              | `/mnt/unionfs/Media/TV/`       | Sonarr will import to `/tv/`, which is actually `/mnt/unionfs/Media/TV/` on host system. |
 | `/downloads/nzbs/`    | `/mnt/local/downloads/nzbs/` (default) | NZB downloads folder as set in [[settings.yml\|Install: Settings]]).  <br /> <br /> For example, when using NZBGet, Sonarr will import from `/downloads/nzbs/nzbget/`, which is essentially `/mnt/local/downloads/nzbs/nzbget/` on host system.                          |
 | `/downloads/torrents/` | `/mnt/local/downloads/torrents/` (default) | Torrent downloads folder as set in [[settings.yml\|Install: Settings]]).  <br /> <br /> For example, when using ruTorrent<sup name="a1">[\[1\]](#f1) </sup>, Sonarr will import from `/downloads/torrents/rutorrent/`, which is essentially `/mnt/local/downloads/torrents/rutorrent/` on host system.                     |
 
