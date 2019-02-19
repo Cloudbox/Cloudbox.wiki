@@ -114,6 +114,7 @@ _Last updated on Jan 29, 2019._
 - [[ Backup and Restore | Cloudbox Backup and Restore]]
 - [[ Settings | Cloudbox Backup and Restore Settings]]
 - [[ Scheduling | Cloudbox Backup and Restore Scheduling]]
+- [[Migrating Cloudbox]]
 
 ## More Information ##
 - [[Settings Updater]]
