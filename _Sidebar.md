@@ -116,6 +116,7 @@
 - [[ Backup and Restore | Cloudbox Backup and Restore]]
 - [[ Settings | Cloudbox Backup and Restore Settings]]
 - [[ Scheduling | Cloudbox Backup and Restore Scheduling]]
+- [[Migrating Cloudbox]]
 
 ## More Information ##
 - [[Ansible Vault Primer]]
