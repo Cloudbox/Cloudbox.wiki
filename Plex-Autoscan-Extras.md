@@ -135,7 +135,11 @@ To set this up:
 
 Setup instructions:
 
-1. Enable `SERVER_ALLOW_MANUAL_SCAN` in your config.json file. 
+1. Enable `SERVER_ALLOW_MANUAL_SCAN` in your `/opt/plex_autoscan/config/config.json` file.
+
+   ```json
+   "SERVER_ALLOW_MANUAL_SCAN": true, 
+   ```
 
 2. Visit your [[Plex Autoscan URL|Install: Plex-Autoscan#4-obtaining-the-plex-autoscan-url]] webpage. 
 
