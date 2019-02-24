@@ -1007,6 +1007,9 @@ If you are using an all-in-one Cloudbox and don't want to have the Plex Autoscan
 
 To do so, follow these steps:
 
+
+### Option 1
+
 <!--
 
 **UFW**
@@ -1059,7 +1062,7 @@ sudo ufw allow proto tcp from  172.17.0.1/27 to 172.17.0.31 port 3468
   http://172.18.0.1:3468/yourserverpass
   ```
 
----
+### Option 2
 
 Alternatively, you can set it up this way:
 
