@@ -151,12 +151,14 @@ Setup instructions:
 
 ## HTTP
 
-1. Enable `SERVER_ALLOW_MANUAL_SCAN` in your config.json file.
-
 1. Initiate a scan request via curl or equivalent tool:
 
    _Note: The path can be in any form (e.g. `/data/Media/...`, `/mnt/unionfs/Media/...`, `My Drive/Media/....`). The 'Server Path Mappings' will redirect the scan to the correct location._
 
+   Format:
+   ```
+   curl -d "eventType=Manual&filepath=<PATH TO FILE/FOLDER>" <YOUR PLEX AUTOSCAN URL>
+   ```
 
 1. Examples:
 
