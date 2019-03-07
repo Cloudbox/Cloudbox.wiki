@@ -214,7 +214,7 @@ use-hevc-qsv-decoder = True
 
 
 ```ini
-video-codec = h264qsv, h264, x264
+video-codec = h264vaapi, h264, x264
 ```
 
 ## 8. User Submitted Configs
