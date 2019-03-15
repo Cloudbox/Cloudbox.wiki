@@ -16,7 +16,7 @@ The following steps will be done on the Mediabox.
 2. In your Cloudbox folder, run the following command:
 
    ```
-   sudo ansible-playbook cloudbox.yml --tags feeder-mount
+   sudo ansible-playbook cloudbox.yml --tags feeder_mount
    ```
 3. Your docker containers will restart and media on Feederbox will be available to them. 
 
@@ -28,6 +28,6 @@ The following steps will be done on the Mediabox.
 1. In your Cloudbox folder, run the following command:
 
    ```
-   sudo ansible-playbook cloudbox.yml --tags feeder-dismount
+   sudo ansible-playbook cloudbox.yml --tags feeder_dismount
    ```
 2. Your docker containers will restart and media on local drive will be available in the UnionFS mount.
