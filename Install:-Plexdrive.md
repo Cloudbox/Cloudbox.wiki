@@ -8,7 +8,7 @@
 1. Run the following command:
 
     ```bash
-    /opt/plexdrive/plexdrive mount -v 3 --refresh-interval=1m --chunk-check-threads=8 --chunk-load-threads=8 --chunk-load-ahead=4 --max-chunks=100 --fuse-options=allow_other,read_only --config=/opt/plexdrive --cache-file=/opt/plexdrive/cache.bolt /mnt/plexdrive
+    /opt/plexdrive5/plexdrive mount -v 3 --refresh-interval=1m --chunk-check-threads=8 --chunk-load-threads=8 --chunk-load-ahead=4 --max-chunks=100 --fuse-options=allow_other,read_only --config=/opt/plexdrive5 --cache-file=/opt/plexdrive5/cache.bolt /mnt/remote
     ```
 
    [![](https://i.imgur.com/NdPwVpF.png)](https://i.imgur.com/NdPwVpF.png)
@@ -31,7 +31,7 @@
 
    Note 1: You must use the same Google account as the one you are planning to use for Google Drive (see [[Prerequisites|Prerequisites: Cloud Storage]]).
 
-   Note 2: If you keep getting the prompt for the authorization code or any other type of error, you might have used an incorrect Client ID/Secret. Remove the `config.json` and `token.json` files from `/opt/plexdrive/` and retry Step #2.
+   Note 2: If you keep getting the prompt for the authorization code or any other type of error, you might have used an incorrect Client ID/Secret. Remove the `config.json` and `token.json` files from `/opt/plexdrive5/` and retry Step #2.
 
 
 1. When you see `First cache build process started...`, press `ctrl`+`c` on your keyboard to exit.
@@ -43,19 +43,19 @@
 1. Enable the Plexdrive service:
 
     ```bash
-    sudo systemctl enable plexdrive
+    sudo systemctl enable plexdrive5
     ```
 
 1. Start the Plexdrive service:
 
     ```bash
-    sudo systemctl start plexdrive
+    sudo systemctl start plexdrive5
     ```
 
 1. Verify Plexdrive is running ok:
 
     ```bash
-    sudo systemctl status plexdrive
+    sudo systemctl status plexdrive5
     ```
 
     You should see it as being `Active: active (running)`.
@@ -64,15 +64,15 @@
    [![](https://i.imgur.com/1p0oUno.png)](https://i.imgur.com/1p0oUno.png)
 
     ```bash
-   plexdrive.service - Plexdrive
-   Loaded: loaded (/etc/systemd/system/plexdrive.service; enabled; vendor preset: enabled)
+   plexdrive5.service - Plexdrive 5
+   Loaded: loaded (/etc/systemd/system/plexdrive5.service; enabled; vendor preset: enabled)
    Active: active (running) since Sat 2017-10-14 12:41:01 CEST; 8h ago
    Main PID: 1025 (plexdrive)
    Tasks: 21
    Memory: 2.7G
    CPU: 23.494s
-   CGroup: /system.slice/plexdrive.service
-           └─1025 /opt/plexdrive/plexdrive mount -v 3 --refresh-interval=1m --chunk-check-threads=8 --chunk-load-threads=8 --chunk-
+   CGroup: /system.slice/plexdrive5.service
+           └─1025 /opt/plexdrive5/plexdrive mount -v 3 --refresh-interval=1m --chunk-check-threads=8 --chunk-load-threads=8 --chunk-
     ```
 
     _Note: If you see an error here, check the [[FAQ|FAQ#plexdrive]] for possible solutions._
