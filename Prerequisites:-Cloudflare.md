@@ -57,7 +57,7 @@ _Note: Cloudbox does not enable CDN / Proxy by default, but you may do so yourse
 
 1. Click on your domain to continue.
 
-1. Click the "Crypto" tab and set "SSL" to `Full (strict)`.
+1. Click the **Crypto** tab and set "SSL" to `Full (strict)`.
 
    ![](https://i.imgur.com/PeWGHfP.png)
 
@@ -66,7 +66,7 @@ _Note: Cloudbox does not enable CDN / Proxy by default, but you may do so yourse
 
 1. Go to [Cloudflare.com](https://www.cloudflare.com/).
 
-1. Click the "Overview" tab, click "Get your API key",
+1. Click the **Overview** tab, click "Get your API key",
 
    ![](https://i.imgur.com/bQiRBc9.png)
 
@@ -96,10 +96,35 @@ You can do this by:
 
 1. Going to [Cloudflare.com](https://www.cloudflare.com/).
 
-1. Clicking the "DNS" tab.
+1. Clicking the **DNS** tab.
 
 1. Find the subdomain of interest.
 
 1. Under "Status", click the gray cloud icon (i.e. `DNS Only`) to switch to an orange one (i.e. `DNS and HTTP proxy (CDN)`).
 
    ![](https://i.imgur.com/vKlKOSL.png)
+
+If you do this to Plex/Emby subdomains, it is recommended that you disable caching or else you may be banned by Cloudflare for violating their TOS.
+
+1. Going to [Cloudflare.com](https://www.cloudflare.com/).
+
+1. Click the **Page Rules** tab.
+
+1. Click the **Create a Page Rule** button. 
+
+1. Create a rule for the relevant subdomain. 
+
+   - If the URL matches: `subdomain.yourdomain.com/*`
+
+   - Then the settings are:
+
+     - Cache Level: `Bypass`
+
+     - Disable Performance
+
+   ![](https://i.imgur.com/Q430Lkz.png)
+
+1. Click the **Save and Deploy** button.
+
+   ![](https://i.imgur.com/plWElkf.png)
+
