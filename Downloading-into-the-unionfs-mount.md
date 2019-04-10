@@ -1,6 +1,6 @@
 This page will show you how setup Cloudbox so that it downloads into /mnt/unionfs/ and allows for instant moves from downloads to media folder. 
 
-Details: 
+**Details:** 
 
 When something downloads to a `/downloads` mount point, Docker sees this as a different file system from `/tv`, `/movies`, and `/mnt/unionfs` mounts, and as such, it does a “copy then delete” move between them. This is just a default behavior of Linux itself. 
 
