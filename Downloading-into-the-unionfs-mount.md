@@ -8,9 +8,9 @@ By downloading directly to a `/mnt/unionfs` path (e.g. `/mnt/unionfs/downloads/n
 
 The reason this is not setup by CB wiki by default is due to instability issues with using UnionFS with i/o intensive tasks (see warnings on this page).
 
-**Warning**: Downloading within /mnt/unionfs/, and the subsequent high disk IO, may cause stability issues with UnionFS, and may lead to slow down of any program that accesses it ("gray dots" in Sonarr/Radarr, failed imports, etc) or even a complete dismounting of the /mnt/unionfs path. 
+**Warning:** Downloading within /mnt/unionfs/, and the subsequent high disk IO, may cause stability issues with UnionFS, and may lead to slow down of any program that accesses it ("gray dots" in Sonarr/Radarr, failed imports, etc) or even a complete dismounting of the /mnt/unionfs path. 
 
-**Note**: MergerFS may handle this better than UnionFS (the binary).
+**Note:** MergerFS may handle this better than UnionFS (the binary).
 
 ## NZBGet
 
@@ -30,7 +30,7 @@ The reason this is not setup by CB wiki by default is due to instability issues 
 
 ## ruTorrent
 
-**Warning**: Even though this section covers ruTorrent, it is advised that you don't do this, as the heavy load of torrents reading/writing to UnionFS could crash the mount point and cause downloading/seeding failures. 
+**Warning:** Even though this section covers ruTorrent, it is advised that you don't do this, as the heavy load of torrents reading/writing to UnionFS could crash the mount point and cause downloading/seeding failures. 
 
 1. Open `/opt/rutorrent/rtorrent/rtorrent.rc`.
 
@@ -67,7 +67,7 @@ The reason this is not setup by CB wiki by default is due to instability issues 
 
 1. Set "Use Hardlinks instead of Copy" to `No`.
 
-   - **Note**: Having this option enabled will prevent actively seeded/open files from being uploaded during Cloudplow upload tasks.
+   - **Note:** Having this option enabled will prevent actively seeded/open files from being uploaded during Cloudplow upload tasks.
 
 
 ### Root Paths
@@ -82,7 +82,7 @@ The reason this is not setup by CB wiki by default is due to instability issues 
       /mnt/unionfs/Media/TV/
       ```
 
-      _**Note**: If you are using [[customized paths|Customizing Plex Libraries]], then select the proper TV shows path within `/mnt/unionfs/Media/`._
+      _**Note:** If you are using [[customized paths|Customizing Plex Libraries]], then select the proper TV shows path within `/mnt/unionfs/Media/`._
 
    1. Press the green check mark to close the window.
 
@@ -101,7 +101,7 @@ The reason this is not setup by CB wiki by default is due to instability issues 
 
 1. Set "Use Hardlinks instead of Copy" to `No`.
 
-   - **Note**: Having this option enabled will prevent actively seeded/open files from being uploaded during Cloudplow upload tasks.
+   - **Note:** Having this option enabled will prevent actively seeded/open files from being uploaded during Cloudplow upload tasks.
 
 
 ### Root Paths
@@ -116,7 +116,7 @@ The reason this is not setup by CB wiki by default is due to instability issues 
       /mnt/unionfs/Media/Movies/
       ```
 
-      _**Note**: If you are using [[customized paths|Customizing Plex Libraries]], then select the proper movies path within `/mnt/unionfs/Media/`._
+      _**Note:** If you are using [[customized paths|Customizing Plex Libraries]], then select the proper movies path within `/mnt/unionfs/Media/`._
 
    1. Press the green check mark to close the window.
 
