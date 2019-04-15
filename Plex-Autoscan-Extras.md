@@ -189,7 +189,7 @@ _Note 3: This method does not use Plex Autoscan, and therefore, Plex will immedi
 _Note: Replace `<section ID>` ([[Plex Library Section IDs]]) and `<movie or tv show path>` with yours._
 
 ```
-docker exec -u plex -i plex bash -c 'export LD_LIBRARY_PATH=/usr/lib/plexmediaserver;/usr/lib/plexmediaserver/Plex\ Media\ Scanner --scan --refresh --section <section ID> --directory '"'"'<movie or tv show path>'"'"''
+docker exec -u plex -i plex bash -c 'export LD_LIBRARY_PATH=/usr/lib/plexmediaserver/lib;/usr/lib/plexmediaserver/Plex\ Media\ Scanner --scan --refresh --section <section ID> --directory '"'"'<movie or tv show path>'"'"''
 ```
 
 ### Examples
