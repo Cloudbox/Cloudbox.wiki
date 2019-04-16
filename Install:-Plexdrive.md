@@ -83,6 +83,12 @@
     sudo systemctl restart unionfs
     ```
 
+1. Restart Docker containers:
+
+    ```bash
+    docker restart $(docker ps --format '{{ .Names}}' --filter label=com.github.cloudbox.cloudbox_managed=true | xargs echo -n)
+    ```
+
 1. After the cache is built (see [[log|Logs#plexdrive]]), all your media files (on the server and on Google Drive - combined) will start showing up under `/mnt/unionfs/Media/`.
 
    _Note: If your media files are not showing up, then either something went wrong during the setup of Plexdrive (i.e. this page) or your media is not located in the correct folder in Google Drive (see [[Prerequisites|Prerequisites: Cloud Storage]] and [[Paths|Basics: Cloudbox Paths#google-drive-paths]])._
