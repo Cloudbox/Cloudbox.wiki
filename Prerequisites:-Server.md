@@ -5,6 +5,8 @@ Some points below:
 
 - You will need a dedicated server, from a server provider (e.g. Hetzner, kimsufi, OVH, etc), installed with Ubuntu Server [16.04](http://releases.ubuntu.com/16.04/) or [18.04](http://releases.ubuntu.com/18.04/). Some non-Ubuntu Debian systems will also work. 
 
+  - Note: Ubuntu 18.10 is currently having issues with Docker python module install. This should be avoided for now. For more info, see [here](https://github.com/ansible/ansible/issues/37640).
+
 - Cloudbox only supports x64 (i.e. Intel or AMD 64) machines. ARM based hardware is not supported.
 
 - Get a server with at least 100GB+ of hard disk space. Even though media is uploaded to the cloud, there is still a need local storage for things like app data and backups. 
@@ -15,7 +17,7 @@ Some points below:
 
 - If you are using a Scaleway server, read [[this|FAQ#if-you-are-using-a-scaleway-server]].
 
-- Ubuntu 18.10 is currently lacking a Docker release. See [here](https://github.com/docker/for-linux/issues/442)._
+
 
 
 
