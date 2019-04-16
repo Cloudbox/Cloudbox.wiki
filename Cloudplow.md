@@ -83,7 +83,7 @@ nano /opt/cloudplow/config.json
     "uploader": {
         "google": {
             "check_interval": 30,
-            "exclude_open_files": true,
+            "exclude_open_files": false,
             "max_size_gb": 200,
             "opened_excludes": [
                 "/downloads/"
