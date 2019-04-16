@@ -99,7 +99,7 @@ nano /opt/cloudplow/config.json
 
 `"max_size_gb":` Max size (in GB) Cloudplow allows `/mnt/local/Media` to get before starting an upload task.
 
-  - Note: `max_size_gb` is rounded up, so it is advised to have it minimum `2GB` or else it would attempt upload at each inerval. Explanation below. 
+  - Note: `max_size_gb` is rounded up, so it is advised to have it minimum `2GB` or else it would attempt upload at each interval. Explanation below. 
 
     - `1GB` is basically anything in there.
 
