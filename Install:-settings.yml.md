@@ -9,7 +9,7 @@ downloads:
   torrents: /mnt/local/downloads/torrents
 plex:
   tag: public
-  transcodes: /home/{{user}}/transcodes
+  transcodes: /mnt/local/transcodes
 rclone:
   version: latest
 shell: zsh
