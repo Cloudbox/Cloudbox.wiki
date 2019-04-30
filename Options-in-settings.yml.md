@@ -23,7 +23,7 @@
 
     - Note 3: If you decide to change the tags later, you will need to update Plex by running the Cloudbox install command with the "plex" tag (i.e. `sudo ansible-playbook cloudbox.yml --tags plex`).
 
-  - `transcodes`: Path of temporary transcoding files. Default is `"/home/{{user}}/transcodes"`.
+  - `transcodes`: Path of temporary transcoding files. Default is `"/mnt/local/transcodes"`.
 
     - Note: It is recommended to **not** use `/tmp` or `/dev/shm` as a transcode location because the paths are cleared on reboots, causing Docker to create the folder as root and Plex transcoder to crash. Another reason why not to: [https://forums.plex.tv/discussion/comment/1502936/#Comment_1502936](https://forums.plex.tv/discussion/comment/1502936/#Comment_1502936).
 
