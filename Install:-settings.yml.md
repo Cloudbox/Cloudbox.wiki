@@ -41,17 +41,4 @@ Choose one of the following:
   - [[Wiki Page|Options in settings.yml]]
 
 
-## Deprecated Options in settings.yml
-
-The following options are deprecated and will be removed in the future. New users should ignore them (i.e. leave them blank, but not totally remove them). 
-
-```yaml
-nzbget:
-  downloads:
-rutorrent:
-  downloads:
-```
-
-
-
 
