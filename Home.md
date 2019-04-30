@@ -1,4 +1,4 @@
-_Last updated on Mar 29, 2019._
+_Last updated on Apr 30, 2019._
 
 **WARNING: The Wiki has not caught up yet with the latest release.**
 
@@ -181,6 +181,3 @@ _Last updated on Mar 29, 2019._
 ## Community Project
 - [Repo](https://github.com/Cloudbox/Community)
 - [Wiki](https://github.com/Cloudbox/Community/wiki)
-
-## External Links ##
-- [How to enable iGPU for Hetzner.com servers](https://github.com/desimaniac/docs/blob/master/enable_igpu_on_hetzner.md) (to enable hardware accelerated transcoding in Plex/Emby)
