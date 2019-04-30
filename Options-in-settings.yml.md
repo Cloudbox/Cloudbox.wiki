@@ -32,16 +32,3 @@
   - `version`: Rclone version that is installed by Cloudbox. Choices are `latest` (or `current`), `beta`, or a specific version number (e.g. `1.42`). Default is `latest`.
 
 - `shell`: Type of shell to use. Choices are `zsh` or, `bash`. Default is `zsh`.
-
-
----
-
-The following settings are deprecated. New users will leave them blank, but not completely remove them:
-
-- `nzbget`
-
-    - `downloads`: Path for NZBGet downloads.
-
-- `rutorrent`:
-
-    - `downloads`: Path for ruTorrent downloads. 
