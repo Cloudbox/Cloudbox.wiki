@@ -207,15 +207,15 @@ use-qsv-decoder-with-encoder = True
 ```
 
 ```ini
+video-codec = h264vaapi, h264, x264
+```
+
+Set the next one only if your server's CPU is capable of HW decoding HEVC. See [here](https://en.wikipedia.org/wiki/Intel_Quick_Sync_Video#Hardware_decoding_and_encoding).
+
+```ini
 use-hevc-qsv-decoder = True
 ```
 
-- Only use the above if your server's CPU is capable of HW decoding HEVC. See [here](https://en.wikipedia.org/wiki/Intel_Quick_Sync_Video#Hardware_decoding_and_encoding).
-
-
-```ini
-video-codec = h264vaapi, h264, x264
-```
 
 ## 8. User Submitted Configs
 
