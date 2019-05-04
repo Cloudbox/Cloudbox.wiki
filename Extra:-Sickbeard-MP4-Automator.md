@@ -200,7 +200,7 @@ _This is now handled by the 'plex\_autoscan.py' script._
 
 ### Enable HW acceleration for supported Intel CPUs
 
-Set the following to `/opt/scripts/sickbeard_mp4_automator/autoProcess.ini`: 
+Set the following in `/opt/scripts/sickbeard_mp4_automator/autoProcess.ini`: 
  
 ```ini
 use-qsv-decoder-with-encoder = True
