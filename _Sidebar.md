@@ -29,6 +29,7 @@
 1. [[Settings|Install: Settings]]
    - [[accounts.yml|Install: accounts.yml]]
    - [[settings.yml|Install: settings.yml]]
+1. [[Preinstall|Install: Preinstall]]
 1. [[Cloudbox|Install: Cloudbox]]
 1. Application Setup
     1. [[Rclone|Install: Rclone|Install: Rclone]]
