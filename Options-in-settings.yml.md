@@ -3,7 +3,7 @@
 
 ---
 
-- `downloads` - Where downloads go.
+- `downloads`: Where downloads go.
 
     - `nzbs`: Path for Usenet app downloads. 
   
