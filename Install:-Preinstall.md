@@ -1,4 +1,6 @@
+Preinstall will create a user account (if one does not exist), update the kernel (if necessary), make appropriate GRUB edits (if it's a Hetzner system with Intel iGPU support), and install [[Rclone|Install: Rclone]] as that is needed for setup before the rest of Cloudbox is installed. 
 
+ 
 1. Go into the Cloudbox folder:
 
     ```bash
