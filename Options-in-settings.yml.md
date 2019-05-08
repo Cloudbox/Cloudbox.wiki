@@ -19,7 +19,14 @@
 
 - `plex`: Plex options.
 
-  - `tag`: Determines what version of Plex to install. Options are `public`, `beta`, or [[version tag|https://hub.docker.com/r/plexinc/pms-docker/tags/]] (e.g. `"1.12.3.4973-215c28d86"`). Default is `public`.
+  - `tag`: Determines what version of Plex to install. 
+
+
+  - Options are `public`, `beta`, or [[version tag|https://hub.docker.com/r/plexinc/pms-docker/tags/]] (e.g. `"1.12.3.4973-215c28d86"`). 
+
+  - Default is `public`.
+
+  - Notes:
 
     - Note 1: The `public` tag restricts this check to public versions only, where as, `beta` tag will fetch beta versions. If the server is not logged in or you do not have an active [Plex Pass](https://www.plex.tv/features/plex-pass/) on your Plex account, the `beta` tag will only install the publicly available versions only. 
 
@@ -45,6 +52,8 @@
 
      - Default is `google`.
 
-- `shell`: Type of shell to use. Choices are `zsh` or, `bash`. 
+- `shell`: Type of shell to use. 
+
+   - Choices are `zsh` or, `bash`. 
 
    - Default is `zsh`.
