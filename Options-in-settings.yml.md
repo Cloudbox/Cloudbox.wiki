@@ -31,4 +31,6 @@
 
   - `version`: Rclone version that is installed by Cloudbox. Choices are `latest` (or `current`), `beta`, or a specific version number (e.g. `1.42`). Default is `latest`.
 
+  - `remote`: Rclone remote that Cloudbox will use to setup Rclone VFS mount and Cloudplow. Default is `google`.
+
 - `shell`: Type of shell to use. Choices are `zsh` or, `bash`. Default is `zsh`.
