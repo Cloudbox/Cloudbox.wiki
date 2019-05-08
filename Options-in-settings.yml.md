@@ -5,13 +5,17 @@
 
 - `downloads` - Where downloads go.
 
-    - `nzbs`: Path for Usenet app downloads. Default is `/mnt/local/downloads/nzbs`.
+    - `nzbs`: Path for Usenet app downloads. 
+  
+      - Default is `/mnt/local/downloads/nzbs`.
 
-       - With the default path, NZBGet downloads would go to `/mnt/local/downloads/nzbs/nzbget/completed`, where as, SABnzbd downloads would go to `/mnt/local/downloads/nzbs/sabnzbd/complete`.
+       - Example: With the default path, NZBGet downloads would go to `/mnt/local/downloads/nzbs/nzbget/completed`, where as, SABnzbd downloads would go to `/mnt/local/downloads/nzbs/sabnzbd/complete`.
 
-    - `torrents`: Path for BitTorrent app downloads. Default is `/mnt/local/downloads/torrents`.
+    - `torrents`: Path for BitTorrent app downloads. 
 
-       - With the default path, ruTorrent downloads would go to `/mnt/local/downloads/torrents/rutorrent/completed`.
+        - Default is `/mnt/local/downloads/torrents`.
+
+       - Example: With the default path, ruTorrent downloads would go to `/mnt/local/downloads/torrents/rutorrent/completed`.
 
 - `plex`: Plex options.
 
@@ -23,14 +27,24 @@
 
     - Note 3: If you decide to change the tags later, you will need to update Plex by running the Cloudbox install command with the "plex" tag (i.e. `sudo ansible-playbook cloudbox.yml --tags plex`).
 
-  - `transcodes`: Path of temporary transcoding files. Default is `"/mnt/local/transcodes"`.
+  - `transcodes`: Path of temporary transcoding files. 
+
+     - Default is `"/mnt/local/transcodes"`.
 
     - Note: It is recommended to **not** use `/tmp` or `/dev/shm` as a transcode location because the paths are cleared on reboots, causing Docker to create the folder as root and Plex transcoder to crash. Another reason why not to: [https://forums.plex.tv/discussion/comment/1502936/#Comment_1502936](https://forums.plex.tv/discussion/comment/1502936/#Comment_1502936).
 
 - `rclone`: Rclone options.
 
-  - `version`: Rclone version that is installed by Cloudbox. Choices are `latest` (or `current`), `beta`, or a specific version number (e.g. `1.42`). Default is `latest`.
+  - `version`: Rclone version that is installed by Cloudbox. 
 
-  - `remote`: Rclone remote that Cloudbox will use to setup Rclone VFS mount and Cloudplow. Default is `google`.
+     - Choices are `latest` (or `current`), `beta`, or a specific version number (e.g. `1.42`). 
 
-- `shell`: Type of shell to use. Choices are `zsh` or, `bash`. Default is `zsh`.
+     - Default is `latest`.
+
+  - `remote`: Rclone remote that Cloudbox will use to setup Rclone VFS mount and Cloudplow. 
+
+     - Default is `google`.
+
+- `shell`: Type of shell to use. Choices are `zsh` or, `bash`. 
+
+   - Default is `zsh`.
