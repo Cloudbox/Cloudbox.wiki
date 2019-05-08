@@ -1,3 +1,4 @@
+This will install the rest of Cloudbox. 
 
 1. Go into the Cloudbox folder:
 
