@@ -103,7 +103,9 @@ If Rclone remote in your config as a different name, then you will need to eithe
 - rename your current Rclone remote to the default `google` one. Instructions for this are below. 
 
 
-How to rename the Google Drive remote to `google` (if it isn't already):
+### Rename Existing Rclone Remote
+
+To rename the Google Drive remote to `google` (if it isn't already):
 
 1. Find and edit your Rclone configuration file.
 
