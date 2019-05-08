@@ -12,8 +12,6 @@ This will install the rest of Cloudbox.
    sudo ansible-playbook cloudbox.yml --tags cloudbox
    ```
 
-   _Note: The installer may exit and reboot the system if the kernel is updated during install. If this happens, simply restart the rerun the above command once it's back up._
-
 1. <details><summary>If you did not enter your Plex credentials in [[accounts.yml|Install: accounts.yml]] ...</summary>
 
 
