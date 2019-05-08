@@ -2,10 +2,11 @@
 
 Rclone is used by [[Cloudplow]] and [[Backup|Cloudbox Backup and Restore]] to upload media and backup Cloudbox, respectively.
 
-The guide below assumes you are using Google Drive. If you are using another cloud storage provider, replace "Google Drive" in the guide with yours. 
+The guide below assumes you are using Google Drive. 
 
-If you already have an Rclone remote pointed to Google Drive with the remote name `google`, you may skip this page. If it is named differently, you can edit your Rclone config file and rename the remote to `google` (see [[below|Install: Rclone#existing-rclone-setup]]). 
+If you would like to set this up with another cloud storage provider, but have not setup Rclone yet, then follow the guide [[below|Install: Rclone#new-rclone-setup]] and replace all mentions of "Google Drive" with your preferred cloud storage provider's name. 
 
+If you already have Rclone configured, you can jump directly to the [[relevant section|Install: Rclone#existing-rclone-setup]]. 
 
 ## New Rclone Setup
 
