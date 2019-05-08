@@ -3,7 +3,10 @@
 
 1. Create a [[Google Drive API Client ID and Client Secret]] for Plexdrive.
 
-    _Note: this will be different from the Rclone one. You can use the same Google account; but just create a different project for Plexdrive._
+    _Note 1: this will be different from the Rclone one. You can use the same Google account; but just create a different project for Plexdrive._
+
+
+    _Note 2: It is recommended that you create another set of Client ID/Secret separate from the one you used for Rclone._ 
 
 1. Run the following command:
 
