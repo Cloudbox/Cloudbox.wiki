@@ -95,18 +95,19 @@ If you already have Rclone configured, you can jump directly to the [[relevant s
 
 ## Existing Rclone Setup 
 
-The default remote specified in [[settings.yml|Install: settings.yml]] is `google`. If the Rclone remote in your config has the same name, then you are OK to continue with the next page. 
+The default remote specified in [[settings.yml|Install: settings.yml]] is `google` for Google Drive. If the Rclone remote in your config has the same name, then you are OK to skip this page and go on to the next. 
 
-If Rclone remote in your config as a different name, then you will need to either:
-
-- edit the Rclone remote entry in [[settings.yml|Install: settings.yml]] with yours, or 
+If you are using Google Drive and the Rclone remote in your config as a different name, then you will need to either:
 
 - rename your current Rclone remote to the default `google` one. Instructions for this are below. 
 
+- edit the Rclone remote entry in [[settings.yml|Install: settings.yml]] with yours, or 
+
+If you prefer to use another cloud storage provider, you can add the name of the Rclone remote in to [[settings.yml|Install: settings.yml]].
 
 ### Rename Existing Rclone Remote
 
-To rename the Google Drive remote to `google` (if it isn't already):
+To rename the Google Drive remote to `google`:
 
 1. Find and edit your Rclone configuration file.
 
