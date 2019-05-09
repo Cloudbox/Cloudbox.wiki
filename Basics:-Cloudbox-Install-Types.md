@@ -1,6 +1,6 @@
 |                                                                                                                 |   `core`    | `cloudbox`  | `mediabox`  | `feederbox` |
 |:--------------------------------------------------------------------------------------------------------------- |:-----------:|:-----------:|:-----------:|:-----------:|
-| System Tweaks                                                                                                   | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
+| System Tweaks                                                                                                   | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 | [Cloudbox MOTD](https://github.com/Cloudbox/cloudbox_motd)                                                      | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
 | Common Tools and Tasks                                                                                          | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
 | [UnionFS](http://manpages.ubuntu.com/manpages/trusty/man8/unionfs-fuse.8.html)                                  | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] | ![Yes][yes] |
@@ -29,3 +29,6 @@
 
 
 \* Sonarr, Radarr, Lidarr, NZBGet, Jackett, and NZBHydra2 use the latest releases, including beta and nightly builds.
+
+
+:heavy_check_mark:
