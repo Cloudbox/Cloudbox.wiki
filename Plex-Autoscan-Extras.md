@@ -17,28 +17,43 @@ To set this up:
 1. Under the `GDRIVE` section of the config, enable Google Drive monitoring and fill in your [[Google Drive API Client ID and Secret|Google-Drive-API-Client-ID-and-Client-Secret]].
 
     ```json
+    "ENABLED": true,
     "CLIENT_ID": "yourclientid",
     "CLIENT_SECRET": "yourclientsecret",
-    "ENABLED": true,
     ```
 
-1. So that the entire section now looks like this:
+1. So that the entire section now looks like this (any order is fine):
 
    ```json
-   "GDRIVE":{
-      "CLIENT_ID":"abcdefgh",
-      "CLIENT_SECRET":"1234567",
-      "ENABLED":true,
-      "POLL_INTERVAL":60,
-      "SCAN_EXTENSIONS":[
-        "webm","mkv","flv","vob","ogv","ogg","drc","gif",
-        "gifv","mng","avi","mov","qt","wmv","yuv","rm",
-        "rmvb","asf","amv","mp4","m4p","m4v","mpg","mp2",
-        "mpeg","mpe","mpv","m2v","m4v","svi","3gp","3g2",
-        "mxf","roq","nsv","f4v","f4p","f4a","f4b","mp3",
-        "flac","ts"
-      ]
-    },
+   "GOOGLE": {
+     "ENABLED": true,
+     "CLIENT_ID": "abcdefgh",
+     "CLIENT_SECRET": "1234567",
+     "ALLOWED": {
+       "FILE_PATHS": [
+         "My Drive/Media/Movies"
+         "My Drive/Media/TV",
+         "My Drive/Media/Music"
+       ],
+       "FILE_EXTENSIONS": true,
+       "FILE_EXTENSIONS_LIST": [
+         "webm","mkv","flv","vob","ogv","ogg","drc","gif",
+         "gifv","mng","avi","mov","qt","wmv","yuv","rm",
+         "rmvb","asf","amv","mp4","m4p","m4v","mpg","mp2",
+         "mpeg","mpe","mpv","m2v","m4v","svi","3gp","3g2",
+         "mxf","roq","nsv","f4v","f4p","f4a","f4b","mp3",
+         "flac","ts"
+       ],
+       "MIME_TYPES": true,
+       "MIME_TYPES_LIST": [
+         "video"
+       ]
+     },
+     "TEAMDRIVE": false,
+     "TEAMDRIVES": [],
+     "POLL_INTERVAL": 120,
+     "SHOW_CACHE_LOGS": false
+   },
    ```
 
 1. Google Drive paths (e.g. `"My Drive/Media/Movies/"`) go under `SERVER_PATH_MAPPINGS` and should look like this:
@@ -79,29 +94,6 @@ To set this up:
 1. Visit the link shown to get the authorization code and paste that in and hit `enter`.
 
     ```
-    2018-06-24 05:50:14,945 -     INFO -    CONFIG [140446220769088]: Using default setting --loglevel=INFO
-    2018-06-24 05:50:14,945 -     INFO -    CONFIG [140446220769088]: Using default setting --cachefile=/opt/plex_autoscan/cache.db
-    2018-06-24 05:50:14,945 -     INFO -    CONFIG [140446220769088]: Using default setting --tokenfile=/opt/plex_autoscan/token.json
-    2018-06-24 05:50:14,946 -     INFO -    CONFIG [140446220769088]: Using default setting --queuefile=/opt/plex_autoscan/queue.db
-    2018-06-24 05:50:14,946 -     INFO -    CONFIG [140446220769088]: Using default setting --logfile=/opt/plex_autoscan/plex_autoscan.log
-    2018-06-24 05:50:14,946 -     INFO -    CONFIG [140446220769088]: Using default setting --config=/opt/plex_autoscan/config/config.json
-    2018-06-24 05:50:15,222 -     INFO -  AUTOSCAN [140446220769088]:
-          _                         _
-    _ __ | | _____  __   __ _ _   _| |_ ___  ___  ___ __ _ _ __
-    | '_ \| |/ _ \ \/ /  / _` | | | | __/ _ \/ __|/ __/ _` | '_ \
-    | |_) | |  __/>  <  | (_| | |_| | || (_) \__ \ (_| (_| | | | |
-    | .__/|_|\___/_/\_\  \__,_|\__,_|\__\___/|___/\___\__,_|_| |_|
-    |_|
-
-    #########################################################################
-    # Author:   l3uddz                                                      #
-    # URL:      https://github.com/l3uddz/plex_autoscan                     #
-    # --                                                                    #
-    # Part of the Cloudbox project: https://cloudbox.rocks                  #
-    #########################################################################
-    # GNU General Public License v3.0                                       #
-    #########################################################################
-
     Visit https://accounts.google.com/o/oauth2/v2/auth?scope=https%3A%2F%2Fwww.googleapis.com%2Fauth%2Fdrive&redirect_uri=urn%3Aietf%3Awg%3Aoauth%3A2.0%3Aoob&response_type=code&client_id=&access_type=offline and authorize against the account you wish to use
     Enter authorization code:
     ```
