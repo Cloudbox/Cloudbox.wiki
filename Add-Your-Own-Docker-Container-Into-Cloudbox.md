@@ -88,9 +88,9 @@ docker run -d \
 
 - All `<container_*>` items are specified by the Docker container.
 
-- Ideally, you want all `<name>` items have the same name.
+- Ideally, you want all `<name>` items to have the same name.
 
-- Pick docker images that allow you to specify PUID/PGID.
+- Pick docker images that allow you to specify the PUID/PGID.
 
 - You can break a command into multiple lines with a backslash (`\`) at the end of all the lines except the last one.
 
