@@ -1,5 +1,21 @@
 # Apps
 
+## Backups
+
+Logs are stored in `~/logs`.
+
+### Previous Backups:
+
+```
+cat ~/logs/cloudbox_backup-2018-05-17_00-00-01.log
+```
+
+### Current Backup:
+
+```
+tail -f ~/logs/cloudbox_backup-2018-05-18_00-00-01.log
+```
+
 
 ## Plex Autoscan
 
@@ -52,21 +68,6 @@ sudo journalctl -fu cloudplow.service
 ```
 
 
-## Backups
-
-Logs are stored in `~/logs`.
-
-### Previous Backups:
-
-```
-cat ~/logs/cloudbox_backup-2018-05-17_00-00-01.log
-```
-
-### Current Backup:
-
-```
-tail -f ~/logs/cloudbox_backup-2018-05-18_00-00-01.log
-```
 
 # Remote Mount
 
