@@ -1,3 +1,5 @@
+# Apps
+
 
 ## Plex Autoscan
 
@@ -49,30 +51,6 @@ or
 sudo journalctl -fu cloudplow.service
 ```
 
-## Plexdrive
-
-### Check Status:
-```
-sudo systemctl status plexdrive.service
-```
-
-
-### See a live log:
-```
-sudo journalctl -fu plexdrive.service
-```
-
-## UnionFS
-
-### Check Status:
-```
-sudo systemctl status unionfs.service
-```
-
-### See a live log:
-```
-sudo journalctl -fu unionfs.service
-```
 
 ## Backups
 
@@ -90,26 +68,108 @@ cat ~/logs/cloudbox_backup-2018-05-17_00-00-01.log
 tail -f ~/logs/cloudbox_backup-2018-05-18_00-00-01.log
 ```
 
+# Remote Mount
+
+Pick one of these.
+
+## Rclone VFS
+
+### Check Status:
+```
+sudo systemctl status rclone_vfs.service
+```
+
+### See a live log:
+```
+sudo journalctl -fu rclone_vfs.service
+```
+
+## Rclone Cache
+
+### Check Status:
+```
+sudo systemctl status rclone_cache.service
+```
+
+### See a live log:
+```
+sudo journalctl -fu rclone_cache.service
+```
+
+## Plexdrive 4
+
+### Check Status:
+```
+sudo systemctl status plexdrive4.service
+```
+
+### See a live log:
+```
+sudo journalctl -fu plexdrive4.service
+```
+
+## Plexdrive 5
+
+### Check Status:
+```
+sudo systemctl status plexdrive5.service
+```
+
+### See a live log:
+```
+sudo journalctl -fu plexdrive5.service
+```
+
+# Union Mount
+
+Pick one of these.
+
+## MergerFS
+
+### Check Status:
+```
+sudo systemctl status mergerfs.service
+```
+
+### See a live log:
+```
+sudo journalctl -fu mergerfs.service
+```
+
+## UnionFS
+
+### Check Status:
+```
+sudo systemctl status unionfs.service
+```
+
+### See a live log:
+```
+sudo journalctl -fu unionfs.service
+```
 
 
-## Docker Logs
+
+
+
+# Docker
 
 Find the container name: `docker ps -a`
 
-### Live logs
+## Live logs
 
-#### Live log (from the beginning of the log):
+### Live log (from the beginning of the log):
 ```
 docker logs -follow <container_name>
 ```
 
-#### Live log (from the last 10 lines of the log):
+### Live log (from the last 10 lines of the log):
 ```
 docker logs --follow --tail 10 <container_name>
 ```
 
 
-#### Examples:
+### Examples:
 
 ```
 docker logs -f letsencrypt
@@ -118,7 +178,7 @@ docker logs -f letsencrypt
 Note: `--follow` = `-f`
 
 
-## Let's Encrypt
+## Let's Encrypt Status
 
 In addition to the above, you may use the following commands to display info about your existing certificates.
 
