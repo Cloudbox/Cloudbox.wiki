@@ -9,7 +9,7 @@
 
 - `passwd`: Password for the user account and for misc apps. 
 
-  - This password will be used to setup NZBGet, ruTorrent, NZBHydra2, and other apps.
+  - This password will be used to setup NZBGet, ruTorrent, NZBHydra2, and potentially other apps.
 
   - This parameter is **required**.
 
