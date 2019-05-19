@@ -54,7 +54,7 @@
 
 ## Install Mediabox / Feederbox ##
 
-<details><summary><strong>Feederbox</strong> (do this first)</summary>
+<details open><summary><strong>Feederbox</strong> (do this first)</summary>
 
 1. [[Overview|Install: Overview]]
 1. [[Dependencies|Install: Dependencies]]
@@ -81,7 +81,7 @@
 
 <br />
 
-<details><summary><strong>Mediabox</strong></summary>
+<details open><summary><strong>Mediabox</strong></summary>
 
 1. [[Overview|Install: Overview]]
 1. [[Dependencies|Install: Dependencies]]
