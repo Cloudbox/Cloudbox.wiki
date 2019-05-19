@@ -1203,9 +1203,12 @@ Cloudbox uses Sonarr's develop branch and Radarr's nightly branch during install
    htpasswd -c .htpasswd USER
    ```
 
-1. Verify that `/opt/rutorrent/nginx/nginx.conf` has `auth_basic "Restricted Content";` and `auth_basic_user_file /config/nginx/.htpasswd;` inside all location references. See image below.
+1. Verify that `/opt/rutorrent/nginx/nginx.conf` has the following lines:
 
-   ![  ](https://i.imgur.com/VyyijSP.png)
+   ```
+   auth_basic "Restricted Content";
+   auth_basic_user_file /config/nginx/.htpasswd;
+   ```
 
 1. Start the container: 
 
