@@ -1191,10 +1191,10 @@ Cloudbox uses Sonarr's develop branch and Radarr's nightly branch during install
    cd /opt/rutorrent/nginx
    ```
 
-1. Rename the old .htpasswd: 
+1. Remove the old .htpasswd: 
    
    ```
-   mv .htpasswd .htpasswd.bak
+   rm .htpasswd
    ```
 
 1. Generate a new .htpasswd (where `USER` is your preferred username): 
