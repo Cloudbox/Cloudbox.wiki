@@ -35,6 +35,7 @@ Some points below:
 
   ![](https://i.imgur.com/DcZAAWM.png)
 
+- Install OpenSSH server if asked. 
 
 ### 18.04
 
