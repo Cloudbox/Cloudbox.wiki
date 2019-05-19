@@ -56,6 +56,7 @@
 
 <details><summary><strong>Feederbox</strong> (do this first)</summary>
 
+1. [[Overview|Install: Overview]]
 1. [[User Account|Install: User Account]]
 1. [[Dependencies|Install: Dependencies]]
 1. [[Ansible Vault|Install: Ansible Vault]]
@@ -82,6 +83,7 @@
 
 <details><summary><strong>Mediabox</strong></summary>
 
+1. [[Overview|Install: Overview]]
 1. [[User Account|Install: User Account]]
 1. [[Dependencies|Install: Dependencies]]
 1. [[Ansible Vault|Install: Ansible Vault]]
