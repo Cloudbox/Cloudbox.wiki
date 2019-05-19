@@ -11,5 +11,5 @@ ssh yourusername@yourserveripaddress
 After Cloudbox setup, you may use the following if you choose:
 
 ```
-ssh yourusername@cloudbox.yourdomain.ltd
+ssh yourusername@<cloudbox/mediabox/feederbox>.yourdomain.ltd
 ```
