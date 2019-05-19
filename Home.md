@@ -53,7 +53,7 @@ _Last updated on May 10, 2019._
 
 ## Install Feederbox / Mediabox  ##
 
-<details><summary><strong>Feederbox</strong> (do this first)</summary>
+<details open><summary><strong>Feederbox</strong> (do this first)</summary>
 
 1. [[Overview|Install: Overview]]
 1. [[Dependencies|Install: Dependencies]]
@@ -80,7 +80,7 @@ _Last updated on May 10, 2019._
 <br />
 
 
-<details><summary><strong>Mediabox</strong></summary>
+<details open><summary><strong>Mediabox</strong></summary>
 
 1. [[Overview|Install: Overview]]
 1. [[Dependencies|Install: Dependencies]]
