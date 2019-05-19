@@ -58,13 +58,12 @@
 <details><summary><strong>Feederbox</strong> (do this first)</summary>
 
 1. [[Overview|Install: Overview]]
-1. [[User Account|Install: User Account]]
 1. [[Dependencies|Install: Dependencies]]
+1. [[Preinstall|Install: Preinstall]]
 1. [[Ansible Vault|Install: Ansible Vault]]
 1. [[Settings|Install: Settings]]
    - [[accounts.yml|Install: accounts.yml]]
    - [[settings.yml|Install: settings.yml]]
-1. [[Preinstall|Install: Preinstall]]
 1. [[Rclone|Install: Rclone|Install: Rclone]]
 1. [[Feederbox|Install: Feederbox]]
 1. Application Setup
