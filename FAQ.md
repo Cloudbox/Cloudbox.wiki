@@ -389,6 +389,9 @@ How does this work?
 
 3. When a user needs to restore their backup on a new box, they can pull their backed up config files from the Restore Service with a single command.
 
+The source code for the Restore Service Scripts are listed below:
+https://github.com/Cloudbox/Cloudbox/blob/master/roles/backup/tasks/restore_service.yml (Backup Script)
+https://github.com/Cloudbox/cloudbox.github.io/blob/master/scripts/restore.sh (Restore Script)
 
 # Cloudbox Install
 
