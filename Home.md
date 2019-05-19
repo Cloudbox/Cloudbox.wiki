@@ -27,13 +27,12 @@ _Last updated on May 10, 2019._
 
 1. [[Overview|Install: Overview]]
 1. [[Dependencies|Install: Dependencies]]
-1. [[Preinstall|Install: Preinstall]]
-1. [[SSH|Install: SSH]]
-1. [[Ansible Vault|Install: Ansible Vault]] (Optional, but recommended)
+1. [[Ansible Vault|Install: Ansible Vault]]
 1. [[Settings|Install: Settings]]
    - [[accounts.yml|Install: accounts.yml]]
    - [[settings.yml|Install: settings.yml]]
 1. [[Preinstall|Install: Preinstall]]
+1. [[SSH|Install: SSH]]
 1. [[Rclone|Install: Rclone|Install: Rclone]]
 1. [[Cloudbox|Install: Cloudbox]]
 1. Application Setup
@@ -58,13 +57,12 @@ _Last updated on May 10, 2019._
 
 1. [[Overview|Install: Overview]]
 1. [[Dependencies|Install: Dependencies]]
-1. [[Preinstall|Install: Preinstall]]
-1. [[SSH|Install: SSH]]
-1. [[Ansible Vault|Install: Ansible Vault]] (Optional, but recommended)
+1. [[Ansible Vault|Install: Ansible Vault]]
 1. [[Settings|Install: Settings]]
    - [[accounts.yml|Install: accounts.yml]]
    - [[settings.yml|Install: settings.yml]]
 1. [[Preinstall|Install: Preinstall]]
+1. [[SSH|Install: SSH]]
 1. [[Rclone|Install: Rclone|Install: Rclone]]
 1. [[Feederbox|Install: Feederbox]]
 1. Application Setup
@@ -86,13 +84,12 @@ _Last updated on May 10, 2019._
 
 1. [[Overview|Install: Overview]]
 1. [[Dependencies|Install: Dependencies]]
-1. [[Preinstall|Install: Preinstall]]
-1. [[SSH|Install: SSH]]
-1. [[Ansible Vault|Install: Ansible Vault]] (Optional, but recommended)
+1. [[Ansible Vault|Install: Ansible Vault]]
 1. [[Settings|Install: Settings]]
    - [[accounts.yml|Install: accounts.yml]]
    - [[settings.yml|Install: settings.yml]]
 1. [[Preinstall|Install: Preinstall]]
+1. [[SSH|Install: SSH]]
 1. [[Rclone|Install: Rclone|Install: Rclone]]
 1. [[Mediabox|Install: Mediabox]]
 1. Application Setup
