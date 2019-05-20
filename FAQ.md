@@ -4,7 +4,6 @@
 	- [Can I install this on an ARM machine?](#can-i-install-this-on-an-arm-machine)
 	- [If you are using a Scaleway server...](#if-you-are-using-a-scaleway-server)
 	- [If you are using an OVH server...](#if-you-are-using-an-ovh-server)
-	- [Server RAM is being maxed out](#server-ram-is-being-maxed-out)
 	- [Find your User ID (UID) and Group ID (GID)](#find-your-user-id-uid-and-group-id-gid)
 	- [How to create a user account](#how-to-create-a-user-account)
 	- [Change shell of user account to bash](#change-shell-of-user-account-to-bash)
@@ -13,9 +12,8 @@
 - [Cloudflare](#cloudflare)
    - [API request not authenticated](#api-request-not-authenticated)
 - [Cloud Storage](#cloud-storage)
-	- [Does Cloudbox support encryption data on Google Drive?](#does-cloudbox-support-encryption-data-on-google-drive)
-	- [Why does Cloudbox not support encryption data on Google Drive?](#why-does-cloudbox-not-support-encryption-data-on-google-drive)
-	- [Does Cloudbox support any other cloud storage provider other than Google Drive?](#does-cloudbox-support-any-other-cloud-storage-provider-other-than-google-drive)
+	- [Does Cloudbox support encryption data on the cloud?](#does-cloudbox-support-encryption-data-on-the-cloud)
+	- [Why does Cloudbox not support encryption data on the cloud?](#why-does-cloudbox-not-support-encryption-data-on-the-cloud)
 - [Cloudbox Backup and Restore](#cloudbox-backup-and-restore)
    - [What is backed up?](#what-is-backed-up)
    - [What is Cloudbox Restore Service?](#what-is-cloudbox-restore-service)
@@ -37,8 +35,8 @@
 	- [Error 503](#error-503)
 - [Rclone](#rclone)
 	- [Rclone error: Failed to save config file: open /home/\<user\>/.config/rclone/rclone.conf: permission denied](#rclone-error-failed-to-save-config-file-open-homeuserconfigrclonercloneconf-permission-denied)
-- [Plexdrive](#plexdrive)
-	- [Don't see your Google Drive files in /mnt/plexdrive?](#dont-see-your-google-drive-files-in-mntplexdrive)
+- [Remote](#remote)
+	- [Don't see your remote files in /mnt/remote?](#dont-see-your-remote-files-in-mntremote)
 - [Plex](#plex)
 	- [If you are unable to find your Plex server](#if-you-are-unable-to-find-your-plex-server)
 	- [If Plex shows you an incorrect title with the filename (eg RARBG releases)](#if-plex-shows-you-an-incorrect-title-with-the-filename-eg-rarbg-releases)
@@ -110,23 +108,6 @@ If you are having issues upgrading the kernel on ovh, where the kernel upgrade i
  `uname -r` to see if you have `grs` in kernel version string...
 
  if so, see https://pterodactyl-daemon.readme.io/v0.4/docs/updating-ovh-kernel on how to update the kernel.
-
-
-
-## Server RAM is being maxed out
-
-If your server has < 16GB RAM, it's possible Plexdrive is maxing it out (you can check this via `htop`). Try lowering the max chunks used by Plexdrive:
-
-  1. `sudo nano /etc/systemd/system/plexdrive.service`
-
-  1. Modify the `--max-chunks=250` to something lower (e.g. `--max-chunks=100`).
-
-  1. <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
-
-  1. `sudo systemctl daemon-reload`
-
-  1. `sudo systemctl restart plexdrive.service`
-
 
 
 
@@ -227,52 +208,12 @@ sudo reboot
 ### /mnt folder
 
 
-1. Stop all docker containers
+1. Run the `mounts` tag
 
    ```
-   docker stop $(docker ps -a -q)
+   cd ~/cloudbox
+   sudo ansible-playbook cloudbox.yml --tags mounts
    ```
-
-1. Stop Unionfs and Plexdrive
-
-   ```
-   sudo systemctl stop unionfs.service
-   sudo systemctl stop plexdrive.service
-   ```
-
-
-1. Change ownership of /mnt. Replace `user` and `group` to match yours' (see [here](FAQ#find-your-user-id-uid-and-group-id-gid)).
-
-   ```
-   sudo chown -R user:group /mnt
-   ```
-
-
-1. Change permission inheritance of /mnt.
-
-   ```
-   sudo chmod -R ugo+X /mnt
-   ```
-
-
-
-1. Start Unionfs and Plexdrive
-
-   ```
-   sudo systemctl start plexdrive.service
-   sudo systemctl start unionfs.service
-   ```
-
-
-1. Start all docker containers
-
-   ```
-   docker start $(docker ps -a -q)
-   ```
-
-
-
-
 
 # Domain Name
 
@@ -303,19 +244,14 @@ Make sure:
 # Cloud Storage
 
 
-## Does Cloudbox support encryption data on Google Drive?
+## Does Cloudbox support encryption data on the cloud?
 
 In short, no.
 
-## Why does Cloudbox not support encryption data on Google Drive?
+## Why does Cloudbox not support encryption data on the cloud?
 
-While there are pro's and cons for using either encrypted or unencrypted data on cloud services, Cloudbox Team have decided to not support encrypted cloud data.
+While there are pro's and cons for using either encrypted or unencrypted data on cloud services, Cloudbox devs have decided to not support encrypted cloud data.
 
-Note: You may be able to modify Cloudbox to use encrypted data stored on the cloud (see [here](https://github.com/dweidenfeld/plexdrive/blob/master/TUTORIAL.md)), but that will be on you to setup, yourself.
-
-## Does Cloudbox support any other cloud storage provider other than Google Drive?
-
-Not OOB. But you can use Rclone mount instead of Plexdrive, which is Google Drive only, for your cloud storage provider.
 
 # Cloudbox Backup and Restore
 
@@ -724,58 +660,45 @@ sudo chmod -R 0755 ~/.config/rclone/
 
 
 
-# Plexdrive
+# Remote
 
 
 
-## Don't see your Google Drive files in /mnt/plexdrive?
+## Don't see your remote files in /mnt/remote?
 
 
-### Make sure your files are in the correct Google Drive paths.
-
+### Make sure your files are in the correct paths on the remote.
 
 See [[Basics: Cloudbox Paths]] and [[Prerequisites: Cloud Storage]]. Remember folder names mentioned throughout the site are **CASE SENSITIVE**.
 
 
-### Check on status
+### Check on status of the remote
+
+
+Rclone VFS
 
 ```
-sudo systemctl status plexdrive
+sudo systemctl status rclone_vfs
 ```
 
-### Error: `Process: XXXXX ExecStop=/bin/fusermount -uz /mnt/plexdrive (code=exited, status=217/USER)`
-
-This could happen if you already had a user account on the server before adding it to settings.yml.
-
-You simply need to edit 3 files located in `/etc/systemd/system/` (`plex_autoscan.service`, `plexdrive.service`, and `unionfs.service`) like this...
-```
-sudo nano /etc/systemd/system/plexdrive.service
-```
-
-Replace `User` and `Group` under  `[Service]` to match yours' (see [here](FAQ#find-your-user-id-uid-and-group-id-gid)).
+Rclone Cache
 
 ```
-[Service]
-User=yourusername
-Group=yourgroupname
-```
-
-After editing all three files, reload systemctl:
-
-```
-sudo systemctl daemon-reload
-```
-
-And restart the services:
-
-```
-sudo systemctl restart plexdrive.service
-sudo systemctl restart unionfs.service
-sudo systemctl restart plex_autoscan.service
+sudo systemctl status rclone_cache
 ```
 
 
+Plexdrive 4
 
+```
+sudo systemctl status plexdrive4
+```
+
+Plexdrive 5
+
+```
+sudo systemctl status plexdrive5
+```
 
 
 # Plex
@@ -945,16 +868,47 @@ Example Log:
 
 Possible Issues:
 
-- One of the mounts has changed (e.g. Plexdrive or UnionFS was restarted).
+- One of the mounts has changed (e.g. Rclone_VFS/Plexdrive or MergerFS/UnionFS was restarted).
 
 - Permission issues (see [[here|FAQ#how-to-fix-permission-issues]]).
 
 Solution 1:
 
-1. Make sure Plexdrive and Unionfs are working ok
+1. Make sure the remote mount is working OK (pick the relevant one below).
+
+   Rclone VFS
+
    ```
-   sudo systemctl status plexdrive
+   sudo systemctl status rclone_vfs
    ```
+   
+   Rclone Cache
+   
+   ```
+   sudo systemctl status rclone_cache
+   ```
+
+   Plexdrive 4
+
+   ```
+   sudo systemctl status plexdrive4
+   ```
+
+   Plexdrive 5
+
+   ```
+   sudo systemctl status plexdrive5
+   ```
+
+1. Make sure the union mount is working OK. 
+
+   MergerFS
+
+   ```
+   sudo systemctl status mergerfs
+   ```
+
+   UnionFS
    ```
    sudo systemctl status unionfs
    ```
@@ -991,9 +945,9 @@ If all else fails, disable analyze in config.
 
 Every time Sonarr or Radarr downloads a new file, or upgrades a previous one, a request is sent to Plex via Plex Autoscan to scan the movie folder or TV season path and look for changes. Since Sonarr and Radarr delete previous files on upgrades, the scan will cause the new media to show up in your Plex Library, however, the deleted files would be missing, and instead, marked as "unavailable" (i.e. trash icon). When the control file is present and the option in the Plex Autoscan config is enabled (default), Plex Autoscan will empty the trash for you, thereby, removing the deleted media from the library.
 
-If your Google Drive ever disconnected during a Plex scan of your media, Plex would mark the missing files as unavailable and emptying the trash would cause them to be removed out of the library. To avoid this from happening, Plex Autoscan checks for a control file in the unionfs path (i.e. `/mnt/unionfs/mounted.bin)` before running any empty trash commands. The control file is just a blank file that resides on the root folder of Google Drive and let's Plex Autoscan know that your Google Drive is mounted.
+If the remote mount for you cloud storage provider (e.g. Google Drive) ever disconnected during a Plex scan of your media, Plex would mark the missing files as unavailable and emptying the trash would cause them to be removed out of the library. To avoid this from happening, Plex Autoscan checks for a control file in the unionfs path (i.e. `/mnt/unionfs/mounted.bin)` before running any empty trash commands. The control file is just a blank file that resides on the root folder of your Rclone remote (i.e. cloud storage provider) and let's Plex Autoscan know that it is still mounted.
 
-Once Google Drive is remounted, all the files marked unavailable in Plex will be playable again and Plex Autoscan will resume its emptying trash duties post-scan.
+Once the remote is remounted, all the files marked unavailable in Plex will be playable again and Plex Autoscan will resume its emptying trash duties post-scan.
 
 To learn more about Plex Autoscan, visit https://github.com/l3uddz/plex_autoscan.
 
