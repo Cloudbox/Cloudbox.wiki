@@ -90,11 +90,20 @@ To have Pushover send you alerts every time a Cloudbox backup task starts and fi
    _Tip: If you have a Mediabox/Feederbox setup, you can create 2 different applications within Pushover specify "Mediabox Backup" and "Feederbox Backup" as their names._
  
 
-1. Edit the settings.yml file.
+1. Open the `accounts.yml` file.
 
-   ```bash
-   nano ~/cloudbox/accounts.yml
-   ```
+   - For encrypted `accounts.yml`:
+
+     ```bash
+     ansible-vault edit accounts.yml
+     ```
+
+   - For plain text `accounts.yml`:
+
+     ```bash
+     nano accounts.yml
+     ```
+
 
 1. Type in your Pushover User Key and the Application Token (from Step #1) under "pushover" (without quotes).
 
