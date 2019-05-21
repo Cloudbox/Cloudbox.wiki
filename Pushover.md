@@ -93,16 +93,16 @@ To have Pushover send you alerts every time a Cloudbox backup task starts and fi
 1. Edit the settings.yml file.
 
    ```bash
-     nano ~/cloudbox/accounts.yml
+   nano ~/cloudbox/accounts.yml
    ```
 
 1. Type in your Pushover User Key and the Application Token (from Step #1) under "pushover" (without quotes).
 
    ```yaml
-     pushover:
-       app_token:
-       user_key:
-       priority
+   pushover:
+     app_token:
+     user_key:
+     priority
    ```
 
 1. <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
@@ -135,12 +135,12 @@ To setup notifications, follow the steps below:
 1. Add the following notification section and type in your Pushover User Key and the Application Token (from Step #1) within the quotes (""). Take a look at an example of this [[here|Config: Cloudplow with Notifications Enabled]].
 
    ```json
-    "notifications": {
-        "Pushover": {
-            "app_token": "XXXXXXXXXXX",
-            "service": "pushover",
-            "user_token": "XXXXXXXXXXXX",
-            "priority": 0
+   "notifications": {
+       "Pushover": {
+           "app_token": "XXXXXXXXXXX",
+           "service": "pushover",
+           "user_token": "XXXXXXXXXXXX",
+           "priority": 0
         }
     },
    ```
