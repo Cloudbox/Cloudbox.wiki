@@ -93,16 +93,16 @@ To have Pushover send you alerts every time a Cloudbox backup task starts and fi
 1. Edit the settings.yml file.
 
    ```bash
-     nano ~/cloudbox/settings.yml
+     nano ~/cloudbox/accounts.yml
    ```
 
-1. Type in your Pushover User Key and the Application Token (from Step #1) under "backup" (without quotes).
+1. Type in your Pushover User Key and the Application Token (from Step #1) under "pushover" (without quotes).
 
    ```yaml
-     backup:
-
-       pushover_app_token:
-       pushover_user_key:
+     pushover:
+       app_token:
+       user_key:
+       priority
    ```
 
 1. <kbd class="platform-all">Ctrl+X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
