@@ -43,3 +43,23 @@ To enable AutoUnpack:
    ![](https://i.imgur.com/LqE16E1.png)
 
 1. Click "OK". 
+
+
+## 3. Custom Plugins and Themes
+
+You can have custom plugins and themes imported during Docker container rebuild. Just place them in the following paths:
+
+```
+/opt/rutorrent/plugins/
+```
+
+```
+/opt/rutorrent/themes/
+```
+
+And then rebuild the Docker container:
+
+```
+cd ~/cloudbox
+sudo ansible-playbook cloudbox.yml --tags rutorrent
+```
