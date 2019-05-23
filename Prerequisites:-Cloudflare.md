@@ -86,7 +86,9 @@ _Note: Cloudbox does not enable CDN / Proxy by default, but you may do so yourse
 
 After Cloudbox has added in the subdomains, you may go back in and turn on CDN for for them if you like.
 
-But do this AFTER all your certs have been assigned and you have confirmed that all the Cloudbox app sites are loading OK.
+But do this AFTER all your certs have been assigned and you have confirmed that all the Cloudbox app sites are loading OK. 
+
+This also applies to any app/subdomains you add in the future - wait till after you get certs before enabling CDN.
 
 _Note 1: Performance of your server may vary when CDN is enabled._
 
