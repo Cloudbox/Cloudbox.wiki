@@ -134,7 +134,7 @@
 
    ![](https://i.imgur.com/FM7kODJ.png)
 
-1. Under **Transcoding temporary path**, type in or choose `/transcode/`.
+1. Under **Transcoding temporary path**, type in or choose `/transcode`.
 
    ![](https://i.imgur.com/b9jRVSm.png)
 
