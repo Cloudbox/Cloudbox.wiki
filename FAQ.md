@@ -556,6 +556,20 @@ docker logs -f letsencrypt
 
 And see if the issues below apply to you..
 
+## Lets Encrypt is not able to access the server to issue a certificate
+
+```
+/etc/nginx/certs/portainer.domain.ltd
+/etc/nginx/certs/lidarr.domain.ltd /etc/nginx/certs/portainer.domain.ltd
+Creating/renewal lidarr.domain.ltd certificates... (lidarr.domain.ltd)
+2019-05-22 01:30:57,130:INFO:simp_le:1479: Generating new certificate private key
+2019-05-22 01:30:59,101:ERROR:simp_le:1446: CA marked some of the authorizations as invalid, which likely means it could not access http://example.com/.well-known/acme-challenge/X. Did you set correct path in -d example.com:path or --default_root? Are all your domains accessible from the internet? Please check your domains' DNS entries, your host's network/firewall setup and your webserver config. If a domain's DNS entry has both A and AAAA fields set up, some CAs such as Let's Encrypt will perform the challenge validation over IPv6. If your DNS provider does not answer correctly to CAA records request, Let's Encrypt won't issue a certificate for your domain (see https://letsencrypt.org/docs/caa/). Failing authorizations: https://acme-v01.api.letsencrypt.org/acme/authz/xxxxxxxxxxx
+Challenge validation has failed, see error log.
+```
+
+Your server is blocking access to Lets Encrypt so that it is unable to verify your subdomain and issue you a certificate. 
+
+Unblock access to 443/80 to the outside world.
 
 ## Cloudbox app subdomains redirect elsewhere (eg. sonarr.domain.com goes to NZBGet)
 
