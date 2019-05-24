@@ -69,7 +69,7 @@
 
    - Database user: `root`
 
-   - Database password: `password321`
+   - Database password: `password321` (The password is hard-coded in, so it cant be changed. But since the MariaDB container is closed to the outside, it's not an issue).
 
    - Database name: `nextcloud`
 
