@@ -33,6 +33,12 @@ curl -s https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/clou
 wget -qO- https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
 
+Note: If the above command fails, run the following:
+
+```
+git clone --recursive https://github.com/cloudbox/cloudbox ~/cloudbox; cd ~/cloudbox && cp -n ansible.cfg.default ansible.cfg; cp -n accounts.yml.default accounts.yml; cp -n settings.yml.default settings.yml; cp -n adv_settings.yml.default adv_settings.yml
+```
+
 ---
 
 
