@@ -65,7 +65,7 @@
 
    ![](https://i.imgur.com/Ck012rr.png)
 
-4. Fill in the following:
+4. Fill in the following **exactly** as you see below:
 
    - Database user: `root`
 
