@@ -569,7 +569,13 @@ Challenge validation has failed, see error log.
 
 Your server is blocking access to Lets Encrypt so that it is unable to verify your subdomain and issue you a certificate. 
 
-Unblock access to 443/80 to the outside world.
+This can happen when hosting from home and/or it is behind a firewall/router.
+
+Unblock access to 443/80 to the outside world and run the following command:
+
+```
+docker exec letsencrypt /app/force_renew
+```
 
 ## Cloudbox app subdomains redirect elsewhere (eg. sonarr.domain.com goes to NZBGet)
 
