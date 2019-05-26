@@ -60,7 +60,7 @@
 
    - **Your first name:** _your name_ 
 
-   - **Emby connect username or email address**: _your [Emby Connect username](https://emby.media/connect)_
+   - **Emby connect username or email address**: _your [Emby Connect username](https://emby.media/connect)_ (important)
 
    ![](https://i.imgur.com/IdAHjqP.png)
 
