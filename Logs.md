@@ -13,7 +13,7 @@ cat ~/logs/cloudbox_backup-2018-05-17_00-00-01.log
 ### Current Backup:
 
 ```
-tail -f ~/logs/cloudbox_backup-2018-05-18_00-00-01.log
+tail -F ~/logs/cloudbox_backup-2018-05-18_00-00-01.log
 ```
 
 
@@ -35,7 +35,7 @@ Older logs are named as plex_autoscan.log.1, plex_autoscan.log.2, etc.
 
 ### Live Log:
 ```
-tail -f /opt/plex_autoscan/plex_autoscan.log
+tail -F /opt/plex_autoscan/plex_autoscan.log
 ```
 or
 ```
@@ -60,7 +60,7 @@ Older logs are named as cloudplow.log.1, cloudplow.log.2, etc.
 
 ### Live Log:
 ```
-tail -f /opt/cloudplow/cloudplow.log
+tail -F /opt/cloudplow/cloudplow.log
 ```
 or
 ```
