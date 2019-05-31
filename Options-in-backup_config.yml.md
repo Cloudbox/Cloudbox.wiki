@@ -68,9 +68,14 @@
 
     - Options are `absent` or `present`. Default is `absent`.
 
-- **vault service** 
+- **restore service** 
 
-  - Uploads config files to [[Cloudbox Restore Service|FAQ#what-is-cloudbox-restore-service]]. If any of the fields below are blank, the Restore Service will be disabled. For more details, see [[here|FAQ#what-is-cloudbox-restore-service]].
+
+  - Uploads config files to [[Cloudbox Restore Service|FAQ#what-is-cloudbox-restore-service]]. 
+
+  - To enable, simply fill the login credentials you want to use.
+
+  - For more details, see [[here|FAQ#what-is-cloudbox-restore-service]].
 
   - `user`
 
