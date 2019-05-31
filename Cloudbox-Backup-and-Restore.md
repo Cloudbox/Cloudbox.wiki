@@ -58,8 +58,6 @@ Backup can be restored on the same server or brand new one, with everything exac
 
 Steps below assume you are restoring to a new / wiped server.
 
-1. [[Create a user account|Install: User Account]] and login as that user.
-
 1. [[Install dependencies and download the Cloudbox project folder|Install: Dependencies]].
 
 1. If the Restore Service was enabled in [[settings|Cloudbox-Backup-and-Restore-Settings]] (i.e.  <code>restore_service</code> credentials were supplied in [[backup_config.yml|Cloudbox-Backup-and-Restore-Settings]]), you will be able automatically restore the config files into the `~/cloudbox` folder. 
@@ -87,13 +85,22 @@ Steps below assume you are restoring to a new / wiped server.
    </details>
 
 1. If you had Ansible Vault set up before, you'll need to create a [[Ansible Vault password file|Install: Ansible-Vault#password-file]] using the same vault password as last time. 
- 
-1. Run the restore command (in `~/cloudbox`).
+
+1. Run [[preinstall|Install: Preinstall]] command to create a user account and login as that user:
 
    ```bash
-   sudo ansible-playbook cloudbox.yml --tags restore
+   cd ~/cloudbox
+   sudo ansible-playbook cloudbox.yml --tags preinstall
    ```
 
+  _Note: It's ok to do this in root as it will create a new user account and move the cloudbox folder and config files to that new user's home folder._
+
+1. Run the restore command:
+
+   ```bash
+   cd ~/cloudbox
+   sudo ansible-playbook cloudbox.yml --tags restore
+   ```
 
 1. Install the relevant Cloudbox type: [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]].
 
