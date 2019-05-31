@@ -13,7 +13,7 @@ plex:
 rclone:
   version: latest
   remote: google
-shell: zsh
+shell: bash
 ```
 ## Editing settings.yml ##
 
