@@ -81,10 +81,15 @@ Steps below assume you are restoring to a new / wiped server.
    <li><i>Note 1: These files were backed up separately from the backup tarball files so they can easily be copied here.</i></li> <br/>
    <li><i>Note 2: During the restore process, the <code>rclone.conf</code> file will be moved to <code>~/.config/rclone/rclone.conf</code>.</i></li> <br/>
    <li><i>Note 3: The <code>/opt</code> folder gets downloaded/restored automatically in the next step, and doesn’t require manual downloading or unpacking.</i></li> <br/>
+   <li>If you had Ansible Vault set up before, you'll need to create a [[Ansible Vault password file|Install: Ansible-Vault#password-file]] using the same vault password as last time. </li> <br/>
    </ul>
    </details>
 
-1. If you had Ansible Vault set up before, you'll need to create a [[Ansible Vault password file|Install: Ansible-Vault#password-file]] using the same vault password as last time. 
+1. <details><summary>If the Cloudbox Restore Service was not enabled (i.e. <code>restore_service</code> credentials were NOT supplied in [[backup_config.yml|Cloudbox-Backup-and-Restore-Settings]])... (CLICK TO EXPAND)</summary> <br/>
+   <ul>
+     <li>If you had Ansible Vault set up before, you'll need to create a [[Ansible Vault password file|Install: Ansible-Vault#password-file]] using the same vault password as last time.</li> <br/>
+   </ul>
+   </details>
 
 1. Run [[preinstall|Install: Preinstall]] command to create a user account and login as that user:
 
