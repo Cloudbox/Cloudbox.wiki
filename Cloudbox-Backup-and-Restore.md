@@ -58,7 +58,7 @@ Backup can be restored on the same server or brand new one, with everything exac
 
 Steps below assume you are restoring to a new / wiped server.
 
-1. [[Install dependencies and download the Cloudbox project folder|Install: Dependencies]].
+1. Install [[dependencies|Install: Dependencies]] and download the Cloudbox project repository.
 
 1. If the Restore Service was enabled in [[settings|Cloudbox-Backup-and-Restore-Settings]] (i.e.  <code>restore_service</code> credentials were supplied in [[backup_config.yml|Cloudbox-Backup-and-Restore-Settings]]), you will be able automatically restore the config files into the `~/cloudbox` folder. 
 
