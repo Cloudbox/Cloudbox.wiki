@@ -111,7 +111,6 @@ Steps below assume you are restoring to a new / wiped server.
 
    Example:
    ```bash
-   cd ~/cloudbox
    sudo ansible-playbook cloudbox.yml --tags cloudbox
    ```
 
