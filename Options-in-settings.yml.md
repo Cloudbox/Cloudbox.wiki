@@ -54,6 +54,6 @@
 
 - `shell`: Type of shell to use. 
 
-   - Choices are `zsh` or, `bash`. 
+   - Choices are `bash` or `zsh`. 
 
-   - Default is `zsh`.
+   - Default is `bash`.
