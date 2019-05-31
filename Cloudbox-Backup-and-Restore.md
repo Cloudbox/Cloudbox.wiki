@@ -93,7 +93,7 @@ Steps below assume you are restoring to a new / wiped server.
    sudo ansible-playbook cloudbox.yml --tags preinstall
    ```
 
-  _Note: It's ok to do this in root as it will create a new user account and move the cloudbox folder and config files to that new user's home folder._
+   _Note: It's ok to do this in root as it will create a new user account and move the cloudbox folder and config files to that new user's home folder._
 
 1. Run the restore command:
 
