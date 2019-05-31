@@ -107,7 +107,13 @@ Steps below assume you are restoring to a new / wiped server.
    sudo ansible-playbook cloudbox.yml --tags restore
    ```
 
-1. Install the relevant Cloudbox type: [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]].
+1. Install the relevant Cloudbox type: [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]]. Example below.
+
+   Example:
+   ```bash
+   cd ~/cloudbox
+   sudo ansible-playbook cloudbox.yml --tags cloudbox
+   ```
 
 1. Reboot.
 
