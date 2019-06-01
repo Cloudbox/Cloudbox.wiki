@@ -29,9 +29,9 @@
 
 - `cloudflare`: Cloudflare Account
 
-   - `email`: E-mail address used for the Cloudflare Account. 
+   - `email`: E-mail address used for the Cloudflare account. 
 
-   - `api`: [[Cloudflare API Token|Prerequisites: Cloudflare]]. 
+   - `api`: [[API Token|Prerequisites: Cloudflare]]. 
 
    - Fill this in to have Cloudbox add subdomains on Cloudflare, automatically; leave it blank, to have all Cloudflare related functions disabled. 
 
