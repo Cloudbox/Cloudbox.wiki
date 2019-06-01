@@ -23,6 +23,8 @@
 
       - If you don't have one, see [[here|Prerequisites: Domain Name]].
 
+      - This parameter is **required**.
+
    - `email`: E-mail address. 
 
       - This is used for the Let's Encrypt SSL certificates.
