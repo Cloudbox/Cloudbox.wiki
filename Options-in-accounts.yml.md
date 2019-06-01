@@ -1,31 +1,37 @@
 
-- `user`: User account for the server. 
+- `user`: User information
 
-   - If user account with this name does not already exist, it will be created during install. 
+   - `name`: User name for the server. 
 
-   - Default is `seed`. 
+      - If user account with this name does not already exist, it will be created during install. 
 
-   - This parameter is **required**.
+      - Also used to create user accounts for NZBGet, ruTorrent, NZBHydra2, and potentially other apps.
 
-- `passwd`: Password for the user account and for misc apps. 
+      - Default is `seed`. 
 
-  - This password will be used to setup NZBGet, ruTorrent, NZBHydra2, and potentially other apps.
+      - This parameter is **required**.
 
-  - This parameter is **required**.
+   - `passwd`: Password for the user account and for misc apps. 
 
-- `domain`: Domain name for the Cloudbox server. 
+      - This password will be used to setup NZBGet, ruTorrent, NZBHydra2, and potentially other apps.
 
-   - If you don't have one, see [[here|Prerequisites: Domain Name]].
+      - This parameter is **required**.
 
-- `email`: E-mail address. 
+   - `domain`: Domain name for the Cloudbox server. 
 
-  - This will be used to 1) Register the Let's Encrypt SSL certificates, and 2) Receive certificate expiration notices.
+      - If you don't have one, see [[here|Prerequisites: Domain Name]].
 
-  - This will also be used for [[Cloudflare authentication|Prerequisites: Cloudflare]] (i.e. this must match the e-mail address used in the Cloudflare account profile).
+   - `email`: E-mail address. 
 
-  - This parameter is **required**.
+      - This is used for the Let's Encrypt SSL certificates.
 
-- `cloudflare_api_token`: [[Cloudflare API Token|Prerequisites: Cloudflare]]. 
+      - This parameter is **required**.
+
+- `cloudflare`: Cloudflare Account
+
+   - `email`: E-mail address used for the Cloudflare Account. 
+
+   - `api`: [[Cloudflare API Token|Prerequisites: Cloudflare]]. 
 
    - Fill this in to have Cloudbox add subdomains on Cloudflare, automatically; leave it blank, to have all Cloudflare related functions disabled. 
 
