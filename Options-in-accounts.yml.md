@@ -31,13 +31,13 @@
 
 - `cloudflare`: Cloudflare Account
 
-   - `email`: E-mail address used for the Cloudflare account. 
-
-   - `api`: [[API Token|Prerequisites: Cloudflare]]. 
-
    - Fill this in to have Cloudbox add subdomains on Cloudflare, automatically; leave it blank, to have all Cloudflare related functions disabled. 
 
    - Note: CDN (i.e. proxy) will not be turned on, by default, but you may turn them on later (see [[here|Prerequisites: Cloudflare#post-setup]]).
+
+   - `email`: E-mail address used for the Cloudflare account. 
+
+   - `api`: [[API Token|Prerequisites: Cloudflare]]. 
 
    - This parameter is optional. 
 
