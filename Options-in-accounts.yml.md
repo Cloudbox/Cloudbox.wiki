@@ -5,15 +5,17 @@
 
       - If user account with this name does not already exist, it will be created during install. 
 
-      - Also used to create user accounts for NZBGet, ruTorrent, NZBHydra2, and potentially other apps.
+      - Also used to create first-time logins in NZBGet, ruTorrent, NZBHydra2, and potentially other apps.
 
       - Default is `seed`. 
 
       - This parameter is **required**.
 
-   - `passwd`: Password for the user account and for misc apps. 
+   - `passwd`: Password for the user account and for misc apps.
 
-      - This password will be used to setup NZBGet, ruTorrent, NZBHydra2, and potentially other apps.
+       - Sets password for the server's user account when creating a new account. This will not change the password of an existing one. 
+
+      - Also used to create first-time logins in NZBGet, ruTorrent, NZBHydra2, and potentially other apps.
 
       - This parameter is **required**.
 
