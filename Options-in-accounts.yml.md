@@ -11,7 +11,7 @@
 
       - This parameter is **required**.
 
-   - `passwd`: Password for the user account and for misc apps.
+   - `pass`: Password for the user account and for misc apps.
 
        - Sets password for the server's user account when creating a new account. This will not change the password of an existing one. 
 
