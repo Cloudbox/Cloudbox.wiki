@@ -1,5 +1,5 @@
 
-- `user`: User information
+- `user`: User information.
 
    - `name`: User name for the server. 
 
