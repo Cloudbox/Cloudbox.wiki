@@ -81,11 +81,26 @@ Via Portainer:
 
 ## Let's Encrypt
 
-Force renew all certificates that are currently in use: 
+To display information on existing certificates:
+
+```
+docker exec letsencrypt /app/cert_status
+```
+
+To force renew certificates that need to be renewed:
+
+```
+docker exec letsencrypt /app/signal_le_service
+```
+
+To force renew all certifications:
 
 ```
 docker exec letsencrypt /app/force_renew
 ```
+
+
+
 
 
 
