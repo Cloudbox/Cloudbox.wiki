@@ -103,4 +103,4 @@ When in doubt, you can always rerun the relevant Ansible tag to update the app.
 ---
 
 
-<sup><b name="f1">[1](#a1)</b></sup> You can also go into the /opt/appname folder and `git pull` the latest updates. Be sure to restart the service as well.
+<sup><b name="f1">[1](#a1)</b></sup> You can also go into the /opt/appname folder and `git pull` the latest updates. Be sure to install the requirements.txt modules and then restart the service after.
