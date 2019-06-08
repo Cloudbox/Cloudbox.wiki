@@ -44,7 +44,7 @@ sudo ansible-playbook cloudbox.yml --tags <TAG>
 | `settings`      | Update settings.yml with new additions. |
 | `sonarr`        | Reinstall/Update Sonarr                 |
 | `cloudplow`     | Reinstall/Update Cloudplow              |
-| `zsh`           | Install/Update ZSH & Oh-My-ZSH          |
+| `shell`         | Swap Shells: bash <--> zsh              |
 
 
 # Addon Apps
@@ -67,4 +67,4 @@ sudo ansible-playbook cloudbox.yml --tags <TAG>
 | `traktarr`        | Install/Update Traktarr        |
 | `watchtower`      | Install/Update Watchtower      |
 | `znc`             | Install/Update ZNC             |
-| `zsh`             | Install/Update ZSH & Oh-My-ZSH |
+| `shell`           | Swap Shells: bash <--> zsh     |
