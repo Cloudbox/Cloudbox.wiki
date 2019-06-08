@@ -24,27 +24,26 @@ sudo ansible-playbook cloudbox.yml --tags <TAG>
 | `ctop`          | Reinstall/Update Ctop                   |
 | `hostess`       | Reinstall/Update Hostess                |
 | `jackett`       | Reinstall/Update Jackett                |
-| `motd`          | Reinstall/Update Motd                   |
+| `motd`          | Reinstall/Update Cloudbox Motd          |
 | `nginx-proxy`   | Reinstall/Update Nginx-Proxy            |
 | `ngrok`         | Reinstall/Update Ngrok                  |
 | `nzbget`        | Reinstall/Update NZBGet                 |
 | `nzbhydra`      | Reinstall/Update NZBHydra               |
 | `nzbhydra2`     | Reinstall/Update NZBHydra2              |
-| `ombi`          | Install/Update Ombi                     |
+| `ombi`          | Renstall/Update Ombi                     |
 | `organizr`      | Reinstall/Update Organizr               |
 | `plex`          | Reinstall/Update Plex                   |
 | `plex_autoscan` | Reinstall/Update Plex Autoscan          |
 | `plexpy`        | Reinstall/Update PlexPy (Tautulli)      |
-| `plexrequests`  | Reinstall/Update Plex Requests - Meteor |
 | `portainer`     | Reinstall/Update Portainer              |
 | `radarr`        | Reinstall/Update Radarr                 |
 | `rclone`        | Reinstall/Update Rclone                 |
 | `rutorrent`     | Reinstall/Update ruTorrent              |
 | `scripts`       | Reinstall/Update Scripts folder         |
-| `settings`      | Update settings.yml with new additions. |
+| `settings`      | Update config files (*.yml) with new/updated variables. |
 | `sonarr`        | Reinstall/Update Sonarr                 |
 | `cloudplow`     | Reinstall/Update Cloudplow              |
-| `shell`         | Swap Shells: bash <--> zsh              |
+
 
 
 # Addon Apps
@@ -60,6 +59,7 @@ sudo ansible-playbook cloudbox.yml --tags <TAG>
 | `ombi`            | Install/Update Ombi            |
 | `plex_dupefinder` | Install/Update Plex Dupefinder |
 | `plex_patrol`     | Install/Update Plex Patrol     |
+| `plexrequests`  | Reinstall/Update Plex Requests - Meteor |
 | `quassel`         | Install/Update Quassel         |
 | `radarr4k`        | Install/Update Radarr4K        |
 | `resilio`         | Install/Update Resilio Sync    |
