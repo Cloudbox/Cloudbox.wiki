@@ -647,7 +647,7 @@ Challenge validation has failed, see error log.
 - If nothing pops out, check the logs for the docker container:
 
   ```
-  docker logs -f nzbget
+  docker logs -f --tail 100 containername
   ```
 
   See if it failed to start, terminated with a kill command, or misc errors.
