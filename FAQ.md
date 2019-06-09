@@ -625,7 +625,7 @@ Challenge validation has failed, see error log.
 
 
 
-## Error 503
+## Error 502/503
 
 - Check letsencrypt logs:
 
