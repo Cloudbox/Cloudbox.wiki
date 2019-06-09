@@ -32,7 +32,7 @@
 	- [Cloudbox app subdomains redirect elsewhere (eg. sonarr.domain.com goes to NZBGet)](#cloudbox-app-subdomains-redirect-elsewhere-eg-sonarrdomaincom-goes-to-nzbget)
 	- [Too many certificates already issued for domain.com](#too-many-certificates-already-issued-for-domaincom)
 	- [CA marked some of the authorizations as invalid](#ca-marked-some-of-the-authorizations-as-invalid)
-	- [Error 503](#error-503)
+	- [Error 502/503](#error-502503)
 - [Rclone](#rclone)
 	- [Rclone error: Failed to save config file: open /home/\<user\>/.config/rclone/rclone.conf: permission denied](#rclone-error-failed-to-save-config-file-open-homeuserconfigrclonercloneconf-permission-denied)
 - [Remote](#remote)
