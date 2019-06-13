@@ -45,6 +45,13 @@ Steps to run a manual backup:
    sudo ansible-playbook backup.yml --tags backup
    ```
 
+   via screen:
+
+
+   ```shell
+   screen -dmS backup sudo ansible-playbook cloudbox.yml --tags backup
+   ```
+
 For scheduled backups, see [[here|Cloudbox Backup and Restore Scheduling]].
 
 
