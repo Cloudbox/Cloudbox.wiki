@@ -21,7 +21,7 @@ There are 2 ways to set this up:
    2. Run the backup command.
 
       ```shell
-      sudo ansible-playbook backup.yml --tags set-backup
+      sudo ansible-playbook cloudbox.yml --tags set-backup
       ```
 
 
