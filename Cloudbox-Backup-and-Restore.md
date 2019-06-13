@@ -42,7 +42,7 @@ Steps to run a manual backup:
 3. Run the backup command
 
    ```shell
-   sudo ansible-playbook backup.yml --tags backup
+   sudo ansible-playbook cloudbox.yml --tags backup
    ```
 
    via screen:
