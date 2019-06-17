@@ -1,7 +1,13 @@
 The info below will show you how to update your Cloudbox apps, individually.
 
-To update Cloudbox as a whole (i.e. the core part and all the default roles), see [[Updating Cloudbox]].
 
+
+
+## Notes
+
+- To update Cloudbox as a whole (i.e. the core part and all the default roles), see [[Updating Cloudbox]].
+
+- Do not update the following apps withing the app itself: Sonarr, Radarr, NZBGet, Ombi, Jackett, NZBHydra2, Bazaar.
 
 ## Update to a newer version
 
