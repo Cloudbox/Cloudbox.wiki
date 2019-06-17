@@ -1,1 +1,1 @@
-- The Install process can be done on root as [[Preinstall|Install: Preinstall]] step will create a user account and setup the rest of Cloudbox with that user account. 
+- Installation does not require a previous account to be setup as **Step 4** (i.e [[Preinstall|Install: Preinstall]]), will create a user account for you. 
