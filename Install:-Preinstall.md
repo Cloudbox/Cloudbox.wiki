@@ -1,4 +1,4 @@
-Preinstall will do the following:
+**Preinstall** will do the following:
 
 - create a user account (if one does not exist) and add that to to the `sudo` group so that it can run privileged commands.
 
@@ -9,7 +9,7 @@ Preinstall will do the following:
 - install [[Rclone|Install: Rclone]] (as it should be configured before the rest of Cloudbox is installed). 
 
 
-To run preinstall: 
+To run **Preinstall**: 
 
 1. Go into the Cloudbox folder:
 
