@@ -16,4 +16,4 @@ This means that Cloudbox requires:
 
 - cloud storage provider account. 
 
-Although Cloudbox and its tools can be setup without the aforementioned requirements, it is outside the scope of this wiki. 
+Although Cloudbox and its tools can be setup without the aforementioned requirements, it is outside the scope of this wiki and support channels. 
