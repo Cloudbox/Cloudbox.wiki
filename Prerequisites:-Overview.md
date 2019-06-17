@@ -1,6 +1,6 @@
 A fully functional Cloudbox requires certain requirements to be met. This page aims to clear this up. 
 
-Cloudbox was meant to: 
+Cloudbox was designed to be: 
 
 - be setup on a remote server. 
 
