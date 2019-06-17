@@ -8,7 +8,9 @@ The following guide will show you how to get a Google Drive API Client ID and Cl
 
     ![](http://i.imgur.com/TYNDd66.png)
 
-3. On the next screen, click `+` to create a new project. Note: You will need to create one project for Rclone and another for Plexdrive.
+3. On the next screen, click `+` to create a new project. 
+
+   Note: It is probably better to create a separate project for each app you plan to use (e.g. Rclone, Plexdrive, etc). 
 
     ![](http://i.imgur.com/85iIX1e.png)
 
