@@ -1,10 +1,10 @@
 Preinstall will ...
 
-- create a user account (if one does not exist), 
+- create a user account (if one does not exist) and add that to to the `sudo` group so that it can run privileged commands.
 
-- update the kernel (if necessary), 
+- update the kernel (if necessary). 
 
-- make appropriate GRUB edits (if it's a Hetzner system with Intel iGPU support), and 
+- make appropriate GRUB edits (if it's a Hetzner system with Intel iGPU support)
 
 - install [[Rclone|Install: Rclone]] (as it should be configured before the rest of Cloudbox is installed). 
 
