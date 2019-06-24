@@ -18,7 +18,7 @@ _Note: This is only needed for new installs as Cloudbox installer will set nano 
 
 ## 2. Create a Password File
 
-1. First we need to create a password filr. 
+1. First we need to create a password file. 
 
    ```
    nano ~/.ansible_vault
@@ -62,7 +62,7 @@ We will now need to add the location of the password file into `ansible.cfg`, in
 
 1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
 
-## 4. Encrypt accounts.yml
+## 4. Encrypt `accounts.yml`
 
 1. Run the following command:
 
