@@ -1,10 +1,10 @@
-Other options for Plex Autoscan.
+Other options for [Plex Autoscan](https://github.com/l3uddz/plex_autoscan).
 
 # Google Drive Monitoring
 
 In addition to Plex Autoscan receiving scan requests from Sonarr/Radarr/Lidarr, it can also monitor Google Drive directly for updates. When a new file is detected, it is checked against the Plex database and if this file is missing, a new scan request is sent to Plex.
 
-Note: This does not work on either encrypted drives or TeamDrives.
+Note: For details on setting up Teamdrives and/or Rclone-crypted remotes, visit https://github.com/l3uddz/plex_autoscan.
 
 To set this up:
 
