@@ -57,9 +57,8 @@ You can have custom plugins and themes imported during Docker container rebuild.
 /opt/rutorrent/themes/
 ```
 
-And then rebuild the Docker container:
+And then restart the Docker container:
 
 ```
-cd ~/cloudbox
-sudo ansible-playbook cloudbox.yml --tags rutorrent
+docker restart rutorrent
 ```
