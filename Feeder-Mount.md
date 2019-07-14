@@ -28,6 +28,6 @@ The following steps will be done on the Mediabox.
 1. In your Cloudbox folder, run the following command:
 
    ```
-   sudo ansible-playbook cloudbox.yml --tags feeder_dismount
+   sudo ansible-playbook cloudbox.yml --tags feeder_unmount
    ```
 2. Your docker containers will restart and media on local drive will be available in the UnionFS mount.
