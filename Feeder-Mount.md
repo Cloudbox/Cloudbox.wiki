@@ -6,7 +6,7 @@ To remedy this issue, you can use Cloudbox's Feeder Mounter to mount your Feeder
 _Note: Running the below commands will replace your `unionfs.service` or `mergerfs.service` file. If you have any custom paths in there (e.g. `/mnt/rclone`), make sure you back that up and add them back in once you mount/dismount the Feederbox._
 
 
-# Mount Feeder
+# Mount
 The following steps will be done on the Mediabox.
 
 1. In rclone config, create an sftp remote to your Feederbox called `feeder` ([asciicast](https://asciinema.org/a/184084?t=0&speed=1&size=medium&cols=75&rows=25)).
@@ -23,7 +23,9 @@ The following steps will be done on the Mediabox.
   _Note: You do not need to do anything to your apps (eg no need to edit Plex library paths etc)._
 
 
-# Dismount Feeder
+# Dismount
+
+The following steps will be done on the Mediabox.
 
 1. In your Cloudbox folder, run the following command:
 
