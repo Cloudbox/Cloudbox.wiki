@@ -156,6 +156,7 @@ _Last updated on Jun 17, 2019._
 - [[NZBHydra v1|Extras: NZBHydra]]
 - [[Plex Requests|Extras: Plex Requests]]
 - [[Sickbeard MP4 Automator|Extra: Sickbeard MP4 Automator]]
+- [[SABnzbd|Extras: SABnzbd]]
 
 #### Docs coming soon for ... ####
 - Sonarr4K
