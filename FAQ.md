@@ -621,7 +621,7 @@ Challenge validation has failed, see error log.
 
 - Make sure your [[domain registrar| Prerequisites: domain name]] is pointing to the correct server IP address. You can verify this by pinging it (`ping yourdomain.com`).
 
-- Make sure you used the correct domain address in [[settings.yml|Install: Settings]].
+- Make sure you used the correct domain address in [[accounts.yml|Install: Settings]].
 
 
 
