@@ -1,3 +1,13 @@
+Reference of the Ansible tags you can run on CB. 
+
+For an updated list of what they are, run the following:
+
+```
+ansible-playbook cloudbox.yml --list-tags 2>&1 | grep "TASK TAGS" | cut -d":" -f2 | awk '{sub(/\[/, "")sub(/\]/, "")}1' | sed -e 's/,//g' | xargs -n 1 | sort -u
+```
+
+
+
 # Command
 
 ```
