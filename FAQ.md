@@ -1374,7 +1374,7 @@ Fixes:
 
 - `unstable` - downloads the latest unstable (i.e. beta) release at each start/restart. 
 
-- `default` - points to `image` in Master branch (`unstable` in dev branch). 
+- `default` - points to `stable`. 
 
 ### Comparison
 
