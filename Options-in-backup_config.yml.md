@@ -9,7 +9,9 @@
 
    - `enable` 
 
-     - Keep the most recent backup, locally. 
+     - `yes` - Keep only the most recent backup locally.
+
+     - `no` - Don't keep any backups locally.
 
      - Default is `yes`.
 
