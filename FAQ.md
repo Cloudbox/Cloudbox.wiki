@@ -627,6 +627,12 @@ Challenge validation has failed, see error log.
 
 ## Error 502/503
 
+- Check status of letsencrypt certs:
+  
+  ```
+  docker exec letsencrypt /app/cert_status
+  ```
+
 - Check letsencrypt logs:
 
   ```
