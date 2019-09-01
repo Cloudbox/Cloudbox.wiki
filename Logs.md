@@ -173,16 +173,25 @@ docker logs --follow --tail 10 <container_name>
 ### Examples:
 
 ```
-docker logs -f letsencrypt
+docker logs -f plex
 ```
 
 Note: `--follow` = `-f`
 
 
-## Let's Encrypt Status
+## Let's Encrypt
 
 In addition to the above, you may use the following commands to display info about your existing certificates.
 
+
+### Cert Status
+
 ```
 docker exec letsencrypt /app/cert_status
+```
+
+### Logs
+
+```
+docker logs -f letsencrypt
 ```
