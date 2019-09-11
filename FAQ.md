@@ -487,6 +487,7 @@ If you get any errors during `git pull`, you will need to reset the Cloudbox git
 
 (1) keeps all Cloudbox containers organized under one network; and (2), bridge network does not allow network aliases.
 
+<!--
 
 ## Docker Commands Hang
 
@@ -518,7 +519,7 @@ cd ~/cloudbox
 sudo ansible-playbook cloudbox.yml --tags cloudbox
 ```
 
-
+-->
 ---
 
 source: https://forums.docker.com/t/what-to-do-when-all-docker-commands-hang/28103/5
