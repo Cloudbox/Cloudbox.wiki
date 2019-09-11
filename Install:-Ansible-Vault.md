@@ -45,7 +45,7 @@ We will now need to add the location of the password file into `ansible.cfg`, in
 1. Add the following line:
 
    ```
-   vault_password_file = ~/.ansible_vault
+   vault_password_file = $HOME/.ansible_vault
    ```
 
 1. It should now look like this:
@@ -57,7 +57,7 @@ We will now need to add the location of the password file into `ansible.cfg`, in
    command_warnings = False
    retry_files_enabled = False
    hash_behaviour = merge
-   vault_password_file = ~/.ansible_vault
+   vault_password_file = $HOME/.ansible_vault
    ```
 
 1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
