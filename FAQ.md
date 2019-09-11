@@ -511,16 +511,11 @@ sudo rm -rf /var/run/docker
 sudo rm /var/run/docker.*
 ```
 
-Start service now
+Rerun Cloudbox/Mediabox/Feederbox playbook
 
 ```
-sudo service docker start
-```
-
-Start your docker image
-
-```
-docker start <container-name>
+cd ~/cloudbox
+sudo ansible-playbook cloudbox.yml --tags cloudbox
 ```
 
 
