@@ -90,7 +90,7 @@ _Note 2: If the url is _plex.domain.com_, but you decide to enable Cloudflare pr
 
 _Note 3: For Mediabox setups, make sure that the port is open in the firewall and/or router._
 
-
+_Note 4: The PAS URL is not meant to be accessed via a browser by default (i.e. going there will give you a `401 Unauthorized` error). However, you can enable a web UI for manual scan requests, see [here](https://github.com/Cloudbox/Cloudbox/wiki/Plex-Autoscan-Extras#web-app)._
 
 ## 5. Upload Control File to Google Drive
 
