@@ -17,7 +17,9 @@ Cloudbox makes adding subdomains to Cloudflare's DNS settings a breeze via autom
 
 Although, Cloudflare is not required for Cloudbox, it is still recommended because:
 
-1. DNS changes propagate almost instantly  (a lot faster than a domain provider's DNS service).
+1. DNS changes propagate almost instantly (a lot faster than a domain provider's DNS service).
+
+1. Hide your server's IP behind Cloudflare's.
 
 1. Makes setting up Mediabox / Feederbox a lot quicker.
 
