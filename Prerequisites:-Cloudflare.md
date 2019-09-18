@@ -53,11 +53,9 @@ _Note: Cloudbox does not enable CDN / Proxy by default, but you may do so yourse
 
 1. Go to [Cloudflare.com](https://www.cloudflare.com/).
 
-1. Your domain will have an "Active" status.
+1. Here you will see that your domain will have an "Active" status. Click on your domain to continue.
 
    ![](https://i.imgur.com/p1hAy3a.png)
-
-1. Click on your domain to continue.
 
 1. Click the **Crypto** tab.
 
