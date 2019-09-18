@@ -89,9 +89,9 @@ _Note: Cloudbox does not enable CDN / Proxy by default, but you may do so yourse
 
       ![](https://i.imgur.com/gTLXDH2.png)
 
-1. Save your API key as this will be used later in one of the [[installation|Install: accounts.yml]] steps.
+   1. Save your API key.
 
-   ![](https://i.imgur.com/ET91JKG.png)
+     ![](https://i.imgur.com/ET91JKG.png)
 
 ## Post-Setup
 
