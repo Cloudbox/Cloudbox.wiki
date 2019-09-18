@@ -71,7 +71,7 @@ _Note: Cloudbox does not enable CDN / Proxy by default, but you may do so yourse
 
    ![](https://i.imgur.com/MaqAv5i.png)
 
-<--
+-->
 
 ## Cloudflare API Key
 
