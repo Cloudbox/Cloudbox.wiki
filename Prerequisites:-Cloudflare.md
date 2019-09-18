@@ -59,10 +59,17 @@ _Note: Cloudbox does not enable CDN / Proxy by default, but you may do so yourse
 
 1. Click on your domain to continue.
 
-1. Click the **Crypto** tab and set "SSL" to `Full (strict)`.
+1. Click the **Crypto** tab.
 
-   ![](https://i.imgur.com/PeWGHfP.png)
+   1. Set **SSL** to `Full (strict)`.
 
+      ![](https://i.imgur.com/PeWGHfP.png)
+
+   1. Set **Always Use HTTPS** to `off`.
+
+   1. Set **HTTP Strict Transport Security (HSTS)** to `disabled`.
+
+      ![](https://i.imgur.com/MaqAv5i.png)
 
 ## Cloudflare API Key
 
