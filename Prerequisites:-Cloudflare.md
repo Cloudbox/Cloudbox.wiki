@@ -77,19 +77,19 @@ _Note: Cloudbox does not enable CDN / Proxy by default, but you may do so yourse
 
 1. Click the **Overview** tab.
 
-1. Click **Get your API key**.
+   1. Click **Get your API key**.
 
-   ![](https://i.imgur.com/bQiRBc9.png)
+      ![](https://i.imgur.com/bQiRBc9.png)
 
-1. Under **API Keys** and then **Global API Key** click **View**.
+   1. Under **API Keys** and then **Global API Key** click **View**.
 
-   ![](https://i.imgur.com/pCmp5dp.png)
+      ![](https://i.imgur.com/pCmp5dp.png)
 
-1. On the login popup, type in your **password** and click **View**.
+   1. On the login popup, type in your **password** and click **View**.
 
-   ![](https://i.imgur.com/gTLXDH2.png)
+      ![](https://i.imgur.com/gTLXDH2.png)
 
-1. Save your API key as this will be used later in during [[install|Install: accounts.yml]].
+1. Save your API key as this will be used later in one of the [[installation|Install: accounts.yml]] steps.
 
    ![](https://i.imgur.com/ET91JKG.png)
 
