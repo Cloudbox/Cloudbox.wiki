@@ -63,11 +63,15 @@ _Note: Cloudbox does not enable CDN / Proxy by default, but you may do so yourse
 
    ![](https://i.imgur.com/PeWGHfP.png)
 
+<!-- Temporarily commented out - may not be needed..
+
 1. Set **Always Use HTTPS** to `off`.
 
 1. Set **HTTP Strict Transport Security (HSTS)** to `disabled`.
 
    ![](https://i.imgur.com/MaqAv5i.png)
+
+<--
 
 ## Cloudflare API Key
 
