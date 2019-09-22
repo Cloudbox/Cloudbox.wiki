@@ -151,7 +151,7 @@ _Last updated on Jun 17, 2019._
 - [[Emby|Extras: Emby]]
 - [[Nextcloud|Extras: Nextcloud]]
 - [[Resilio Sync|Extras: Resilio Sync]]
-- [[Plex Dupefinder|Extras: Plex Dupefinder]]
+- [[Plex DupeFinder|Extras: Plex DupeFinder]]
 - [[Heimdall|Extras: Heimdall]]
 - [[NZBHydra v1|Extras: NZBHydra]]
 - [[Plex Requests|Extras: Plex Requests]]
