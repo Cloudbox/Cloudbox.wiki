@@ -104,7 +104,7 @@ Run the following commands:
         "*WEB*TROLLHD*": 2500,
         "*WEB*VISUM*": 5000
     },
-    "PLEX_SECTIONS": {
+    "PLEX_LIBRARIES": {
         "Movies": 1,
         "TV": 2
     },
@@ -171,7 +171,7 @@ Run the following commands:
 - The default settings should be sufficient for most.
 
 
-### Plex Sections
+### Plex Libraries
 
 1. Go to Plex and get all the names of your Plex Libraries you want to find duplicates in.
 
@@ -179,14 +179,14 @@ Run the following commands:
 
      ![](https://i.imgur.com/JFRTD1m.png)
 
-1. Under `PLEX_SECTIONS`, type in the Plex *Library Name* (exactly) and specify the *Library Type*: `1` for movies or `2` for TV shows.
+1. Under `PLEX_LIBRARIES`, type in the Plex *Library Name* (exactly) and specify the *Library Type*: `1` for movies or `2` for TV shows.
 
    _Note: 'Library Type' is not the same as the 'Section ID' of a library._
 
    - Format:
 
      ```
-     "PLEX_SECTIONS": {
+     "PLEX_LIBRARIES": {
        "LIBRARY_NAME_1": #,
        "LIBRARY_NAME_2": #
      },
@@ -196,7 +196,7 @@ Run the following commands:
    - For basic libraries, this will look like:
 
      ```json
-     "PLEX_SECTIONS": {
+     "PLEX_LIBRARIES": {
        "Movies": 1,
        "TV": 2
      },
@@ -205,13 +205,13 @@ Run the following commands:
    - For more advanced libraries (e.g. [[Customizing Plex Libraries]]), this will look like:
 
      ```json
-     "PLEX_SECTIONS": {
-        "3D": 1,
-        "4K": 1,
-        "Foreign": 1,
-        "Hollywood": 1,
-        "Kids": 1,
-        "TV": 2
+     "PLEX_LIBRARIES": {
+        "3D Movies": 1,
+        "4K Movies": 1,
+        "Foreign Movies": 1,
+        "Hollywood Movies": 1,
+        "Kids Movies": 1,
+        "TV Shows": 2
      },
      ```
 
@@ -279,5 +279,5 @@ You will need to make sure that "Allow media deletion" is enabled in Plex.
 - Simply run the following command:
 
   ```
-  plexdupes
+  plex_dupefinder
   ```
