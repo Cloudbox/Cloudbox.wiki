@@ -17,14 +17,14 @@
 	   - [Video Codec Scores](#video-codec-scores)
 	   - [Video Resolution Scoring](#video-resolution-scoring)
 4. [Plex](#4-plex)
-5. [Run Plex Dupefinder](#5-run-plex-dupefinder)
+5. [Run Plex DupeFinder](#5-run-plex-dupefinder)
 
 <!-- /TOC -->
 
 
 # 1. Introduction
 
-[Plex Dupefinder](https://github.com/l3uddz/plex_dupefinder/) (by [l3uddz](https://github.com/l3uddz/)) is a python app that finds duplicate versions of media (TV episodes and movies) in your Plex Library and tells Plex to remove the lowest quality versions (based on a scoring algorithm), either automatically or interactively (i.e. with a prompt on each find), leaving you with one high quality media file.
+[Plex DupeFinder](https://github.com/l3uddz/plex_dupefinder/) (by [l3uddz](https://github.com/l3uddz/)) is a python app that finds duplicate versions of media (TV episodes and movies) in your Plex Library and tells Plex to remove the lowest quality versions (based on a scoring algorithm), either automatically or interactively (i.e. with a prompt on each find), leaving you with one high quality media file.
 
 [![](https://i.imgur.com/d1sDNlE.png)](https://i.imgur.com/d1sDNlE.png)
 
@@ -84,6 +84,7 @@ Run the following commands:
         "wmapro": 200
     },
     "AUTO_DELETE": false,
+    "FIND_DUPLICATE_FILEPATHS_ONLY": false,
     "FILENAME_SCORES": {
         "*.avi": -1000,
         "*.ts": -1000,
@@ -152,9 +153,9 @@ Run the following commands:
 
 - Under `AUTO_DELETE`, set your desired option.
 
-  - `"AUTO_DELETE": true,`  - Plex Dupefinder will run in automatic mode.
+  - `"AUTO_DELETE": true,`  - Plex DupeFinder will run in automatic mode.
 
-  - `"AUTO_DELETE": false,` -  Plex Dupefinder will run in interactive mode. (Default)
+  - `"AUTO_DELETE": false,` -  Plex DupeFinder will run in interactive mode. (Default)
 
     - Options:
 
@@ -163,6 +164,20 @@ Run the following commands:
       - Choose the best one (and delete the rest): `b`
 
       - Select the item to keep (and delete the rest): `#` (i.e. `1`, `2`, `3`, etc).
+
+### Find Duplicate File Paths Only
+
+- Finds duplicates that only share the same file path.
+
+  ```json
+  "FIND_DUPLICATE_FILEPATHS_ONLY": false,
+  ```
+
+- This option has a very limited use case, i.e. in instances where Plex may have glitched and created multiple duplicates of the same media item.
+
+- If using this setting, we recommend using UnionFS-Fuse that can generate whiteout files (`*_HIDDEN~`) to prevent the deletion of the actual file on the system. The `_HIDDEN~` files can then be removed afterwards or even during the dupe cleanup (e.g. `watch -n 5 rm -rf /mnt/local/.unionfs-fuse/*`).
+
+- The default settings should be sufficient for most.
 
 ### Filename Scores
 
@@ -267,6 +282,7 @@ You will need to make sure that "Allow media deletion" is enabled in Plex.
 1. In Plex, click the Settings icon (top right) -> "Server" (top) -> "Library" (left).
 
 1. Set the following:
+
    - "Allow media deletion": `enabled`
 
 1. Click "SAVE CHANGES".
@@ -274,7 +290,7 @@ You will need to make sure that "Allow media deletion" is enabled in Plex.
     ![](http://i.imgur.com/D82n8vh.png)
 
 
-# 5. Run Plex Dupefinder
+# 5. Run Plex DupeFinder
 
 - Simply run the following command:
 
