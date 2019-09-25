@@ -12,13 +12,13 @@ _Note: Source for these scripts can be found [here](https://github.com/Cloudbox/
 Run the following command:
 
 ```
-curl -s https://raw.githubusercontent.com/Cloudbox/scripts/master/dep.sh | sudo -H sh
+curl -s https://cloudbox.works/scripts/dep.sh | sudo -H sh
 ```
 
   or
 
 ```
-wget -qO- https://raw.githubusercontent.com/Cloudbox/scripts/master/repo.sh | sudo -H sh
+wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H sh
 ```
 
 **Ansible Version Installed: `2.5.14`** 
@@ -29,13 +29,13 @@ Run the following command:
 
 
 ```
-curl -s https://raw.githubusercontent.com/Cloudbox/scripts/master/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
+curl -s https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
 
   or
 
 ```
-wget -qO- https://raw.githubusercontent.com/Cloudbox/scripts/master/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
+wget -qO- https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
 
 Note: If the above command fails, run the following:
@@ -51,11 +51,11 @@ git clone --recursive https://github.com/cloudbox/cloudbox.git ~/cloudbox; cd ~/
 
 
 ```
-curl -s https://raw.githubusercontent.com/Cloudbox/scripts/master/dep.sh | sudo -H sh; curl -s https://raw.githubusercontent.com/Cloudbox/scripts/master/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
+curl -s https://cloudbox.works/scripts/dep.sh | sudo -H sh; curl -s https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
 
 or
 
 ```
-wget -qO- https://raw.githubusercontent.com/Cloudbox/scripts/master/dep.sh | sudo -H sh; wget -qO- https://raw.githubusercontent.com/Cloudbox/scripts/master/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
+wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H sh; wget -qO- https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
