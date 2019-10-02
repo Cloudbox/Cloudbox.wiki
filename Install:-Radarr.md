@@ -370,12 +370,10 @@ If the script detects that `.rar` files are in the folder that Radarr just impor
 
    1. Path: `/scripts/torrents/TorrentCleanup.py`
 
-   1. Arguments:`radarr`
-
 
 1. The settings will look like this:
 
-    ![Radarr Torrent Cleanup Script CloudBox](https://i.imgur.com/1azZZVN.png)
+    ![Radarr Torrent Cleanup Script CloudBox](https://i.imgur.com/j4FV9ky.png)
 
 <!--  https://i.imgur.com/WL8Wym4.png -->
 
