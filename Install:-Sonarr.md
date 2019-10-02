@@ -387,11 +387,9 @@ If the script detects that `.rar` files are in the folder that Sonarr just impor
 
    1. Path: `/scripts/torrents/TorrentCleanup.py`
 
-   1. Arguments: `sonarr`
-
 1. The settings will look like this:
 
-   ![Sonarr Torrent Cleanup Script CloudBox](https://i.imgur.com/CVQQ6Uf.png)
+   ![Sonarr Torrent Cleanup Script CloudBox](https://i.imgur.com/nY2jGCy.png)
 
 1. Click "Save" to add the Torrent Cleanup script.
 
