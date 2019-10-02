@@ -442,6 +442,6 @@ If the script detects that `.rar` files are in the folder that Sonarr just impor
 
 ## 4. API Key
 
-This is used during the setup of [[Plex Requests|Install: Ombi]] and [[Organizr|Install: Organizr]].
+This is used during the setup of [[Ombi|Install: Ombi]] and [[Organizr|Install: Organizr]].
 
 * Go to "Settings" -> "General" -> "Security" -> "API Key".
