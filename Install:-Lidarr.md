@@ -296,11 +296,9 @@ Torrent Cleanup Script is a custom script that will cleanup torrents from ruTorr
 
    1. Path: `/scripts/torrents/TorrentCleanup.py`
 
-   1. Arguments:`lidarr`
-
 1. The settings will look like this:
 
-   ![Lidarr Torrent Cleanup Script CloudBox](https://i.imgur.com/zbDweJQ.png)
+   ![Lidarr Torrent Cleanup Script CloudBox](https://i.imgur.com/i5OsaWi.png)
 
 1. Click "Save" to add the Torrent Cleanup script.
 
