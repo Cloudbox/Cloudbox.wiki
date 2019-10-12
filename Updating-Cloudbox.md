@@ -23,7 +23,7 @@ You can use this guide to keep up with new additions/changes with Cloudbox.
 1. Pull the latest changes to the repo.
 
    ```bash
-   git fetch && git reset --hard @{u}
+   cd ~/cloudbox && git fetch && git reset --hard @{u}
    ```
 
 1. Run the Cloudbox installer with your preferred [[tag|Basics:-Cloudbox-Install-Types]] (`cloudbox`, `mediabox`, or `feederbox`). Add any "non-default" roles onto the list of tags, separated by a comma. 
