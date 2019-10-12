@@ -20,16 +20,10 @@ You can use this guide to keep up with new additions/changes with Cloudbox.
 
 ### Update Cloudbox
 
-1. Run [[dependency installer|Install: Dependencies#1-install-dependencies]] script.
+1. Pull the latest changes to the repo.
 
    ```bash
-   curl -s https://cloudbox.works/scripts/dep.sh | sudo -H sh
-   ```
-
-1. [[Pull|Install: Dependencies#2-download-cloudbox-repository]] the latest changes.
-
-   ```bash
-   curl -s https://cloudbox.works/scripts/repo.sh | bash >/dev/null && cd ~/cloudbox
+   git fetch && git reset --hard @{u}
    ```
 
 1. Run the Cloudbox installer with your preferred [[tag|Basics:-Cloudbox-Install-Types]] (`cloudbox`, `mediabox`, or `feederbox`). Add any "non-default" roles onto the list of tags, separated by a comma. 
