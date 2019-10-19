@@ -24,7 +24,7 @@ Media
 
 If you have media in other folders, you can simply move them into these folders via the Cloud Storage Provider's web site.
 
-Note: For Google Drive, you can use the [Shift-Z trick](https://www.labnol.org/internet/add-files-multiple-drive-folders/28715/) to sort of symlink folders here. 
+Note: For Google Drive, you can use the [Shift-Z trick](https://www.labnol.org/internet/add-files-multiple-drive-folders/28715/) to "symlink" folders here. 
 
 Note: All the paths/folders mentioned here, and elsewhere, are **CASE SENSITIVE** (see  [[Cloudbox Paths|Basics: Cloudbox Paths]]).
 
