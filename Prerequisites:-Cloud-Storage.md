@@ -1,6 +1,6 @@
 ## Storage Provider
 
-Cloudbox can be setup to use any cloud provider that [Rclone](https://rclone.org/) supports. However, Google Drive via [G-Suite Business](https://gsuite.google.com/pricing.html) is the popular choice.
+Cloudbox can be setup to use any cloud provider that [Rclone](https://rclone.org/) supports. However, Google Drive via [G-Suite Business](https://gsuite.google.com/pricing.html) is the popular choice among users.
 
 
 ## Basics
