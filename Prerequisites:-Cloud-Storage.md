@@ -1,12 +1,15 @@
-_Note: Currently only Google Drive is supported out of the box (due to our preference for Plexdrive and lack of Rclone Cache Mount support)._
+## Storage Provider
+
+Cloudbox can be setup to use any cloud provider that [Rclone](https://rclone.org/) supports. However, Google Drive via [G-Suite Business](https://gsuite.google.com/pricing.html) is the popular choice.
 
 
-## Google Drive Account
+## Basics
 
-Cloudbox stores the media unencrypted in Google Drive and utilizes Plexdrive to access it. So if you want to use another cloud storage provider and/or prefer encryption, Cloudbox may not be for you (see [[FAQ]]). We recommend creating a [G-Suite Business](https://gsuite.google.com/pricing.html) account for larger storage space.
+Out of box, Cloudbox stores the media unencrypted in cloud storage utilizes Rclone Mount to access it. If you prefer your data is stored encrypted, you will need to due some tweaking to the Rclone config.
 
 Media will be stored in `Movies` and `TV` folders, all within a `Media` folder in root (i.e. `/Media`). <a href="#note1" id="note1ref"><sup>[1]</sup></a>  
 
+## Storage Setup
 
 ```
 Media
@@ -15,9 +18,13 @@ Media
 └── TV
 ```
 
-![](https://i.imgur.com/kwnNjni.png)
+- Example from Google Drive:
 
-If you have media in other folders, simply move them into these folders via the [Google Drive website](https://www.google.com/drive/).
+  ![](https://i.imgur.com/kwnNjni.png)
+
+If you have media in other folders, you can simply move them into these folders via the Cloud Storage Provider's web site.
+
+Note: For Google Drive, you can use the [Shift-Z trick](https://www.labnol.org/internet/add-files-multiple-drive-folders/28715/) to sort of symlink folders here. 
 
 Note: All the paths/folders mentioned here, and elsewhere, are **CASE SENSITIVE** (see  [[Cloudbox Paths|Basics: Cloudbox Paths]]).
 
