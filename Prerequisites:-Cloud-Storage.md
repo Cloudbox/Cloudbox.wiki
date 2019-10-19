@@ -24,9 +24,9 @@ Media
 
 If you have media in other folders, you can simply move them into these folders via the Cloud Storage Provider's web site.
 
-Note: For Google Drive, you can use the [Shift-Z trick](https://www.labnol.org/internet/add-files-multiple-drive-folders/28715/) to "symlink" folders here. 
+Note 1: For Google Drive, you can use the [Shift-Z trick](https://www.labnol.org/internet/add-files-multiple-drive-folders/28715/) to "symlink" folders here. 
 
-Note: All the paths/folders mentioned here, and elsewhere, are **CASE SENSITIVE** (see  [[Cloudbox Paths|Basics: Cloudbox Paths]]).
+Note 2: All the paths/folders mentioned here, and elsewhere, are **CASE SENSITIVE** (see  [[Cloudbox Paths|Basics: Cloudbox Paths]]).
 
 ---
  <sub> <a id="note1" href="#note1ref"><sup>1</sup></a> If you would like to customize your Plex libraries beyond what is listed above, see [[Customizing Plex Libraries]].</sub>
