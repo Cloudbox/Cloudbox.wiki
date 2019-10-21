@@ -21,8 +21,6 @@ Pick one of the setups below. This will on whether you meet certain criteria, as
 
  - For [[Cloudbox install type|Basics: Cloudbox Install Types]].
 
- - For [[Cloudflare|Prerequisites: Cloudflare]] users.
-
 **Steps:**
 
 
@@ -48,6 +46,8 @@ Namecheap > Domain List > Manage > Advanced DNS > Add New Record > A Record > `*
  - For DNS providers that do not allow wildcards (e.g. Freenom).
 
  - For [[Mediabox / Feederbox  install types|Basics: Cloudbox Install Types]].
+
+ - For [[Cloudflare|Prerequisites: Cloudflare]] users.
 
 
 ### Cloudbox Install Type
