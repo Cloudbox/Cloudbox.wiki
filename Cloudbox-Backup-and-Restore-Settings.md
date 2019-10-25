@@ -14,7 +14,7 @@ Cloudbox Backup and Restore Settings are saved in the file `~/cloudbox/backup_co
 ---
 local:
   enable: yes
-  destination: /home/{{user}}/Backups/Cloudbox
+  destination: /mnt/local/Backups/Cloudbox
 rclone:
   enable: yes
   destination: google:/Backups/Cloudbox
