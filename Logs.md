@@ -7,13 +7,13 @@ Logs are stored in `~/logs`.
 ### Previous Backups:
 
 ```
-cat ~/logs/cloudbox_backup-2018-05-17_00-00-01.log
+cat ~/logs/cloudbox_backup-<DATE>.log
 ```
 
 ### Current Backup:
 
 ```
-tail -F ~/logs/cloudbox_backup-2018-05-18_00-00-01.log
+tail -F ~/logs/cloudbox_backup-<DATE>.log
 ```
 
 
