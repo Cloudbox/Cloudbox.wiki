@@ -56,7 +56,7 @@ Sends autodl-irssi feed to Sonarr/Radarr.
   /scripts/torrents/arrpush.py
   ```
 
-- Arguments: 
+- Arguments (All except PTP and NEBULANCE): 
 
   ```
   "http://radarr:7878" "API_KEY" "$(TorrentName)" "$(TorrentUrl)" "$(TorrentSize)" "$(Tracker)"
@@ -70,6 +70,8 @@ Sends autodl-irssi feed to Sonarr/Radarr.
   ```
   "http://radarr:7878" "API_KEY" "$(TorrentName)" "$(TorrentUrl)" "$(TorrentSize)" "$(Tracker)" "$(TorrentPathName)"
   ```
+
+  Replace `API_KEY` with your Radarr API Key.
 
 # Known Issues / Limitations
 
