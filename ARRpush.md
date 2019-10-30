@@ -7,7 +7,7 @@
 Sends autodl-irssi feed to Sonarr/Radarr. 
 
 
-# New ARRpush Script (arrpush.py)
+# Setup
 
 ## ruTorrent
 
@@ -66,61 +66,19 @@ Sends autodl-irssi feed to Sonarr/Radarr.
   Replace `API_KEY` with your Radarr API Key.
 
 
+- Arguments (PTP or NEBULANCE): 
+
+  ```
+  "http://radarr:7878" "API_KEY" "$(TorrentName)" "$(TorrentUrl)" "$(TorrentSize)" "$(Tracker)" "$(TorrentPathName)"
+  ```
+
+# Known Issues / Limitations
+
+ARRpush does not have a way to get a releases name and size from PTP and Nebulance IRC announcements without having to download and extract the torrent file itself. This may lead to high .torrent download usage for these trackers. To work around this, use filters to reduce what ARRpush pushes to Sonarr/Radarr.
+
 - Example: 
 
   ![](https://i.imgur.com/FnGBpRG.png)
-
-
-# Legacy ARRpush Script (arrpush.sh)
-
-## ruTorrent
-
-- Click the 'autodl-irssi' icon. 
-
-  ![](https://i.imgur.com/60VQHs1.png)
-
-- Select 'Filters'.
-
-  ![](https://i.imgur.com/9Ghy8jp.png)
-
-## autodl-irssi Filters:
-
-### TV
-
-
-- Choose .torrent action: `Run Program`
-
-- Command: 
-
-  ```
-  /scripts/torrents/arrpush.sh
-  ```
-
-- Arguments: 
-
-  ```
-  sonarr "$(TorrentName)" "$(TorrentUrl)" "$(TorrentSize)" "$(Tracker)"
-  ```
-
-
-
-### Movies
-
-
-- Choose .torrent action: `Run Program`
-
-- Command: 
-
-  ```
-  /scripts/torrents/arrpush.sh
-  ```
-
-- Arguments: 
-
-  ```
-  radarr "$(TorrentName)" "$(TorrentUrl)" "$(TorrentSize)" "$(Tracker)"
-  ```
-
 
 
 
