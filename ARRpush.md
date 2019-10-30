@@ -60,7 +60,7 @@ Sends autodl-irssi feed to Sonarr/Radarr.
 - Arguments: 
 
   ```
-  "http://radarr:7878" "API_KEY" "$(TorrentName)" "$(TorrentUrl)" "$(TorrentSize)" "$(Tracker)"`
+  "http://radarr:7878" "API_KEY" "$(TorrentName)" "$(TorrentUrl)" "$(TorrentSize)" "$(Tracker)"
   ```
 
   Replace `API_KEY` with your Radarr API Key.
