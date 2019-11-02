@@ -39,7 +39,7 @@ tail -F /opt/plex_autoscan/plex_autoscan.log
 ```
 or
 ```
-sudo journalctl -fu plex_autoscan.service
+sudo journalctl -o cat -fu plex_autoscan.service
 ```
 
 ## Cloudplow
@@ -64,7 +64,7 @@ tail -F /opt/cloudplow/cloudplow.log
 ```
 or
 ```
-sudo journalctl -fu cloudplow.service
+sudo journalctl -o cat -fu cloudplow.service
 ```
 
 
@@ -82,7 +82,7 @@ sudo systemctl status rclone_vfs.service
 
 ### See a live log:
 ```
-sudo journalctl -fu rclone_vfs.service
+sudo journalctl -o cat -fu rclone_vfs.service
 ```
 
 ## Rclone Cache
@@ -94,7 +94,7 @@ sudo systemctl status rclone_cache.service
 
 ### See a live log:
 ```
-sudo journalctl -fu rclone_cache.service
+sudo journalctl -o cat -fu rclone_cache.service
 ```
 
 ## Plexdrive 4
@@ -106,7 +106,7 @@ sudo systemctl status plexdrive4.service
 
 ### See a live log:
 ```
-sudo journalctl -fu plexdrive4.service
+sudo journalctl -o cat -fu plexdrive4.service
 ```
 
 ## Plexdrive 5
@@ -118,7 +118,7 @@ sudo systemctl status plexdrive5.service
 
 ### See a live log:
 ```
-sudo journalctl -fu plexdrive5.service
+sudo journalctl -o cat -fu plexdrive5.service
 ```
 
 # Union Mount
@@ -134,7 +134,7 @@ sudo systemctl status mergerfs.service
 
 ### See a live log:
 ```
-sudo journalctl -fu mergerfs.service
+sudo journalctl -o cat -fu mergerfs.service
 ```
 
 ## UnionFS
