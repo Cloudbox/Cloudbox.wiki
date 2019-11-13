@@ -345,7 +345,7 @@ _Note: For Mediabox / Feederbox setups, this will be done on the Mediabox._
             "/mnt/unionfs/Media/Movies-Foreign/",
             "My Drive/Media/Movies-Foreign/"
           ],
-         "/data/Movies-Kids/": [
+          "/data/Movies-Kids/": [
             "/mnt/unionfs/Media/Movies-Kids/",
             "My Drive/Media/Movies-Kids/"
           ],
