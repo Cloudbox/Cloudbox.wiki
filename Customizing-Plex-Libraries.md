@@ -160,23 +160,8 @@ In our example, this will be:
 
 *_Note: This can be called anything else, such as `/data/Movies-Main` or `/data/Movies-All`._
 
-## 3. Update Plex Autoscan Config
 
-_Note: For Mediabox / Feederbox setups, the following will be done on the Mediabox._
-
-1. Run the following command:
-
-   ```
-   /opt/plex_autoscan/scan.py update_sections
-   ```
-
-   _Note: This only updates `PLEX_SECTION_PATH_MAPPINGS` part of the config. `SERVER_PATH_MAPPINGS` does not need modifying in Scenario 1._
-
-1. Restart Plex Autoscan: `sudo systemctl restart plex_autoscan`
-
-
-
-## 4. Modify Cloudplow Config
+## 3. Modify Cloudplow Config
 
 _Note 1: For Mediabox / Feederbox setups, this will be done on the Feederbox._
 
@@ -199,7 +184,7 @@ _Note 2: This is the default setting and may be skipped if you haven't changed i
 1. Restart Cloudplow: `sudo systemctl restart cloudplow`.
 
 
-## 5. Change Root Paths in Radarr
+## 4. Change Root Paths in Radarr
 
 Set your Movie Paths in [[Radarr|Install: Radarr#8-adding-the-movies-path]] to reflect the new sub-dirs (e.g. `/movies/3D`).
 
@@ -287,20 +272,7 @@ In our example, this will be:
 *_Note: This can be called anything else, such as `/data/Movies-Main` or `/data/Movies-All`._
 
 
-## 3. Update Plex Autoscan Config
-
-_Note: For Mediabox / Feederbox setups, the following will be done on the Mediabox._
-
-- Run the following command:
-
-  ```
-  /opt/plex_autoscan/scan.py update_sections
-  ```
-
-  _Note: This only updates `Plex_Section_Mappings` part of the config._
-
-
-## 4. Modify Plex Autoscan Config
+## 3. Modify Plex Autoscan Config
 
 _Note: For Mediabox / Feederbox setups, this will be done on the Mediabox._
 
@@ -369,7 +341,7 @@ _Note: For Mediabox / Feederbox setups, this will be done on the Mediabox._
 1. Restart Plex Autoscan: `sudo systemctl restart plex_autoscan`
 
 
-## 5. Modify Cloudplow Config
+## 4. Modify Cloudplow Config
 
 _Note: For Mediabox / Feederbox setups, this will be done on the Feederbox._
 
@@ -390,12 +362,12 @@ _Note: For Mediabox / Feederbox setups, this will be done on the Feederbox._
 1. Restart Cloudplow: `sudo systemctl restart cloudplow`.
 
 
-## 6. Change Root Paths in Radarr
+## 5. Change Root Paths in Radarr
 
 Set your Movie Paths in [[Radarr|Install: Radarr#8-adding-the-movies-path]] to reflect the new sub-dirs (e.g. `/mnt/unionfs/Media/Movies-3D`).
 
 
-## 7. Misc
+## 6. Misc
 
 
 ### i. Change Root Paths in Plex Requests
