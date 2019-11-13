@@ -2,10 +2,11 @@
 
 Cloudbox can be setup to use any cloud storage provider that [Rclone](https://rclone.org/) supports. However, Google Drive via [G-Suite Business](https://gsuite.google.com/pricing.html) is the popular choice among users.
 
+It is advised that you do NOT use a educational GSuite account or any GSuite account you may buy on the secondary market [eBay and the like].
 
 ## Basics
 
-Out of box, Cloudbox stores the media unencrypted in cloud storage utilizes Rclone Mount to access it. If you prefer your data is stored encrypted, you will need to due some tweaking to the Rclone config.
+Out of box, Cloudbox stores the media unencrypted in cloud storage utilizes Rclone Mount to access it. If you prefer your data is stored encrypted, you will need to do some tweaking to the Rclone config.
 
 Media will be stored in `Movies` and `TV` folders, all within a `Media` folder in root (i.e. `/Media`). <a href="#note1" id="note1ref"><sup>[1]</sup></a>  
 
