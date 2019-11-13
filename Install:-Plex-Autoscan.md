@@ -39,24 +39,7 @@ _Note: For Mediabox / Feederbox setups, the following will be done on the Mediab
 
    1. <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd> to save.
 
-
-## 3. Update Plex Autoscan Sections
-
-_Note 1: For Mediabox / Feederbox setups, the following will be done on the Mediabox._
-
-_Note 2: You should also do this whenever you add more libraries into Plex._
-
-1. Run the following command:
-
-   ```
-   /opt/plex_autoscan/scan.py update_sections
-   ```
-
-   _Note: This updates the `PLEX_SECTION_PATH_MAPPINGS` part of the `config.json` file._
-
-1. Restart Plex Autoscan: `sudo systemctl restart plex_autoscan`
-
-## 4. Obtaining the Plex Autoscan URL
+## 3. Obtaining the Plex Autoscan URL
 
 _Note: For Mediabox / Feederbox setup, the following will be done on the Mediabox._
 
@@ -92,7 +75,7 @@ _Note 3: For Mediabox setups, make sure that the port is open in the firewall an
 
 _Note 4: The PAS URL is not meant to be accessed via a browser by default (i.e. going there will give you a `401 Unauthorized` error). However, you can enable a web UI for manual scan requests, see [here](https://github.com/Cloudbox/Cloudbox/wiki/Plex-Autoscan-Extras#web-app)._
 
-## 5. Upload Control File to Google Drive
+## 4. Upload Control File to Google Drive
 
 The following step is important so that Plex Autoscan can remove missing/replaced media files out of Plex (i.e. empty trash). Without it, Plex will be left with "unavailable" media that can't play (i.e. media posters with trash icons on them).
 
