@@ -7,7 +7,7 @@ The info below will show you how to update your Cloudbox apps, individually.
 
 - To update Cloudbox as a whole (i.e. the core part and all the default roles), see [[Updating Cloudbox]].
 
-- Do not update the following (Suitarr) apps within the app itself: Sonarr, Radarr, Lidarr, NZBGet, Ombi, Jackett, NZBHydra2, and Bazaar. If you do you may get the following error: `Update process failed: Cannot install update because startup folder '/app' is not writable by the user 'hotio'.`
+- Do not update the following apps within the app itself: Sonarr, Radarr, Lidarr, NZBGet, Ombi, Jackett, NZBHydra2, and Bazarr. If you do you may get the following error: `Update process failed: Cannot install update because startup folder '/app' is not writable by the user 'hotio'.`
 
 ## Update to a newer version
 
@@ -17,19 +17,19 @@ The info below will show you how to update your Cloudbox apps, individually.
 |:------------------------------------------------- |:--------------------- |
 | Plex                                              | Container restart     |
 | PlexPy                                            | Update within the app |
-| Plex AutoScan  <sup name="a1">[\[1\]](#f1) </sup> | Ansible tag   |
-| Sonarr                                            | Container restart     |
-| Radarr                                            | Container restart     |
-| NZBGet                                            | Container restart     |
-| ruTorrent                                         | Ansible tag   |
-| Jackett                                           | Container restart     |
-| NZBHydra                                          | Container restart     |
+| Plex AutoScan  <sup name="a1">[\[1\]](#f1) </sup> | Ansible tag           |
+| Sonarr                                            | Ansible tag           |
+| Radarr                                            | Ansible tag           |
+| NZBGet                                            | Ansible tag           |
+| ruTorrent                                         | Ansible tag           |
+| Jackett                                           | Ansible tag           |
+| NZBHydra                                          | Ansible tag           |
 | PlexRequests                                      | Update within the app |
-| Ombi                                              | Ansible tag |
+| Ombi                                              | Ansible tag           |
 | Organizr                                          | Update within the app |
-| Portainer                                         | Ansible tag   |
-| Cloudplow <sup name="a1">[\[1\]](#f1) </sup>      | Ansible tag   |
-| Emby                                              | Ansible tag   |
+| Portainer                                         | Ansible tag           |
+| Cloudplow <sup name="a1">[\[1\]](#f1) </sup>      | Ansible tag           |
+| Emby                                              | Ansible tag           |
 <br />
 
 
