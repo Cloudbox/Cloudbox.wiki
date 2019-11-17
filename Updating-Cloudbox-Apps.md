@@ -99,7 +99,7 @@ When in doubt, you can always rerun the relevant Ansible tag to update the app.
    ```
    sudo ansible-playbook cloudbox.yml --tags TAG
    ```
-   Replace `TAG` with the one below.
+   Replace `TAG` with one of the above tags from the table.
 
    You can also run multiple tags, by placing them next to each other, separated by a comma, without spaces (e.g. --tags TAG1,TAG2).
 
