@@ -5,20 +5,32 @@ You can run the following commands from any path.
 
 _Note: Source for these scripts can be found [here](https://github.com/Cloudbox/cloudbox.github.io/tree/master/scripts)._
 
+_Note: Run the dep_ipv6.sh version for 18.04._
+
 # Split
 
 ## 1. Install Dependencies
 
-Run the following command:
+Run one of the following commands:
 
+16.04:
 ```
 curl -s https://cloudbox.works/scripts/dep.sh | sudo -H sh
+```
+18.04:
+```
+curl -s https://cloudbox.works/scripts/dep_ipv6.sh | sudo -H sh
 ```
 
   or
 
+16.04:
 ```
 wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H sh
+```
+18.04:
+```
+wget -qO- https://cloudbox.works/scripts/dep_ipv6.sh | sudo -H sh
 ```
 
 **Ansible Version Installed: `2.5.14`** 
@@ -27,11 +39,9 @@ wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H sh
 
 Run the following command:
 
-
 ```
 curl -s https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
-
   or
 
 ```
@@ -49,13 +59,22 @@ git clone --recursive https://github.com/cloudbox/cloudbox.git ~/cloudbox; cd ~/
 
 # Combined
 
-
+16.04:
 ```
 curl -s https://cloudbox.works/scripts/dep.sh | sudo -H sh; curl -s https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
+```
+18.04:
+```
+curl -s https://cloudbox.works/scripts/dep_ipv6.sh | sudo -H sh; curl -s https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
 
 or
 
+16.04:
 ```
 wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H sh; wget -qO- https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
+```
+18.04:
+```
+wget -qO- https://cloudbox.works/scripts/dep_ipv6.sh | sudo -H sh; wget -qO- https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
