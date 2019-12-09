@@ -71,7 +71,6 @@ sudo ansible-playbook cloudbox.yml --tags <TAG>
 | `plex_patrol`     | Install/Update Plex Patrol     |
 | `plexrequests`  | Reinstall/Update Plex Requests - Meteor |
 | `quassel`         | Install/Update Quassel         |
-| `radarr4k`        | Install/Update Radarr4K        |
 | `resilio`         | Install/Update Resilio Sync    |
 | `thelounge`       | Install/Update The Lounge      |
 | `traktarr`        | Install/Update Traktarr        |
