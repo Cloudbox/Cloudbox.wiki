@@ -7,6 +7,8 @@ Some points below:
 
   - Note: Ubuntu 18.10 is currently having issues with Docker python module install. This should be avoided for now. For more info, see [here](https://github.com/ansible/ansible/issues/37640).
 
+- Server should be a completely fresh OS install. Do not try to install any dependencies on your own, Cloudbox will do that for you. 
+
 - Cloudbox only supports x64 (i.e. Intel or AMD 64) machines. ARM based hardware is not supported.
 
 - Get a server with at least 100GB+ of hard disk space. Even though media is uploaded to the cloud, there is still a need local storage for things like app data and backups. 
