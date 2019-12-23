@@ -3,7 +3,7 @@
 | Emby              |                                              |                                                                                                                                            |
 | Jackett           |                                              |                                                                                                                                            |
 | Lidarr            |                                              |                                                                                                                                            |
-| Nginx-Proxy       | 80, 443                                      | Used by most Cloudbox apps.                                                                                                                |
+| Nginx-Proxy       | 80, 443                                      | Used by Cloudbox apps when reverse-proxy is enabled.                                                                                                               |
 | NZBGet            |                                              |                                                                                                                                            |
 | NZBHydra          |                                              |                                                                                                                                            |
 | NZBHydra2         |                                              |                                                                                                                                            |
