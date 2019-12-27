@@ -105,10 +105,10 @@ Run the following commands:
         "*WEB*TROLLHD*": 2500,
         "*WEB*VISUM*": 5000
     },
-    "PLEX_LIBRARIES": {
-        "Movies": 1,
-        "TV": 2
-    },
+    "PLEX_LIBRARIES": [
+        "Movies",
+        "TV"
+    ],
     "PLEX_SERVER": "https://plex.yourdomain.com",
     "PLEX_TOKEN": "",
     "SCORE_FILESIZE": true,
@@ -194,40 +194,24 @@ Run the following commands:
 
      ![](https://i.imgur.com/JFRTD1m.png)
 
-1. Under `PLEX_LIBRARIES`, type in the Plex *Library Name* (exactly) and specify the *Library Type*: `1` for movies or `2` for TV shows.
-
-   _Note: 'Library Type' is not the same as the 'Section ID' of a library._
+1. Under `PLEX_LIBRARIES`, add in a list of Plex libraries that you want scanned for duplicates.
 
    - Format:
 
      ```
-     "PLEX_LIBRARIES": {
-       "LIBRARY_NAME_1": #,
-       "LIBRARY_NAME_2": #
-     },
-     ```
-     \# = Library Type: `1` or `2`
-
-   - For basic libraries, this will look like:
-
-     ```json
-     "PLEX_LIBRARIES": {
-       "Movies": 1,
-       "TV": 2
-     },
+     "PLEX_LIBRARIES": [
+       "LIBRARY_NAME_1",
+       "LIBRARY_NAME_2"
+     ],
      ```
 
-   - For more advanced libraries (e.g. [[Customizing Plex Libraries]]), this will look like:
+   - Example:
 
      ```json
-     "PLEX_LIBRARIES": {
-        "3D Movies": 1,
-        "4K Movies": 1,
-        "Foreign Movies": 1,
-        "Hollywood Movies": 1,
-        "Kids Movies": 1,
-        "TV Shows": 2
-     },
+     "PLEX_LIBRARIES": [
+       "Movies",
+       "TV"
+     ],
      ```
 
 ### Plex Server URL
