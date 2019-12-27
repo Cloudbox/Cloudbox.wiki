@@ -42,7 +42,6 @@
 	- [If Plex shows you an incorrect title with the filename (eg RARBG releases)](#if-plex-shows-you-an-incorrect-title-with-the-filename-eg-rarbg-releases)
 	- [Fix permission issues with Plex logs](#fix-permission-issues-with-plex-logs)
 - [Plex Autoscan](#plex-autoscan)
-	- [If during the first time setup, you switched the order of Plex libraries (i.e TV first then Movies)](#if-during-the-first-time-setup-you-switched-the-order-of-plex-libraries-ie-tv-first-then-movies)
 	- [Newly downloaded media from Sonarr and Radarr are not being added to Plex?](#newly-downloaded-media-from-sonarr-and-radarr-are-not-being-added-to-plex)
 	- [Plex Autoscan log shows error during empty trash request](#plex-autoscan-log-shows-error-during-empty-trash-request)
 	- [Plex Autoscan error with metadata item id](#plex-autoscan-error-with-metadata-item-id)
@@ -800,18 +799,6 @@ _Note: If you have a separate Plex and Feeder setup, this will be done on the se
 
 
 # Plex Autoscan
-
-## If during the first time setup, you switched the order of Plex libraries (i.e TV first then Movies)
-
-  You will need to get the Plex section IDs and replace them in the Plex Autoscan config:
-
-  1. Get section IDs by running the command:  `/opt/plex_autoscan/scan.py sections`.
-
-  2. Edit the Plex Autoscan config via `nano /opt/plex_autoscan/config/config.json` and switch the ID numbers to match the Section IDs from Step 1 (for a more detailed explanation on this, see [[this|Customizing-Plex-Libraries#3-retrieving-plex-library-section-ids]]).
-
-  3. Restart Plex Autoscan: `sudo systemctl restart plex_autoscan`
-
-
 
 ## Newly downloaded media from Sonarr and Radarr are not being added to Plex?
 
