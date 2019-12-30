@@ -125,7 +125,6 @@
 ## More Information ##
 - [[Ansible Vault Primer]]
 - [[Plex Access Token]]
-- [[Plex Library Section IDs]]
 - [[Plex Autoscan Extras]]
 - [[Pushover]]
 - [[Google Drive API Client ID and Client Secret]]
