@@ -159,8 +159,6 @@ _Last updated on Sep 22, 2019._
 - [[SABnzbd|Extras: SABnzbd]]
 
 #### Docs coming soon for ... ####
-- Sonarr4K
-- Radarr4K
 - [[Traktarr|Extras: Traktarr]]
 
 
