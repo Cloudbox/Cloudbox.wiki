@@ -124,7 +124,6 @@ _Last updated on Sep 22, 2019._
 - [[Settings Updater]]
 - [[Ansible Vault Primer]]
 - [[Plex Access Token]]
-- [[Plex Library Section IDs]]
 - [[Plex Autoscan Extras]]
 - [[Pushover]]
 - [[Google Drive API Client ID and Client Secret]]
