@@ -94,7 +94,7 @@
 
 - "Replace Illegal Characters": `Yes`
 
-- Colon Replacement Format: `Replace with Space Dash`
+- Colon Replacement Format: `Delete`
 
 - Set your preferred naming format (you can use the ones mentioned below - CLICK to expand).
 
