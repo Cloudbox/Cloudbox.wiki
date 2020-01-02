@@ -1,34 +1,22 @@
 Here you will install the Dependencies and the Download Cloudbox Repository.
 
-You can run the following commands from any path.
+_Note: You can run the following commands from any path._
 
+_Note: Source for Master branch scripts can be found [here](https://github.com/Cloudbox/cloudbox.github.io/tree/master/scripts), while the ones for Develop branch can be found [here](https://github.com/Cloudbox/cb/tree/master)._
 
-_Note: Source for these scripts can be found [here](https://github.com/Cloudbox/cloudbox.github.io/tree/master/scripts)._
-
-_Note: Run the dep_ipv6.sh version for 18.04._
 
 # Combined
 
 ## Master
 
-16.04:
 ```
 curl -s https://cloudbox.works/scripts/dep.sh | sudo -H sh; curl -s https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
-```
-18.04:
-```
-curl -s https://cloudbox.works/scripts/dep_ipv6.sh | sudo -H sh; curl -s https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
 
 or
 
-16.04:
 ```
 wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H sh; wget -qO- https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
-```
-18.04:
-```
-wget -qO- https://cloudbox.works/scripts/dep_ipv6.sh | sudo -H sh; wget -qO- https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
 
 ## Develop
@@ -54,24 +42,14 @@ wget -qO- https://raw.githubusercontent.com/Cloudbox/cb/master/cb_install.sh | s
 
 Run one of the following commands:
 
-16.04:
 ```
 curl -s https://cloudbox.works/scripts/dep.sh | sudo -H sh
-```
-18.04:
-```
-curl -s https://cloudbox.works/scripts/dep_ipv6.sh | sudo -H sh
 ```
 
   or
 
-16.04:
 ```
 wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H sh
-```
-18.04:
-```
-wget -qO- https://cloudbox.works/scripts/dep_ipv6.sh | sudo -H sh
 ```
 
 **Ansible Version Installed: `2.5.14`** 
