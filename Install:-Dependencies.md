@@ -99,7 +99,7 @@ Run one the following command:
 ```
 curl -s https://raw.githubusercontent.com/Cloudbox/cb/master/cb_dep.sh; cd ~/cloudbox
 ```
-
+or
 ```
 wget -qO- https://raw.githubusercontent.com/Cloudbox/cb/master/cb_dep.sh; cd ~/cloudbox
 ```
