@@ -95,6 +95,8 @@
 - "Replace Illegal Characters": `Yes`
 
 - Colon Replacement Format: `Delete`
+  
+  _Note: You could use `Replace with Space Dash` but only if your file naming format is not using spaces (e.g. using dots) to separate words._ 
 
 - Set your preferred naming format (you can use the ones mentioned below - CLICK to expand).
 
