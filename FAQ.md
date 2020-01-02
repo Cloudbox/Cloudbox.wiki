@@ -585,7 +585,7 @@ ACME server returned an error: urn:acme:error:rateLimited :: There were too many
 ```
 
 
-You're limited to 20 new certificates, per registered domain, per week.
+You're limited to 50 new certificates, per registered domain, per week.
 
 Visit https://letsencrypt.org/docs/rate-limits/ for more info.
 
