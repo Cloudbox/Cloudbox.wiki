@@ -45,7 +45,7 @@ sudo ansible-playbook cloudbox.yml --tags user
 ```
 Cloudbox will now be moved to `/srv/git/cloudbox`.
 
-\* You can remove the backup folder (`~/cloudbox_REMOVE_ME`) if you choose. 
+_You can remove the backup folder (`~/cloudbox_REMOVE_ME`) if you choose._
 
 ### 3) Cloudbox Folder Symlink Creation
 
@@ -55,7 +55,7 @@ cb install user
 ```
 A symlink to `/srv/git/cloudbox` is created at `~/cloudbox`.
 
-\* Need to be out of cloudbox folder for this. 
+_Need to be out of cloudbox folder for this._ 
 
 ### 4) CB Script Usage
 
