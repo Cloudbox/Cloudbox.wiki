@@ -97,11 +97,11 @@ wget -qO- https://raw.githubusercontent.com/Cloudbox/cb/master/cb_dep.sh | sudo 
 Run one the following command:
 
 ```
-curl -s https://raw.githubusercontent.com/Cloudbox/cb/master/cb_dep.sh; cd ~/cloudbox
+curl -s https://raw.githubusercontent.com/Cloudbox/cb/master/cb_repo.sh; cd ~/cloudbox
 ```
 or
 ```
-wget -qO- https://raw.githubusercontent.com/Cloudbox/cb/master/cb_dep.sh; cd ~/cloudbox
+wget -qO- https://raw.githubusercontent.com/Cloudbox/cb/master/cb_repo.sh; cd ~/cloudbox
 ```
 
 Note: If the above command fails, run the following:
