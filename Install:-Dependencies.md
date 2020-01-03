@@ -43,6 +43,9 @@ sudo pip install 'ansible>=2.8,<2.9'
 cd ~/cloudbox
 sudo ansible-playbook cloudbox.yml --tags user
 ```
+Cloudbox will now be moved to `/srv/git/cloudbox`.
+
+\* You can remove the backup folder (`~/cloudbox_REMOVE_ME`) if you choose. 
 
 ### 3) Cloudbox Folder Symlink Creation
 
@@ -50,6 +53,11 @@ sudo ansible-playbook cloudbox.yml --tags user
 cd ~/
 cb install user
 ```
+A symlink to `/srv/git/cloudbox` is created at `~/cloudbox`.
+
+\* Need to be out of cloudbox folder for this. 
+
+### 4) CB Script Usage
 
 You can now use `cb install <rolename>` to run roles from anywhere.
 
