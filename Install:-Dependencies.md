@@ -20,7 +20,7 @@ wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H sh; wget -qO- https://
 ```
 
 ## Develop
-
+<!--
 ```
 curl -s https://raw.githubusercontent.com/Cloudbox/cb/master/cb_install.sh | sudo -H bash; cd ~/cloudbox
 ```
@@ -30,7 +30,28 @@ or
 ```
 wget -qO- https://raw.githubusercontent.com/Cloudbox/cb/master/cb_install.sh | sudo -H bash; cd ~/cloudbox
 ```
+-->
+### 1) Update Ansible
 
+```
+sudo pip install 'ansible>=2.8,<2.9'
+```
+
+### 2) Cloudbox Folder Backup and CB Scripts Download
+
+```
+cd ~/cloudbox
+sudo ansible-playbook cloudbox.yml --tags user
+```
+
+### 3) Cloudbox Folder Symlink Creation
+
+```
+cd ~/
+cb install user
+```
+
+You can now use `cb install <rolename>` to run roles from anywhere.
 
 ---
 
