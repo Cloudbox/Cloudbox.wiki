@@ -18,8 +18,38 @@ or
 ```
 wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H sh; wget -qO- https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
+## Develop (New/Fresh Systems without CB)
 
-## Develop (Migrating Instructions Only)
+### 1) Install CB Scripts/Dependencies/CB Repo
+
+```
+curl -s https://raw.githubusercontent.com/Cloudbox/cb/master/cb_install.sh | sudo -H bash; cd ~/cloudbox
+```
+
+or
+
+```
+wget -qO- https://raw.githubusercontent.com/Cloudbox/cb/master/cb_install.sh | sudo -H bash; cd ~/cloudbox
+```
+Cloudbox will cloned to `/srv/git/cloudbox`.
+
+### 2) Install Cloudbox/Mediabox/Feederbox (when you get to that step) with these instructions
+
+```
+cb install user
+```
+
+A symlink to `/srv/git/cloudbox` will be created at `~/cloudbox`.
+
+_Need to be out of `~/cloudbox` folder for this._ 
+
+### 3) CB Script Usage
+
+You can now use `cb install <rolename>` to run roles from anywhere.
+
+---
+
+## Develop (Master --> Develop Migrating Instructions)
 <!--
 ```
 curl -s https://raw.githubusercontent.com/Cloudbox/cb/master/cb_install.sh | sudo -H bash; cd ~/cloudbox
@@ -43,7 +73,7 @@ sudo pip install 'ansible>=2.8,<2.9'
 cd ~/cloudbox
 sudo ansible-playbook cloudbox.yml --tags user
 ```
-Cloudbox will now be moved to `/srv/git/cloudbox`.
+Cloudbox will cloned to `/srv/git/cloudbox` and your config files will be copied there as well.
 
 _You can remove the backup folder (`~/cloudbox_REMOVE_ME`) if you choose._
 
@@ -53,9 +83,9 @@ _You can remove the backup folder (`~/cloudbox_REMOVE_ME`) if you choose._
 cd ~/
 cb install user
 ```
-A symlink to `/srv/git/cloudbox` is created at `~/cloudbox`.
+A symlink to `/srv/git/cloudbox` will be created at `~/cloudbox`.
 
-_Need to be out of cloudbox folder for this._ 
+_Need to be out of `~/cloudbox` folder for this._ 
 
 ### 4) CB Script Usage
 
