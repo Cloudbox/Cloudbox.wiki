@@ -23,13 +23,13 @@ wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H sh; wget -qO- https://
 ### 1) Install CB Scripts/Dependencies/CB Repo
 
 ```
-curl -s https://raw.githubusercontent.com/Cloudbox/cb/master/cb_install.sh | sudo -H bash; cd ~/cloudbox
+curl -s https://raw.githubusercontent.com/Cloudbox/cb/master/cb_install.sh | sudo -H bash; cd /srv/git/cloudbox
 ```
 
 or
 
 ```
-wget -qO- https://raw.githubusercontent.com/Cloudbox/cb/master/cb_install.sh | sudo -H bash; cd ~/cloudbox
+wget -qO- https://raw.githubusercontent.com/Cloudbox/cb/master/cb_install.sh | sudo -H bash; cd /srv/git/cloudbox
 ```
 Cloudbox will cloned to `/srv/git/cloudbox`.
 
@@ -52,13 +52,13 @@ You can now use `cb install <rolename>` to run roles from anywhere.
 ## Develop (Master --> Develop Migrating Instructions)
 <!--
 ```
-curl -s https://raw.githubusercontent.com/Cloudbox/cb/master/cb_install.sh | sudo -H bash; cd ~/cloudbox
+curl -s https://raw.githubusercontent.com/Cloudbox/cb/master/cb_install.sh | sudo -H bash; cd /srv/git/cloudbox
 ```
 
 or
 
 ```
-wget -qO- https://raw.githubusercontent.com/Cloudbox/cb/master/cb_install.sh | sudo -H bash; cd ~/cloudbox
+wget -qO- https://raw.githubusercontent.com/Cloudbox/cb/master/cb_install.sh | sudo -H bash; cd /srv/git/cloudbox
 ```
 -->
 ### 1) Update Ansible
