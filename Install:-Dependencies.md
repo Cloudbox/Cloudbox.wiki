@@ -36,7 +36,7 @@ Cloudbox will cloned to `/srv/git/cloudbox`.
 ### 2) Install Cloudbox/Mediabox/Feederbox (when you get to that step) with these instructions
 
 ```
-cb install user
+cb install cloudbox
 ```
 
 A symlink to `/srv/git/cloudbox` will be created at `~/cloudbox`.
