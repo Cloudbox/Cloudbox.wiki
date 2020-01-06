@@ -20,6 +20,10 @@ wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H sh; wget -qO- https://
 ```
 ## Develop (New/Fresh Systems without CB)
 
+
+_There are a lot of changes are going on in the develop branch and things are being ironed out as I get around to fixing them. So I would recommend that users avoid switching to Dev branch for now, unless there are willing to deal with occasional oddities, quirks, and bugs. Consider current develop branch an alpha build rather than a beta one._
+
+
 ### 1) Install CB Scripts/Dependencies/CB Repo
 
 ```
