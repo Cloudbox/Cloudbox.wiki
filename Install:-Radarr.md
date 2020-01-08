@@ -73,7 +73,7 @@
 
 ### Updates
 
-- "Branch": `nightly`
+- "Branch": `nightly` or `develop`
 
 - "Automatic": `Off`
 
