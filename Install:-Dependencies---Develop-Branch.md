@@ -1,4 +1,4 @@
-Here you will install the Dependencies and the Download Cloudbox Repository.
+Here you will install the Dependencies and download the Cloudbox Repository.
 
 _Note: You can run the following commands from any path._
 
@@ -13,15 +13,22 @@ Choose between `New/Fresh Systems without CB` or `Master --> Develop Migrating I
 
 ### 1) Install CB Scripts/Dependencies/CB Repo
 
+Run the following command:
+
+
 ```
 curl -s https://raw.githubusercontent.com/Cloudbox/cb/develop/cb_install.sh | sudo -H bash; cd /srv/git/cloudbox
 ```
 
-or
+<details>
+  <summary>Click for an alternative that uses wget [an alternative to curl].</summary>
+  <br />
 
 ```
 wget -qO- https://raw.githubusercontent.com/Cloudbox/cb/develop/cb_install.sh | sudo -H bash; cd /srv/git/cloudbox
 ```
+</details>
+
 Cloudbox will cloned to `/srv/git/cloudbox`.
 
 ### 2) Install Cloudbox/Mediabox/Feederbox (when you get to that step) with these instructions
