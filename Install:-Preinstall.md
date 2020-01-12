@@ -23,4 +23,4 @@ To run **Preinstall**:
    sudo ansible-playbook cloudbox.yml --tags preinstall
    ```
 
-   _Note: The system will reboot at the end if the kernel is updated._
+   _Note: The system will reboot at the end if the kernel required updating as part of the preinstall process._
