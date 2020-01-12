@@ -17,7 +17,7 @@ curl -s https://cloudbox.works/scripts/dep.sh | sudo -H bash; curl -s https://cl
 ```
 
 <details>
-  <summary>Click if you want to use wget [an alternative to curl].</summary>
+  <summary>Click for an alternative that uses wget [an alternative to curl].</summary>
   
   ```
   wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H bash; wget -qO- https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
@@ -40,7 +40,7 @@ curl -s https://cloudbox.works/scripts/dep.sh | sudo -H sh
 ```
 
 <details>
-  <summary>Click if you want to use wget [an alternative to curl].</summary>
+  <summary>Click for an alternative that uses wget [an alternative to curl].</summary>
   
 ```
 wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H sh
@@ -58,7 +58,7 @@ curl -s https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/clou
 ```
 
 <details>
-  <summary>Click if you want to use wget [an alternative to curl].</summary>
+  <summary>Click for an alternative that uses wget [an alternative to curl].</summary>
   
 ```
 wget -qO- https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
