@@ -6,7 +6,9 @@ _Note: Source for the scripts can be found [here](https://github.com/Cloudbox/cl
 
 Choose either `Combined` or `Separated` install steps.
 
-## Combined (Install Dependencies and GitHub Repo in one command)
+## Combined 
+
+Install Dependencies and GitHub Repo in one command.
 
 ```
 curl -s https://cloudbox.works/scripts/dep.sh | sudo -H bash; curl -s https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
@@ -20,7 +22,9 @@ wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H bash; wget -qO- https:
 
 ---
 
-## Separated (Install Dependencies and GitGub Repo in two commands)
+## Separated 
+
+Install Dependencies and GitHub Repo in two commands.
 
 
 ### 1. Install Dependencies
