@@ -57,11 +57,11 @@ _Note: Cloudbox does not enable CDN / Proxy by default, but you may do so yourse
 
    ![](https://i.imgur.com/p1hAy3a.png)
 
-1. Click the **Crypto** tab.
+1. Click the **SSL/TLS** tab.
 
 1. Set **SSL** to `Full (strict)`.
 
-   ![](https://i.imgur.com/PeWGHfP.png)
+   ![](https://i.imgur.com/MG4JddI.png)
 
 <!-- Temporarily commented out - may not be needed..
 
@@ -81,11 +81,11 @@ _Note: Cloudbox does not enable CDN / Proxy by default, but you may do so yourse
 
 1. Click **Get your API key**.
 
-   ![](https://i.imgur.com/bQiRBc9.png)
+   ![](https://i.imgur.com/99TS0BI.png)
 
 1. Under **API Keys** and then **Global API Key** click **View**.
 
-   ![](https://i.imgur.com/pCmp5dp.png)
+   ![](https://i.imgur.com/IGPzm4W.png)
 
 1. On the login popup, type in your **password** and click **View**.
 
