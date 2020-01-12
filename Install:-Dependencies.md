@@ -18,7 +18,8 @@ curl -s https://cloudbox.works/scripts/dep.sh | sudo -H bash; curl -s https://cl
 
 <details>
   <summary>Click for an alternative that uses wget [an alternative to curl].</summary>
-  
+  <br />
+
   ```
   wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H bash; wget -qO- https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
   ```
@@ -41,7 +42,8 @@ curl -s https://cloudbox.works/scripts/dep.sh | sudo -H sh
 
 <details>
   <summary>Click for an alternative that uses wget [an alternative to curl].</summary>
-  
+    <br />
+
 ```
 wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H sh
 ```
@@ -59,7 +61,8 @@ curl -s https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/clou
 
 <details>
   <summary>Click for an alternative that uses wget [an alternative to curl].</summary>
-  
+  <br />
+
 ```
 wget -qO- https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
@@ -68,6 +71,7 @@ wget -qO- https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cl
 
 <details>
   <summary>Click if that command fails to copy config files into the `~/cloudbox` folder.</summary>
+  <br />
 
 Run the following command:
   
