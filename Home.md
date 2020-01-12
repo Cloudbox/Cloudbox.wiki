@@ -27,7 +27,9 @@ _Last updated on Sep 22, 2019._
 <details open><summary><strong>Cloudbox</strong></summary>
 
 1. [[Overview|Install: Overview]]
-1. [[Dependencies|Install: Dependencies]]
+1. [[Dependencies|Install: Dependencies]] (Choose one or the other)
+   - [[Master Branch (default)|Install: Dependencies]]
+   - [[Develop Branch|Install: Dependencies - Develop Branch]]
 1. [[Ansible Vault|Install: Ansible Vault]]
 1. [[Settings|Install: Settings]]
    - [[accounts.yml|Install: accounts.yml]]
