@@ -5,7 +5,7 @@ _Note: You can run the following commands from any path._
 _Note: Source for Master branch scripts can be found [here](https://github.com/Cloudbox/cloudbox.github.io/tree/master/scripts), while the ones for Develop branch can be found [here](https://github.com/Cloudbox/cb/tree/master)._
 
 
-# Combined
+# Combined (install both Master and Develop)
 
 ## Master
 
@@ -97,7 +97,7 @@ You can now use `cb install <rolename>` to run roles from anywhere.
 
 ---
 
-# Separated
+# Separated (Install Master OR Develop)
 
 ## Master
 
