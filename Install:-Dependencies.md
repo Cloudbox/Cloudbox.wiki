@@ -15,6 +15,7 @@ Run the following command:
 ```
 curl -s https://cloudbox.works/scripts/dep.sh | sudo -H bash; curl -s https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
+
 <details>
   <summary>Click if you want to use wget [an alternative to curl].</summary>
   
@@ -32,17 +33,19 @@ Install Dependencies and GitHub Repo in two commands.
 
 ### 1. Install Dependencies
 
-Run one of the following commands:
+Run the following command:
 
 ```
 curl -s https://cloudbox.works/scripts/dep.sh | sudo -H sh
 ```
 
-  or
-
+<details>
+  <summary>Click if you want to use `wget` [an alternative to `curl`].</summary>
+  
 ```
 wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H sh
 ```
+</details>
 
 **Ansible Version Installed: `2.5.14`** 
 
