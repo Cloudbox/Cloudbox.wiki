@@ -1,10 +1,10 @@
-Here you will install the Dependencies and the Download Cloudbox Repository.
+Here you will install the Dependencies and download the Cloudbox Repository.
 
 _Note: You can run the following commands from any path._
 
 _Note: Source for the scripts can be found [here](https://github.com/Cloudbox/cloudbox.github.io/tree/master/scripts)._
 
-Choose either `Combined` or `Separated` install steps.
+Choose either [Combined](#Combined) or [Separated](#Separated) install steps.
 
 ## Combined 
 
