@@ -51,7 +51,7 @@ pushover:
 
 Choose one of the following:
 
-- [[HTML Page|https://cloudbox.works/wiki/accounts_yml.html]] (better format)
+- [[HTML Page|https://htmlpreview.github.io/?https://github.com/Cloudbox/cloudbox.github.io-backup/blob/master/wiki/accounts_yml.html]] (better format)
 - [[Wiki Page|Options in accounts.yml]]
 
 
