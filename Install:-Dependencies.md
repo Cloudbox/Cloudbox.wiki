@@ -40,7 +40,7 @@ curl -s https://cloudbox.works/scripts/dep.sh | sudo -H sh
 ```
 
 <details>
-  <summary>Click if you want to use `wget` [an alternative to `curl`].</summary>
+  <summary>Click if you want to use wget [an alternative to curl].</summary>
   
 ```
 wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H sh
@@ -51,20 +51,25 @@ wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H sh
 
 ### 2. Download Cloudbox Repository
 
-
-Run one the following command:
+Run the following command:
 
 ```
 curl -s https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
-  or
 
+<details>
+  <summary>Click if you want to use wget [an alternative to curl].</summary>
+  
 ```
 wget -qO- https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
+</details>
 
-Note: If the above command fails to copy config files into the `~/cloudbox` folder, run the following:
-
+<details>
+  <summary>Click if that command fails to copy config files into the `~/cloudbox` folder.</summary>
+  
 ```
 git clone --recursive https://github.com/cloudbox/cloudbox.git ~/cloudbox; cd ~/cloudbox && cp -n defaults/ansible.cfg.default ansible.cfg; cp -n defaults/accounts.yml.default accounts.yml; cp -n defaults/settings.yml.default settings.yml; cp -n defaults/adv_settings.yml.default adv_settings.yml
 ```
+</details>
+
