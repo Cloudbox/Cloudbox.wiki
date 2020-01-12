@@ -18,6 +18,9 @@ or
 ```
 wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H bash; wget -qO- https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
+
+***
+
 ## Develop (New/Fresh Systems without CB)
 
 
