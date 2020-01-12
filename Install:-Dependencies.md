@@ -57,7 +57,7 @@ curl -s https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/clou
 wget -qO- https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
 
-Note: If the above command fails, run the following:
+Note: If the above command fails to copy config files into the `~/cloudbox` folder, run the following:
 
 ```
 git clone --recursive https://github.com/cloudbox/cloudbox.git ~/cloudbox; cd ~/cloudbox && cp -n defaults/ansible.cfg.default ansible.cfg; cp -n defaults/accounts.yml.default accounts.yml; cp -n defaults/settings.yml.default settings.yml; cp -n defaults/adv_settings.yml.default adv_settings.yml
