@@ -16,7 +16,7 @@ Run the following command:
 curl -s https://cloudbox.works/scripts/dep.sh | sudo -H bash; curl -s https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
 ```
 <details>
-  <summary>Click if you want to use `wget` [an alternative to `curl`].</summary>
+  <summary>Click if you want to use wget [an alternative to curl].</summary>
   
   ```
   wget -qO- https://cloudbox.works/scripts/dep.sh | sudo -H bash; wget -qO- https://cloudbox.works/scripts/repo.sh | bash >/dev/null 2>&1; cd ~/cloudbox
