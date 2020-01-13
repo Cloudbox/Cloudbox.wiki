@@ -1,8 +1,5 @@
 _Last updated on Jan 12, 2020._
 
-**WARNING: The Wiki has not caught up yet with the latest release.**
-
-
 ## Basics ##
 1. [[Introduction|Basics: Introduction]]
 1. [[Cloudbox Install Types|Basics: Cloudbox Install Types]]
