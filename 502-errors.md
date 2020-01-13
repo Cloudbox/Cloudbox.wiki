@@ -5,6 +5,9 @@ If you find one of the *arr apps giving 502 errors, and the container seems to b
 Here are default config files for the 
 ```
 ➜  ~ cat /opt/radarr/app/config.xml
+```
+
+```xml
 <Config>
   <LogLevel>Info</LogLevel>
   <Port>7878</Port>
@@ -24,6 +27,8 @@ Here are default config files for the
 
 ```
 ➜  ~ cat /opt/sonarr/app/config.xml
+```
+```xml
 <Config>
   <LogLevel>Info</LogLevel>
   <Port>8989</Port>
@@ -42,6 +47,8 @@ Here are default config files for the
 
 ```
 ➜  ~ cat /opt/lidarr/app/config.xml
+```
+```xml
 <Config>
   <LogLevel>Info</LogLevel>
   <Port>8686</Port>
