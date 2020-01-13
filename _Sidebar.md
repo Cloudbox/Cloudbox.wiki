@@ -178,6 +178,7 @@
 ## Troubleshooting ##
 - [[FAQ]]
 - [[FAQ - Archived]]
+- [[502 errors]]
 - [[Logs]]
 
 
