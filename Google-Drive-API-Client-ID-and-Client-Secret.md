@@ -14,43 +14,48 @@ The following guide will show you how to get a Google Drive API Client ID and Cl
 
     ![](http://i.imgur.com/85iIX1e.png)
 
-4. Name the project (e.g. Rclone). Choose "Yes" to agree. Click "Create".
+4. Name the project (e.g. Rclone). Click "Create".
 
-    ![](http://i.imgur.com/jHqyKJt.png)
+    ![](https://i.imgur.com/ovSjfxF.png)
 
 5. Click "Select a project" at the top and now select the project you just made.
 
     ![](http://i.imgur.com/KBXwXDm.png)
 
-6. Popular APIs screen will show up. Click "Drive API".
+6. Dashboard screen will show up. Click "Library".
 
-    ![](http://i.imgur.com/DcXczfd.png)
+    ![](https://i.imgur.com/2oUMFnM.png)
 
-7. On following screen, click "ENABLE" to enable Google Drive API.
+7. Search for "Drive". Click "Google Drive API".
 
-    ![](http://i.imgur.com/qsOlMZw.png)
+    ![](https://i.imgur.com/bjYWtpD.png)
 
-8. Now click "Credentials" in the left column, then  "OAuth consent screen" near the top.
+8. On following screen, click "ENABLE" to enable Google Drive API.
+
+    ![](https://i.imgur.com/CoMXmld.png)
+
+9. Now click "Credentials" in the left column, then  "OAuth consent screen" near the top.
 
     ![](http://i.imgur.com/sUBzyre.png)
 
 
-9. On this screen, type in the Product Name (e.g. Rclone), and click "Save".
+10. On this screen, type in the Product Name (e.g. Rclone), and click "Save".
 
-    ![](http://i.imgur.com/jIvhILQ.png)
+    ![](https://i.imgur.com/SsFuSZh.png)
+    ![](https://i.imgur.com/sgA6L2R.png)
 
-10. Click on "Create credentials".
+11. Click on "Create credentials".
 
     ![](http://i.imgur.com/44Gpvql.png)
 
-11. Select "OAuth Client ID" in the drop down list.
+12. Select "OAuth Client ID" in the drop down list.
 
     ![](http://i.imgur.com/tJARgt9.png)
 
-12. For "Application Type", select "Other", type in any name, and click "Create".
+13. For "Application Type", select "Other", type in any name, and click "Create".
 
     ![](http://i.imgur.com/loyMW7v.png)
 
-13. You will now be presented with the "client ID" and "client secret".
+14. You will now be presented with the "client ID" and "client secret".
 
     ![](http://i.imgur.com/8g1wPdD.png)
