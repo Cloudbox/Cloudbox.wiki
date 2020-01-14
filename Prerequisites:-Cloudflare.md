@@ -61,7 +61,7 @@ _Note: Cloudbox does not enable CDN / Proxy by default, but you may do so yourse
 
 1. Set **SSL** to `Full (strict)`.
 
-   ![](https://i.imgur.com/a3S4481.png)
+   ![](https://i.imgur.com/Y3hiBTc.png)
 
 <!-- Temporarily commented out - may not be needed..
 
