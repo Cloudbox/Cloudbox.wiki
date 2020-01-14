@@ -2,7 +2,7 @@ A few points:
 
  - Uploader tasks run sequentially (vs in parallel)
 
- - Each `uploader` task needs a separate `remote`. You can't have two uploader referencing one remote. 
+ - Each `uploader` task needs a separate `remote`. You can't have two “uploaders” referencing one “remote”. 
 
 
 ```json
