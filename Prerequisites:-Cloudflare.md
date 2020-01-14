@@ -81,7 +81,7 @@ _Note: Cloudbox does not enable CDN / Proxy by default, but you may do so yourse
 
 1. Click **Get your API key**.
 
-   ![](https://i.imgur.com/bPjDBR5.png)
+   ![](https://i.imgur.com/O4eUa3G.png)
 
 1. Under **API Keys** and then **Global API Key** click **View**.
 
