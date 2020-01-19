@@ -69,7 +69,7 @@
 
 ### Updates
 
-- "Branch": `develop`
+- "Branch": `phantom-develop`
 
 - "Automatic": `Off`
 
