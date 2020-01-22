@@ -1,4 +1,18 @@
-_Last updated on Jan 12, 2020._
+_Last updated on Jan 22, 2020._
+
+## Basics ##
+1. [[Introduction|Basics: Introduction]]
+1. [[Cloudbox Install Types|Basics: Cloudbox Install Types]]
+1. [[Cloudbox Paths|Basics: Cloudbox Paths]]
+1. [[Accessing Cloudbox Apps|Basics: Accessing Cloudbox Apps]]
+
+
+## Prerequisites ##
+1. [[Overview|Prerequisites: Overview]]
+1. [[Presumptions|Prerequisites: Presumptions]]
+1. [[Server|Prerequisites: Server]]
+1. [[Domain N## [[Home]] ##
+
 
 ## Basics ##
 1. [[Introduction|Basics: Introduction]]
@@ -12,7 +26,7 @@ _Last updated on Jan 12, 2020._
 1. [[Presumptions|Prerequisites: Presumptions]]
 1. [[Server|Prerequisites: Server]]
 1. [[Domain Name|Prerequisites: Domain Name]]
-1. [[Cloudflare|Prerequisites: Cloudflare]] (Optional, but recommended)
+1. [[Cloudflare|Prerequisites: Cloudflare]]
 1. [[Cloud Storage|Prerequisites: Cloud Storage]]
 1. [[Plex|Prerequisites: Plex]] / [[Emby|Prerequisites: Emby]] - Account
 1. [[Usenet vs. BitTorrent|Prerequisites: Usenet vs BitTorrent]]
@@ -24,7 +38,7 @@ _Last updated on Jan 12, 2020._
 <details open><summary><strong>Cloudbox</strong></summary>
 
 1. [[Overview|Install: Overview]]
-1. [[Dependencies|Install: Dependencies]] (Choose one or the other)
+1. [[Dependencies|Install: Dependencies]]
    - [[Master Branch (default)|Install: Dependencies]]
    - [[Develop Branch|Install: Dependencies - Develop Branch]]
 1. [[Ansible Vault|Install: Ansible Vault]]
@@ -44,14 +58,17 @@ _Last updated on Jan 12, 2020._
     1. [[Plex Autoscan|Install: Plex Autoscan]]
     1. [[Sonarr|Install: Sonarr]]
     1. [[Radarr|Install: Radarr]]
+    1. [[Lidarr|Install: Lidarr]]
     1. [[PlexPy (Tautulli)|Install: PlexPy (Tautulli)]]
     1. [[Ombi|Install: Ombi]]
     1. [[Portainer|Install: Portainer]]
     1. [[Organizr|Install: Organizr]]
 </details>
 
+<br />
 
-## Install Feederbox / Mediabox  ##
+
+## Install Mediabox / Feederbox ##
 
 <details open><summary><strong>Feederbox</strong> (do this first)</summary>
 
@@ -72,13 +89,13 @@ _Last updated on Jan 12, 2020._
     1. [[Jackett|Install: Jackett]]
     1. [[Sonarr|Install: Sonarr]]
     1. [[Radarr|Install: Radarr]]
+    1. [[Lidarr|Install: Lidarr]]
     1. [[Portainer|Install: Portainer]]
     1. [[Organizr|Install: Organizr]]
 
 </details>
 
 <br />
-
 
 <details open><summary><strong>Mediabox</strong></summary>
 
@@ -113,6 +130,7 @@ _Last updated on Jan 12, 2020._
 - [[Migrating Cloudbox]]
 - [[Settings Updater]]
 
+
 ## Backup and Restore  ##
 - [[ Backup and Restore | Cloudbox Backup and Restore]]
 - [[ Settings | Cloudbox Backup and Restore Settings]]
@@ -120,7 +138,6 @@ _Last updated on Jan 12, 2020._
 - [[Migrating Cloudbox]]
 
 ## More Information ##
-- [[Settings Updater]]
 - [[Ansible Vault Primer]]
 - [[Plex Access Token]]
 - [[Plex Autoscan Extras]]
@@ -131,6 +148,7 @@ _Last updated on Jan 12, 2020._
 - [[Revoking SSL Certificates]]
 - [[Feeder Mount]]
 - [[Adding a Subdomain|Adding a Subdomain]]
+- [[Organizr Auth for Nginx Proxy Apps|Organizr Auth for Nginx Proxy Apps]]
 - [[HTTP Auth Support|HTTP Auth Support]]
 
 ## Advanced Configuration ##
@@ -141,7 +159,6 @@ _Last updated on Jan 12, 2020._
 
 ## Experimental ##
 - [[Downloading into the unionfs mount]]
-
 
 
 ## Extras ##
@@ -157,11 +174,12 @@ _Last updated on Jan 12, 2020._
 - [[SABnzbd|Extras: SABnzbd]]
 
 #### Docs coming soon for ... ####
-- [[Traktarr|Extras: Traktarr]]
-
+- Radarr4K
+- Sonarr4K
 
 ## Misc Guides ##
-- [[Nativefier]] (Create desktop apps for Cloudbox)
+- [[Nativefier]]
+
 
 ## Reference ##
 - [[Cloudbox Paths|Reference: Cloudbox Paths]]
@@ -169,10 +187,15 @@ _Last updated on Jan 12, 2020._
 - [[Cloudbox Tools|Reference: Cloudbox Tools]] (work in progress)
 - [[Cloudbox Ports|Reference: Cloudbox Ports]]
 - [[Cloudbox Config Files|Reference: Cloudbox Config Files]]
+- [[Cloudbox Settings|Reference: Cloudbox Settings]]
 
 ## Troubleshooting ##
 - [[FAQ]]
+- [[FAQ - Archived]]
+- [[502 errors]]
 - [[Logs]]
+
+
 
 ## Links ##
 - [Website](https://cloudbox.works)
