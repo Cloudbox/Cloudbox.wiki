@@ -135,6 +135,7 @@
 - [[Revoking SSL Certificates]]
 - [[Feeder Mount]]
 - [[Adding a Subdomain|Adding a Subdomain]]
+- [[Organizr Auth for Nginx Proxy Apps|Organizr Auth for Nginx Proxy Apps]]
 - [[HTTP Auth Support|HTTP Auth Support]]
 
 ## Advanced Configuration ##
