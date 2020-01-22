@@ -31,7 +31,7 @@ To set this up:
      "CLIENT_SECRET": "1234567",
      "ALLOWED": {
        "FILE_PATHS": [
-         "My Drive/Media/Movies"
+         "My Drive/Media/Movies",
          "My Drive/Media/TV",
          "My Drive/Media/Music"
        ],
