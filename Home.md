@@ -11,20 +11,6 @@ _Last updated on Jan 22, 2020._
 1. [[Overview|Prerequisites: Overview]]
 1. [[Presumptions|Prerequisites: Presumptions]]
 1. [[Server|Prerequisites: Server]]
-1. [[Domain N## [[Home]] ##
-
-
-## Basics ##
-1. [[Introduction|Basics: Introduction]]
-1. [[Cloudbox Install Types|Basics: Cloudbox Install Types]]
-1. [[Cloudbox Paths|Basics: Cloudbox Paths]]
-1. [[Accessing Cloudbox Apps|Basics: Accessing Cloudbox Apps]]
-
-
-## Prerequisites ##
-1. [[Overview|Prerequisites: Overview]]
-1. [[Presumptions|Prerequisites: Presumptions]]
-1. [[Server|Prerequisites: Server]]
 1. [[Domain Name|Prerequisites: Domain Name]]
 1. [[Cloudflare|Prerequisites: Cloudflare]]
 1. [[Cloud Storage|Prerequisites: Cloud Storage]]
