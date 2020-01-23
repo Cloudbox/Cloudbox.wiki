@@ -31,7 +31,7 @@ location ~ ^/auth-(.*) {
 auth_request /auth-0; # 0 mean admin level minimum to access
 location /api { # We know that sonarr's api-endpoint is /api, so we are gonna open that up.
     auth_request off; # The line that actually opens it up
-    proxy_pass http://sonarr.my-domain.fr/api; # We need to tell nginx where to send the request
+    proxy_pass http://sonarr:8989/api; # We need to tell nginx where to send the request
 }
 ```
 
