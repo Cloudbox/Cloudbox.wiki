@@ -10,9 +10,9 @@ If you use Organizr, you can add instructions to nginx-proxy config to use authe
 
 ## Name the file according the following by replacing domain & app name:
 
-`nano appname.my-domain.fr_location`
+`nano appname.my-domain.com_location`
 
-_e.g. sonarr.my-domain.fr_location_
+_e.g. sonarr.my-domain.com_location_
 
 ## Add these block in content of file just created
 
