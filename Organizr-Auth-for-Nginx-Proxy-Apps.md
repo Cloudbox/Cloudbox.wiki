@@ -43,9 +43,9 @@ _**NB:** Don't forget to remove "/appname" in location directive as it's directl
 
 You need now to restart nginx-proxy & your app container to apply these modifications.
 
-`docker restart ngninx-proxy appname`
+`docker restart nginx-proxy appname`
 
-e.g. `docker restart ngninx-proxy sonarr`
+e.g. `docker restart nginx-proxy sonarr`
 
 _You can now test it by using private browsing, access your app directly, you will be denied by a forbidden message, login in organizr and return to your app, access will now be allowed._
 
