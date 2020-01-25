@@ -2,7 +2,7 @@
 
 Some usefull commands for Traktarr.
 
-The main information on how to use Traktarr can be found on 13uddz's site mentioned above, but here's some extra information on how to get the best out of the searches.
+## How to Fix An Actor Mismatch
 
 Say you want to search for all movies by a certain actor/actress, but when you do:
 
