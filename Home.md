@@ -54,7 +54,7 @@ _Last updated on Jan 22, 2020._
 <br />
 
 
-## Install Mediabox / Feederbox ##
+## Install Feederbox / Mediabox  ##
 
 <details open><summary><strong>Feederbox</strong> (do this first)</summary>
 
