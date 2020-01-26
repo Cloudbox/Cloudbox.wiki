@@ -26,8 +26,8 @@
 
 1. [[Overview|Install: Overview]]
 1. [[Dependencies|Install: Dependencies]]
-   - [[Master Branch (default)|Install: Dependencies]]
-   - [[Develop Branch|Install: Dependencies - Develop Branch]]
+   - [[Master Branch (default)|Install: Dependencies (Master Branch)]]
+   - [[Develop Branch|Install: Dependencies (Develop Branch)]]
 1. [[Ansible Vault|Install: Ansible Vault]]
 1. [[Settings|Install: Settings]]
    - [[accounts.yml|Install: accounts.yml]]
@@ -61,6 +61,8 @@
 
 1. [[Overview|Install: Overview]]
 1. [[Dependencies|Install: Dependencies]]
+   - [[Master Branch (default)|Install: Dependencies (Master Branch)]]
+   - [[Develop Branch|Install: Dependencies (Develop Branch)]]
 1. [[Ansible Vault|Install: Ansible Vault]]
 1. [[Settings|Install: Settings]]
    - [[accounts.yml|Install: accounts.yml]]
@@ -88,6 +90,8 @@
 
 1. [[Overview|Install: Overview]]
 1. [[Dependencies|Install: Dependencies]]
+   - [[Master Branch (default)|Install: Dependencies (Master Branch)]]
+   - [[Develop Branch|Install: Dependencies (Develop Branch)]]
 1. [[Ansible Vault|Install: Ansible Vault]]
 1. [[Settings|Install: Settings]]
    - [[accounts.yml|Install: accounts.yml]]
