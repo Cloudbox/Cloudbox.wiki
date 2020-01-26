@@ -153,10 +153,11 @@ _Last updated on Jan 22, 2020._
 - [[SABnzbd|Extras: SABnzbd]]
 - [[Traktarr|Extras: Traktarr]]
 
-## Misc Guides ##
+## Misc ##
 - [[Nativefier]]
 
-## Community Submitted Guides ##
+## Community-Submitted ##
+_Guides below are community submitted and do not represent CB team's opinions or recommendations, and as such, come with no support._
 - [[Organizr Auth for Nginx Proxy Apps|Organizr Auth for Nginx Proxy Apps]]
 
 ## Reference ##
