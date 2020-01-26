@@ -157,8 +157,7 @@ _Last updated on Jan 22, 2020._
 - [[Nativefier]]
 
 ## Community-Submitted ##
-_Guides below are community submitted and do not represent CB team's opinions or recommendations, and as such, come with no support._
-- [[Organizr Auth for Nginx Proxy Apps|Organizr Auth for Nginx Proxy Apps]]
+See [[Community Wiki|https://github.com/Cloudbox/Community/wiki]].
 
 ## Reference ##
 - [[Cloudbox Paths|Reference: Cloudbox Paths]]
