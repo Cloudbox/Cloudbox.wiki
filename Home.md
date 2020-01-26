@@ -108,18 +108,12 @@ _Last updated on Jan 22, 2020._
 
 </details>
 
-
-
-
-
-
 ## Recommended Reading ##
 - [[Cloudplow]] (Media Uploader)
 - [[Updating Cloudbox]]
 - [[Updating Cloudbox Apps]]
 - [[Migrating Cloudbox]]
 - [[Settings Updater]]
-
 
 ## Backup and Restore  ##
 - [[ Backup and Restore | Cloudbox Backup and Restore]]
@@ -138,21 +132,16 @@ _Last updated on Jan 22, 2020._
 - [[Revoking SSL Certificates]]
 - [[Feeder Mount]]
 - [[Adding a Subdomain|Adding a Subdomain]]
-- [[Organizr Auth for Nginx Proxy Apps|Organizr Auth for Nginx Proxy Apps]]
 - [[HTTP Auth Support|HTTP Auth Support]]
 
 ## Advanced Configuration ##
 - [[Customizing Plex Libraries]]
 - [[adv_settings.yml|adv_settings.yml]]
 
-
-
 ## Experimental ##
 - [[Downloading into the unionfs mount]]
 
-
 ## Extras ##
-
 - [[Emby|Extras: Emby]]
 - [[Nextcloud|Extras: Nextcloud]]
 - [[Resilio Sync|Extras: Resilio Sync]]
@@ -164,13 +153,11 @@ _Last updated on Jan 22, 2020._
 - [[SABnzbd|Extras: SABnzbd]]
 - [[Traktarr|Extras: Traktarr]]
 
-#### Docs coming soon for ... ####
-- Radarr4K
-- Sonarr4K
-
 ## Misc Guides ##
 - [[Nativefier]]
 
+## Community Submitted Guides ##
+- [[Organizr Auth for Nginx Proxy Apps|Organizr Auth for Nginx Proxy Apps]]
 
 ## Reference ##
 - [[Cloudbox Paths|Reference: Cloudbox Paths]]
@@ -185,8 +172,6 @@ _Last updated on Jan 22, 2020._
 - [[FAQ - Archived]]
 - [[502 errors]]
 - [[Logs]]
-
-
 
 ## Links ##
 - [Website](https://cloudbox.works)
