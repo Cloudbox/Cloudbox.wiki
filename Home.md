@@ -158,6 +158,7 @@ _Last updated on Jan 22, 2020._
 - [[Plex Requests|Extras: Plex Requests]]
 - [[Sickbeard MP4 Automator|Extra: Sickbeard MP4 Automator]]
 - [[SABnzbd|Extras: SABnzbd]]
+- [[Traktarr|Extras: Traktarr]]
 
 #### Docs coming soon for ... ####
 - Radarr4K
