@@ -160,10 +160,10 @@
 - [[SABnzbd|Extras: SABnzbd]]
 - [[Traktarr|Extras: Traktarr]]
 
-## Misc Guides ##
+## Misc ##
 - [[Nativefier]]
 
-## Community Submitted Guides ##
+## Community-Submitted ##
 - [[Organizr Auth for Nginx Proxy Apps|Organizr Auth for Nginx Proxy Apps]]
 
 ## Reference ##
@@ -179,8 +179,6 @@
 - [[FAQ - Archived]]
 - [[502 errors]]
 - [[Logs]]
-
-
 
 ## Links ##
 - [Website](https://cloudbox.works)
