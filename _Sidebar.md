@@ -55,7 +55,7 @@
 <br />
 
 
-## Install Mediabox / Feederbox ##
+## Install Feederbox / Mediabox  ##
 
 <details open><summary><strong>Feederbox</strong> (do this first)</summary>
 
