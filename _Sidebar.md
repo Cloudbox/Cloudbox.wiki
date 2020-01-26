@@ -182,9 +182,6 @@ See [[Community Wiki|https://github.com/Cloudbox/Community/wiki]].
 
 ## Links ##
 - [Website](https://cloudbox.works)
-- [Reddit](https://reddit.com/r/Cloudbox)
+- [Community Repo](https://github.com/Cloudbox/Community)
 - [Discord](https://discord.io/cloudbox)
-
-## Community Project
-- [Repo](https://github.com/Cloudbox/Community)
-- [Wiki](https://github.com/Cloudbox/Community/wiki)
+- [Reddit](https://reddit.com/r/Cloudbox)
