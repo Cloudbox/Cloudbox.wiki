@@ -25,7 +25,7 @@ _Last updated on Jan 22, 2020._
 
 1. [[Overview|Install: Overview]]
 1. [[Dependencies|Install: Dependencies]]
-   - [[Master Branch (default)|Install: Dependencies]]
+   - [[Master Branch (default)|Install: Dependencies (Master Branch)]]
    - [[Develop Branch|Install: Dependencies (Develop Branch)]]
 1. [[Ansible Vault|Install: Ansible Vault]]
 1. [[Settings|Install: Settings]]
