@@ -245,7 +245,7 @@
 
 1. Your settings will now look like this:
 
-    ![Sonarr NZBGet Downloader](https://i.imgur.com/v5Yplri.png)
+    ![Sonarr NZBGet Downloader](https://i.imgur.com/2wUO8l2.png)
 
 1. Click "Save" to add NZBGet.
 
@@ -278,7 +278,7 @@
 
 1. Your settings will look like this:
 
-   ![Sonarr ruTorrent Downloader](https://i.imgur.com/ZjzvYFW.png)
+   ![Sonarr ruTorrent Downloader](https://i.imgur.com/LPGPXHc.png)
 
 1. Click "Save" to add ruTorrent.
 
@@ -317,7 +317,7 @@
 
 1. Your settings will look like this:
 
-    ![Sonarr NZBHydra2](https://i.imgur.com/jXxw7ii.png)
+    ![Sonarr NZBHydra2](https://i.imgur.com/gPJu1Ur.png)
 
 1. Click "Save" to add NZBHydra2.
 
@@ -349,7 +349,7 @@ Note: Each Indexer will need to be added separately.
 
 1. Your settings will look like this:
 
-    ![Sonarr Jackett](https://i.imgur.com/WV44TSs.png)
+    ![Sonarr Jackett](https://i.imgur.com/cdFUhnd.png)
 
 
 1. Click "Save" to add the indexer.
@@ -389,7 +389,7 @@ If the script detects that `.rar` files are in the folder that Sonarr just impor
 
 1. The settings will look like this:
 
-   ![Sonarr Torrent Cleanup Script CloudBox](https://i.imgur.com/8htMPi8.png)
+   ![Sonarr Torrent Cleanup Script CloudBox](https://i.imgur.com/JHgExVI.png)
 
 1. Click "Save" to add the Torrent Cleanup script.
 
@@ -424,7 +424,7 @@ If the script detects that `.rar` files are in the folder that Sonarr just impor
 
 1. The settings will look like this:
 
-    ![Sonarr Plex Autoscan](https://i.imgur.com/iAHkxKs.png)
+    ![Sonarr Plex Autoscan](https://i.imgur.com/NLtXVZJ.png)
 
 
 1. Click "Save" to add Plex Autoscan.
