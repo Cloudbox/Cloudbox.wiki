@@ -20,15 +20,35 @@
 - To access Organizr, visit https://organizr._yourdomain_.com
 
 ## 3. Initial Setup
+1.  The first time you go to the Organizr page, you will be presented with `Install Type`, `Admin Info`, `Security`, `Database` and `Verify` sections.
+In the `Install Type` section select `Personal`
+ 
+    ![Main Setup-Install-Type](https://i.imgur.com/IgStX3L.png)
 
-1. First time you go to the Organizr page, you will be presented with a "DATABASE PATH" screen. Leave "Database Location" as `/config/www` and set the "Timezone" to where you reside. Click "SAVE LOCATION".
+1. In the `Admin Info` section enter your details such as the preferred password to log in and personal email. 
+Note: it is suggested to enter your `plex username and password`
+ 
+    ![Main Setup-Admin-Info](https://i.imgur.com/clOLSdn.png)
 
-    ![Database Path](https://i.imgur.com/6LaFMFW.png)
+1. In the `Security` section enter your fill in the `Hash Key` and `Registration Password` any type of password will do but if you want a secure one then follow these steps; 
+* First for the `Hash Key` you can head over to [Base64 Encode](https://www.cleancss.com/base64-encode/) and convert a string to Base64. Keep in mind the `Hash Key` can be anywhere between 3 to 30 which mean you can enter string up to 21 characters in Base64
+* For the password just use any strong password you prefer, if you want a strong one then [Password Generator](https://passwordsgenerator.net/), there is no limit on the password section go crazy ;) 
+* The API key should be auto-generated so no need to worry about this if the API key is throwing an error such as shorter than it suppose to be or longer it's most likely due to the web browser auto-fill, make sure it's disabled or just use another browser that doesn't have auto-fill or you don't use much e.g Internet Explorer 👀.
+You should have something like this
 
-1. Next screen will ask you to create an admin account for Organizr. Fill in your information and click "REGISTER".
+   ![Main Setup-Admin-Info](https://i.imgur.com/o7yp3YQ.png)
 
-    ![Create Admin](https://i.imgur.com/O20Swhy.png)
+4. In the `Database` section enter your preferred database name (there is 30 character limit), then after that for the "Database Location" set it as `/config/www` then click test path it should be a success.
+ 
+You should have something like this
 
+   ![Main Setup-Database](https://i.imgur.com/kJlIRpY.png)
+
+5. In the `Verify` section you will just need to confirm everything but feel free to take note of your **API** key and save it somewhere safe. After clicking finish you will be taken to a log in the page just enter the `username` and `password` you have inserted in the `Admin info` section.
+
+ You should have something like this
+
+   ![Main Setup-Database](https://i.imgur.com/wbOhf12.png)
 
 ## 4. Settings
 
