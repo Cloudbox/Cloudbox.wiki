@@ -66,7 +66,7 @@ wget -qO- https://raw.githubusercontent.com/Cloudbox/cb/develop/cb_install.sh | 
 ### 1) Update Ansible
 
 ```
-sudo pip install 'ansible>=2.8,<2.9'
+sudo pip install 'ansible>=2.9,<2.10'
 ```
 
 ### 2) Cloudbox Folder Backup and CB Scripts Download
