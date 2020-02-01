@@ -34,19 +34,17 @@ Note: it is suggested to enter your `plex username and password`
 * First for the `Hash Key` you can head over to [Base64 Encode](https://www.cleancss.com/base64-encode/) and convert a string to Base64. Keep in mind the `Hash Key` can be anywhere between 3 to 30 which mean you can enter string up to 21 characters in Base64
 * For the password just use any strong password you prefer, if you want a strong one then [Password Generator](https://passwordsgenerator.net/), there is no limit on the password section go crazy ;) 
 * The API key should be auto-generated so no need to worry about this if the API key is throwing an error such as shorter than it suppose to be or longer it's most likely due to the web browser auto-fill, make sure it's disabled or just use another browser that doesn't have auto-fill or you don't use much e.g Internet Explorer 👀.
-You should have something like this
+<br> <br>You should have something like this:
 
    ![Main Setup-Admin-Info](https://i.imgur.com/o7yp3YQ.png)
 
-4. In the `Database` section enter your preferred database name (there is 30 character limit), then after that for the "Database Location" set it as `/config/www` then click test path it should be a success.
- 
-You should have something like this
+4. In the `Database` section enter your preferred database name (there is 30 character limit), then after that for the "Database Location" set it as `/config/www` then click test path it should be a success. 
+<br> <br>You should have something like this:
 
    ![Main Setup-Database](https://i.imgur.com/kJlIRpY.png)
 
 5. In the `Verify` section you will just need to confirm everything but feel free to take note of your **API** key and save it somewhere safe. After clicking finish you will be taken to a log in the page just enter the `username` and `password` you have inserted in the `Admin info` section.
-
- You should have something like this
+<br> <br>You should have something like this:
 
    ![Main Setup-Database](https://i.imgur.com/wbOhf12.png)
 
