@@ -25,7 +25,7 @@
 <details open><summary><strong>Cloudbox</strong></summary>
 
 1. [[Overview|Install: Overview]]
-1. [[Dependencies|Install: Dependencies]]
+1. [[Dependencies|Install: Dependencies]] (Choose only one of these)
    - [[Master Branch (default)|Install: Dependencies (Master Branch)]]
    - [[Develop Branch|Install: Dependencies (Develop Branch)]]
 1. [[Ansible Vault|Install: Ansible Vault]]
