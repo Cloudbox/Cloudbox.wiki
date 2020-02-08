@@ -63,7 +63,7 @@ Once the downloads are complete, Sonarr & Radarr will move these downloads to yo
 
 During this migration, the media files will continue to be accessible to Media Servers (e.g. Plex) because the remote cloud storage (e.g. Google Drive) will be mounted on to the server as if it were a local drive. This is accomplished with a [Plexdrive](https://github.com/dweidenfeld/plexdrive), or [Rclone](https://rclone.org/), mount pointing to the cloud storage, and a union of that mount with the server’s own local storage (accomplished via UnionFS). 
 
-![](https://i.imgur.com/pr6sKtr.png)
+![](https://i.imgur.com/IdfqT8Q.png)
 
 
 
