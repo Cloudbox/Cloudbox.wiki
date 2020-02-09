@@ -94,4 +94,5 @@ Lastly we are going to make a shortcut for the new `traktarr-animes.py` so that 
 Make sure it matches the path of the newly created traktarr.py and give it a name whatever you want but the simpler the better.
 
 If you have done everything correctly then you should be able to do `traktarr-animes` and get an output : 
+
 ![Traktarr Complete](https://i.imgur.com/7ZGE1ev.png)
