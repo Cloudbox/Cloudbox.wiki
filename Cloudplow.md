@@ -10,7 +10,7 @@
 
 # Intro
 
-[Cloudplow](https://github.com/l3uddz/cloudplow) (CP) is a script by [l3uddz](https://github.com/l3uddz) that, for Cloudbox purposes, has two main components. 
+[Cloudplow](https://github.com/l3uddz/cloudplow) (CP) is a script created by [l3uddz](https://github.com/l3uddz) that has two main components (as related to Cloudbox): 
 
   1. Uploader to Rclone remote: Files are moved off local storage. With support for multiple uploaders (i.e. remote/folder pairings).
 
