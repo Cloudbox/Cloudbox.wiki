@@ -251,7 +251,7 @@ In short, no. Cloudbox does not come with encryption support out-of-box.
 
 While there are pro's and cons for using either encrypted or unencrypted data on cloud services, we've decided to not deal with encryption for the out of box setup.
 
-However, since Cloudbox uses Rclone VFS to mount cloud data, you can tweak the mounts and remotes to do this yourself.
+However, since Cloudbox uses Rclone VFS to mount cloud data, you can tweak the mounts and remotes to do this yourself. But doing so comes with no support/help from us. 
 
 
 # Cloudbox Backup and Restore
