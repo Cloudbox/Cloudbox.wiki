@@ -127,6 +127,9 @@
 - [[ Settings | Cloudbox Backup and Restore Settings]]
 - [[ Scheduling | Cloudbox Backup and Restore Scheduling]]
 - [[Migrating Cloudbox]]
+- [[FAQ | https://github.com/Cloudbox/Cloudbox/wiki/FAQ#cloudbox-backup-and-restore]]
+  - [[What is backed up? | https://github.com/Cloudbox/Cloudbox/wiki/FAQ#what-is-backed-up]]
+  - [[What is Cloudbox Restore Service? | https://github.com/Cloudbox/Cloudbox/wiki/FAQ#what-is-cloudbox-restore-service]]
 
 ## More Information ##
 - [[Ansible Vault Primer]]
