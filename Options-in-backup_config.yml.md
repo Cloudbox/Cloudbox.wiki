@@ -90,3 +90,17 @@
   - `pass`
 
     - Password for Restore Service.
+
+
+- **misc** 
+
+
+  - Misc options.
+
+  - `snapshot`
+
+    - Enable / Disable snapshot support. 
+
+    - Benefit: Docker containers are only stopped for a short period of time while snapshots are made.
+
+    - Requires: BTRFS on `/opt` or `/`
