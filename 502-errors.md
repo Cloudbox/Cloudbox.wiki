@@ -2,7 +2,9 @@
 
 If you find one of the *arr apps giving 502 errors, and the container seems to be running, verify that this configuration still contains the correct port.  To correct this you'll need to edit the config file manually, since you won't be able to access the web UI to do it there.
 
-Here are default config files for the 
+Here are default config files for the apps mentioned above:
+
+### Radarr
 ```
 ➜  ~ cat /opt/radarr/app/config.xml
 ```
@@ -25,6 +27,7 @@ Here are default config files for the
 </Config>
 ```
 
+### Sonarr
 ```
 ➜  ~ cat /opt/sonarr/app/config.xml
 ```
@@ -45,6 +48,7 @@ Here are default config files for the
 </Config>
 ```
 
+### Lidarr
 ```
 ➜  ~ cat /opt/lidarr/app/config.xml
 ```
