@@ -2,5 +2,5 @@
 
 <install instructions are to be placed here>
 
-For user-submitted tips, see [here](https://github.com/Cloudbox/Community/wiki/Traktarr-Tips) 
+For user-submitted tips, see [here](https://github.com/Cloudbox/Community/wiki/Traktarr-Tips).
 
