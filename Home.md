@@ -1,4 +1,4 @@
-_Last updated on Jan 26, 2020._
+_Last updated on Feb 10, 2020._
 
 ## Basics ##
 1. [[Introduction|Basics: Introduction]]
@@ -120,6 +120,10 @@ _Last updated on Jan 26, 2020._
 - [[ Settings | Cloudbox Backup and Restore Settings]]
 - [[ Scheduling | Cloudbox Backup and Restore Scheduling]]
 - [[Migrating Cloudbox]]
+- [[FAQ | https://github.com/Cloudbox/Cloudbox/wiki/FAQ#cloudbox-backup-and-restore]]
+  - [[What is backed up? | https://github.com/Cloudbox/Cloudbox/wiki/FAQ#what-is-backed-up]]
+  - [[What is Cloudbox Restore Service? | https://github.com/Cloudbox/Cloudbox/wiki/FAQ#what-is-cloudbox-restore-service]]
+
 
 ## More Information ##
 - [[Ansible Vault Primer]]
