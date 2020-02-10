@@ -27,6 +27,8 @@ cron:
 restore_service:
   user:
   pass:
+misc:
+  snapshot: true
 ```
 
 ## Editing backup_config.yml ##
