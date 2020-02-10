@@ -29,7 +29,9 @@
  
      - Enable/disable cloud backups. 
 
-     - Options are `yes` or `no`. Default is `no`.
+     - Options are `yes` or `no`. 
+
+     - Default is `no`.
 
   - `desination`
 
@@ -104,3 +106,7 @@
     - Benefit: Docker containers are only stopped for a short period of time while snapshots are made.
 
     - Requires: BTRFS on `/opt` or `/`
+
+    - Options are `yes` or `no`. 
+
+    - Default is `yes`.
