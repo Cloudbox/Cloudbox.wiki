@@ -28,7 +28,7 @@ restore_service:
   user:
   pass:
 misc:
-  snapshot: true
+  snapshot: yes
 ```
 
 ## Editing backup_config.yml ##
