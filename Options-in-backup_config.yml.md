@@ -31,7 +31,7 @@
 
      - Options are `yes` or `no`. 
 
-     - Default is `no`.
+     - Default is `yes`.
 
   - `desination`
 
