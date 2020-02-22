@@ -28,7 +28,7 @@ Note: containers will not always use `/config`.
 docker run -d \
     --name <strong>APPNAME</strong> \
     --restart=always \
-    -e PGID=<strong>1000</strong> -e PUID=<strong>1000</strong>
+    -e PGID=<strong>1000</strong> -e PUID=<strong>1000</strong> \
     --network=cloudbox \
     --network-alias=<strong>APPNAME</strong> \
     -p <strong>host_port1</strong>:<strong>container_misc_port1</strong> \
@@ -54,7 +54,7 @@ docker run -d  \
 	-e PGID=1000 -e PUID=1000  \
 	-v /opt/thelounge:/home/lounge/data  \
 	-v /etc/localtime:/etc/localtime:ro  \
-        --label com.github.cloudbox.cloudbox_managed=true \
+    --label com.github.cloudbox.cloudbox_managed=true \
 	--network=cloudbox  \
 	--network-alias=thelounge  \
 	-e VIRTUAL_HOST=thelounge.yourdomain.com  \
@@ -69,7 +69,7 @@ docker run -d \
 	--name=nextcloud  \
 	--restart=always \
 	-v '/opt/nextcloud:/var/www'  \
-        --label com.github.cloudbox.cloudbox_managed=true \
+    --label com.github.cloudbox.cloudbox_managed=true \
 	--network=cloudbox  \
 	--network-alias=nextcloud  \
 	-e 'VIRTUAL_HOST=nextcloud.yourdomain.com'  \
@@ -108,7 +108,7 @@ docker run -d \
 
 - `-e PUID=<your_user_ID> -e PGID=<your_group_ID>`
 
-  - Replace `<user>` and `<group>` to match yours' (see [here](FAQ#find-your-user-id-uid-and-group-id-gid)).
+  - Replace `<user>` and `<group>` to match yours (see [here](FAQ#find-your-user-id-uid-and-group-id-gid)).
 - `--label com.github.cloudbox.cloudbox_managed=true`
 
   - Is used to determine whether the container is shut down or not during Cloudbox backup and other tasks. If you want this container to not be shut down, leave the label out or set it to `false`.
