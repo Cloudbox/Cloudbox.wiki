@@ -6,7 +6,7 @@ It is advised that you do NOT use a educational GSuite account or any GSuite acc
 
 ## Basics
 
-Out of box, Cloudbox stores the media unencrypted in cloud storage utilizes Rclone Mount to access it. If you prefer your data is stored encrypted, you will need to do some tweaking to the Rclone config.
+Out of the box, Cloudbox stores the media unencrypted in cloud storage utilizing an Rclone VFS mount to access it. If you prefer your data is stored encrypted, you will need to do some tweaking to the Rclone config.
 
 Media will be stored in `Movies` and `TV` folders, all within a `Media` folder in root (i.e. `/Media`). <a href="#note1" id="note1ref"><sup>[1]</sup></a>  
 
