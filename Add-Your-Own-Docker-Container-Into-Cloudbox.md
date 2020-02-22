@@ -9,7 +9,7 @@ docker run -d  \
 	-e PGID=<strong>1000</strong> -e PUID=<strong>1000</strong>  \
 	-v /opt/<strong>APPNAME</strong>:<strong>/CONFIG</strong>  \
 	-v /etc/localtime:/etc/localtime:ro  \
-        --label com.github.cloudbox.cloudbox_managed=true \
+    --label com.github.cloudbox.cloudbox_managed=true \
 	--network=cloudbox  \
 	--network-alias=<strong>APPNAME</strong>  \
 	-e VIRTUAL_HOST=<strong>APPNAME.yourdomain.com</strong>  \
