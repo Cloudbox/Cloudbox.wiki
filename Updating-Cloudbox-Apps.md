@@ -16,7 +16,7 @@ The info below will show you how to update your Cloudbox apps, individually.
 | Cloudbox Apps                                     | How to update         |
 |:------------------------------------------------- |:--------------------- |
 | Plex                                              | Container restart     |
-| PlexPy                                            | Update within the app |
+| PlexPy/Tautulli                                   | Update within the app |
 | Plex AutoScan  <sup name="a1">[\[1\]](#f1) </sup> | Ansible tag           |
 | Sonarr                                            | Ansible tag           |
 | Radarr                                            | Ansible tag           |
@@ -69,7 +69,7 @@ When in doubt, you can always rerun the relevant Ansible tag to update the app.
 | Apps                        | Ansible Tags   |
 |:--------------------------- |:-------------- |
 | Plex                        | `plex`         |
-| PlexPy                      | `plexpy`       |
+| PlexPy/Tautulli             | `plexpy`       |
 | Sonarr                      | `sonarr`       |
 | Radarr                      | `radarr`       |
 | NZBGet                      | `nzbget`       |
