@@ -100,7 +100,7 @@ Steps below assume you are restoring to a new / wiped server.
    </ul>
    </details>
 
-1. <details><summary>If the Cloudbox Restore Service was not enabled (i.e. <code>restore_service</code> credentials were NOT supplied in [[backup_config.yml|Cloudbox-Backup-and-Restore-Settings]])... (CLICK TO EXPAND)</summary> <br/>
+1. <details><summary>If the Cloudbox Restore Service was enabled (i.e. <code>restore_service</code> credentials were supplied in [[backup_config.yml|Cloudbox-Backup-and-Restore-Settings]])... (CLICK TO EXPAND)</summary> <br/>
    <ul>
      <li>If you had Ansible Vault set up before, you'll need to create a [[Ansible Vault password file|Install: Ansible-Vault#password-file]] using the same vault password as last time.</li> <br/>
    </ul>
