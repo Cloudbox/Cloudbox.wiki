@@ -121,6 +121,10 @@ Steps below assume you are restoring to a new / wiped server.
    cd ~/cloudbox
    sudo ansible-playbook cloudbox.yml --tags restore
    ```
+  
+   _Note: If you are getting error for rclone such as `permission denied` reboot the system then sign in as your user then run the restore tag again._
+
+
 
 1. Install the relevant Cloudbox type: [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]]. Example below.
 
