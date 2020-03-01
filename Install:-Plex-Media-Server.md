@@ -116,7 +116,7 @@
 
    - "Use hardware acceleration when available": `enabled`
 
-   - "Maximum simultaneous video transcode": `enabled`
+   - "Maximum simultaneous video transcode": `unlimited`
 
 1. Click "SAVE CHANGES".
 
