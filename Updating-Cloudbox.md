@@ -1,6 +1,6 @@
 You can use this guide to keep up with new additions/changes with Cloudbox.
 
-### Foreward
+### Foreword
 
 - You will not lose your existing data (e.g. Plex libraries, Sonarr/Radarr db, configs, etc) as that is stored in `/opt`.
 
