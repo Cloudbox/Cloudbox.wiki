@@ -90,3 +90,13 @@ rclone touch google:/mounted.bin
 _Note 1: If your Rclone remote config has a different name for Google Drive, replace `google:` with yours'._
 
 _Note 2: Above command requires Rclone version 1.39+_
+
+_Note 3: If you use different mount paths for your libraries in Plex this change must also be reflected in the config.json in SERVER_PATH_MAPPINGS_
+Example:
+```  "SERVER_PATH_MAPPINGS": {
+    "/mnt/unionfs/Media/Movies/": [
+      "/movies/",
+      "/mnt/unionfs/Media/Movies/",
+      "My Drive/Media/Movies/"
+    ],
+```
