@@ -22,7 +22,7 @@ pushover:
 ```
 ## Editing accounts.yml ##
 
-#### NOTE: The user defined in this file should NOT be your root user.  It should be a user with sudo privileges, but not `root`. ####
+#### NOTE: The user defined in this file should NOT be `root`. ####
 
 
 1. Go to the Cloudbox folder:
