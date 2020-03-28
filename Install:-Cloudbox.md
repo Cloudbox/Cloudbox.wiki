@@ -41,4 +41,4 @@ This will install the rest of Cloudbox.
     sudo reboot
      ```
 
-NOTE: Pay attention to the output of this tag, it may require you to run it more than once if settings have changed. 
+NOTE: Pay attention to the output of this tag, it may require you to run it more than once in some cases, for example if settings have changed. 
