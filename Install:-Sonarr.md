@@ -43,7 +43,7 @@
 
 - "Enable SSL": `No` (_SSL is handled by Nginx-Proxy_)
 
-- "Open browser on start": `No`
+- "Open browser on start": `No` [This setting does not appear in Sonarr v3]
 
 ### Security
 
