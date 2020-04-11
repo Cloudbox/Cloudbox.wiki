@@ -24,7 +24,7 @@ _Note: This is only needed for new installs as Cloudbox installer will set nano 
    nano ~/.ansible_vault
    ```
 
-1. Type in your password:
+1. Type in a password.  This does not have to be [and should not be] your user or root password.  It is used solely for securing this ansible accounts file:
 
    ```
    yourpassword
