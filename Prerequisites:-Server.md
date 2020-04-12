@@ -17,7 +17,7 @@ Some points below:
 
   Also, Cloudplow's default folder size threshold, to upload Media, is set at 200GB. To lower that, you'll need to go [[here|Cloudplow#modify-upload-threshold-and-interval]]
 
-  Practically, you shoudl have more like 500GB of space available.
+  Practically, you should have more like 500GB of space available.
 
   If you are planning to use Usenet, an SSD should be considered required, and NVME highly recommended.
 
