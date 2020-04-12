@@ -6,6 +6,8 @@ _Note: Source for the scripts can be found [here](https://github.com/Cloudbox/cl
 
 Choose either [Combined](#Combined) or [Separated](#Separated) install steps.
 
+If you don't know which one to choose, choose the first option under the [Combined](#Combined) heading.
+
 ## Combined 
 
 Install Dependencies and GitHub Repo in one command.
