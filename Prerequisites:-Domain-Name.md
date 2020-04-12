@@ -49,6 +49,8 @@ Namecheap > Domain List > Manage > Advanced DNS > Add New Record > A Record > `*
 
  - For [[Cloudflare|Prerequisites: Cloudflare]] users.
 
+   Note: if you provide a Cloudflare email and API Key in your settings, the Cloudbox installer will set this up for you automatically.
+
 
 ### Cloudbox Install Type
 
