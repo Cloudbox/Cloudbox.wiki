@@ -1,4 +1,4 @@
-Read through this entire setup process at least once before you begin.  There are nine major steps that all need to be completed before cloudbox installation is complete.
+Read through this entire setup process at least once before you begin.  There are several steps that all need to be completed before installation is complete.
 
 Before you begin:
  1. Have you reviewed the [presumptions](https://github.com/Cloudbox/Cloudbox/wiki/Prerequisites%3A-Presumptions)?
