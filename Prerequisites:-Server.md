@@ -15,9 +15,13 @@ Some points below:
 
 - Get a server with at least 100GB+ of hard disk space. Even though media is uploaded to the cloud, there is still a need local storage for things like app data and backups. 
 
-  Also, the default folder size threshold, to upload Media, is set at 200GB. To lower that, you'll need to go [[here|Cloudplow#modify-upload-threshold-and-interval]]
+  Also, Cloudplow's default folder size threshold, to upload Media, is set at 200GB. To lower that, you'll need to go [[here|Cloudplow#modify-upload-threshold-and-interval]]
 
--  If you are setting this up on a home server, make sure you open the relevant [[ports|Reference: Cloudbox Ports]] (eg `80`, `443`, etc) in your [router](https://portforward.com/router.htm)/firewall and forward them to the IP of the box on which you want to install Cloudbox, before installing Cloudbox.  You will also need to point your domain name at your home IP and configure some dynamic DNS software to keep it updated.  Cloudbox has a dynamic dns client available [it's not installed by default], but there are many ways to set this up.
+  Practically, you shoudl have more like 500GB of space available.
+
+  If you are planning to use Usenet, an SSD should be considered required, and NVME highly recommended.
+
+-  If you are setting this up on a home server, make sure you open the relevant [[ports|Reference: Cloudbox Ports]] (eg `80`, `443`, etc) in your [router](https://portforward.com/router.htm)/firewall and forward them to the IP of the box on which you want to install Cloudbox, before installing Cloudbox.  You will also need to point your domain at your home IP and configure some dynamic DNS software to keep it updated.  Cloudbox has a dynamic dns client available [it's not installed by default], but there are many ways to set this up.
 
 - If you are using a Scaleway server, read [[this|FAQ#if-you-are-using-a-scaleway-server]].
 
