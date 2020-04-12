@@ -11,13 +11,13 @@ Some points below:
 
 - Server should be a completely fresh OS install. Do not try to install any dependencies on your own, Cloudbox will do that for you. 
 
-- Cloudbox only supports x64 (i.e. Intel or AMD 64) machines. ARM based hardware is not supported.
+- Cloudbox only supports x64 (i.e. Intel or AMD 64) machines. ARM based hardware [such as the Raspberry Pi] is not supported.
 
 - Get a server with at least 100GB+ of hard disk space. Even though media is uploaded to the cloud, there is still a need local storage for things like app data and backups. 
 
   Also, the default folder size threshold, to upload Media, is set at 200GB. To lower that, you'll need to go [[here|Cloudplow#modify-upload-threshold-and-interval]]
 
--  If you are setting this up on a home server, make sure you open the relevant [[ports|Reference: Cloudbox Ports]] (eg `80`, `443`, etc) in your [router](https://portforward.com/router.htm)/firewall and forward them to the IP of the box on which you want to install Cloudbox, before installing Cloudbox.
+-  If you are setting this up on a home server, make sure you open the relevant [[ports|Reference: Cloudbox Ports]] (eg `80`, `443`, etc) in your [router](https://portforward.com/router.htm)/firewall and forward them to the IP of the box on which you want to install Cloudbox, before installing Cloudbox.  You will also need to point your domain name at your home IP and configure some dynamic DNS software to keep it updated.  Cloudbox has a dynamic dns client available [it's not installed by default], but there are many ways to set this up.
 
 - If you are using a Scaleway server, read [[this|FAQ#if-you-are-using-a-scaleway-server]].
 
@@ -53,6 +53,8 @@ Some points below:
 - Set all available space to `/` (remove `/home` and `/data` partitions).
 
 - Leave ample space in `/boot` (e.g. 2+ GB).
+
+- putting the `/opt` directory on a `btrfs` partition can dramatically speed up backups, or at the least dramatically reduce the amount of time your containers are down during backup.
 
 - Examples
 
