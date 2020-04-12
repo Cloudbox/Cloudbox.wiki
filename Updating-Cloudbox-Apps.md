@@ -15,7 +15,7 @@ The info below will show you how to update your Cloudbox apps, individually.
 
 | Cloudbox Apps                                     | How to update         |
 |:------------------------------------------------- |:--------------------- |
-| Plex                                              | Container restart     |
+| Plex                                              | Ansible tag     |
 | PlexPy/Tautulli                                   | Update within the app |
 | Plex AutoScan  <sup name="a1">[\[1\]](#f1) </sup> | Ansible tag           |
 | Sonarr                                            | Ansible tag           |
