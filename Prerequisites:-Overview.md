@@ -2,7 +2,7 @@ A fully functional Cloudbox requires certain requirements to be met. This page a
 
 Cloudbox was designed to be: 
 
-- be setup on a remote server. 
+- setup on a remote server. 
 
 - accessed with a personal domain. 
 
@@ -16,4 +16,4 @@ This means that Cloudbox requires:
 
 - cloud storage provider account. 
 
-Although Cloudbox and its tools can be setup without the aforementioned requirements, it is outside the scope of this wiki and support channels. 
+Although Cloudbox and its tools can be setup without the aforementioned requirements [for example on a home server], it is outside the scope of this wiki and support channels. 
