@@ -45,6 +45,7 @@ pushover:
      nano accounts.yml
      ```
 
+   **NOTE**: You will **need** to edit everything shown above to reflect **your** domain, email, user, and password.
 
 1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
 
