@@ -2,6 +2,8 @@
 
 We will use this to encrypt [[accounts.yml|Install: accounts.yml]], where all the account info is stored.
 
+This is an optional step; you do not have to set this up as part of the install.  If you do set it up, make sure you keep track of the password, as this password file is not backed up by the built-in backup.
+
 _Note: For more information on Ansible Vault, checkout the [[Ansible Vault Primer]]._
 
 ##
