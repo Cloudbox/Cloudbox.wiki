@@ -38,7 +38,7 @@ _Note: If you would like to customize your Plex libraries differently, see [[Cus
 mnt
 ├──local
 |  └── Media
-├──plexdrive
+├──remote
 |  └── Media
 └──unionfs
    └── Media
@@ -53,8 +53,8 @@ mnt
 | <pre>                 </pre> Path                   | <pre>                                                                                                 </pre> Description                                                                                                                                                            |
 |:---------------------- |:------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `/mnt/local/Media/`     | Location of media stored on the server.  <br /><br />This is the local part of `/mnt/unionfs/Media/`.                                                                                                                        |
-| `/mnt/plexdrive/Media/` | Location of media stored on Google Drive (mounted by Plexdrive).                                                                                                  |
-| `/mnt/unionfs/Media/`   | Combined folder of local media (`/mnt/local/Media/`) and online media (`/mnt/plexdrive/Media/`). <br /><br /> This is the folder that Plex, Sonarr, and Radarr read when scanning for media.|
+| `/mnt/remote/Media/` | Location of media stored on Google Drive (mounted by rclone).                                                                                                  |
+| `/mnt/unionfs/Media/`   | Combined folder of local media (`/mnt/local/Media/`) and online media (`/mnt/remote/Media/`). <br /><br /> This is the folder that Plex, Sonarr, and Radarr read when scanning for media.|
 
 _Note: Make sure `/mnt/local/` has enough space to store the imported media (before it is able to move it to Google Drive; see [below](#unionfs-cleaner))._
 
