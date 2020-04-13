@@ -62,6 +62,7 @@ Steps to run a manual backup:
 
 For scheduled backups, see [[here|Cloudbox Backup and Restore Scheduling]].
 
+If for some reason your backup stops/ you accidentally reboot the server etc.: You'll need to remove the backup.lock file in your cloudbox directory, otherwise tags will not run. 
 
 # Cloudbox Restore
 
