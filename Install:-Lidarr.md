@@ -58,9 +58,9 @@
 
 - "Authentication": `Forms (Login page)` (_can also be set to `Basic (Browser popup)`_)
 
-- "Username": _your Sonarr username_
+- "Username": _your Lidarr username_
 
-- "Password": _your Sonarr password_
+- "Password": _your Lidarr password_
 
 
 ### Proxy Settings
