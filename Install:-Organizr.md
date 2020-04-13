@@ -76,11 +76,11 @@ Note: it is suggested to enter your `plex username and password`
     | Radarr        | https://radarr.yourdomain.com       | images/radarr.png             |   Y    |  Y   |   N   |     N     |    N    |
     | NZBGet        | https://nzbget.yourdomain.com       | images/nzbget.png             |   Y    |  Y   |   N   |     N     |    N    |
     | Rutorrent     | https://rutorrent.yourdomain.com    | images/rutorrent.png          |   Y    |  Y   |   N   |     N     |    N    |
-    | NZBHydra      | https://nzbhydra.yourdomain.com     | images/hydra.png              |   Y    |  Y   |   N   |     N     |    N    |
+    | NZBHydra2      | https://nzbhydra2.yourdomain.com   | images/hydra.png              |   Y    |  Y   |   N   |     N     |    N    |
     | Jackett       | https://jackett.yourdomain.com      | images/jackett.png            |   Y    |  Y   |   N   |     N     |    N    |
     | Plex          | https://plex.yourdomain.com         | images/plex.png               |   Y    |  Y   |   N   |     N     |    N    |
     | PlexPy        | https://plexpy.yourdomain.com       | images/plexpy.png             |   Y    |  Y   |   N   |     N     |    N    |
-    | Plex Requests | https://plexrequests.yourdomain.com | images/plexrequests.png       |   Y    |  Y   |   N   |     N     |    N    |
+    | Ombi          | https://ombi.yourdomain.com         | images/ombi.png               |   Y    |  Y   |   N   |     N     |    N    |
 
 
     ![Tab Settings](https://i.imgur.com/UgVZrAN.png)
