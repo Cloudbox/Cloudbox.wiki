@@ -23,11 +23,15 @@
 
       - If you don't have one, see [[here|Prerequisites: Domain Name]].
 
+      - This should be the domain "below" the cloudbox subdomains.  For example, if you want to access Sonarr at "sonarr.domain.tld", enter "domain.tld".  If you want "sonarr.foo.domain.tld", enter "foo.domain.tld".
+
       - This parameter is **required**.
 
    - `email`: E-mail address. 
 
       - This is used for the Let's Encrypt SSL certificates.
+
+      - It does not have to be an email address at the domain above.
 
       - This parameter is **required**.
 
