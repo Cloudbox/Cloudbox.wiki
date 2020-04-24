@@ -349,6 +349,8 @@ Note: Each Indexer will need to be added separately.
 
 1. Your settings will look like this:
 
+    (Note that the screenshot shows an `https` URL; this is incorrect.  It should be `http` as described above)
+
     ![Sonarr Jackett](https://i.imgur.com/cdFUhnd.png)
 
 
