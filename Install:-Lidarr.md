@@ -304,7 +304,7 @@ Torrent Cleanup Script is a custom script that will cleanup torrents from ruTorr
 
 
 ### Plex Autoscan
-
+**Plex Autoscan no longers work with music libraries as of version 1.18, so this feature will not work.**
 1. Click "Settings" -> "Connect".
 
 1. Add a new "Webhook".
