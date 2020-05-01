@@ -75,3 +75,55 @@ Some points below:
      ![](https://i.imgur.com/GRTjQvt.png)
 
      ![](https://i.imgur.com/UqR2GCv.png)
+
+   - Heztner installimage
+     ```#
+     # Hetzner Online GmbH - installimage
+     #
+     # This file contains the configuration used to install this
+     # system via installimage script. Comments have been removed.
+     #
+     # More information about the installimage script and
+     # automatic installations can be found in our wiki:
+     #
+     # http://wiki.hetzner.de/index.php/Installimage
+     #
+     
+     DRIVE1 /dev/nvme0n1
+     DRIVE2 /dev/nvme1n1
+     SWRAID 1
+     SWRAIDLEVEL 0
+     HOSTNAME cb.domain.com
+     PART /boot  ext4     512M
+     PART lvm    vg0       all
+     LV vg0   swap   swap      swap         8G
+     LV vg0   root    /     ext4      all
+     IMAGE /root/.oldroot/nfs/install/../images/Ubuntu-1804-bionic-64-minimal.tar.gz
+     ```
+
+   - Heztner installimage (with a separate 250G partition for `/opt` utilizing BTRFS for snapshot backups)
+
+     ```#
+     # Hetzner Online GmbH - installimage
+     #
+     # This file contains the configuration used to install this
+     # system via installimage script. Comments have been removed.
+     #
+     # More information about the installimage script and
+     # automatic installations can be found in our wiki:
+     #
+     # http://wiki.hetzner.de/index.php/Installimage
+     #
+     
+     DRIVE1 /dev/nvme0n1
+     DRIVE2 /dev/nvme1n1
+     SWRAID 1
+     SWRAIDLEVEL 0
+     HOSTNAME cb.domain.com
+     PART /boot  ext4     512M
+     PART lvm    vg0       all
+     LV vg0   swap   swap      swap         8G
+     LV vg0   opt   /opt     btrfs         250G
+     LV vg0   root    /     ext4      all
+     IMAGE /root/.oldroot/nfs/install/../images/Ubuntu-1804-bionic-64-minimal.tar.gz
+     ```
