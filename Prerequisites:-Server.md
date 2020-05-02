@@ -21,7 +21,7 @@ Some points below:
 
   If you are planning to use Usenet, SSD should be considered required, and NVME highly recommended.  Usenet is extremely disk I/O intensive.
 
-  If you are planning to use torrents, you should have much more disk space that than available for seeding.  Your seeding torrents will not be moved to your cloud storage; they will consume local disk space as long as they are seeding. 
+  If you are planning to use torrents, you should have much more disk space than that available for seeding.  Your seeding torrents will not be moved to your cloud storage; they will consume local disk space as long as they are seeding. 
 
 -  If you are setting this up on a home server, verify, **before installing Cloudbox**:
    1. Make sure your ISP doesn't block ports 80 and 443 [if this is not true, it won't work.]
