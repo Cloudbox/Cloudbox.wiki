@@ -15,11 +15,13 @@ Some points below:
 
 - Get a server with at least 100GB+ of hard disk space. Even though media is uploaded to the cloud, there is still a need local storage for things like app data and backups. 
 
-  Also, Cloudplow's default folder size threshold, to upload Media, is set at 200GB. To lower that, you'll need to go [[here|Cloudplow#modify-upload-threshold-and-interval]]
+  Practically, you should have more like 500GB of space available _at a minimum_.
 
-  Practically, you should have more like 500GB of space available.
+  Cloudplow's default folder size threshold, to upload media to the cloud, is set at 200GB. To lower that, you'll need to go [[here|Cloudplow#modify-upload-threshold-and-interval]]
 
-  If you are planning to use Usenet, an SSD should be considered required, and NVME highly recommended.
+  If you are planning to use Usenet, SSD should be considered required, and NVME highly recommended.  Usenet is extremely disk I/O intensive.
+
+  If you are planning to use torrents, you should have much more disk space that than available for seeding.  Your seeding torrents will not be moved to your cloud storage; they will consume local disk space as long as they are seeding. 
 
 -  If you are setting this up on a home server, verify, **before installing Cloudbox**:
    1. Make sure your ISP doesn't block ports 80 and 443 [if this is not true, it won't work.]
@@ -62,7 +64,7 @@ Some points below:
 
 - Leave ample space in `/boot` (e.g. 2+ GB).
 
-- putting the `/opt` directory on a `btrfs` partition can dramatically speed up backups, or at the least dramatically reduce the amount of time your containers are down during backup.
+- putting the `/opt` directory on a `btrfs` partition can dramatically reduce the amount of time your containers are down during backup.
 
 - Examples
 
