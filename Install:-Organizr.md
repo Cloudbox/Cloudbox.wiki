@@ -70,7 +70,7 @@ Note: it is suggested to enter your `plex username and password`
 
     | Tab Name      | Tab URL                             | Icon URL                      | Active | User | Guest | No iFrame | Default |
     | ------------- | ----------------------------------- | ----------------------------- |:------:|:----:|:-----:|:---------:|:-------:|
-    | Organizr      | homepage.php                        | images/organizr_logo.png      |   Y    |  Y   |   N   |     N     |    Y    |
+    | Organizr      | api/?v1/homepage/page                        | images/organizr_logo.png      |   Y    |  Y   |   N   |     N     |    Y    |
     | Portainer     | https://portainer.yourdomain.com    | images/organizr.png (default) |   Y    |  Y   |   N   |     N     |    N    |
     | Sonarr        | https://sonarr.yourdomain.com       | images/sonarr.png             |   Y    |  Y   |   N   |     N     |    N    |
     | Radarr        | https://radarr.yourdomain.com       | images/radarr.png             |   Y    |  Y   |   N   |     N     |    N    |
