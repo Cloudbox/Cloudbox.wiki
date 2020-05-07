@@ -12,6 +12,8 @@ The reason this is not setup by CB wiki by default is due to instability issues 
 
 **Note:** MergerFS may handle this better than UnionFS (the binary).
 
+Cloudbox has used `mergerfs` as the default for quite some time now.
+
 ## NZBGet
 
 1. Go to "Settings" -> "Paths".
