@@ -72,6 +72,12 @@
 
     - Options are `absent` or `present`. Default is `absent`.
 
+      - If you want cloudbox to **enable** automatic backups, enter `present`
+
+      - If you want cloudbox to **disable** automatic backups, enter `absent`
+
+      - Think of it as telling cloudbox "Leave automatic backups in this state."
+
 - **restore service** 
 
 
