@@ -54,6 +54,8 @@ The following guide will show you how to get a Google Drive API Client ID and Cl
 
 13. For "Application Type", select "Other", type in any name, and click "Create".
 
+    You may see a different UI here which does not include "Other".  In that case, "TVs and Limited Input Devices" should work.
+
     ![](http://i.imgur.com/loyMW7v.png)
 
 14. You will now be presented with the "client ID" and "client secret".
