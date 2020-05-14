@@ -191,4 +191,4 @@ Note: These are important, but leave them out if your docker run command require
 
     - This should be a real email address.
 
-
+You'll need to add the subdomain manually at your DNS provider if you're not using wild-card DNS.
