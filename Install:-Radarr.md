@@ -234,7 +234,7 @@
 
 1. Your settings will look like this:
 
-    ![Radarr NZBGet Downloader](https://i.imgur.com/JbN4EcK.png)
+    ![Radarr NZBGet Downloader](https://i.imgur.com/PxgKer9.png)
 
 1. Click "Save" to add NZBGet.
 
