@@ -59,7 +59,7 @@ sickbeard_mp4_automator: no
 
 Choose one of the following:
 
-  - [[HTML Page|https://cloudbox.works/wiki/adv_settings_yml.html]] (better format)
+  - <s>[[HTML Page|https://cloudbox.works/wiki/adv_settings_yml.html]] (better format)</s> (404 as of 20 May 2020)
   - [[Wiki Page|Options in adv_settings.yml]]
 
 
