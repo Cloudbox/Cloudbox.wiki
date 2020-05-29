@@ -2,7 +2,7 @@ The [[previous page|Install: Preinstall]] created a user account for you based o
 
 If you are currently logged in as root, log out and log back in with the user account.
 
-From now on, you will always log into your server with this account (i.e. not with root).
+**From now on, you will always log into your server with this account (i.e. not with root).**
 
 Example:
 
