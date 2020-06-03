@@ -75,7 +75,7 @@ When in doubt, you can always rerun the relevant Ansible tag to update the app.
 | NZBGet                      | `nzbget`       |
 | ruTorrent                   | `rutorrent`    |
 | Jackett                     | `jackett`      |
-| NZB Hydra2                  | `nzbhydra2`    |
+| NZBHydra2                   | `nzbhydra2`    |
 | Plex Requests - Meteor      | `plexrequests` |
 | Ombi                        | `ombi` |
 | Organizr                    | `organizr`     |
