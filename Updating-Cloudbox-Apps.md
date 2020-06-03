@@ -23,7 +23,7 @@ The info below will show you how to update your Cloudbox apps, individually.
 | NZBGet                                            | Ansible tag           |
 | ruTorrent                                         | Ansible tag           |
 | Jackett                                           | Ansible tag           |
-| NZBHydra                                          | Ansible tag           |
+| NZBHydra2                                         | Ansible tag           |
 | PlexRequests                                      | Update within the app |
 | Ombi                                              | Ansible tag           |
 | Organizr                                          | Update within the app |
@@ -75,7 +75,7 @@ When in doubt, you can always rerun the relevant Ansible tag to update the app.
 | NZBGet                      | `nzbget`       |
 | ruTorrent                   | `rutorrent`    |
 | Jackett                     | `jackett`      |
-| NZB Hydra                   | `nzbhydra`     |
+| NZB Hydra2                  | `nzbhydra2`    |
 | Plex Requests - Meteor      | `plexrequests` |
 | Ombi                        | `ombi` |
 | Organizr                    | `organizr`     |
