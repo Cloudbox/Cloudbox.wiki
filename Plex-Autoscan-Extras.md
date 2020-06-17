@@ -11,7 +11,7 @@ To set this up:
 1. Edit the config file:
 
    ```shell
-   /opt/plex_autoscan/config/config.json
+   nano /opt/plex_autoscan/config/config.json
    ```
 
 1. Under the `GOOGLE` section of the config, enable Google Drive monitoring and fill in your [[Google Drive API Client ID and Secret|Google-Drive-API-Client-ID-and-Client-Secret]].
