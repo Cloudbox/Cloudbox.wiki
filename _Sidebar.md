@@ -182,7 +182,7 @@ See [[Community Wiki|https://github.com/Cloudbox/Community/wiki]].
 - [[FAQ - Archived]]
 - [[502 errors]]
 - [[Logs]]
-- [[Did my install succeed]]
+- [[Did my install succeed?]]
 
 ## Links ##
 - [Website](https://cloudbox.works)
