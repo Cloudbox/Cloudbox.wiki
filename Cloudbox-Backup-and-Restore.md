@@ -125,7 +125,7 @@ Steps below assume you are restoring to a new / wiped server.
   
    _Note: If you are getting error for rclone such as `permission denied` reboot the system then sign in as your user then run the restore tag again._
 
-If you get an error related to a misconfigured rclone.conf file, check that file and make sure things look normal. Also run rclone config to check that a remote has actually been configured. 
+   _If you get an error related to a misconfigured rclone.conf file, check that file and make sure things look normal. Also run rclone config to check that a remote has actually been configured._
 
 
 1. Install the relevant Cloudbox type: [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]]. Example below.
