@@ -1,5 +1,7 @@
 **You will need a domain name** as Cloudbox apps are only accessed via https://appname._yourdomain.com_ (see [[Basics: Accessing Cloudbox Apps]]). The steps below will help you set up a domain and DNS settings for use with Cloudbox.
 
+Ports are [for the most part] bound only to the internal `cloudbox` docker network, which means they are not visible on the host; you won't be able to connect to the apps using `IP:PORT`.
+
 # 1. Domain Provider
 
 Get a domain name from any domain name registry (e.g. [Namecheap](https://Namecheap.com), [Godaddy](https://Godaddy.com), [Namesilo](https://Namesilo.com), etc).
