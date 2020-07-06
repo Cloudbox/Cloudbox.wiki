@@ -11,9 +11,9 @@
 ---
 ## 1. Intro
 
-[Organizr](https://organizr.app/) (by CauseFX) is a web-based, HTPC server organizer, that allows you to manage various tools and programs within tabs. Also supports user management, allowing for non admin users or guests to access certain web-pages via Organizr, even if it is behind HTTP authentication. 
+[Organizr](https://organizr.app/) (by CauseFX) is a web-based, HTPC server organizer, that allows you to manage various tools and programs within tabs. Also supports user management, allowing for non admin users or guests to access certain web-pages via Organizr, even if it is behind HTTP authentication. This guide is to help you get Organizr setup and running by no means is this a complete guide to Organizr as you'll see the depth of it is pretty vast and there are plenty of customizations available to you at every turn.
 
-![](https://i.imgur.com/ztDFbxZ.jpg)
+![](https://i.imgur.com/VvBS2dk.png)
 
 ## 2. URL
 
@@ -50,86 +50,98 @@ Note: it is suggested to enter your `plex username and password`
 
 ## 4. Settings
 
-1. You will now be taken to the main Organizr Page.
+1. You will now be taken to the main Organizr Page and asked to login with the credentials you created in the previous steps.
 
-    ![Organizr](https://i.imgur.com/94QoAcd.png)
+    ![Organizr](https://i.imgur.com/J1rVQQk.png)
 
 ### Tabs
 
-1. Click "Edit Tabs" on the left menu, to be taken to the "Edit Tabs" page.
+1. Click "Settings" on the left menu, to be taken to the "Organizr Settings" page.
 
-    ![Edit Tabs 1](https://i.imgur.com/f8ozDau.png)
+    ![Settings Tab](https://i.imgur.com/M7wfb1z.png)
+    ![Tabs Editor](https://i.imgur.com/DJIvrh2.png)
 
-    ![Edit Tabs 2](https://i.imgur.com/ZR5p6WF.png)
+1. Things to note on this page, the Homepage is disabled by default and note the "Type" is set to "Internal".  Your normal Apps with Cloudbox will all need to have a Type: "iFrame" unless you have a particular app you wish to open in another window which is also a Type option.  Go ahead and click "+ on the right". You will be prompted for information regarding the tab.
 
-1. Click "+ New Tab". You will be prompted for information regarding the tab.
+    ![](https://i.imgur.com/KiXsQUI.png)
 
-    ![](https://i.imgur.com/mSPEngl.png)
+1. Before hitting the Edit Tab button in the bottom right, please hit the "Test Tab" button, sometimes the Tab will check for you if iFrame is possible.  This will test if the information you inputted can be open in an iFrame.  Which is the secret sauce in Organizr's tabbed browsing.
 
-1. You will need to create multiple tabs with the information below. Once you are done adding them, click "SAVE TABS".
+    ![New Tab](https://i.imgur.com/7UyBDAA.png)
 
-    | Tab Name      | Tab URL                             | Icon URL                      | Active | User | Guest | No iFrame | Default |
-    | ------------- | ----------------------------------- | ----------------------------- |:------:|:----:|:-----:|:---------:|:-------:|
-    | Organizr      | api/?v1/homepage/page                        | images/organizr_logo.png      |   Y    |  Y   |   N   |     N     |    Y    |
-    | Portainer     | https://portainer.yourdomain.com    | images/organizr.png (default) |   Y    |  Y   |   N   |     N     |    N    |
-    | Sonarr        | https://sonarr.yourdomain.com       | images/sonarr.png             |   Y    |  Y   |   N   |     N     |    N    |
-    | Radarr        | https://radarr.yourdomain.com       | images/radarr.png             |   Y    |  Y   |   N   |     N     |    N    |
-    | NZBGet        | https://nzbget.yourdomain.com       | images/nzbget.png             |   Y    |  Y   |   N   |     N     |    N    |
-    | Rutorrent     | https://rutorrent.yourdomain.com    | images/rutorrent.png          |   Y    |  Y   |   N   |     N     |    N    |
-    | NZBHydra2      | https://nzbhydra2.yourdomain.com   | images/hydra.png              |   Y    |  Y   |   N   |     N     |    N    |
-    | Jackett       | https://jackett.yourdomain.com      | images/jackett.png            |   Y    |  Y   |   N   |     N     |    N    |
-    | Plex          | https://plex.yourdomain.com         | images/plex.png               |   Y    |  Y   |   N   |     N     |    N    |
-    | PlexPy        | https://plexpy.yourdomain.com       | images/plexpy.png             |   Y    |  Y   |   N   |     N     |    N    |
-    | Ombi          | https://ombi.yourdomain.com         | images/ombi.png               |   Y    |  Y   |   N   |     N     |    N    |
+1. You will need to create multiple tabs with the information below. These are merely a suggestion and examples to get you up and going.  Any changes made, won't be reflected until Organizr is reloaded. You can also drag and drop to change the order of the apps (don't forget to reload)
+
+    | Tab Name      | Tab URL                             | Icon URL                      | Category | Group | Type | Active |
+    | ------------- | ----------------------------------- | ----------------------------- |:------:|:----:|:-----:|:---------:|
+    | Portainer     | https://portainer.yourdomain.ltd    | images/organizr.png (default) |   Unsorted   |  Admin   |   iFrame   |     Y     |
+    | Sonarr        | https://sonarr.yourdomain.ltd       | images/sonarr.png             |   Unsorted   |  Admin   |   iFrame   |     Y     |
+    | Radarr        | https://radarr.yourdomain.ltd       | images/radarr.png             |   Unsorted   |  Admin   |   iFrame   |     Y     |
+    | NZBGet        | https://nzbget.yourdomain.ltd       | images/nzbget.png             |   Unsorted   |  Admin   |   iFrame   |     Y     |
+    | Rutorrent     | https://rutorrent.yourdomain.ltd    | images/rutorrent.png          |   Unsorted   |  Admin   |   iFrame   |     Y     |
+    | NZBHydra2      | https://nzbhydra2.yourdomain.ltd   | images/hydra.png              |   Unsorted   |  Admin   |   iFrame   |     Y     |
+    | Jackett       | https://jackett.yourdomain.ltd      | images/jackett.png            |   Unsorted   |  Admin   |   iFrame   |     Y     |
+    | Plex          | https://plex.yourdomain.ltd         | images/plex.png               |   Unsorted   |  User   |   iFrame   |     Y    |
+    | Tautulli        | https://tautulli.yourdomain.ltd       | images/tautulli.png             |   Unsorted   |  User   |   iFrame   |     Y     |
+    | Ombi          | https://ombi.yourdomain.ltd         | images/ombi.png               |   Unsorted   |  User   |   iFrame   |     Y     |
 
 
-    ![Tab Settings](https://i.imgur.com/UgVZrAN.png)
+    ![Tab Editor](https://i.imgur.com/aXwGxpx.png)
 
 
   - Note: If Sonarr or Radarr are lagging a lot, you may set it to a specific page in each. (e.g. Sonarr: https://sonarr.yourdomain.com/calendar ; Radarr: https://radarr.yourdomain.com/activity/history)
 
 
-### Homepage
+### Homepage (Make you have Homepage ACTIVE in Tabs section)
 
-1. Click "Edit Homepage" on the left menu, to be taken to the "Edit Homepage" page.
+1. Click "Homepage Items" under the Tab Editor section, to be taken to the "Homepage Items" page.
 
-    ![Edit Homepage](https://i.imgur.com/Ed0Ir4X.png)
+    ![Edit Homepage](https://i.imgur.com/v0rz7Ap.png)
 
 1. Click the Plex icon at the top.
 
-    - Set "Plex URL": `http://plex:32400`
+    - You'll have to Enable it and verify the Minimum Authentication 
 
-      - _Note: For Feederbox / Mediabox setups, you will use `https://plex.yourdomain.com:32400`._
+    - Click on the Connection Tab and set "Plex URL": `http://plex:32400`
 
-    - Click "GET PLEX TOKEN", fill in your Plex login in the popup window, and click "Get PLEX Token".
+    - Currently there is no "GET PLEX TOKEN" button like there was in v1 of Organizr so you will need to follow `https://github.com/Cloudbox/Cloudbox/wiki/Plex-Access-Token` in order to get your Plex access Token.
 
-    - Set your preferred options below.
+    - Set your preferred options on the remaining tabs.
 
     - Click "SAVE".
 
-    ![  ](https://i.imgur.com/v6EdCLt.png)
+    ![  ](https://i.imgur.com/c84B5td.png)
 
 1. Click the Sonarr icon at the top.
 
-    - Set "Sonarr URL": `http://sonarr:8989`
+    - Enable it.
+
+    - On the Connections Tab, Set "Sonarr URL": `http://sonarr:8989`
 
     - Set "Sonarr API Key": [[Your Sonarr API Key|Install: Sonarr#9-retrieving-the-api-key]]
 
+    - Go over any other Miscellaneous Options on the next Tab and set your preferences. 
+
     - Click "SAVE".
 
-    ![  ](https://i.imgur.com/YHAJFyT.png)
+    ![  ](https://i.imgur.com/04b5Xmb.png)
 
 1. Click the Radarr icon at the top.
+
+    - Enable it.
 
     - Set "Radarr URL": `http://radarr:7878`
 
     - Set "Radarr API Key": [[Your Radarr API Key|Install: Radarr#9-retrieving-the-api-key]]
 
+    - Go over any other Miscellaneous Options on the next Tab and set your preferences. 
+
     - Click "SAVE".
 
-    ![  ](https://i.imgur.com/IL1moq1.png)
+    ![  ](https://i.imgur.com/0S1erVG.png)
 
 1. Click the NZBGet icon at the top.
+
+    - Enable it.
 
     - Set "NZBGet URL": `http://nzbget:6789`
 
@@ -137,4 +149,13 @@ Note: it is suggested to enter your `plex username and password`
 
     - Click "SAVE".
 
-    ![  ](https://i.imgur.com/zFTJ1Or.png)
+    ![  ](https://i.imgur.com/MRzv0Sa.png)
+
+### Homepage Order
+
+1. This is where you organize the apps and other items and how they will appear on your Homepage.  There's no right or wrong order so simply move things around and find out what works for you.
+
+    ![Homepage Order](https://i.imgur.com/A2FPosN.png)
+
+
+Any additional question please reach out to the [Organizr](https://organizr.app/) team, either via their [Discord Server](https://organizr.app/discord) or their [subreddit](https://www.reddit.com/r/organizr/) 
