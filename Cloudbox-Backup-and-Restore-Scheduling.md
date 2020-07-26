@@ -2,7 +2,7 @@ This page will assist you in scheduling Cloudbox backups to run periodically. Th
 
 There are 2 ways to set this up:
 
-1. [Have Cloudbox setup it up for you](#scheduling-backup-via-cloudbox), or
+1. [Have Cloudbox set it up for you](#scheduling-backup-via-cloudbox), or
 
 2. [Create a Cron task, manually](#scheduling-backup-manually-via-cron).
 
