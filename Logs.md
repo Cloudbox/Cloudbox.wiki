@@ -25,6 +25,11 @@ tail -F ~/logs/cloudbox_backup-<DATE>.log
 sudo systemctl status plex_autoscan.service
 ```
 
+### Restart Service:
+```
+sudo systemctl restart plex_autoscan.service
+```
+
 ### Previous Activity:
 
 ```
