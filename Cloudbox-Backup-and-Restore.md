@@ -84,8 +84,7 @@ Steps below assume you are restoring to a new / wiped server.
    curl -s https://cloudbox.works/scripts/restore.sh | bash -s 'USERNAME' 'PASSWORD'
    ```
 
-   NOTE: These are not [necessarily] your login credentials.  This is a username/password that **you have to enter yourself** in the backup_config.yml file.  **The Cloudbox install does not automatically fill these in**.
-
+   NOTE: These are not [necessarily] your login credentials.  This is a username/password that **you have to enter yourself** in the backup_config.yml file.  **The Cloudbox install does not automatically fill these in**.  If you did not fill these in yourself, then the Cloudbox Restore Service is *NOT* enabled.
 
 1. <details><summary>If the Cloudbox Restore Service was not enabled (i.e. <code>restore_service</code> credentials were NOT supplied in [[backup_config.yml|Cloudbox-Backup-and-Restore-Settings]])... (CLICK TO EXPAND)</summary> <br/>
    <ul>
@@ -103,7 +102,7 @@ Steps below assume you are restoring to a new / wiped server.
    </ul>
    </details>
 
-1. If you had Ansible Vault set up before, you'll need to create a [[Ansible Vault password file|Install: Ansible-Vault#password-file]] using the same vault password as last time.
+1. If you had Ansible Vault set up before, you'll need to create an [[Ansible Vault password file|Install: Ansible-Vault#password-file]] using the same vault password as last time.
 
 1. Run [[preinstall|Install: Preinstall]] command to create a user account and login as that user:
 
