@@ -32,6 +32,12 @@ wget -qO- https://raw.githubusercontent.com/Cloudbox/cb/develop/cb_install.sh | 
 
 Cloudbox will cloned to `/srv/git/cloudbox`.
 
+### 1B) DO NOT JUMP TO STEP TWO
+
+See note in header of step two **(when you get to that step)**
+
+Carry on with your cloudbox install as per the wiki then proceed to step two. If you skip this you will have problems.
+
 ### 2) Install Cloudbox/Mediabox/Feederbox (when you get to that step) with these instructions
 
 ```
