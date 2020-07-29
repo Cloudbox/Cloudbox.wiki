@@ -15,8 +15,8 @@ The info below will show you how to update your Cloudbox apps, individually.
 
 | Cloudbox Apps                                     | How to update         |
 |:------------------------------------------------- |:--------------------- |
-| Plex                                              | Ansible tag     |
-| PlexPy/Tautulli                                   | Update within the app |
+| Plex                                              | Ansible tag           |
+| PlexPy/Tautulli                                   | Ansible tag           |
 | Plex AutoScan  <sup name="a1">[\[1\]](#f1) </sup> | Ansible tag           |
 | Sonarr                                            | Ansible tag           |
 | Radarr                                            | Ansible tag           |
@@ -77,7 +77,7 @@ When in doubt, you can always rerun the relevant Ansible tag to update the app.
 | Jackett                     | `jackett`      |
 | NZBHydra2                   | `nzbhydra2`    |
 | Plex Requests - Meteor      | `plexrequests` |
-| Ombi                        | `ombi` |
+| Ombi                        | `ombi`         |
 | Organizr                    | `organizr`     |
 | Portainer                   | `portainer`    |
 | Watchtower                  | `watchtower`   |
