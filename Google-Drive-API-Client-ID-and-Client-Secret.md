@@ -56,7 +56,7 @@ The following guide will show you how to get a Google Drive API Client ID and Cl
 
     ![](http://i.imgur.com/loyMW7v.png)
 
-    You may see a different UI here which does not include "Other".  In that case, "TVs and Limited Input Devices" should work.
+    You may see a different UI here which does not include "Other".  In that case, "TVs and Limited Input Devices" or "Desktop App" should work.
 
     ![](http://i.imgur.com/0xBY5eG.png)
 
