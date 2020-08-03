@@ -55,7 +55,7 @@ Some points below:
 
 ### 18.04
 
-- If you get an option like below, select choose `ubuntu-1804-beaver-64-minimal`.
+- If you get an option like below, select choose `ubuntu-1804-bionic-64-minimal`.
 
   ![](https://i.imgur.com/DcZAAWM.png)
 
