@@ -26,8 +26,8 @@ Some points below:
   If you are planning to use torrents, you should have much more disk space than that available for seeding.  Your seeding torrents will not be moved to your cloud storage; they will consume local disk space as long as they are seeding. 
 
 -  If you are setting this up on a home server, verify, **before installing Cloudbox**:
-   1. Make sure your ISP doesn't block ports 80 and 443 [if this is not true, it won't work.]
-   1. Make sure that your router supports hairpin NAT [if this isn't true, you won't be able to access apps]
+   1. Make sure your ISP doesn't block ports 80 and 443 [if your ISP blocks these ports, it won't work.]
+   1. Make sure that your router supports hairpin NAT [if this isn't supported, you won't be able to access apps via subdomain from inside your network]
    1. Open the relevant [[ports|Reference: Cloudbox Ports]] (eg `80`, `443`, etc) in your [router](https://portforward.com/router.htm)/firewall and forward them to the IP of the box on which you want to install Cloudbox, **before installing Cloudbox**.
    1. Point your domain at your home IP and configure some dynamic DNS software to keep it updated.  Cloudbox has a dynamic dns client available [it's not installed by default], but there are many ways to set this up.  Make sure that DNS has propagated and your domain returns your home IP via `ping` or something like it, **before installing Cloudbox**.
 
