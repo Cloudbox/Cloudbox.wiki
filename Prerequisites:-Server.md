@@ -7,6 +7,8 @@ Some points below:
 
   - Note: Ubuntu 18.10 is currently having issues with Docker python module install. This should be avoided for now. For more info, see [here](https://github.com/ansible/ansible/issues/37640).
 
+  - Note: Ubuntu 20.04 is NOT SUPPORTED.
+
 - Best results are seen with an actual dedicated server, not a VPS like those available from Linode, Vultr, or the like.  Linodes, Vultr "Cloud Compute", Hetzner "Cloud Servers", and probably others like them, in particular, are known to _not_ work in at least one significant way; nzbget reports 0 available disk space while Sonarr, Radarr, and tools like `df` and `du` report disk space as expected.
 
 - Server should be a completely fresh OS install. Do not try to install any dependencies on your own, Cloudbox will do that for you. 
