@@ -19,9 +19,8 @@
 
      - Path for local backups (tarballs). 
 
-     - Default is `/home/{{user}}/Backups`.
+     - Default is `/mnt/local/Backups/Cloudbox`.
 
-     - _Note: Having `{{user}}` in the path tells Ansible to fill in the username, automatically. You do not need to fill in your actual username._
 
 - **rclone**
 
@@ -113,6 +112,6 @@
 
     - Requires: BTRFS on `/opt` or `/`
 
-    - Options are `yes` or `no`. 
+    - Options are `true` or `false`. 
 
-    - Default is `yes`.
+    - Default is `true`.
