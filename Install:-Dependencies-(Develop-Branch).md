@@ -2,7 +2,7 @@ Here you will install the Dependencies and download the Cloudbox Repository.
 
 _Note: You can run the following commands from any path._
 
-_Note: Source for Develop branch scripts can be found [here](https://github.com/Cloudbox/cb/tree/master)._
+_Note: Source for Develop branch scripts can be found [here](https://github.com/Cloudbox/cb/tree/develop)._
 
 _There are a lot of changes are going on in the develop branch and things are being ironed out as I get around to fixing them. So I would recommend that users avoid switching to Dev branch for now, unless there are willing to deal with occasional oddities, quirks, and bugs. Consider current develop branch an alpha build rather than a beta one._
 
