@@ -128,6 +128,8 @@ Steps below assume you are restoring to a new / wiped server.
 
    _Note: If you are getting an error for rclone such as `permission denied` reboot the system then sign in as your user then run the restore tag again._
 
+    That error will include: `... Failed to open log file: open /root/cloudbox/restore_rclone.log: permission denied", ...`
+
    _If you get an error related to a misconfigured rclone.conf file, check that file and make sure things look normal. Also run rclone config to check that a remote has actually been configured._
 
 
