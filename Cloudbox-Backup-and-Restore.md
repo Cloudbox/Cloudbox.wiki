@@ -104,7 +104,7 @@ Steps below assume you are restoring to a new / wiped server.
 
 1. If you had Ansible Vault set up before, you'll need to create an [[Ansible Vault password file|Install: Ansible-Vault#password-file]] using the same vault password as last time.
 
-1. Run [[preinstall|Install: Preinstall]] command to create a user account and login as that user:
+1. Run [[preinstall|Install: Preinstall]] command to create a user account:
 
    ```bash
    cd ~/cloudbox
@@ -113,19 +113,27 @@ Steps below assume you are restoring to a new / wiped server.
 
    _Note: It's ok to do this in root as it will create a new user account and move the cloudbox folder and config files to that new user's home folder._
 
+   **_Now log out of your `root` session and log in as the user account from your `accounts.yml` file._**
+
 1. Run the restore command:
+
+   _Note: Do not run this command while logged in as `root`.  Log in as your user account; the account you specified in `accounts.yml`_
 
    ```bash
    cd ~/cloudbox
    sudo ansible-playbook cloudbox.yml --tags restore
    ```
   
-   _Note: If you are getting error for rclone such as `permission denied` reboot the system then sign in as your user then run the restore tag again._
+   _Note: If you are getting an error, verify that you are not logged in as root.  You should be logged in as the user account specified in `accounts.yml`.._
+
+   _Note: If you are getting an error for rclone such as `permission denied` reboot the system then sign in as your user then run the restore tag again._
 
    _If you get an error related to a misconfigured rclone.conf file, check that file and make sure things look normal. Also run rclone config to check that a remote has actually been configured._
 
 
 1. Install the relevant Cloudbox type: [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]]. Example below.
+
+   _Note: Do not run this command while logged in as `root`.  Log in as your user account; the account you specified in `accounts.yml`_
 
    Example:
    ```bash
