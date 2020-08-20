@@ -77,6 +77,8 @@ Edit in your favorite code editor  (with json highlighting) or even a unix edito
 nano /opt/cloudplow/config.json
 ```
 
+Note: The cloudplow config file is a JSON file.  JSON files have a particular format and syntax.  IF you are unfamiliar with JSON formatting and syntax, don't edit this file until you have gained that familiarity.  Here's a [random YouTube video](https://www.youtube.com/watch?v=GpOO5iKzOmY) that will give you a ten-minute overview.
+
 ## Modify Upload Threshold and Interval
 
 ```json
