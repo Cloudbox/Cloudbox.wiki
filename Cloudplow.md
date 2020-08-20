@@ -134,7 +134,7 @@ Cloudplow can throttle Rclone uploads during active, playing Plex streams (pause
   }
 ```
 
-`enabled` - `true` to enable.
+`enabled` - Change `false` to `true` to enable.
 
 `url` - Your Plex URL.
 
