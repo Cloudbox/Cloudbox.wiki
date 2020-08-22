@@ -683,31 +683,38 @@ See [[Basics: Cloudbox Paths]] and [[Prerequisites: Cloud Storage]]. Remember fo
 
 ### Check on status of the remote
 
-
-Rclone VFS
+The current default used for mounting cloud storage is Rclone VFS:
 
 ```
 sudo systemctl status rclone_vfs
 ```
 
-Rclone Cache
+<details>
+  <summary>If you are using Rclone Cache:</summary>
+  <br />
 
-```
-sudo systemctl status rclone_cache
-```
+  ```
+  sudo systemctl status rclone_cache
+  ```
+</details>
 
+<details>
+  <summary>If you are using Plexdrive 4:</summary>
+  <br />
 
-Plexdrive 4
+  ```
+  sudo systemctl status plexdrive4
+  ```
+</details>
 
-```
-sudo systemctl status plexdrive4
-```
+<details>
+  <summary>If you are using Plexdrive 5:</summary>
+  <br />
 
-Plexdrive 5
-
-```
-sudo systemctl status plexdrive5
-```
+  ```
+  sudo systemctl status plexdrive5
+  ```
+</details>
 
 
 # Plex
@@ -873,42 +880,56 @@ Solution 1:
 
 1. Make sure the remote mount is working OK (pick the relevant one below).
 
-   Rclone VFS
+   The current default used for mounting cloud storage is Rclone VFS:
 
    ```
    sudo systemctl status rclone_vfs
    ```
+
+   <details>
+     <summary>If you are using Rclone Cache:</summary>
+     <br />
    
-   Rclone Cache
+     ```
+     sudo systemctl status rclone_cache
+     ```
+   </details>
    
-   ```
-   sudo systemctl status rclone_cache
-   ```
-
-   Plexdrive 4
-
-   ```
-   sudo systemctl status plexdrive4
-   ```
-
-   Plexdrive 5
-
-   ```
-   sudo systemctl status plexdrive5
-   ```
-
+   <details>
+     <summary>If you are using Plexdrive 4:</summary>
+     <br />
+   
+     ```
+     sudo systemctl status plexdrive4
+     ```
+   </details>
+   
+   <details>
+     <summary>If you are using Plexdrive 5:</summary>
+     <br />
+   
+     ```
+     sudo systemctl status plexdrive5
+     ```
+   </details>
+   
 1. Make sure the union mount is working OK. 
 
-   MergerFS
+   The current default used for creating the union mount is MergerFS:
 
    ```
    sudo systemctl status mergerfs
    ```
 
-   UnionFS
-   ```
-   sudo systemctl status unionfs
-   ```
+   <details>
+     <summary>If you are using UnionFS:</summary>
+     <br />
+   
+     ```
+     sudo systemctl status unionfs
+     ```
+   </details>
+
 
 1. Restart Plex:
    ```
