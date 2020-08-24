@@ -8,3 +8,5 @@ Before you begin:
 Points regarding setup process:
 
 - Installation does not require a previous account to be setup as **Step 5** (i.e [[Preinstall|Install: Preinstall]]), will create a user account for you. So you can start installing Cloudbox from a root account if you choose.
+
+Note: **THERE IS NO UNINSTALL**.  The cloudbox install process assumes you are installing on a brand new stock OS; it installs a variety of services and docker containers and makes tweaks to various OS-level configurations.  The list changes from time to time; there are also customizations that the user can perform or additional containers the user can install.  Because of this, an uninstall facility is not practical.  If you want to remove all traces of Cloudbox, reformat the machine.  You can go through the code [or perhaps your install log] and "undo" everything the install does, but the preferred and suggested method is to reformat.
