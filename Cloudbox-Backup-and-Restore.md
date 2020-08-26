@@ -83,6 +83,7 @@ Steps below assume you are restoring to a new / wiped server.
    ```
    curl -s https://cloudbox.works/scripts/restore.sh | bash -s 'USERNAME' 'PASSWORD'
    ```
+   NOTE: Wrap your USERNAME and PASSWORD in quotes just as shown there.
 
    NOTE: These are not [necessarily] your login credentials.  This is a username/password that **you have to enter yourself** in the backup_config.yml file.  **The Cloudbox install does not automatically fill these in**.  If you did not fill these in yourself, then the Cloudbox Restore Service is *NOT* enabled.
 
