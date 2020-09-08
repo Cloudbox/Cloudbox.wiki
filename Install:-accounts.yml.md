@@ -24,6 +24,7 @@ pushover:
 
 #### NOTE: The user defined in this file should NOT be `root`. ####
 #### NOTE: You will need to edit everything shown above to reflect your domain, email, user, and password. ####
+#### NOTE: Formatting [notably spacing] is significant in this file.  There needs to be a space between `key:` and `value` as shown above. Leaving the space out will result in parsing errors that may present in unclear ways, even though the file may pass YAML validation. Missing spaces in YAML config files is a routine source of problems on the Discord. ####
 
 
 
