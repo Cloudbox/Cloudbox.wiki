@@ -112,7 +112,7 @@ Listed below are some common scenarios and their migration instructions.
 
 1. Check to see if your [[Plex Autoscan URL|Install: Plex Autoscan#3-obtaining-the-plex-autoscan-url]] has changed and update [[Sonarr|Install: Sonarr#plex-autoscan]], [[Radarr|Install: Radarr#plex-autoscan]], and [[Lidarr|Install: Lidarr#plex-autoscan]], accordingly. 
 
-1. Clean up any traces of your old domain name in `/opt/nginx-proxy/vhost.d` and `/opt/nginx-proxy/conf.d`. Not doing so will cause nginx to have issues restarting.
+1. Remove any files that contain your domain name in `/opt/nginx-proxy/vhost.d`. nginx will re-generate them automatically for your new domain. maually change the contents of any file in `/opt/nginx-proxy/conf.d` to point to your new domain. Not doing either of these steps will cause nginx to have issues restarting and will lead to "Page cannot be found" errors when attempting to browse to your services. 
 
 
 
