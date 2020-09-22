@@ -84,6 +84,8 @@
 
   - To enable, simply fill the login credentials you want to use.
 
+    - NOTE: These are 'credentials` that *you are making up right now*; they do not need to [and *should not*] match any other user/pass [like your cloudbox user/pass].  They are used *only* for the [[Cloudbox Restore Service|FAQ#what-is-cloudbox-restore-service]], and the only entity that uses them is *you*.
+
   - For more details, see [[here|FAQ#what-is-cloudbox-restore-service]].
 
   - `user`
