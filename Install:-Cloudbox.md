@@ -14,6 +14,7 @@ This will install the rest of Cloudbox.
    ```bash
    sudo ansible-playbook cloudbox.yml --tags cloudbox
    ```
+   **NOTE**: _Pay attention to the output of this tag_, it may require you to run it more than once in some cases, for example if settings have changed. 
 
 1. <details><summary>If you did not enter your Plex credentials in [[accounts.yml|Install: accounts.yml]] ...</summary>
 
@@ -38,10 +39,17 @@ This will install the rest of Cloudbox.
 
 </details> 
 
-4. Reboot after install completes (this is especially important for new installs):
+1. Reboot after install completes (this is especially important for new installs):
 
     ```bash
     sudo reboot
      ```
 
-NOTE: Pay attention to the output of this tag, it may require you to run it more than once in some cases, for example if settings have changed. 
+1. After the reboot, the containers should start up and all apps should be available at their subdomains.  **THIS CAN TAKE SOME TIME**, particularly on first install, since certificates need to be retrieved for all the subdomains.  Give it a few minutes.  If, after 10 minutes, you still can't connect to the applications, log in and verify that the containers are running:
+
+    ```bash
+    docker ps
+    ```
+
+    That should show you a list of all the containers with status.  If the list is empty, run the install tag above again.  Chances are it terminated early with a message of some sort.
+
