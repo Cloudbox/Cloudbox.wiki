@@ -10,6 +10,8 @@ If you already have Rclone configured, you can jump directly to the [[relevant s
 
 ## New Rclone Setup
 
+This guide goes through setting rclone up to connect to a Google Drive "My Drive".  You can substitute a Teamdrive if you are familiar with that process.  Currently, that isn't documented here.
+
 1. Run the following command:
 
    ```
