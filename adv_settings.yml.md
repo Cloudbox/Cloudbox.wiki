@@ -10,17 +10,28 @@ Modifying adv_settings.yml is only required if there is an option you need to ch
 
 ```yaml
 ---
-install:
-  auto_restart: yes
-kernel:
-  version: default
+system:
+  timezone: auto
+docker:
+  repo: edge
+  version: latest
+mounts:
+  unionfs: mergerfs
+  remote: rclone_vfs
 plex:
-  open_port: no
+  open_main_ports: no
+  open_extra_ports: no
   force_auto_adjust_quality: no
   force_high_output_bitrates: no
   db_cache_size: default
 suitarr:
   version: default
+sonarr:
+  version: v3
+darkerr:
+  enable: no
+emby:
+  version: latest
 organizr:
   direct_domain: no
 nginx:
@@ -28,13 +39,15 @@ nginx:
   subdomain: web
 ombi:
   subdomain: ombi
-plexrequests:
-  subdomain: plexrequests
-telly:
-  playlist: "/opt/telly/file.m3u or URL2M3U"
-  streams: "1"
-  log_requests:
 sickbeard_mp4_automator: no
+gpu:
+  intel: yes
+  nvidia:
+    enabled: no
+    driver: 418.30
+hetzner_nfs:
+  vlan_id: 4000
+  mount_client: 3
 ```
 ## Editing adv_settings.yml ##
 
