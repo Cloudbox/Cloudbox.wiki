@@ -4,7 +4,7 @@
 
 - Primary functions are: the automatic acquisition of media, storing that media on the cloud, and being able to  play it back from anywhere and from any device.
 
-- NOTE: Cloudbox does not have a dashboard of its own. All Cloudbox-specific setup and commands are done on the linux command-line.
+- NOTE: Cloudbox does not have a dashboard or GUI of its own. All Cloudbox-specific setup and commands are done on the linux command-line.
 
 
 # Why use Cloudbox?
