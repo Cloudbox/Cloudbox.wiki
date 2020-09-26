@@ -80,10 +80,11 @@ This guide goes through setting rclone up to connect to a Google Drive "My Drive
 
    ![](https://i.imgur.com/97cQOOv.png)
 
-
 1. For "Configure this as a team drive?", type `n` and press <kbd class="platform-all">Enter</kbd>.
 
    ![](https://i.imgur.com/b7dfkIC.png)
+
+   NOTE: This guide is documenting the standard non-teamdrive case.  If you are familiar with setting up teamdrives, you can do so here.
 
 1. To confirm that the remote details look OK, type `y` and press <kbd class="platform-all">Enter</kbd>.
 
