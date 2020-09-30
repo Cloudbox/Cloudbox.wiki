@@ -753,10 +753,10 @@ You may resolve this by either
      sudo rm "/opt/plex/Library/Application Support/Plex Media Server/Preferences.xml"
      ```
 
-   - Reinstall the Plex container by running the following command in `~/cloudbox`:
+   - Reinstall the Plex container by running the following command:
 
      ```
-     sudo ansible-playbook cloudbox.yml --tags plex
+     cd ~/cloudbox && sudo ansible-playbook cloudbox.yml --tags plex
      ```
 
 
