@@ -1,6 +1,6 @@
 **Preinstall** will do the following:
 
-- create a user account (if one does not exist) and add that to to the `sudo` group so that it can run privileged commands.
+- create a user account (if one does not exist) and add that to the `sudo` group so that it can run privileged commands.
 
 - update the kernel (if necessary). 
 
