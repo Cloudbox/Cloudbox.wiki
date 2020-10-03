@@ -80,7 +80,7 @@ Some points below:
 
      ![](https://i.imgur.com/UqR2GCv.png)
 
-   - Heztner installimage
+   - Hetzner installimage
      ```#
      # Hetzner Online GmbH - installimage
      #
@@ -105,7 +105,7 @@ Some points below:
      IMAGE /root/.oldroot/nfs/install/../images/Ubuntu-1804-bionic-64-minimal.tar.gz
      ```
 
-   - Heztner installimage (with a separate 250G partition for `/opt` utilizing BTRFS for snapshot backups)
+   - Hetzner installimage (with a separate 250G partition for `/opt` utilizing BTRFS for snapshot backups)
 
      ```#
      # Hetzner Online GmbH - installimage
