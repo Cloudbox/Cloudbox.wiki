@@ -79,4 +79,4 @@ During this migration, the media files will continue to be accessible to Media S
 
 <sup><b name="f3">[3](#a3)</b> The move to `/mnt/local/Media` is indirect; Radarr/Sonarr are using `/mnt/unionfs/Media`, and they move the file *there*, however,  `/mnt/local` is the only *writeable* part of the mergerfs [for the purpose of  creating new files], so the newly-written files will be placed in `/mnt/local`. </sup>
 
-<sup><b name="f4">[4](#a4)</b> By default, Cloudplow will check every half hour to see if there is 200GB or data staged in `/mnt/local`; is there is, all that data is pushed to your Google Drive.  This threshold can be adjusted as needed in the Cloudplow config. </sup>
+<sup><b name="f4">[4](#a4)</b> By default, Cloudplow will check every half hour to see if there is 200GB or data staged in `/mnt/local`; if there is, all that data is pushed to your Google Drive.  This threshold can be adjusted as needed in the Cloudplow config. </sup>
