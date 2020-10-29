@@ -34,12 +34,29 @@ pushover:
 ```
   pass: password123
   pass: "!@#$%^&*"
-  pass: multiple words work fine
+  pass: multiple words work fine unquoted
+  pass: "or quote them to be safe"
 ```
-Ansible will see this as a blank password; wrap it in quotes if you want to use something like this:
+There are a variety of characters that YAML does not allow as the first character of an unquoted string.  Any of the following will result in errors:
 ```
+  pass: 'WillCauseInstallError 
+  pass: "WillCauseInstallError 
+  pass: [WillCauseInstallError
+  pass: ]WillCauseInstallError
+  pass: {WillCauseInstallError
+  pass: }WillCauseInstallError
+  pass: >WillCauseInstallError
+  pass: |WillCauseInstallError
+  pass: *WillCauseInstallError
+  pass: &WillCauseInstallError
+  pass: !WillCauseInstallError
+  pass: %WillCauseInstallError
+  pass: `WillCauseInstallError
+  pass: @WillCauseInstallError
+  pass: ,WillCauseInstallError
   pass: #ThisLooksLikeAComment
 ```
+The last case will fail in a non-obvious way; the validation will complain that you haven't entered a password because Ansible doesn't read what looks like a comment.
 </details>
 
 #### NOTE: Formatting [notably spacing] is significant in this file.  There needs to be a space between `key:` and `value` as shown above. Leaving the space out will result in parsing errors that may present in unclear ways, even though the file may pass YAML validation. Missing spaces in YAML config files is a routine source of support issues. ####
