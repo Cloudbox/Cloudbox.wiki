@@ -34,7 +34,7 @@ pushover:
 ```
   pass: password123
   pass: "!@#$%^&*"
-  pass: passwords can be quoted
+  pass: multiple words work fine
 ```
 Ansible will see this as a blank password; wrap it in quotes if you want to use something like this:
 ```
