@@ -25,7 +25,7 @@ pushover:
 #### NOTE: The user defined in this file should NOT be `root`. ####
 #### NOTE: You will need to edit everything shown above to reflect your domain, email, user, and password. ####
 #### IMPORTANT: Enter a password for the user.  Don't leave it blank. Even if you are planning to use SSH keys to connect to your box.  This user and password are used to set up authentication for some applications in this repo and Community, and a blank password may cause trouble there. ####
-#### IMPORTANT: This is a YAML file, and values you can enter here are subject to YAML file format rules.  If you use special characters in your password, wrap the password in quotes [or escape the characters correctly, if you are familiar with that concept].  It would be easiest to avoid using quote characters within your password.####
+#### IMPORTANT: This is a YAML file, and values you can enter here are subject to YAML file format rules.  If you use special characters in your password, wrap the password in quotes [or escape the characters correctly, if you are familiar with that concept].  It would be easiest to avoid using quote characters within your password. ####
 #### NOTE: Formatting [notably spacing] is significant in this file.  There needs to be a space between `key:` and `value` as shown above. Leaving the space out will result in parsing errors that may present in unclear ways, even though the file may pass YAML validation. Missing spaces in YAML config files is a routine source of support issues. ####
 
 
