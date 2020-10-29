@@ -32,7 +32,7 @@ pushover:
     <br />
 
 ```
-  pass: password123
+  pass: MyP4s5w0rd1s4w350m3
   pass: "!@#$%^&*"
   pass: multiple words work fine unquoted
   pass: "or quote them to be safe"
@@ -57,6 +57,9 @@ There are a variety of characters that YAML does not allow as the first characte
   pass: #ThisLooksLikeAComment
 ```
 The last case will fail in a non-obvious way; the validation will complain that you haven't entered a password because Ansible doesn't read what looks like a comment.
+
+[[Relevant XKCD|https://xkcd.com/936/]]
+
 </details>
 
 #### NOTE: Formatting [notably spacing] is significant in this file.  There needs to be a space between `key:` and `value` as shown above. Leaving the space out will result in parsing errors that may present in unclear ways, even though the file may pass YAML validation. Missing spaces in YAML config files is a routine source of support issues. ####
