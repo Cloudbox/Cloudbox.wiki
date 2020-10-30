@@ -56,13 +56,13 @@ There are a variety of characters that YAML does not allow as the first characte
   pass: ,WhateverWhatever
   pass: #WhateverWhatever
 ```
-For the most part, these will report a sensible error pointing to the specific problem.  Wrapping the password in quotes would eliminate that error:
+For the most part, these will report a sensible error pointing to the specific problem.  Wrapping the password in quotes would eliminate that error for all but the first two:
 ```
   pass: ",WhateverWhatever"
    etc.
 ```
 
-The last case, however, will fail in a non-obvious way; the userdata validation will complain that you haven't entered a password because Ansible doesn't read what looks like a comment.  As far as Ansible is concerned, these are all equivalent:
+The last case will fail in a non-obvious way; the userdata validation will complain that you haven't entered a password because Ansible doesn't read what looks like a comment.  As far as Ansible is concerned, these are all equivalent:
 
 ```
   pass: 
@@ -76,7 +76,7 @@ These would work fine:
   pass: "#Whatever"
 ```
 
-If you really want to use quote characters in your password, refer to a YAML syntax reference.  There are plenty of options for secure passwords without including those two characters, and given the erquirement to escape them properly we recommend you just avoid them.
+If you really want to use quote characters in your password, refer to a YAML syntax reference.  There are plenty of options for secure passwords without including those two characters, and given the requirement to escape them properly we recommend you just avoid them.
 
 [[Relevant XKCD|https://xkcd.com/936/]]
 
