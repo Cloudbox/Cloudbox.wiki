@@ -109,13 +109,6 @@ Steps below assume you are restoring to a new / wiped server.
    ```
    of course, that should be your vault password, not literally YOUR_VAULT_PASSWORD.
 
-<details><summary>If you DID NOT have Ansible Vault set up before, you'll need to create a dummy password file (CLICK TO EXPAND)</summary> <br/>
-
-   ```bash
-   echo DOES_NOT_MATTER > /root/.ansible_vault
-   ```
-   </details>
-
 1. Run [[preinstall|Install: Preinstall]] command to create a user account:
 
    ```bash
