@@ -14,7 +14,7 @@ docker run -d  \
 	-e PGID=<strong>1000</strong> -e PUID=<strong>1000</strong>  \
 	-v /opt/<strong>APPNAME</strong>:<strong>/CONFIG</strong>  \
 	-v /etc/localtime:/etc/localtime:ro  \
-    --label com.github.cloudbox.cloudbox_managed=true \
+        --label com.github.cloudbox.cloudbox_managed=true \
 	--network=cloudbox  \
 	--network-alias=<strong>APPNAME</strong>  \
 	-e VIRTUAL_HOST=<strong>APPNAME.yourdomain.com</strong>  \
@@ -27,7 +27,7 @@ docker run -d  \
 
 # Format (detailed)
 
-Note: containers will not always use `/config`.
+Note: containers will not always use `/config`, nor will they necessarily use everything shown here.  The required volume maps and environment variables will vary by the docker image being used.
 
 <pre>
 docker run -d \
@@ -59,7 +59,7 @@ docker run -d  \
 	-e PGID=1000 -e PUID=1000  \
 	-v /opt/thelounge:/home/lounge/data  \
 	-v /etc/localtime:/etc/localtime:ro  \
-    --label com.github.cloudbox.cloudbox_managed=true \
+        --label com.github.cloudbox.cloudbox_managed=true \
 	--network=cloudbox  \
 	--network-alias=thelounge  \
 	-e VIRTUAL_HOST=thelounge.yourdomain.com  \
@@ -74,7 +74,7 @@ docker run -d \
 	--name=nextcloud  \
 	--restart=unless-stopped \
 	-v '/opt/nextcloud:/var/www'  \
-    --label com.github.cloudbox.cloudbox_managed=true \
+        --label com.github.cloudbox.cloudbox_managed=true \
 	--network=cloudbox  \
 	--network-alias=nextcloud  \
 	-e 'VIRTUAL_HOST=nextcloud.yourdomain.com'  \
@@ -84,6 +84,19 @@ docker run -d \
 	nextcloud
 ```
 
+```
+docker run -d  \
+        --name=searcharr  \
+        --restart=always  \
+        -v /opt/searcharr/data:/app/data  \
+        -v /opt/searcharr/logs:/app/logs  \
+        -v /opt/searcharr/settings.py:/app/settings.py  \
+        -e TZ=America/New_York  \
+        --label com.github.cloudbox.cloudbox_managed=true \
+        --network=cloudbox  \
+        --network-alias=searcharr  \
+        toddrob/searcharr:latest
+```
 
 # Details
 
