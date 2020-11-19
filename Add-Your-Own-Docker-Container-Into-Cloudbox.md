@@ -10,7 +10,7 @@ When you add a container manually like this, neither of those things will be don
 <pre>
 docker run -d  \
 	--name=<strong>APPNAME</strong>  \
-	--restart=always  \
+	--restart=unless-stopped  \
 	-e PGID=<strong>1000</strong> -e PUID=<strong>1000</strong>  \
 	-v /opt/<strong>APPNAME</strong>:<strong>/CONFIG</strong>  \
 	-v /etc/localtime:/etc/localtime:ro  \
@@ -32,7 +32,7 @@ Note: containers will not always use `/config`.
 <pre>
 docker run -d \
     --name <strong>APPNAME</strong> \
-    --restart=always \
+    --restart=unless-stopped \
     -e PGID=<strong>1000</strong> -e PUID=<strong>1000</strong> \
     --network=cloudbox \
     --network-alias=<strong>APPNAME</strong> \
@@ -55,7 +55,7 @@ docker run -d \
 ```
 docker run -d  \
 	--name=thelounge  \
-	--restart=always  \
+	--restart=unless-stopped  \
 	-e PGID=1000 -e PUID=1000  \
 	-v /opt/thelounge:/home/lounge/data  \
 	-v /etc/localtime:/etc/localtime:ro  \
@@ -72,7 +72,7 @@ docker run -d  \
 ```
 docker run -d \
 	--name=nextcloud  \
-	--restart=always \
+	--restart=unless-stopped \
 	-v '/opt/nextcloud:/var/www'  \
     --label com.github.cloudbox.cloudbox_managed=true \
 	--network=cloudbox  \
@@ -103,9 +103,9 @@ docker run -d \
 
 - `--name=<name>`
 
-- `--restart=always`
+- `--restart=unless-stopped`
 
-  - To have it startup automatically.
+  - To have it startup automatically, unless the container was previously stopped.
 
 - `-v /etc/localtime:/etc/localtime:ro`
 
