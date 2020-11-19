@@ -1,9 +1,9 @@
 
 # Prerequisites:
 
-When you install existing roles in cloudbox, some things get handled behind the scenes for you.  Notably, this includes creating the subdomain[s] at cloudflare and creating the `/opt/WHATEVER` directory tree.
+When you install existing roles in cloudbox, some things get handled behind the scenes for you.  Notably, this includes creating the subdomain[s] at cloudflare and creating the `/opt/APPNAME ` directory tree.
 
-When you add a container manually like this, neither of those things will be done for you, so prior to running the docker commands described below you will have to create the `WHATEVER.domain.tld` subdomain at cloudflare [or wherever your DNS is] and create the required `/opt/WHATEVER` directory tree.
+When you add a container manually like this, neither of those things will be done for you, so prior to running the docker commands described below you will have to create the `APPNAME.domain.tld` subdomain at cloudflare [or wherever your DNS is] and create the required `/opt/APPNAME ` directory tree.
 
 # Format
 
