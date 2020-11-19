@@ -87,7 +87,7 @@ docker run -d \
 ```
 docker run -d  \
         --name=searcharr  \
-        --restart=always  \
+        --restart=unless-stopped  \
         -v /opt/searcharr/data:/app/data  \
         -v /opt/searcharr/logs:/app/logs  \
         -v /opt/searcharr/settings.py:/app/settings.py  \
