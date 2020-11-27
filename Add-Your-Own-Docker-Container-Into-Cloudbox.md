@@ -3,7 +3,11 @@
 
 When you install existing roles in cloudbox, some things get handled behind the scenes for you.  Notably, this includes creating the subdomain[s] at cloudflare and creating the `/opt/APPNAME ` directory tree.
 
-When you add a container manually like this, neither of those things will be done for you, so prior to running the docker commands described below you will have to create the `APPNAME.domain.tld` subdomain at cloudflare [or wherever your DNS is] and create the required `/opt/APPNAME ` directory tree.
+When you add a container manually as outlined on this page, neither of those things will be done for you, so prior to running the docker commands described below you will have to create the `APPNAME.domain.tld` subdomain at cloudflare [or wherever your DNS is] and create the required `/opt/APPNAME ` directory tree.
+
+The examples below are `docker run` commands that you would execute in an SSH session on your server.
+
+If you want to create a role file that you can install like the built-in applications, the [Contribute page in the Community wiki](https://github.com/Cloudbox/Community/wiki/Contribute) outlines the process.
 
 # Format
 
