@@ -32,13 +32,13 @@ wget -qO- https://raw.githubusercontent.com/Cloudbox/cb/develop/cb_install.sh | 
 
 Cloudbox will cloned to `/srv/git/cloudbox`.
 
-### 1B) DO NOT JUMP TO STEP TWO
+### 1A) DO NOT JUMP TO STEP TWO ON THIS PAGE
 
-See note in header of step two **(when you get to that step)**
-
-Carry on with your cloudbox install as per the wiki then proceed to step two. If you skip this you will have problems.
+Carry on with your cloudbox install as per the wiki, up to the "Install Cloudbox/Mediabox/Feederbox" step then proceed to teh next step on this page. If you skip those steps and install Cloudbox/Mediabox/Feederbox right now you will have problems.
 
 ### 2) Install Cloudbox/Mediabox/Feederbox (when you get to that step) with these instructions
+
+**NOTE: You should NOT be logged into your server as `root` at this point.  You should be logged in as the user you created/specified in the [[preinstall|Install: Preinstall]].**
 
 ```
 cb install cloudbox
@@ -50,13 +50,13 @@ _Need to be out of `~/cloudbox` folder for this._
 
 ### 3) CB Script Usage
 
-You can now use `cb install <rolename>` to run roles from anywhere.
+You can now use `cb install <rolename>` to run Cloudbox roles from anywhere; you do not need to be in `~/cloudbox`.
 
 ---
 
 ## Develop Migration
 
-Use these instructions to migrate an existing *master branch* Coudbox system to the current *develop* branch.
+Use these instructions to migrate an existing *master branch* Cloudbox system to the current *develop* branch.
 
 <!--
 ```
