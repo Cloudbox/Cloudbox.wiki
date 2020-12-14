@@ -77,3 +77,5 @@ We will now need to add the location of the password file into `ansible.cfg`, in
    ```
    Encryption successful
    ```
+
+Remember: **This password file is not backed up by the built-in backup; make a backup of it now, or save the password in a secure place.**
