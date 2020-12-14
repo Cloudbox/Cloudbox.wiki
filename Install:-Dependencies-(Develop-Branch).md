@@ -38,6 +38,8 @@ Carry on with your cloudbox install as per the wiki, up to the "Install Cloudbox
 
 ### 2) Install Cloudbox/Mediabox/Feederbox (when you get to that step) with these instructions
 
+**NOTE: You need to have completed steps 3-7 in the regular install before you do this.**
+
 **NOTE: You should NOT be logged into your server as `root` at this point.  You should be logged in as the user you created/specified in the [[preinstall|Install: Preinstall]].**
 
 ```
