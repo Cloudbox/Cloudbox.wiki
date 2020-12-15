@@ -25,6 +25,8 @@ Some points below:
 
   If you are planning to use torrents, you should have much more disk space than that available for seeding.  Your seeding torrents will not be moved to your cloud storage; they will consume local disk space as long as they are seeding. 
 
+  If you are installing as a Feederbox/Mediabox setup rather than the all-in-one Cloudbox, the disk requirements change a bit. Downloading drives disk requirements on the Feederbox [as discussed above] and primarily the Plex/Emby metadata drives the disk requirements on the Mediabox.  Depending on the size of your library, that metadata can be quite large.
+
 -  If you are setting this up on a home server, verify, **before installing Cloudbox**:
    1. Make sure your ISP doesn't block ports 80 and 443 [if your ISP blocks these ports, it won't work.]
    1. Make sure that your router supports hairpin NAT [if this isn't supported, you won't be able to access apps via subdomain from inside your network]
@@ -58,6 +60,8 @@ Some points below:
 - If you get an option like below, select choose `ubuntu-1804-bionic-64-minimal`.
 
   ![](https://i.imgur.com/DcZAAWM.png)
+
+- Install OpenSSH server if asked. 
 
 ## Partitioning:
 - If you have multiple hard drives on the server (eg. 2 x 4 TB), put them in RAID 0 to maximize space and speed (you don't need redundancy as you can schedule backups of Cloudbox).
