@@ -4,6 +4,7 @@
 
 Modifying adv_settings.yml is only required if there is an option you need to change from the default setup (e.g. custom subdomain for Ombi) or an optional app requires some extra setup parameters (e.g. Telly).  
 
+As with the standard settings, changing values in this file requires that the relevant tag be re-run to apply the change.
 
 ##  Overview of adv_settings.yml ##
 
