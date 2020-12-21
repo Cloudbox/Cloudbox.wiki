@@ -16,7 +16,7 @@ mounts:
   unionfs: mergerfs
   remote: rclone_vfs
 ```
-Choose mergerfs or unionfs, rclone_vfs or plexdrive 4/5
+Choose mergerfs or unionfs, rclone_vfs, rclone_cache or plexdrive 4/5
 
 ```yaml
 plex:
