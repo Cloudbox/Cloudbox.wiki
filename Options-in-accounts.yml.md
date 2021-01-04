@@ -59,6 +59,8 @@
 
   - This parameter is optional. 
 
+  - #### The new Two-Factor Authentication [TFA] system added by Plex will prevent these automated operations from succeeding.  The Plex article [[introducing TFA|https://support.plex.tv/articles/two-factor-authentication/]] has a possible workaround.  If successful, you will need to perform that workaround every time you run the `plex` tag.  You can also disable TFA while you run the cloudbox setup [or the plex tag] and then re-enable it when complete.
+
 - `pushover`: Pushover settings. 
 
   - This will be used to send out messages during certain tasks (e.g. backup). 
@@ -74,3 +76,12 @@
     - Default is blank (i.e. `0`).
 
   - This parameter is optional. 
+
+- `apprise`: apprise url. 
+
+  - This will be used to send out messages during certain tasks (e.g. backup). 
+
+  - This parameter is not nested like the others in this file. 
+
+  - This parameter is optional. 
+
