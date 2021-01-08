@@ -30,11 +30,11 @@ wget -qO- https://raw.githubusercontent.com/Cloudbox/cb/develop/cb_install.sh | 
 ```
 </details>
 
-Cloudbox will cloned to `/srv/git/cloudbox`.
+Cloudbox will clone to `/srv/git/cloudbox`.
 
 ### 1A) DO NOT JUMP TO STEP TWO ON THIS PAGE
 
-Carry on with your cloudbox install as per the wiki, up to the "Install Cloudbox/Mediabox/Feederbox" step then proceed to teh next step on this page. If you skip those steps and install Cloudbox/Mediabox/Feederbox right now you will have problems.
+Carry on with your cloudbox install as per the wiki, up to the "Install Cloudbox/Mediabox/Feederbox" step then proceed to the next step on this page. If you skip those steps and install Cloudbox/Mediabox/Feederbox right now you will have problems. Creation of `.ansible_vault` will need to be done **after** you have created your user. If you use the preinstall role to create the user for you then you should do this step afterwards.
 
 ### 2) Install Cloudbox/Mediabox/Feederbox (when you get to that step) with these instructions
 
