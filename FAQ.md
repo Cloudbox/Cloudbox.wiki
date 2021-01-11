@@ -727,6 +727,8 @@ You may resolve this by either
 
  - Installing Cloudbox again (do this for new Plex DBs/installs):
 
+   - **THIS WILL DELETE ANY EXISTING PLEX CONFIGURATION SUCH AS LIBRARIES**
+
    - Remove Plex Container (it may show "Error response from daemon: No such container" if not created yet):
 
      ```
@@ -746,6 +748,8 @@ You may resolve this by either
      ```
 
  - Installing Cloudbox again (do this for existing Plex DBs/installs):
+
+   - **THIS WILL LEAVE ANY EXISTING PLEX LIBRARIES AND METADATA INTACT**
 
    - Remove Plex Preferences file. 
 
