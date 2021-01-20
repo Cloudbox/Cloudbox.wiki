@@ -122,6 +122,7 @@
 
 ## Recommended Reading ##
 - [[Cloudplow]] (Media Uploader)
+- [[cb utility script|cb utility script]] (Develop branch only}
 - [[Updating Cloudbox]] (Choose only one of these)
    - [[Master Branch (default)|Updating Cloudbox (Master branch)]]
    - [[Develop Branch|Updating Cloudbox (Develop branch)]]
