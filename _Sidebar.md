@@ -35,7 +35,9 @@
 1. [[Preinstall|Install: Preinstall]]
 1. [[SSH|Install: SSH]]
 1. [[Rclone|Install: Rclone|Install: Rclone]]
-1. [[Cloudbox|Install: Cloudbox]]
+1. [[Cloudbox|Install: Cloudbox]] (Choose only one of these)
+   - [[Master Branch (default)|Install: Cloudbox (Master branch)]]
+   - [[Develop Branch|Install: Cloudbox (Develop branch)]]
 1. Application Setup
     1. [[NZBGet|Install: NZBGet]]
     1. [[ruTorrent|Install: ruTorrent]]
