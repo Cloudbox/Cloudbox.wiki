@@ -103,7 +103,9 @@
 1. [[Preinstall|Install: Preinstall]]
 1. [[SSH|Install: SSH]]
 1. [[Rclone|Install: Rclone|Install: Rclone]]
-1. [[Mediabox|Install: Mediabox]]
+1. [[Mediabox|Install: Mediabox]] (Choose only one of these)
+   - [[Master Branch (default)|Install: Mediabox (Master branch)]]
+   - [[Develop Branch|Install: Mediabox (Develop branch)]]
 1. Application Setup
     1. [[Feeder Mount]]
     1. [[Plex Media Server|Install: Plex Media Server]]
@@ -120,7 +122,9 @@
 
 ## Recommended Reading ##
 - [[Cloudplow]] (Media Uploader)
-- [[Updating Cloudbox]]
+- [[Updating Cloudbox]] (Choose only one of these)
+   - [[Master Branch (default)|Updating Cloudbox (Master branch)]]
+   - [[Develop Branch|Updating Cloudbox (Develop branch)]]
 - [[Updating Cloudbox Apps]]
 - [[Migrating Cloudbox]]
 - [[Settings Updater]]
