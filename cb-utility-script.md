@@ -38,7 +38,7 @@ For some tags, the script can install an instance of a container with an arbitra
 ```
 cb install plex -e plex_name=plex_bing
 ```
-would install a `plex_bing` container that store its data in `/opt/plex_bing` and was accessible at `https://plex_bing.DOMAIN.TLD`.
+would install a `plex_bing` container that stores its data in `/opt/plex_bing` and is accessible at `https://plex_bing.DOMAIN.TLD`.
 
 Current roles that support this feature are:
 ```
