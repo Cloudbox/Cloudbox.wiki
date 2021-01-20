@@ -72,7 +72,9 @@
 1. [[Preinstall|Install: Preinstall]]
 1. [[SSH|Install: SSH]]
 1. [[Rclone|Install: Rclone|Install: Rclone]]
-1. [[Feederbox|Install: Feederbox]]
+1. [[Feederbox|Install: Feederbox]] (Choose only one of these)
+   - [[Master Branch (default)|Install: Feederbox (Master branch)]]
+   - [[Develop Branch|Install: Feederbox (Develop branch)]]
 1. Application Setup
     1. [[NZBGet|Install: NZBGet]]
     1. [[ruTorrent|Install: ruTorrent]]
