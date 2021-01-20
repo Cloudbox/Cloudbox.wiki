@@ -260,7 +260,7 @@ However, since Cloudbox uses Rclone VFS to mount cloud data, you can tweak the m
 
 Only app data located in `/opt` and relevant config files (as listed below) are backed up.  The backup script does this by creating tarball files (*.tar) for each folder in `/opt`/ and placing them into your backup folder (as set in `backup_config.yml`). The folders in `/opt` are *all* backed up without regard for whether Cloudbox created them in the first place.  For example, if you create `/opt/bingbangboing` it will be backed up and restored by Cloudbox.
 
-Service files from `/etc/systemd/system` are synced to `/opt/systemd-backup` as part of the backup, so they are included in the tarball creation.  Notably, these include the `rclone_vfs` and `mergerfs` system service files.  If you have added additional mounts and the like via your own service files [perhaps with tip #44 or `samount` or the like], these service files will be backed up, but will not be automatically restored.
+Service files from `/etc/systemd/system` are synced to `/opt/systemd-backup` as part of the backup, so they are included in the tarball creation.  This includes things like the `rclone_vfs`, `mergerfs`, `cloudplow`, `plex_autoscan`, and other system service files.  If you have added additional mounts and the like via your own service files [perhaps with tip #44 or `samount` or the like], these extra service files will be backed up, but will not be automatically restored.
 
 Torrent seeding content, NZBGet queue, anything in `/mnt/`, `/home/`, or anywhere else other than the `/opt/` folder, will **NOT** be backed up (media files are moved to the cloud via [[Cloudplow]], anyway). If you do want to backup your seeding data, checkout the scripts located in `/opt/scripts/rclone/` folder.
 
