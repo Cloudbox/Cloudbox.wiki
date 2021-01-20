@@ -20,13 +20,13 @@ instead of:
 cd ~/cloudbox && sudo ansible-playbook cloudbox.yml --tags SOMETAG
 ```
 
-and
+Also:
 ```
 cb update
 ```
 instead of:
 ```
-cd ~/cloudbox && bunch of git commands
+cd ~/cloudbox && git fetch && git reset --hard @{u}
 ```
 
 You can run this helper from anywhere; you don't have to cd into the cloudbox directory first.
