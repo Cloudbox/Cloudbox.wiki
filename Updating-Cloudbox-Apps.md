@@ -88,6 +88,8 @@ When in doubt, you can always rerun the relevant Ansible tag to update the app.
 
 **Instructions:**
 
+***Master branch***
+
 1. Go to `~/cloudbox/`
 
    ```
@@ -104,6 +106,23 @@ When in doubt, you can always rerun the relevant Ansible tag to update the app.
    You can also run multiple tags, by placing them next to each other, separated by a comma, without spaces (e.g. --tags TAG1,TAG2).
 
    _Note: If the App is a docker container, running the update tag will rebuild and update the container._
+
+
+***Develop branch***
+
+1. Run the tag command:
+
+   ```
+   cb install TAG
+   ```
+
+   Replace `TAG` with one of the above tags from the table.
+
+   You can also run multiple tags, by placing them next to each other, separated by a comma, without spaces (e.g. --tags TAG1,TAG2).
+
+   _Note: If the App is a docker container, running the update tag will rebuild and update the container._
+
+   _Note: If you modified the container with flags like `plex_name`, you'll need to do the same thing here._
 
 
 ---
