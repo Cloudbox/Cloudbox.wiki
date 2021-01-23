@@ -23,13 +23,14 @@ _Note 2: If you wish to move your Cloudbox to another server via Backup / Restor
 
 **Cloudbox Backup** backs up the Docker container app data (i.e. `/opt`), and all relevant config files, and uploads it to an Rclone or Rsync remote (if they are enabled).
 
-
 Backup can be ran manually (steps below), for an immediate, one-time backup, or [[scheduled|Cloudbox Backup and Restore Scheduling]] to run periodically.
 
 _Note: During backup, all Cloudbox managed Docker containers will be shut down  (i.e. Plex will be unavailable) while the tarball files are being made._
 
 
 Steps to run a manual backup:
+
+**Master branch**
 
 1. Go into your Cloudbox folder
 
@@ -50,6 +51,31 @@ Steps to run a manual backup:
 
    ```shell
    screen -dmS cloudbox-backup sudo ansible-playbook cloudbox.yml --tags backup
+   ```
+
+   ```shell
+   screen -r
+   ```
+
+   ```shell
+   CTRL A + D
+   ```
+
+**Develop branch**
+
+1. Make sure backup settings (i.e. [[~/cloudbox/backup_config.yml|Cloudbox Backup and Restore Settings]]) are filled out.
+
+3. Run the backup command
+
+   ```shell
+   cb install backup
+   ```
+
+   via screen:
+
+
+   ```shell
+   screen -dmS cloudbox-backup cb install backup
    ```
 
    ```shell
