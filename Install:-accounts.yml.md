@@ -95,16 +95,16 @@ If you really want to use quote characters in your password, refer to a YAML syn
 
 1. Open the file for editing:
 
-   - For encrypted `accounts.yml`:
-
-     ```bash
-     ansible-vault edit accounts.yml
-     ```
-
    - For plain text `accounts.yml`:
 
      ```bash
      nano accounts.yml
+     ```
+
+   - For encrypted `accounts.yml` [encryption of this file is covered later; if this is your first install, it will not be set up yet and you should use the "plain text" option]:
+
+     ```bash
+     ansible-vault edit accounts.yml
      ```
 
 1. When done editing, save the file: <kbd class="platform-all">Ctrl + X</kbd> <kbd class="platform-all">Y</kbd> <kbd class="platform-all">Enter</kbd>.
