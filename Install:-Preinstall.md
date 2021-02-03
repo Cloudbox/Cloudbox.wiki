@@ -13,9 +13,19 @@ To run **Preinstall**:
 
 1. Go into the Cloudbox folder:
 
+   _Note: If you're following the install steps in order, you are already in this directory._
+
     ```bash
     cd ~/cloudbox
     ```
+    <details>
+      <summary>Are you running develop branch?</summary>
+      <br />
+
+    ```bash
+    cd /srv/git/cloudbox
+    ```
+    </details>
 
 1. To start the install, run the following command:
 
