@@ -1,0 +1,20 @@
+**Preinstall** will do the following:
+
+- create a user account (if one does not exist) and add that to the `sudo` group so that it can run privileged commands.
+
+- update the kernel (if necessary). 
+
+- make appropriate GRUB edits (if it's a Hetzner system with Intel iGPU support)
+
+- install [[Rclone|Install: Rclone]] (as it should be configured before the rest of Cloudbox is installed). 
+
+
+To run **Preinstall**: 
+
+1. Run the following command:
+
+   ```bash
+   cb install preinstall
+   ```
+
+   _Note: The system will reboot at the end if the kernel was updated as part of the preinstall process.  The kernel does not always need to be updated, so the system **may not** reboot._
