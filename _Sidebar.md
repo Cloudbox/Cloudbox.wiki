@@ -31,7 +31,7 @@
 1. [[Settings|Install: Settings]]
    - [[accounts.yml|Install: accounts.yml]]
    - [[settings.yml|Install: settings.yml]]
-1. [[Preinstall|Install: Preinstall]]
+1. [[Preinstall|Install: Preinstall]] (Choose only one of these)
    - [[Master Branch (default)|Install: Preinstall (Master Branch)]]
    - [[Develop Branch|Install: Preinstall (Develop Branch)]]
 1. [[SSH|Install: SSH]]
