@@ -15,21 +15,21 @@ The info below will show you how to update your Cloudbox apps, individually.
 
 | Cloudbox Apps                                     | How to update         |
 |:------------------------------------------------- |:--------------------- |
-| Plex                                              | Ansible tag           |
-| PlexPy/Tautulli                                   | Ansible tag           |
-| Plex AutoScan  <sup name="a1">[\[1\]](#f1) </sup> | Ansible tag           |
-| Sonarr                                            | Ansible tag           |
-| Radarr                                            | Ansible tag           |
-| NZBGet                                            | Ansible tag           |
-| ruTorrent                                         | Ansible tag           |
-| Jackett                                           | Ansible tag           |
-| NZBHydra2                                         | Ansible tag           |
+| Plex                                              | [Ansible tag](https://github.com/Cloudbox/Cloudbox/wiki/Updating-Cloudbox-Apps#ansible-tags-to-update-apps) |
+| PlexPy/Tautulli                                   | [Ansible tag](https://github.com/Cloudbox/Cloudbox/wiki/Updating-Cloudbox-Apps#ansible-tags-to-update-apps) |
+| Plex AutoScan  <sup name="a1">[\[1\]](#f1) </sup> | [Ansible tag](https://github.com/Cloudbox/Cloudbox/wiki/Updating-Cloudbox-Apps#ansible-tags-to-update-apps) |
+| Sonarr                                            | [Ansible tag](https://github.com/Cloudbox/Cloudbox/wiki/Updating-Cloudbox-Apps#ansible-tags-to-update-apps) |
+| Radarr                                            | [Ansible tag](https://github.com/Cloudbox/Cloudbox/wiki/Updating-Cloudbox-Apps#ansible-tags-to-update-apps) |
+| NZBGet                                            | [Ansible tag](https://github.com/Cloudbox/Cloudbox/wiki/Updating-Cloudbox-Apps#ansible-tags-to-update-apps) |
+| ruTorrent                                         | [Ansible tag](https://github.com/Cloudbox/Cloudbox/wiki/Updating-Cloudbox-Apps#ansible-tags-to-update-apps) |
+| Jackett                                           | [Ansible tag](https://github.com/Cloudbox/Cloudbox/wiki/Updating-Cloudbox-Apps#ansible-tags-to-update-apps) |
+| NZBHydra2                                         | [Ansible tag](https://github.com/Cloudbox/Cloudbox/wiki/Updating-Cloudbox-Apps#ansible-tags-to-update-apps) |
 | PlexRequests                                      | Update within the app |
-| Ombi                                              | Ansible tag           |
+| Ombi                                              | [Ansible tag](https://github.com/Cloudbox/Cloudbox/wiki/Updating-Cloudbox-Apps#ansible-tags-to-update-apps) |
 | Organizr                                          | Update within the app |
-| Portainer                                         | Ansible tag           |
-| Cloudplow <sup name="a1">[\[1\]](#f1) </sup>      | Ansible tag           |
-| Emby                                              | Ansible tag           |
+| Portainer                                         | [Ansible tag](https://github.com/Cloudbox/Cloudbox/wiki/Updating-Cloudbox-Apps#ansible-tags-to-update-apps) |
+| Cloudplow <sup name="a1">[\[1\]](#f1) </sup>      | [Ansible tag](https://github.com/Cloudbox/Cloudbox/wiki/Updating-Cloudbox-Apps#ansible-tags-to-update-apps) |
+| Emby                                              | [Ansible tag](https://github.com/Cloudbox/Cloudbox/wiki/Updating-Cloudbox-Apps#ansible-tags-to-update-apps) |
 <br />
 
 
