@@ -179,13 +179,13 @@ _Note: If you would like to have custom Plex libraries (more than just a Movies 
 
     ![](https://i.imgur.com/5kywEro.png)
 
-1. In second column of the "Add Folder" window, select `data`, then `Movies`, and then click the "ADD" button.
+1. In second column of the "Add Folder" window, select `mnt`, then `unionfs`, then `Media`, then `Movies`, and then click the "ADD" button.
 
     ![ ](https://i.imgur.com/Embc9h9.png)
 
-1. You will now see `/data/Movies` in the text box (don't click "ADD LIBRARY" yet).
+1. You will now see `/mnt/unionfs/Media/Movies` in the text box (don't click "ADD LIBRARY" yet).
 
-    ![](https://i.imgur.com/qzlGMTN.png)
+    ![](https://i.postimg.cc/JzCmxHkJ/plex-unionfs-movies.png)
 
 1. Click "Advanced" on the left.
 
@@ -217,13 +217,13 @@ _Note: If you would like to have custom Plex libraries (more than just a Movies 
 
     ![](https://i.imgur.com/5kywEro.png)
 
-1. In second column of the "Add Folder" window, select `data`, then `TV`, and then click the "ADD" button.
+1. In second column of the "Add Folder" window, select `mnt`, then `unionfs`, then `Media`, then `TV`, and then click the "ADD" button.
 
     ![ ](https://i.imgur.com/Embc9h9.png)
 
-1. You will now see `/data/TV` in the text box (don't click "ADD LIBRARY" yet).
+1. You will now see `/mnt/unionfs/Media/TV` in the text box (don't click "ADD LIBRARY" yet).
 
-    ![](https://i.imgur.com/i03W0W0.png)
+    ![](https://i.postimg.cc/8z7K7Z5m/plex-unionfs-tv.png)
 
 1. Click "Advanced" on the left.
 
