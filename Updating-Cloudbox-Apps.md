@@ -35,9 +35,17 @@ The info below will show you how to update your Cloudbox apps, individually.
 
 **"How to update" options:**
 
+- **"Ansible tag"**
+
+   See the next section on how to update Cloudbox apps via their Ansible tag.
+
+- **"Update within the app"**
+
+   You can simply update within the app itself. Changes will persist after docker restarts.
+
 - **"Container restart"**
 
-   This means that the Docker container will auto-update the app on container restart.
+   This means that the Docker container will auto-update the app on container restart.  _Currently nothing by cloudbox is updated in this way._
 
    ```
    docker stop <name> && docker start <name>
@@ -48,14 +56,6 @@ The info below will show you how to update your Cloudbox apps, individually.
    ```
 
    _Note: It's recommended to use `docker stop/start <container>` vs `docker restart <container>`, to prevent corrupting data, especially on apps like ruTorrent._
-
-- **"Update within the app"**
-
-   You can simply update within the app itself. Changes will persist after docker restarts.
-
-- **"Ansible tag"**
-
-   See the next section on how to update Cloudbox apps via their Ansible tag.
 
 
 <br />
