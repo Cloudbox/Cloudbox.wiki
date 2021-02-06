@@ -158,6 +158,7 @@ Find the Media Server menu and select `Plex`.  Enter your Plex username and pass
 
    _Note: There are some slight differences in the settings for Feeder / Plex setups. See notes below._
 
+   _Note: This is assuming you have already configured Radarr.  If Radarr has not been set up, some things below will not work; for example, Ombi can't get your Radarr root folders if you haven't set any up in Radarr yet._
 
     - Check "Enable Radarr"
 
@@ -198,6 +199,8 @@ Find the Media Server menu and select `Plex`.  Enter your Plex username and pass
 1. Under TV menu section you will find the "Sonarr" settings page:
 
    _Note: There are some slight differences in the settings for Feeder / Plex setups. See notes below._
+
+   _Note: This is assuming you have already configured Sonarr.  If Sonarr has not been set up, some things below will not work; for example, Ombi can't get your Sonarr root folders if you haven't set any up in Sonarr yet._
 
     - Check "Enable Sonarr"
 
