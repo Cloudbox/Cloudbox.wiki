@@ -165,6 +165,8 @@ In this section, we will add two libraries: one for Movies and one for TV.
 
 _Note: If you would like to have custom Plex libraries (more than just a Movies and TV one), see [[Customizing Plex Libraries]]._
 
+_Note on paths: Previously, this suggested using the docker alias `/data` as the root of the library folders.  This has been modified to point directly at the unionfs directory._
+
 ### Add the Movie Library
 
 1. In the main Plex screen (Home icon on the top left), click "+" next to "LIBRARIES".
