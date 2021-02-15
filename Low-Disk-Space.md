@@ -72,7 +72,8 @@ Here, I have 473 GB of unimported downloads and 44 GB waiting to be uploaded by 
 Rclone vfs cache is more install-dependent.  I’m going to assume that if you’re reading this you didn’t change things from the defaults, and chances are you’ll see something like this:
 
 ```
-ncdu 1.12 ~ Use the arrow keys to navigate, press ? for help ------------------------------------------------------------
+ncdu 1.12 ~ Use the arrow keys to navigate, press ? for help 
+--- / ------------------------------------------------------
   252.3 GiB [##########] /home
   119.6 GiB [####      ] /mnt
    29.5 GiB [#         ] /var
