@@ -133,6 +133,7 @@
    - [[Master Branch (default)|Updating Cloudbox (Master branch)]]
    - [[Develop Branch|Updating Cloudbox (Develop branch)]]
 - [[Updating Cloudbox Apps]]
+- [[Removing Cloudbox Apps]]
 - [[Migrating Cloudbox]]
 - [[Settings Updater]]
 
