@@ -260,14 +260,15 @@ However, since Cloudbox uses Rclone VFS to mount cloud data, you can tweak the m
 
 Only app data located in `/opt` and relevant config files (as listed below) are backed up.  The backup script does this by creating tarball files (*.tar) for each folder in `/opt`/ and placing them into your backup folder (as set in `backup_config.yml`). The folders in `/opt` are *all* backed up without regard for whether Cloudbox created them in the first place.  For example, if you create `/opt/bingbangboing` it will be backed up and restored by Cloudbox.
 
+If you have set it up, the community repo is located in `/opt`, so it will get backed up [this includes any changes you've made in that repo to the config or roles].  There is no catalog kept of what community roles you may have run, so none of the roles themselves will be ruin automatically on restore, but the data will be backed up and restored.
+ 
 Service files from `/etc/systemd/system` are synced to `/opt/systemd-backup` as part of the backup, so they are included in the tarball creation.  This includes things like the `rclone_vfs`, `mergerfs`, `cloudplow`, `plex_autoscan`, and other system service files.  If you have added additional mounts and the like via your own service files [perhaps with tip #44 or `samount` or the like], these extra service files will be backed up, but will not be automatically restored.
 
 Torrent seeding content, NZBGet queue, anything in `/mnt/`, `/home/`, or anywhere else other than the `/opt/` folder, will **NOT** be backed up (media files are moved to the cloud via [[Cloudplow]], anyway). If you do want to backup your seeding data, checkout the scripts located in `/opt/scripts/rclone/` folder.
 
 If Rclone/Rsync are enabled, the backup will be uploaded to a remote destination. 
 
-If `keep_local_copy` is enabled, the backup will remain locally in the backup folder, or else they will be deleted. If you decide to disable Rclone/Sync, then at least have `keep_local_copy` enabled, or else the backup will be created and then deleted right after. 
-
+If `keep_local_copy` is enabled, the backup will remain locally in the backup folder; If NOT, the backup will be deleted. If you decide to disable Rclone/Sync, then at least have `keep_local_copy` enabled, or else the backup will be created and then deleted right after. 
 
 The config files that are backed up are: 
 
@@ -284,6 +285,8 @@ The config files that are backed up are:
 - `backup_excludes.txt` (if one exists in the `cloudbox` folder).
 
 These files are kept separately from the backup tarball files to allow for easy access.
+
+Note that the `.ansible_vault` file is NOT backed up.
 
 Nice table to see what is restored during simple backup/restore:
 
