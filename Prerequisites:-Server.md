@@ -11,6 +11,8 @@ Some points below:
 
 - Best results are seen with an actual dedicated server, not a VPS like those available from Linode, Vultr, or the like.  Linodes, Vultr "Cloud Compute", Hetzner "Cloud Servers", and probably others like them, in particular, are known to _not_ work in at least one significant way; nzbget reports 0 available disk space while Sonarr, Radarr, and tools like `df` and `du` report disk space as expected.
 
+- You will need root access to install Cloudbox.
+
 - Server should be a completely fresh OS install. Do not try to install any dependencies on your own, Cloudbox will do that for you. 
 
 - Cloudbox only supports x64 (i.e. Intel or AMD 64) machines. ARM based hardware [such as the Raspberry Pi] is not supported.
