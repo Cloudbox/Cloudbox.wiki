@@ -3,11 +3,11 @@
 Some points below:
 
 
-- You will need a dedicated server, from a server provider (e.g. Hetzner, kimsufi, OVH, etc), installed with Ubuntu Server [16.04](http://releases.ubuntu.com/16.04/) or [18.04](http://releases.ubuntu.com/18.04/). Some non-Ubuntu Debian systems will also work. 
+- You will need a dedicated server, from a server provider (e.g. Hetzner, kimsufi, OVH, etc), installed with Ubuntu Server [18.04](http://releases.ubuntu.com/18.04/). Some non-Ubuntu Debian systems will also work. 
 
   - Note: Ubuntu 18.10 is currently having issues with Docker python module install. This should be avoided for now. For more info, see [here](https://github.com/ansible/ansible/issues/37640).
 
-  - Note: Ubuntu 20.04 is NOT SUPPORTED. [NOTE: Still true here in March of 2021.  Addressing this is relatively low priority.]
+  - Note: Ubuntu 20.04 is NOT SUPPORTED in `master` branch. [NOTE: Still true in May of 2021.  The `develop` branch should work with Ubuntu 20.04]
 
 - Best results are seen with an actual dedicated server, not a VPS like those available from Linode, Vultr, or the like.  Linodes, Vultr "Cloud Compute", Hetzner "Cloud Servers", and probably others like them, in particular, are known to _not_ work in at least one significant way; nzbget reports 0 available disk space while Sonarr, Radarr, and tools like `df` and `du` report disk space as expected.
 
