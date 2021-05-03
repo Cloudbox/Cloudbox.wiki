@@ -3,7 +3,7 @@
 Some points below:
 
 
-- You will need a dedicated server, from a server provider (e.g. Hetzner, kimsufi, OVH, etc), installed with Ubuntu Server [18.04](http://releases.ubuntu.com/18.04/). Some non-Ubuntu Debian systems will also work. 
+- You will need a dedicated server, from a server provider (e.g. Hetzner, kimsufi, OVH, etc), installed with Ubuntu Server [18.04](http://releases.ubuntu.com/18.04/). Some non-Ubuntu Debian systems will also work, but the _ONLY_ OS that sees testing is Ubuntu Server 18.04.  IF you use something other than that you are largely on your own. 
 
   - Note: Ubuntu 18.10 is currently having issues with Docker python module install. This should be avoided for now. For more info, see [here](https://github.com/ansible/ansible/issues/37640).
 
