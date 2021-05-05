@@ -18,6 +18,6 @@
 
 - User can then take a look at their config files or the `settings_updater.log` file to see what was added.
 
-- After reviewing and making any necessary changes to the config file, the user can re- un the Cloudbox install.
+- After reviewing and making any necessary changes to the config file, the user can re-run the Cloudbox install.
 
 
