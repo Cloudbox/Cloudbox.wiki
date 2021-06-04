@@ -1,4 +1,4 @@
-This page will show you how setup Cloudbox so that it downloads into /mnt/unionfs/ and allows for instant moves from downloads to media folder. 
+This page will show you how to setup Cloudbox so that it downloads into /mnt/unionfs/ and allows for instant moves from downloads to media folder. 
 
 **Details:** 
 
@@ -6,11 +6,13 @@ When something downloads to a `/downloads` mount point, Docker sees this as a di
 
 By downloading directly to a `/mnt/unionfs` path (e.g. `/mnt/unionfs/downloads/nzbs/nzbget/...`) and then having the destination as `/mnt/unionfs/` as well (e.g. `/mnt/unionfs/Media/TV/...`), Docker will do a direct/instant move between them. 
 
-The reason this is not setup by CB wiki by default is due to instability issues with using UnionFS with i/o intensive tasks (see warnings on this page).
+The reason this is not setup by CB wiki by default is due to instability issues with using UnionFS (the software) with i/o intensive tasks (see warnings on this page).
 
-**Warning:** Downloading within /mnt/unionfs/, and the subsequent high disk IO, may cause stability issues with UnionFS, and may lead to slow down of any program that accesses it ("gray dots" in Sonarr/Radarr, failed imports, etc) or even a complete dismounting of the /mnt/unionfs path. 
+Don't be confused between the use of the path `/mnt/unionfs` for the merged file system and the software which creates it [`unionfs` or `mergerfs`].  The warnings on this page apply to the use of the `unionfs` software; Cloudbox has not used that as the default since at least early 2020, so it unlikely that these warnings apply unless your install is very old or you have taken the positive action to adjust the settings to use `unionfs` instead of `mergerfs`.
 
-**Note:** MergerFS may handle this better than UnionFS (the binary).
+**Warning:** Downloading within /mnt/unionfs/, and the subsequent high disk IO, may cause stability issues with UnionFS (the software), and may lead to slow down of any program that accesses it ("gray dots" in Sonarr/Radarr, failed imports, etc) or even a complete dismounting of the /mnt/unionfs path. 
+
+**Note:** MergerFS (the software) handles this better than UnionFS (the software).
 
 Cloudbox has used `mergerfs` as the default for quite some time now.
 
