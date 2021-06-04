@@ -6,7 +6,7 @@ When something downloads to a `/downloads` mount point, Docker sees this as a di
 
 By downloading directly to a `/mnt/unionfs` path (e.g. `/mnt/unionfs/downloads/nzbs/nzbget/...`) and then having the destination as `/mnt/unionfs/` as well (e.g. `/mnt/unionfs/Media/TV/...`), Docker will do a direct/instant move between them. 
 
-The reason this is not setup by CB wiki by default is due to instability issues with using UnionFS (the software) with i/o intensive tasks (see warnings on this page).  This is out of date at this point and future versions of cloudbox will be setting this up directly.
+The reason this is not setup by CB wiki by default is due to instability issues with using UnionFS (the software) with i/o intensive tasks (see warnings on this page).  This is out of date at this point and future versions of Cloudbox will be setting this up directly.
 
 Don't be confused between the use of the path `/mnt/unionfs` for the merged file system and the software which creates it [`unionfs` or `mergerfs`].  The warnings on this page apply to the use of the `unionfs` software; Cloudbox has not used that as the default since at least early 2020, so it unlikely that these warnings apply unless your install is very old or you have taken the positive action to adjust the settings to use `unionfs` instead of `mergerfs`.
 
