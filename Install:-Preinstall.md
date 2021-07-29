@@ -4,7 +4,7 @@
 
 - update the kernel (if necessary). 
 
-- make appropriate GRUB edits (if it's a Hetzner system with Intel iGPU support)
+- make appropriate GRUB edits (if it's a [Hetzner system with Intel iGPU support](https://community.hetzner.com/tutorials/howto-enable-igpu))
 
 - install [[Rclone|Install: Rclone]] (as it should be configured before the rest of Cloudbox is installed). 
 
