@@ -152,6 +152,8 @@ If you really want to use quote characters in your password, refer to a YAML syn
 
    - Fill this in to have Cloudbox add subdomains on Cloudflare, automatically; leave it blank, to have all Cloudflare related functions disabled. 
 
+   - Note: if you are using a subdomain, like `WHATEVER.DOMAIN.TLD`, as your domain above, leave these blank.  The Cloudflare automation does not work in that case and the install will stop with an error.
+
    - Note: CDN (i.e. proxy) will not be turned on, by default, but you may turn them on later (see [[here|Prerequisites: Cloudflare#post-setup]]).
 
    - `email`: E-mail address used for the Cloudflare account. 
