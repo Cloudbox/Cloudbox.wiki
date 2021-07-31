@@ -4,7 +4,7 @@ Rclone is used by [[Cloudplow]] and [[Backup|Cloudbox Backup and Restore]] to up
 
 The guide below assumes you are using Google Drive. 
 
-If you would like to set this up with another cloud storage provider, but have not setup Rclone yet, then follow the guide [[below|Install: Rclone#new-rclone-setup]] and replace all mentions of "Google Drive" with your preferred cloud storage provider's name. 
+If you would like to set this up with another cloud storage provider, but have not setup Rclone yet, then follow the guide [[below|Install: Rclone#new-rclone-setup]] and replace all mentions of "Google Drive" with your preferred cloud storage provider's name. [Note that this does not mean that any arbitrary rclone backend will actually work in this context]
 
 If you already have Rclone configured, you can jump directly to the [[relevant section|Install: Rclone#existing-rclone-setup]]. 
 
