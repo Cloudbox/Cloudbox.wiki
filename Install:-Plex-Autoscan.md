@@ -91,7 +91,7 @@ _Note 1: If your Rclone remote config has a different name for Google Drive, rep
 
 _Note 2: Above command requires Rclone version 1.39+_
 
-_Note 3: If you use different mount paths for your libraries in Plex this change must also be reflected in the config.json in SERVER_PATH_MAPPINGS_
+_Note 3: If you use different mount paths for your libraries in Plex this change must also be reflected in the config.json (located at /opt/plex_autoscan/config/) in SERVER_PATH_MAPPINGS_
 Example:
 ```  "SERVER_PATH_MAPPINGS": {
     "/mnt/unionfs/Media/Movies/": [
