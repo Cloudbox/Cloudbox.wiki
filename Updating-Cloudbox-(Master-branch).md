@@ -25,6 +25,24 @@ You can use this guide to keep up with new additions/changes with Cloudbox.
    ```bash
    cd ~/cloudbox && git fetch && git reset --hard @{u}
    ```
+   Among other things, this will show you the last commit message from the repo.  That specific commit message is not germane to performing the update.
+
+   For example, you'll see something like this:
+
+   ```bash
+   ➜  cloudbox git:(master) cd ~/cloudbox && git fetch && git reset --hard @{u}
+   remote: Enumerating objects: 22, done.
+   remote: Counting objects: 100% (22/22), done.
+   remote: Compressing objects: 100% (6/6), done.
+   remote: Total 12 (delta 6), reused 9 (delta 4), pack-reused 0
+   Unpacking objects: 100% (12/12), done.
+   From https://github.com/cloudbox/cloudbox
+      cf5b0bd8..e5763494  master     -> origin/master
+      acc03830..9003e8cf  develop    -> origin/develop
+   HEAD is now at e5763494 Plex: Use Official image.
+   ```
+
+   That final line just displays the last change made to the repo.  It's only informative and can be ignored for this purpose.  Next time you do this it will probably be something else.
 
 1. Run the Cloudbox installer with your preferred [[tag|Basics:-Cloudbox-Install-Types]] (`cloudbox`, `mediabox`, or `feederbox`). Add any "non-default" roles onto the list of tags, separated by a comma. 
    
