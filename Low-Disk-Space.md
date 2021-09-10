@@ -4,7 +4,7 @@ First, a quick refresher on how the system works:
 
 ### _NOTE: Everything here is assuming the default configuration!_
 
-Your downloader puts files in '/mnt/local/downloads'.
+Your downloader puts files in `/mnt/local/downloads`.
 
 Sonarr/Radarr move [usenet] or copy [default torrent] these files to `/mnt/local/Media`.
 
@@ -12,9 +12,9 @@ _[They’re actually moving files to `/mnt/unionfs/Media`, but the mergerfs conf
 
 Once `/mnt/local/Media` hits 200GB, `cloudplow` uploads the contents to your cloud drive.
 
-_[Once that’s complete they will show up in `/mnt/remote/Media`]_
+_[Once that’s complete they will show up in `/mnt/remote/Media`], but they remain visible at `/mnt/unionfs/Media` the whole time]_
 
-Chances are, if your disk is full _and you haven't done it yourself_, the cause is one of two things:
+Chances are, if your disk is full _and you haven't caused it yourself_, the cause is one of two things:
 
 1. Sonarr/Radarr are not importing downloaded media
 2. Cloudplow isn't uploading things to the cloud.
@@ -114,13 +114,13 @@ Use Wanted -> Manual Import to find out why particular things weren't imported.
 
 Perhaps Radarr couldn’t work out what movie a thing was:
 
-![04](https://i.ibb.co/QKBt1fb/x9-RF50-Ovj2lr-Fj-Ik56-KUA2-FY-w-BGGm-YZQAH5j-XS2ubf-L6-LLbn2-Pj-Q-Yd50-PPMns-N8l86c-OB0f59s7t-Ul-Yw.png)
+![04](https://i.ibb.co/RGKtwDj/unknown-movie.png)
 
 Maybe it doesn’t look like an upgrade for one reason or another:
 
-![02](https://i.ibb.co/wMwfBGm/575f-3-ARpj-EAk-TMj9x-Ye4-Tgo6i-VOCXP7-Bkul-SQ8dwh-Tkxm-X-Jbhtkvr7b-P0z-N0ib-TCj-Kw-Wynbw-YQXYq-FY-c.png)
+![02](https://i.ibb.co/dt5bnPP/not-an-upgrade.png)
 
-![03](https://i.ibb.co/PtPWPDj/r-VDC4-QSAnw7-Eq-Ied-Ksx-IZ5ov0-MZ5-G-7-VPVhqo-R5b4px6-J5-F4-W-ab-Vqpgwn-Pn-COKi8e-YN5-Hrm-ANe-Yi-VD.png)
+![03](https://i.ibb.co/CVX4w8n/same-filesize.png)
 
 That same information is also available in the logs.
 
