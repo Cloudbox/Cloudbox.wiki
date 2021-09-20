@@ -464,6 +464,8 @@ sudo service docker start
 
 # Updating Cloudbox
 
+Follow the appropriate steps for your branch from [this page](https://github.com/Cloudbox/Cloudbox/wiki/Updating-Cloudbox)
+
 ## Errors during git pull
 
 If you get any errors during `git pull`, you will need to reset the Cloudbox git folder (i.e. `~/cloudbox/`). This will not reset your `accounts.yml`, `settings.yml`, `adv_settings.yml`, or `ansible.cfg` files. 
