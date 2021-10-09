@@ -200,6 +200,8 @@ Note: These are important, but leave them out if your docker run command require
     - `-p <host_port>:<container_other_ports>`
 
       - These are accessible from the net.
+
+  - If this is a home install, you will probably need to forward the port to the cloudbox machine.
       
 ## Nginx Proxy
 
