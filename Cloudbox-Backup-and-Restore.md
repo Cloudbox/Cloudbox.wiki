@@ -19,13 +19,15 @@ _Note 1: Only app data located in '/opt' and relevant config files are backed up
 
 _Note 2: If you wish to move your Cloudbox to another server via Backup / Restore, see [[Migrating Cloudbox]]._
 
+_Note 3: You will need local free disk space equal to the size of your /opt dir to store the tarballs, even if you are ultimately storing the backup on a remote system [Google/rsync/etc].  The backup system does not preflight this, so if you have insufficient space the backup script will fill your disk and then fail.
+
 # Cloudbox Backup
 
 **Cloudbox Backup** backs up the Docker container app data (i.e. `/opt`), and all relevant config files, and uploads it to an Rclone or Rsync remote (if they are enabled).
 
 Backup can be ran manually (steps below), for an immediate, one-time backup, or [[scheduled|Cloudbox Backup and Restore Scheduling]] to run periodically.
 
-_Note: During backup, all Cloudbox managed Docker containers will be shut down  (i.e. Plex will be unavailable) while the tarball files are being made._
+_Note: During backup, all Cloudbox managed Docker containers will be shut down  (i.e. Plex will be unavailable) while the tarball files are being made.  If `/opt` is on a BTRFS volume, this downtime is minimal as a snapshot is taken and the containers restarted within a minute or so, then the remainder of the backup can operate off that snapshot._
 
 
 Steps to run a manual backup:
