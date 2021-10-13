@@ -66,23 +66,25 @@ The info below will show you how to update your Cloudbox apps, individually.
 When in doubt, you can always rerun the relevant Ansible tag to update the app. 
 
 
-| Apps                        | Ansible Tags   |
-|:--------------------------- |:-------------- |
-| Plex                        | `plex`         |
-| PlexPy/Tautulli             | `plexpy`       |
-| Sonarr                      | `sonarr`       |
-| Radarr                      | `radarr`       |
-| NZBGet                      | `nzbget`       |
-| ruTorrent                   | `rutorrent`    |
-| Jackett                     | `jackett`      |
-| NZBHydra2                   | `nzbhydra2`    |
-| Plex Autoscan               | `plex_autoscan`|
-| Plex Requests - Meteor      | `plexrequests` |
-| Ombi                        | `ombi`         |
-| Organizr                    | `organizr`     |
-| Portainer                   | `portainer`    |
-| Watchtower                  | `watchtower`   |
-| Nginx-Proxy and Letsencrypt | `nginx-proxy`  |
+| Apps                        | Ansible Tags    |
+|:--------------------------- |:--------------- |
+| Plex                        | `plex`          |
+| PlexPy/Tautulli             | `plexpy`        |
+| Sonarr                      | `sonarr`        |
+| Radarr                      | `radarr`        |
+| NZBGet                      | `nzbget`        |
+| ruTorrent                   | `rutorrent`     |
+| Jackett                     | `jackett`       |
+| NZBHydra2                   | `nzbhydra2`     |
+| Plex Autoscan               | `plex_autoscan` |
+| Plex Requests - Meteor      | `plexrequests`  |
+| Ombi                        | `ombi`          |
+| Organizr                    | `organizr`      |
+| Portainer                   | `portainer`     |
+| Watchtower                  | `watchtower`    |
+| Cloudplow                   | `cloudplow`     |
+| Emby                        | `emby`          |
+| Nginx-Proxy and Letsencrypt | `nginx-proxy`   |
 
 
 
