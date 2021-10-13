@@ -127,6 +127,8 @@ _Last updated on Feb 10, 2020._
 - [[Cloudplow]] (Media Uploader)
 - [[Updating Cloudbox]]
 - [[Updating Cloudbox Apps]]
+- [[Removing Cloudbox Apps]]
+- [[Resetting Cloudbox Apps]]
 - [[Migrating Cloudbox]]
 - [[Settings Updater]]
 
