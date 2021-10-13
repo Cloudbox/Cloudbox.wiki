@@ -137,6 +137,7 @@
    - [[Develop Branch|Updating Cloudbox (Develop branch)]]
 - [[Updating Cloudbox Apps]]
 - [[Removing Cloudbox Apps]]
+- [[Resetting Cloudbox Apps]]
 - [[Migrating Cloudbox]]
 - [[Settings Updater]]
 
