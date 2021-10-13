@@ -76,6 +76,7 @@ When in doubt, you can always rerun the relevant Ansible tag to update the app.
 | ruTorrent                   | `rutorrent`    |
 | Jackett                     | `jackett`      |
 | NZBHydra2                   | `nzbhydra2`    |
+| Plex Autoscan               | `plex_autoscan`|
 | Plex Requests - Meteor      | `plexrequests` |
 | Ombi                        | `ombi`         |
 | Organizr                    | `organizr`     |
