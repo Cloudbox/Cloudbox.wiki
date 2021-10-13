@@ -65,11 +65,13 @@ shell: bash
 
      - Notes:
 
-       - Note 1: The `public` tag restricts this check to public versions only, where as, `beta` tag will fetch beta versions. If the server is not logged in or you do not have an active [Plex Pass](https://www.plex.tv/features/plex-pass/) on your Plex account, the `beta` tag will only install the publicly available versions only. 
+       - Note 1: Make sure that the tag you choose here corresponds to the update channel selection you make inside Plex.  If they do not correspond, you will end up in a state where Plex will say there is an update available [Maybe because it's looking at "Beta"] but the tag doesn't update [because the tag set here doesn't pull that image]
 
-       - Note 2: Hardware Transcoding requires an  active [Plex Pass](https://www.plex.tv/features/plex-pass/). This can be enabled on either the `public` or `beta` tagged versions. 
+       - Note 2: The `public` tag restricts this check to public versions only, where as, `beta` tag will fetch beta versions. If the server is not logged in or you do not have an active [Plex Pass](https://www.plex.tv/features/plex-pass/) on your Plex account, the `beta` tag will only install the publicly available versions only. 
 
-       - Note 3: If you decide to change the tags later, you will need to update Plex by running the Cloudbox install command with the "plex" tag (i.e. `sudo ansible-playbook cloudbox.yml --tags plex`).
+       - Note 3: Hardware Transcoding requires an  active [Plex Pass](https://www.plex.tv/features/plex-pass/). This can be enabled on either the `public` or `beta` tagged versions. 
+
+       - Note 4: If you decide to change the tags later, you will need to update Plex by running the Cloudbox install command with the "plex" tag (i.e. `sudo ansible-playbook cloudbox.yml --tags plex`).
 
   - `transcodes`: Path of temporary transcoding files. 
 
