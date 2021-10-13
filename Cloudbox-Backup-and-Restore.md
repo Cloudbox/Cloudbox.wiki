@@ -19,7 +19,7 @@ _Note 1: Only app data located in '/opt' and relevant config files are backed up
 
 _Note 2: If you wish to move your Cloudbox to another server via Backup / Restore, see [[Migrating Cloudbox]]._
 
-_Note 3: You will need local free disk space equal to the size of your /opt dir to store the tarballs, even if you are ultimately storing the backup on a remote system [Google/rsync/etc].  The backup system does not preflight this, so if you have insufficient space the backup script will fill your disk and then fail._
+_Note 3: You will need local free disk space equal to the size of your /opt dir to store the tarballs, even if you are ultimately storing the backup on a remote system [Google/rsync/etc].  The backup system does not preflight this, so if you have insufficient space the backup script will fill your disk and then fail which will then have knock-on effects as the apps can no longer write to their databases and so forth.  This is something you **really** want to avoid._
 
 # Cloudbox Backup
 
