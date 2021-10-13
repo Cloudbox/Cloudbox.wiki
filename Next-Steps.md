@@ -1,4 +1,4 @@
-Some things you want to configure that aren't done automatically:
+All the apps are installed and configured, but here are some things you want to set up or do that aren't done automatically:
 
 1. Set up [[ scheduled backups | Cloudbox Backup and Restore]]. There is no backup enabled automatically, so unless you explicitly set them up, you will be disappointed to find that you don't have a backup when something goes wrong.
 
@@ -28,6 +28,4 @@ Some things you want to configure that aren't done automatically:
 
    1. Docker [Nearly everything is running as a Docker container, so it's helpful to have at least a nodding familiarity with how that works]
       1. [[ first "docker tutorial" result; no endorsement | https://www.docker.com/101-tutorial]]
-
-
 
