@@ -53,6 +53,7 @@ _Last updated on Feb 10, 2020._
     1. [[Ombi|Install: Ombi]]
     1. [[Portainer|Install: Portainer]]
     1. [[Organizr|Install: Organizr]]
+1. [[Next Steps]]
 </details>
 
 <br />
@@ -88,6 +89,7 @@ _Last updated on Feb 10, 2020._
     1. [[Lidarr|Install: Lidarr]]
     1. [[Portainer|Install: Portainer]]
     1. [[Organizr|Install: Organizr]]
+1. [[Next Steps]]
 
 </details>
 
@@ -117,6 +119,7 @@ _Last updated on Feb 10, 2020._
     1. [[Plex Autoscan|Install: Plex Autoscan]]
     1. [[PlexPy (Tautulli)|Install: PlexPy (Tautulli)]]
     1. [[Ombi|Install: Ombi]]
+1. [[Next Steps]]
 
 </details>
 
