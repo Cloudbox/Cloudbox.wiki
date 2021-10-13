@@ -8,6 +8,8 @@ All the apps are installed and configured, but here are some things you want to 
 
    You also need a bunch of disk space for the [[ scheduled backups | Cloudbox Backup and Restore]] that you just set up to succeed, so be sure to take that into account.
 
+   Another common "hidden" disk space consumer is unfinished or unimported downloads.  If NZBGet dowwnloads something and Radarr can't tell what movie it is, it will just sit consuming disk space.  There is a script you can set up to clean this stuff out in the community wiki.
+
 1. Spend some time working with the system before you start customizing.  A **lot** of the problems that come up on the discord are caused by new users rushing ahead to install All The Things and customize the system to upload to a bunch of teamdrives with service accounts and install four copies of Radarr and the like.  Slow down.  Learn how the thing works, and then make changes in a controlled manner.
 
    None of these apps or scripts are sentient, so if they are not doing what you expect, it's almost certainly a configuration problem.
