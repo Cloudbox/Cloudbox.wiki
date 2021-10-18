@@ -7,6 +7,8 @@
   SABnzbd requires the server to be filled in to set categories up.
   **This needs to be done BEFORE adding sabnzbd as a downloader to any of those apps.**
 
+![](https://i.ibb.co/6gRXjJY/image.png)
+
 - Direct unpack is disabled by default. Left it as-is for user to setup basics.
 
 - When creating the connection in the apps, use API Key rather than user/pass.
