@@ -14,4 +14,5 @@
 - When creating the connection in the apps, use API Key rather than user/pass.
 
 ![](https://i.ibb.co/ggGcmYj/image.png)
+
    Note that the category matches between Radarr and Sab.  The specific category doesn't matter; just that they match.
