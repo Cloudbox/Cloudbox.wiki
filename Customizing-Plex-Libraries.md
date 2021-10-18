@@ -37,6 +37,8 @@ If you would like to have custom libraries in Plex, you may do so with this guid
 
 But regardless of whatever scenario you choose below, the media folders will ALWAYS be located within the `Media` folder (`/Media/` on Google Drive and `/mnt/unionfs/Media/` on the server).
 
+_Note: This guide discusses the setup in terms of movies. You can of course do the same with TV shows using the same concepts with your `Media/TV` directory and Sonarr, but to keep this document simple we're not covering both cases since they're just about identical._
+
 
 
 
@@ -49,7 +51,6 @@ But regardless of whatever scenario you choose below, the media folders will ALW
 - Adding folders (i.e. libraries) directly under `Media/Movies/` (or `Media/TV/`) (i.e. the standard paths) &rightarrow; [Scenario 1](#scenario-1). This is the recommended option. 
 
 - Adding folders (i.e. libraries) directly under `Media/` &rightarrow; [Scenario 2](#scenario-2). 
-
 
 
 ## Example 
@@ -77,8 +78,6 @@ Here is a simplified version of my library setup, which is based on [Scenario 1]
 
 - `/Movies/Movies-Anime/` folder is for Japanese, animated films.
 
-- Kids and Anime libraries are generated via [[Python-PlexLibrary|https://github.com/adamgot/python-plexlibrary]] - a script that builds virtual libraries using symlinks that point to the main Movies library path.
-
 
 
 
@@ -90,9 +89,6 @@ Here is a simplified version of my library setup, which is based on [Scenario 1]
 Movie libraries under `/Media/Movies`.
 
 This setup is recommended over Scenario 2 as it is somewhat user-friendly and requires a lot less setup.
-
-_Note: You could do the same to TV shows (i.e. have multiple sub-dirs within `TV`), but this guide will not go over that. However, the steps are similar to the ones below._
-
 
 Example:
 
@@ -190,11 +186,6 @@ Set your Movie Paths in [[Radarr|Install: Radarr#8-adding-the-movies-path]] to r
 
 ## 6. Misc
 
-
-### i. Change Root Paths in Plex Requests
-
-Set the default "Root save directory for movies" on the Radarr setup page of [[Plex Requests|Extras: Plex-Requests#3-settings"Root save directory for movies"]] (e.g. `/movies/3D`).
-
 ***
 
 # Scenario 2
@@ -202,8 +193,6 @@ Set the default "Root save directory for movies" on the Radarr setup page of [[P
 Movie libraries under `/Media`.
 
 This setup is not recommended as it requires more config setup than Scenario 1. It also the changing of Sonarr/Radarr root paths and updating of those root paths for existing movies.
-
-_Note: You could do the same to TV shows (i.e. have multiple sub-dirs within `TV`), but this guide will not go over that. However, the steps are similar to the ones below._
 
 
 Example:
@@ -219,9 +208,6 @@ Media
 └── TV
 
 ```
-
-
-_Note: You could do the same to TV shows, but this guide will not go over that. However, the steps are similar to the ones below._
 
 
 
@@ -369,7 +355,3 @@ Set your Movie Paths in [[Radarr|Install: Radarr#8-adding-the-movies-path]] to r
 
 ## 6. Misc
 
-
-### i. Change Root Paths in Plex Requests
-
-Set the default "Root save directory for movies" on the Radarr setup page of [[Plex Requests|Extras: Plex-Requests#3-settings"Root save directory for movies"]] (e.g. `/mnt/unionfs/Media/Movies-3D`).
