@@ -3,7 +3,7 @@
 - [Intro](#intro)
 - [Config](#config)
 - [CLI](#cli)
-
+- [750GB Google Drive limit](#750gb-google-drive-limit)
 
 <!-- /TOC -->
 
@@ -14,7 +14,7 @@
 
   1. Uploader to Rclone remote: Files are moved off local storage. With support for multiple uploaders (i.e. remote/folder pairings).
 
-  2. UnionFS Cleaner functionality: Deletion of UnionFS-Fuse whiteout files (`*_HIDDEN~`) and their corresponding "whited-out" files on Rclone remotes. With support for multiple remotes (useful if you have multiple Rclone remotes mounted).
+  2. UnionFS Cleaner functionality: Deletion of UnionFS-Fuse whiteout files (`*_HIDDEN~`) and their corresponding "whited-out" files on Rclone remotes. With support for multiple remotes (useful if you have multiple Rclone remotes mounted).  Cloudbox has switched to using `mergerfs` by default for the  merged file system at `/mnt/unionfs`, so this section no longer applies to the default setup.  It's left here for reference.
 
 ## Remote Uploader Function
 
@@ -35,6 +35,8 @@ _Note: The keywords or phrases that are used to monitor the ban, and the duratio
 
 
 ## UnionFS Cleaner Function
+
+Cloudbox has switched to using `mergerfs` by default for the  merged file system at `/mnt/unionfs`, so this section no longer applies to the default setup.  It's left here for reference.
 
 On top of uploading your media files to the cloud storage, Cloudplow also functions as a UnionFS whiteout cleaner (i.e. `*_HIDDEN~` files).
 
@@ -192,3 +194,8 @@ To start uploading right away, regardless of what the folder size is:
 ```
 cloudplow upload
 ```
+
+# 750GB Google Drive limit
+
+
+Google Drive has a 750-GB-per-day upload limit.  Cloudplow will automatically detect this and put downloading into a 25-hour timeout.  There are ways around this using service accounts, but they are beyond the scope of this guide.  You can find out details via the Discord.
