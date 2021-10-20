@@ -197,5 +197,6 @@ cloudplow upload
 
 # 750GB Google Drive limit
 
+Google Drive has a 750GB/day upload limit.  Cloudplow will automatically detect this and put downloading into a 25-hour timeout.  There are ways around this using service accounts, but they are beyond the scope of this guide.  You can find out details via the Discord.
 
-Google Drive has a 750-GB-per-day upload limit.  Cloudplow will automatically detect this and put downloading into a 25-hour timeout.  There are ways around this using service accounts, but they are beyond the scope of this guide.  You can find out details via the Discord.
+The triggers for this timeout are in the `rclone_sleeps` section of the config, and more details can be found [here](https://github.com/l3uddz/cloudplow/blob/master/README.md#rclone-sleep-ie-ban-sleep).
