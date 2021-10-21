@@ -1,3 +1,9 @@
+CHANGES TO THE DEFAULT SONARR/RADARR CONTAINERS MEAN THAT THIS SETUP NO LONGER WORKS AS DOCUMENTED HERE.
+
+There is no simple workaround.
+
+You may want to investigate Tdarr in the community repo.
+
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:0 orderedList:1 -->
 
 1. [Introduction](#1-introduction)
