@@ -21,6 +21,11 @@ pushover:
   priority:
 apprise:
 ```
+
+## Applying changes ##
+
+Changes you make here or in any config file in `~/cloudbox` do not take effect until you run the relevant tag to apply the change[s].  You can safely run the top-level tag [`cloudbox`, `feederbox`, `mediabox`] at any time to be on the safe side.
+
 ## Editing accounts.yml ##
 
 #### NOTE: The user defined in this file should NOT be `root`. ####
