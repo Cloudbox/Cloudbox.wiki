@@ -79,7 +79,7 @@
 
 - `apprise`: apprise url. 
 
-  - This will be used to send out messages during certain tasks (e.g. backup). Information about apprise can be found [here](https://github.com/caronc/apprise).
+  - This will be used to send out messages during certain tasks (e.g. backup). Information about Apprise can be found [here](https://github.com/caronc/apprise).
 
   - This parameter is not nested like the others in this file. 
 
