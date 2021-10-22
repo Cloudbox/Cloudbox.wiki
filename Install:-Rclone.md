@@ -32,6 +32,8 @@ This guide goes through setting rclone up to connect to a Google Drive "My Drive
 
 1. Create a [[Google Drive API Client ID and Client Secret]] for Rclone.
 
+   (If you know what you're doing and want to use a service account file to authenticate, you can skip creating the ID and Secret and leave the next two items blank)
+
 1. For "Google Application Client ID", paste the Client ID from Step #5, and press <kbd class="platform-all">Enter</kbd>.
 
    ![](https://i.imgur.com/59dHZqb.png)
@@ -49,6 +51,8 @@ This guide goes through setting rclone up to connect to a Google Drive "My Drive
    ![](https://i.imgur.com/Bdsb6BM.png)
 
 1. For "Service Account Credentials JSON file path", leave blank and press <kbd class="platform-all">Enter</kbd>.
+
+   (If you know what you're doing and want to use a service account file to authenticate, enter the path to the service account JSON file here)
 
    ![](https://i.imgur.com/eaXumNJ.png)
 
@@ -82,9 +86,9 @@ This guide goes through setting rclone up to connect to a Google Drive "My Drive
 
 1. For "Configure this as a team drive?", type `n` and press <kbd class="platform-all">Enter</kbd>.
 
-   ![](https://i.imgur.com/b7dfkIC.png)
-
    NOTE: This guide is documenting the standard non-teamdrive case.  If you are familiar with setting up teamdrives, you can do so here.
+
+   ![](https://i.imgur.com/b7dfkIC.png)
 
 1. To confirm that the remote details look OK, type `y` and press <kbd class="platform-all">Enter</kbd>.
 
