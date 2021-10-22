@@ -79,7 +79,7 @@
 
 - `apprise`: apprise url. 
 
-  - This will be used to send out messages during certain tasks (e.g. backup). Information about Apprise can be found [here](https://github.com/caronc/apprise).
+  - This will be used to send out messages during certain tasks (e.g. backup). Information about Apprise can be found [here](https://github.com/caronc/apprise).  There is an [`apprise` tag](https://github.com/Cloudbox/Community/wiki/Apprise) available in the Community repo.
 
   - This parameter is not nested like the others in this file. 
 
