@@ -2,7 +2,7 @@
 
 Cloudbox can be setup to use any cloud storage provider that [Rclone](https://rclone.org/) supports. However, Google Drive via [G-Suite Business](https://gsuite.google.com/pricing.html) is the popular choice among users.
 
-Google Drive is known to work well, and there is a variety of tooling in Cloudbox [none of it essential] that targets Google Drive specifically.  A storage backend being supported by rclone doesn't necessarily mean it will work well with Cloudbox.  rclone supports over 50 backends, and most of them will have seen no testing with cloudbox.
+Google Drive is known to work well, and there is a variety of tooling in Cloudbox [none of it essential] that targets Google Drive specifically.  A storage backend being supported by rclone doesn't necessarily mean it will work well for the Cloudbox use case [playing media from the mounted storage].  rclone supports over 50 backends, and most of them will have seen no testing with cloudbox.
 
 It is advised that you do NOT use a educational GSuite account or any GSuite account you may buy on the secondary market [eBay and the like].
 
