@@ -15,6 +15,10 @@ rclone:
   remote: google
 shell: bash
 ```
+## Applying changes ##
+
+Changes you make here or in any config file in `~/cloudbox` do not take effect until you run the relevant tag to apply the change[s].  You can safely run the top-level tag [`cloudbox`, `feederbox`, `mediabox`] at any time to be on the safe side.
+
 ## Editing settings.yml ##
 
 
