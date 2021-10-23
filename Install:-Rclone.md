@@ -10,7 +10,7 @@ If you already have Rclone configured, you can jump directly to the [[relevant s
 
 ## New Rclone Setup
 
-This guide goes through setting rclone up to connect to a Google Drive "My Drive".  You can substitute a Teamdrive if you are familiar with that process.  Currently, that isn't documented here.
+This guide goes through configuring rclone to connect to a Google Drive "My Drive".  You can substitute a Shared Drive ["Shared Drives" and "Team Drives" are the same thing] if you are familiar with that process.  Currently, that isn't documented here.
 
 1. Run the following command:
 
@@ -86,7 +86,7 @@ This guide goes through setting rclone up to connect to a Google Drive "My Drive
 
 1. For "Configure this as a team drive?", type `n` and press <kbd class="platform-all">Enter</kbd>.
 
-   NOTE: This guide is documenting the standard non-teamdrive case.  If you are familiar with setting up teamdrives, you can do so here.
+   NOTE: This guide is documenting the standard case, which does not use Shared Drives.  If you are familiar with setting up Shared Drives, you can do so here.
 
    ![](https://i.imgur.com/b7dfkIC.png)
 
