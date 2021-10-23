@@ -190,7 +190,7 @@ _Note: The decryption here is permanent, until you re-encrypt the file again._
    ```
 
 
-1. `settings.yml` will now look like this:
+1. `accounts.yml` will now look like this:
 
    ```
    ---
