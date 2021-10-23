@@ -1,5 +1,7 @@
 The following guide will show you how to get a Google Drive API Client ID and Client Secret.
 
+This guide is assuming you are using a standard GSuite Business or GSuite Workspace account.  Some of the things shown here don't show up or work on a POGA [Plain Old Google Account].  There are workarounds, but they are not documented here as the primary reason one would use them would be to utilize a Shared Drive from an account you don't control, which is Not Recommended.
+
 1. Open Google APIs Console site: https://console.developers.google.com and login with your Google account.
 
     ![](http://i.imgur.com/ExfSqLe.png)
