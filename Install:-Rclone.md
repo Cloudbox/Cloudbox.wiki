@@ -26,7 +26,7 @@ This guide goes through configuring rclone to connect to a Google Drive "My Driv
 
    ![](https://i.imgur.com/7N97EGa.png)
 
-1. For "Type of storage", type in `drive`, or the corresponding number, and press <kbd class="platform-all">Enter</kbd>.
+1. For "Type of storage", type in `drive`, or the corresponding number, and press <kbd class="platform-all">Enter</kbd>.  Note that this list is constantly changing, will be much longer, and the numbers won't match what's shown here.  **Read what's on the screen.**
 
    ![](https://i.imgur.com/CPuWt5u.png)
 
