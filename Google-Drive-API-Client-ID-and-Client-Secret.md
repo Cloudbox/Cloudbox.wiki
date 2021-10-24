@@ -4,64 +4,55 @@ This guide is assuming you are using a standard GSuite Business or GSuite Worksp
 
 1. Open Google APIs Console site: https://console.developers.google.com and login with your Google account.
 
-    ![](http://i.imgur.com/ExfSqLe.png)
+   If this is your first time here, click "Create a Project".  If you have projects defined already, create a new one as you have before.
 
-2. Click "Library" on the left column, then click on "Select a project" at the top.
+    ![](https://i.ibb.co/Q9ShVQQ/Google-01.png)
 
-    ![](http://i.imgur.com/TYNDd66.png)
+   Note: It is probably better to create a separate project for each app you plan to use (e.g. Rclone, etc). 
 
-3. On the next screen, click `+` to create a new project. 
+1. Name the project (e.g. Rclone). Click "Create".
 
-   Note: It is probably better to create a separate project for each app you plan to use (e.g. Rclone, Plexdrive, etc). 
+    ![](https://i.ibb.co/VJSjZTq/Google-02-New-Project.png)
 
-    ![](http://i.imgur.com/85iIX1e.png)
+1. Click "ENABLE APIS AND SERVICES" at the top.
 
-4. Name the project (e.g. Rclone). Click "Create".
+    ![](https://i.ibb.co/kGvYbsw/Google-03.png)
 
-    ![](https://i.imgur.com/ovSjfxF.png)
+1. Search for "Drive". Click "Google Drive API".
 
-5. Click "Select a project" at the top and now select the project you just made.
+    ![](https://i.ibb.co/Z1W5095/Google-05.png)
 
-    ![](http://i.imgur.com/KBXwXDm.png)
+1. On following screen, click "ENABLE" to enable Google Drive API.
 
-6. Dashboard screen will show up. Click "Library".
+    ![](https://i.ibb.co/9qnGX2G/Google-06.png)
 
-    ![](https://i.imgur.com/2oUMFnM.png)
+1. Now click "Credentials" in the left column, then  "Configure consent screen" over on the right.
 
-7. Search for "Drive". Click "Google Drive API".
+    ![](https://i.ibb.co/7YRw0Rc/Google-07.png)
+    ![](https://i.ibb.co/cDYRb9Q/Google-08.png)
 
-    ![](https://i.imgur.com/bjYWtpD.png)
+1. On this screen, select "Internal", and click "Create".
 
-8. On following screen, click "ENABLE" to enable Google Drive API.
+    ![](https://i.ibb.co/wct548w/Google-09.png)
 
-    ![](https://i.imgur.com/CoMXmld.png)
+1. On this screen:
+    1. type in the Product Name (e.g. Rclone)
+    1. Enter a "User Support Email"
+    1. Scroll to the bottom
+    1. Enter a "Developer Contact" email
+    1. Click "Save and Continue".
 
-9. Now click "Credentials" in the left column, then  "OAuth consent screen" near the top.
+    ![](https://i.ibb.co/PFR5HzL/Google-10a-Consent.png)
+    ![](https://i.ibb.co/4m6yGB6/Google-10b-Consent.png)
 
-    ![](http://i.imgur.com/sUBzyre.png)
+1. Click on "Credentials" in the sidebar, then "Create credentials". Select "OAuth Client ID" in the drop down list.
 
+    ![](https://i.ibb.co/4fTkDWb/Google-11.png)
 
-10. On this screen, type in the Product Name (e.g. Rclone), and click "Save".
+13. For "Application Type", select "Desktop App", type in any name, and click "Create".
 
-    ![](https://i.imgur.com/SsFuSZh.png)
-    ![](https://i.imgur.com/sgA6L2R.png)
-
-11. Click on "Create credentials".
-
-    ![](http://i.imgur.com/44Gpvql.png)
-
-12. Select "OAuth Client ID" in the drop down list.
-
-    ![](http://i.imgur.com/tJARgt9.png)
-
-13. For "Application Type", select "Other", type in any name, and click "Create".
-
-    ![](http://i.imgur.com/loyMW7v.png)
-
-    You may see a different UI here which does not include "Other".  In that case, "TVs and Limited Input Devices" or "Desktop App" should work.
-
-    ![](http://i.imgur.com/0xBY5eG.png)
+    ![](https://i.ibb.co/7gSP0jK/Google-12.png)
 
 14. You will now be presented with the "client ID" and "client secret".
 
-    ![](http://i.imgur.com/8g1wPdD.png)
+    ![](https://i.ibb.co/KmdBJVQ/Google-13.png)
