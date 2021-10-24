@@ -1,10 +1,16 @@
 All the apps are installed and configured, but here are some things you want to set up or do that aren't done automatically:
 
-1. Set up [[ scheduled backups | Cloudbox Backup and Restore]]. There is no backup enabled automatically, so unless you explicitly set them up, you will be disappointed to find that you don't have a backup when something goes wrong.
+1. Harden your SSH server.  There are some tips [here](https://linuxhandbook.com/ssh-hardening-tips/), but two simple actions to take are:
+
+   1. [Change the default SSH port](https://linuxhandbook.com/change-ssh-port/) from 22 to something else.
+
+   1. [Disable password login](https://linuxhandbook.com/ssh-disable-password-authentication/) and use only SSH keys to authenticate.
+
+1. Set up [[ scheduled backups | Cloudbox Backup and Restore]]. **There is no backup enabled automatically**, so unless you explicitly set them up, you will be disappointed to find that you don't have a backup when something goes wrong.
 
 1. Take some time to verify disk space usage for the apps.
    
-   You need local disk space for stuff between download completion and cloudplow moving things into the cloud.  If you don't set cloudplow's upload thresholds and Nzbget's "stop downloading" disk space threshold to meaningful values for your situation, you can get into a situation where cloudplow's not uploading because that threshold hasn't been met and nzbget has stopped because it's threshold has been met and every grinds to a halt.  Alternatively, nzbget just keeps going and runs your disk out of space.
+   You need local disk space for stuff between download completion and cloudplow moving things into the cloud.  If you don't set cloudplow's upload thresholds and Nzbget's "stop downloading" disk space threshold to meaningful values for your situation, you can get into a situation where cloudplow's not uploading because that threshold hasn't been met and nzbget has stopped because it's threshold has been met and everything grinds to a halt.  Alternatively, nzbget just keeps going and runs your disk out of space.
 
    You also need a bunch of disk space for the [[ scheduled backups | Cloudbox Backup and Restore]] that you just set up to succeed, so be sure to take that into account.
 
