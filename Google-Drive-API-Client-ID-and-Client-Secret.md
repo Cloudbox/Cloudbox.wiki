@@ -36,11 +36,11 @@ This guide is assuming you are using a standard GSuite Business or GSuite Worksp
     ![](https://i.ibb.co/wct548w/Google-09.png)
 
 1. On this screen:
-    1. type in the Product Name (e.g. Rclone)
-    1. Enter a "User Support Email"
+    1. type in the App Name (e.g. Rclone)
+    1. Enter a "User support email"
     1. Scroll to the bottom
-    1. Enter a "Developer Contact" email
-    1. Click "Save and Continue".
+    1. Enter an email address under "Developer contact information"
+    1. Click "SAVE AND CONTINUE".
 
     ![](https://i.ibb.co/PFR5HzL/Google-10a-Consent.png)
     ![](https://i.ibb.co/4m6yGB6/Google-10b-Consent.png)
