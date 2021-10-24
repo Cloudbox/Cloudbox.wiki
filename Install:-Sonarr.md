@@ -433,7 +433,7 @@ If the script detects that `.rar` files are in the folder that Sonarr just impor
 
 ## 3. TV Path
 
-1. When you are ready to add your first show to Sonarr, click the "Path" drop-down and select "Add a new path" [some releases have read "Add a different path"] .
+1. When you are ready to add your first show to Sonarr, click the "Root Folder" drop-down and select "Add a new path".
 
 1. Click the blue "Browse" button, select the `tv` folder, scroll to the bottom, and select "OK".
 
