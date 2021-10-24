@@ -4,7 +4,7 @@ This guide is assuming you are using a standard GSuite Business or GSuite Worksp
 
 1. Open Google APIs Console site: https://console.developers.google.com and login with your Google account.
 
-   If this is your first time here, click "Create a Project".  If you have projects defined already, create a new one as you have before.
+   If this is your first time here, click "CREATE PROJECT".  If you have projects defined already, create a new one as you have before.
 
     ![](https://i.ibb.co/Q9ShVQQ/Google-01.png)
 
