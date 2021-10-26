@@ -47,6 +47,20 @@ or
 sudo journalctl -o cat -fu plex_autoscan.service
 ```
 
+Sometimes, debug-level logging can be useful.  To enable this, make this change in the service file and restart the service.
+
+In this file: `/etc/systemd/system/plex_autoscan.service`  change the log level to "DEBUG":
+
+```
+...
+WorkingDirectory=/opt/plex_autoscan/
+ExecStart=/usr/bin/python3 /opt/plex_autoscan/scan.py server --loglevel=DEBUG  <<<<< RIGHT THERE
+Restart=always
+...
+```
+
+You should only enable debug logging while you need it to track down a problem.
+
 ## Cloudplow
 
 
@@ -72,6 +86,20 @@ or
 sudo journalctl -o cat -fu cloudplow.service
 ```
 
+Sometimes, debug-level logging can be useful.  To enable this, make this change in the service file and restart the service.
+
+In this file: `/etc/systemd/system/cloudplow.service`, change the log level to "DEBUG":
+
+```
+...
+WorkingDirectory=/opt/cloudplow/
+ExecStart=/usr/bin/python3 /opt/cloudplow/cloudplow.py run --loglevel=DEBUG  <<<<< RIGHT THERE
+ExecStopPost=/bin/rm -rf /opt/cloudplow/locks
+Restart=always
+...
+```
+
+You should only enable debug logging while you need it to track down a problem.
 
 
 # Remote Mount
