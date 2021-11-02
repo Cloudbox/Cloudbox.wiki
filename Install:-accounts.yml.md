@@ -197,11 +197,33 @@ If you really want to use quote characters in your password, refer to a YAML syn
 
   - This parameter is optional. 
 
-- `apprise`: apprise url. 
+- `apprise`: apprise url [`provider://configuration/?parameters`]. 
 
   - This will be used to send out messages during certain tasks (e.g. backup). 
+
+  - Details about constructing the URL are found [here](https://github.com/caronc/apprise/wiki/URLBasics).
 
   - This parameter is not nested like the others in this file. 
 
   - This parameter is optional. 
 
+Example:
+```yaml
+---
+user:
+  name: seed
+  pass: hunter01
+  domain: weloveya.ml
+  email: bing@bang.boing
+cloudflare:
+  email: bing@bang.boing
+  api: CLOUDFLARE-API-KEY
+plex:
+  user: bing@bang.boing
+  pass: plex-password
+pushover:
+  app_token: PUSHOVER-API-TOKEN
+  user_key: PUSHOVER-USER-KEY
+  priority: 1
+apprise: discord://DISCORD-WEBHOOK-ID/DISCORD-WEBHOOK-TOKEN/
+```
