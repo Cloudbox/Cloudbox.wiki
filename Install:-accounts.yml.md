@@ -216,7 +216,7 @@ user:
   domain: weloveya.ml
   email: bing@bang.boing
 cloudflare:
-  email: bing@bang.boing
+  email: bingplex
   api: CLOUDFLARE-API-KEY
 plex:
   user: bing@bang.boing
