@@ -3,11 +3,11 @@
 Some points below:
 
 
-- You will need a dedicated server, from a server provider (e.g. Hetzner, kimsufi, OVH, etc), installed with Ubuntu Server [18.04](http://releases.ubuntu.com/18.04/). Some non-Ubuntu Debian systems will also work, but the _ONLY_ OS that sees routine automated testing is Ubuntu Server 18.04.  IF you use something other than that you are largely on your own. 
+- You will need a dedicated server, from a server provider (e.g. Hetzner, kimsufi, OVH, etc), installed with Ubuntu Server [18.04](http://releases.ubuntu.com/18.04/). Some non-Ubuntu Debian systems will also work, but the _ONLY_ OS that sees routine automated testing is Ubuntu Server 18.04.  If you use something other than that you are largely on your own. 
 
-  - Note: Ubuntu 18.10 is currently having issues with Docker python module install. This should be avoided for now. For more info, see [here](https://github.com/ansible/ansible/issues/37640).
+  - Note: Ubuntu 18.10 is currently having issues with Docker python module install. This should be avoided for now. For more info, see [here](https://github.com/ansible/ansible/issues/37640).  Also note that "18.10" is not the same as "18.04".
 
-  - Note: Ubuntu 20.04 is NOT SUPPORTED [which should be interpreted as DOESN'T WORK unless you want to work through breakage on your own] in `master` branch. [NOTE: Still true in May of 2021.  The `develop` branch should work with Ubuntu 20.04]
+  - Note: Ubuntu 20.04 is also not the same as "18.04" and as such is NOT SUPPORTED [which should be interpreted as DOESN'T WORK unless you want to work through breakage on your own] in `master` branch. [NOTE: Still true if you're reading this.  The `develop` branch may work with Ubuntu 20.04]
 
 - Best results are seen with an actual dedicated server, not a VPS like those available from Linode, Vultr, or the like.  Linodes, Vultr "Cloud Compute", Hetzner "Cloud Servers", and probably others like them, in particular, are known to _not_ work in at least one significant way; nzbget reports 0 available disk space while Sonarr, Radarr, and tools like `df` and `du` report disk space as expected.
 
@@ -37,27 +37,9 @@ Some points below:
 
 - If you are using a Scaleway server, read [[this|FAQ#if-you-are-using-a-scaleway-server]].
 
-
-
-
-
 # Tips
 
-## Ubuntu
-
-### 16.04
-
-- If given an option like below, choose the one with the `HWE Kernel`. 
-
-     ![](https://i.imgur.com/nBCsD9E.png)
-
-- If you get an option like below, select choose `ubuntu-1604-xenial-64-minimal`.
-
-  ![](https://i.imgur.com/DcZAAWM.png)
-
-- Install OpenSSH server if asked. 
-
-### 18.04
+## Ubuntu 18.04
 
 - If you get an option like below, select choose `ubuntu-1804-bionic-64-minimal`.
 
@@ -67,6 +49,8 @@ Some points below:
 
 ## Partitioning:
 - If you have multiple hard drives on the server (eg. 2 x 4 TB), put them in RAID 0 to maximize space and speed (you don't need redundancy as you can schedule backups of Cloudbox).
+
+- If you are using Hetzner's installimage [and possibly other config tools] AND you have a setup like one or more NVMEs and one of more HDDs and your plan is to install the OS on the NVME and use the HDDs for seeding or the like, configure ONLY the OS drives in installimage.  Once the OS is installed you can partition and mount your additional drives.
 
 - Set all available space to `/` (remove `/home` and `/data` partitions).
 
