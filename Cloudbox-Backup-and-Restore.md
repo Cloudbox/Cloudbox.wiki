@@ -113,6 +113,11 @@ Steps below assume you are restoring to a new / wiped server.
    ```
    NOTE: Wrap your USERNAME and PASSWORD in quotes just as shown there.
 
+   IF YOU ARE RUNNING DEVELOP BRANCH:
+   ```
+   curl -s https://cloudbox.works/scripts/restore_develop.sh | bash -s 'USERNAME' 'PASSWORD'
+   ```
+
    NOTE: These are not [necessarily] your login credentials.  This is a username/password that **you have to enter yourself** in the backup_config.yml file.  **The Cloudbox install does not automatically fill these in**.  If you did not fill these in yourself, then the Cloudbox Restore Service is *NOT* enabled.
 
 1. <details><summary>If the Cloudbox Restore Service was not enabled (i.e. <code>restore_service</code> credentials were NOT supplied in [[backup_config.yml|Cloudbox-Backup-and-Restore-Settings]])... (CLICK TO EXPAND)</summary> <br/>
@@ -144,6 +149,11 @@ Steps below assume you are restoring to a new / wiped server.
    sudo ansible-playbook cloudbox.yml --tags preinstall
    ```
 
+   IF YOU ARE RUNNING DEVELOP BRANCH:
+   ```shell
+   cb install preinstall
+   ```
+
    _Note: It's ok to do this in root as it will create a new user account and move the cloudbox folder and config files to that new user's home folder._
 
    **_Now log out of your `root` session and log in as the user account from your `accounts.yml` file._**
@@ -173,6 +183,11 @@ Steps below assume you are restoring to a new / wiped server.
    Example:
    ```bash
    sudo ansible-playbook cloudbox.yml --tags cloudbox
+   ```
+
+   IF YOU ARE RUNNING DEVELOP BRANCH:
+   ```shell
+   cb install cloudbox
    ```
 
 1. Reboot.
