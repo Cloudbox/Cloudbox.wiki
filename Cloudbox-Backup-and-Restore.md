@@ -206,3 +206,12 @@ All applications, and their data, will now be restored, except for as listed bel
       -  extra rclone_vfs mount services
       -  custom mergerfs setups
 
+   For example, if your custom `mergerfs.service` contains something like this:
+
+   ```
+     /mnt/local=RW:/mnt/remote=NC:/mnt/td-movies=NC:/mnt/td-tv=NC:/mnt/td-music=NC:/mnt/td-audiobooks:NC /mnt/unionfs
+   ```
+   You will need to:
+      - recreate those dirs
+      - copy in, activate, and start the services that are creating those mount points
+      - copy in, activate, and start your custom mergerfs service.
