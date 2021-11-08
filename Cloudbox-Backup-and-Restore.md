@@ -200,7 +200,7 @@ All applications, and their data, will now be restored, except for as listed bel
 
 1. custom service files
 
-   These are backed up in `/opt/systemd-backup`, but they are not copied into place and enabled.  You will have to do that manually.
+   These are backed up and restored to `/opt/systemd-backup`, but they are not copied into place and enabled.  You will have to do that manually.
 
    Notably this will include things like:
       -  extra rclone_vfs mount services
