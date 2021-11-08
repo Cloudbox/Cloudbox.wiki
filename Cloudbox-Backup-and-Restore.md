@@ -194,4 +194,15 @@ Steps below assume you are restoring to a new / wiped server.
 
 1. If you had any extra, or non-default, containers previously (e.g [Community Roles](https://github.com/Cloudbox/Community)), you can install those now.
 
-All applications, and their data, will now be restored.
+All applications, and their data, will now be restored, except for as listed below.
+
+## Things not restored [or not set up completely] by Cloudbox Restore
+
+1. custom service files
+
+   These are backed up in `/opt/systemd-backup`, but they are not copied into place and enabled.  You will have to do that manually.
+
+   Notably this will include things like:
+      -  extra rclone_vfs mount services
+      -  custom mergerfs setups
+
