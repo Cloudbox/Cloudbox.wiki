@@ -42,7 +42,7 @@ You can use this guide to keep up with new additions/changes with Cloudbox.
    HEAD is now at e5763494 Plex: Use Official image.
    ```
 
-   That final line just displays the last change made to the repo.  It's only informative and can be ignored for this purpose.  Next time you do this it will probably be something else.
+   The volume of output you see here will depend entirely on the state of your local repo.  If there have been no changes since you last retrieved the code, you'll probably see just one line, the last one shown above.  Also, that bit above was captured some time ago.  When you run it today the details of the last commit [the last line above] will be different.  Don't expect *that exact output*; expect something *similar* to that.
 
 1. Run the Cloudbox installer with your preferred [[tag|Basics:-Cloudbox-Install-Types]] (`cloudbox`, `mediabox`, or `feederbox`). Add any "non-default" roles onto the list of tags, separated by a comma. 
    
