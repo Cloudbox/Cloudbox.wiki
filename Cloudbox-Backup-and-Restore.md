@@ -102,11 +102,11 @@ Backup can be restored on the same server or brand new one, with everything exac
 
 Steps below assume you are restoring to a new / wiped server.
 
-There are seven steps below.  Steps 1, 5, 6, 7 are REQUIRED.  Whether you need 2, 3, and/or 4 depends on how YOU configured Cloudbox.
+There are eight steps below.  **Steps 1, 5, 6, 7, 8 are REQUIRED**.  Whether you need 2, 3, and/or 4 depends on how YOU configured Cloudbox.
 
-1. Install [[dependencies|Install: Dependencies]] and download the Cloudbox project repository.
+1. **REQUIRED** Install [[dependencies|Install: Dependencies]] and download the Cloudbox project repository.
 
-1. If the Restore Service was enabled in [[settings|Cloudbox-Backup-and-Restore-Settings]] (i.e.  <code>restore_service</code> credentials were supplied in [[backup_config.yml|Cloudbox-Backup-and-Restore-Settings]]), you will be able automatically restore the config files into the `~/cloudbox` folder. 
+1. **OPTIONAL** If the Restore Service was enabled in [[settings|Cloudbox-Backup-and-Restore-Settings]] (i.e.  <code>restore_service</code> credentials were supplied in [[backup_config.yml|Cloudbox-Backup-and-Restore-Settings]]), you will be able automatically restore the config files into the `~/cloudbox` folder. 
 
    To do so run the following command (replace `USERNAME` and `PASSWORD` with your `restore_service` credentials).
 
@@ -122,7 +122,7 @@ There are seven steps below.  Steps 1, 5, 6, 7 are REQUIRED.  Whether you need 2
 
    NOTE: These are not [necessarily] your login credentials.  This is a username/password that **you have to enter yourself** in the backup_config.yml file.  **The Cloudbox install does not automatically fill these in**.  If you did not fill these in yourself, then the Cloudbox Restore Service is *NOT* enabled.
 
-1. <details><summary>If the Cloudbox Restore Service was not enabled (i.e. <code>restore_service</code> credentials were NOT supplied in [[backup_config.yml|Cloudbox-Backup-and-Restore-Settings]])... (CLICK TO EXPAND)</summary> <br/>
+1. **OPTIONAL** <details><summary>If the Cloudbox Restore Service was not enabled (i.e. <code>restore_service</code> credentials were NOT supplied in [[backup_config.yml|Cloudbox-Backup-and-Restore-Settings]])... (CLICK TO EXPAND)</summary> <br/>
    <ul>
      <li>Find the following files in your backup and drop them into the <code>~/cloudbox</code> folder:</li> <br/>
          <ul>
@@ -138,13 +138,13 @@ There are seven steps below.  Steps 1, 5, 6, 7 are REQUIRED.  Whether you need 2
    </ul>
    </details>
 
-1. If you had Ansible Vault set up before, you'll need to create an [[Ansible Vault password file|Install: Ansible-Vault#password-file]] using the same vault password as last time.
+1. **OPTIONAL** If you had Ansible Vault set up before, you'll need to create an [[Ansible Vault password file|Install: Ansible-Vault#password-file]] using the same vault password as last time.
    ```bash
    echo YOUR_VAULT_PASSWORD > /root/.ansible_vault
    ```
    of course, that should be your vault password, not literally YOUR_VAULT_PASSWORD.
 
-1. Run [[preinstall|Install: Preinstall]] command to create a user account:
+1. **REQUIRED** Run [[preinstall|Install: Preinstall]] command to create a user account:
 
    ```bash
    cd ~/cloudbox
@@ -160,7 +160,7 @@ There are seven steps below.  Steps 1, 5, 6, 7 are REQUIRED.  Whether you need 2
 
    **_Now log out of your `root` session and log in as the user account from your `accounts.yml` file._**
 
-1. Run the restore command:
+1. **REQUIRED** Run the restore command:
 
    _Note: Do not run this command while logged in as `root`.  Log in as your user account; the account you specified in `accounts.yml`_
 
@@ -179,7 +179,7 @@ There are seven steps below.  Steps 1, 5, 6, 7 are REQUIRED.  Whether you need 2
 
     THIS COMMAND DOES NOT RESTORE ANY APPS.  It only copies your backup data files onto this machine.  You need to take the following step to reinstall docker, the other support software, and recreate all the containers that actually *use* that backup data.
 
-1. Install the relevant [Cloudbox type](https://github.com/Cloudbox/Cloudbox/wiki/Basics%3A-Cloudbox-Install-Types): [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]]. Example below.  THIS STEP IS NOT OPTIONAL.  This is the same tag you ran the first time you set this system up, so if this was an all-in-one, run the `cloudbox` tag, etc.  This step will install all the common things that any other tag will require, and if at this point you try to install a single app tag it will fail with a non-obvious error. 
+1. **REQUIRED** Install the relevant [Cloudbox type](https://github.com/Cloudbox/Cloudbox/wiki/Basics%3A-Cloudbox-Install-Types): [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]]. Example below.  THIS STEP IS NOT OPTIONAL.  This is the same tag you ran the first time you set this system up, so if this was an all-in-one, run the `cloudbox` tag, etc.  This step will install all the common things that any other tag will require, and if at this point you try to install a single app tag it will fail with a non-obvious error. 
 
    _Note: Do not run this command while logged in as `root`.  Log in as your user account; the account you specified in `accounts.yml`_
 
@@ -193,7 +193,7 @@ There are seven steps below.  Steps 1, 5, 6, 7 are REQUIRED.  Whether you need 2
    cb install cloudbox
    ```
 
-1. Reboot.
+1. **REQUIRED** Reboot.
 
 1. If you had any extra, or non-default, containers previously (e.g [Community Roles](https://github.com/Cloudbox/Community)), you can install those now.
 
