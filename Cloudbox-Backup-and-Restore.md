@@ -175,8 +175,9 @@ Steps below assume you are restoring to a new / wiped server.
 
    _If you get an error related to a misconfigured rclone.conf file, check that file and make sure things look normal. Also run rclone config to check that a remote has actually been configured._
 
+    THIS COMMAND DOES NOT RESTORE ANY APPS.  It only copies your backup data files onto this machine.  You need to take the following step to reinstall docker, the other support software, and recreate all the containers that actually *use* that backup data.
 
-1. Install the relevant Cloudbox type: [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]]. Example below.
+1. Install the relevant [Cloudbox type](https://github.com/Cloudbox/Cloudbox/wiki/Basics%3A-Cloudbox-Install-Types): [[Cloudbox|Install: Cloudbox]], [[Mediabox|Install: Mediabox]], or [[Feederbox|Install: Feederbox]]. Example below.  THIS STEP IS NOT OPTIONAL.  This is the same tag you ran the first time you set this system up, so if this was an all-in-one, run the `cloudbox` tag, etc.  This step will install all the common things that any other tag will require, and if at this point you try to install a single app tag it will fail with a non-obvious error. 
 
    _Note: Do not run this command while logged in as `root`.  Log in as your user account; the account you specified in `accounts.yml`_
 
