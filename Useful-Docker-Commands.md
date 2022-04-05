@@ -100,6 +100,14 @@ docker exec letsencrypt /app/force_renew
 ```
 
 
+## Renew certificates alternative method
+
+If the previous method does not work or returns an error try
+
+```
+cb install letsencrypt,nginx-proxy 
+```
+
 
 
 
