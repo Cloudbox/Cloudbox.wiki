@@ -100,7 +100,7 @@ docker exec letsencrypt /app/force_renew
 ```
 
 
-## Renew certificates alternative method
+## Renew certificates alternative method [develop branch only]
 
 If the previous method does not work or returns an error try
 
