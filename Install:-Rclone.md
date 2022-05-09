@@ -12,6 +12,8 @@ If you already have Rclone configured, you can jump directly to the [[relevant s
 
 This guide goes through configuring rclone to connect to a Google Drive "My Drive".  You can substitute a Shared Drive ["Shared Drives" and "Team Drives" are the same thing] if you are familiar with that process.  Currently, that isn't documented here.
 
+Before you start, you should install the current version of rclone on your local computer.  You will need it to authenticate the rclone remote due to changes on the Google side.
+
 1. Run the following command:
 
    ```
@@ -64,9 +66,17 @@ This guide goes through configuring rclone to connect to a Google Drive "My Driv
 
    ![](https://i.imgur.com/EbYDWTT.png)
 
-1. In the next section, copy the link shown, and open it in your host PC's browser. 
+1. In the next section, follow the instructions as shown. 
 
-   ![](https://i.imgur.com/oL0DQPv.png)
+   ```
+   For this to work, you will need rclone available on a machine that has  a web browser available.
+   For more help and alternate methods see: https://rclone.org/remote_setup/
+   Execute the following on the machine with the web browser (same rclone version recommended):
+       rclone authorize "drive" "xxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+   Then paste the result.
+   Enter a value.
+   config_token>
+   ```
 
 1. If asked to login, use the Google Drive account you want to store your data in (see [[Prerequisites|Prerequisites: Cloud Storage]]). 
 
@@ -76,13 +86,16 @@ This guide goes through configuring rclone to connect to a Google Drive "My Driv
 
    ![](https://i.imgur.com/SCYqFgL.png)
 
-1. You will now be given a "verification code". Copy it. 
+1. You will now be given a token. Copy it. 
 
    ![](https://i.imgur.com/waUb6qz.png)
 
-1. Paste the "verification code" at the command prompt and press <kbd class="platform-all">Enter</kbd>.
+1. Paste the token at the rclone prompt and press <kbd class="platform-all">Enter</kbd>.
 
-   ![](https://i.imgur.com/97cQOOv.png)
+   ```
+   Enter a value.
+   config_token>  PASTE_YOUR_TOKEN_HERE
+   ```
 
 1. For "Configure this as a team drive?", type `n` and press <kbd class="platform-all">Enter</kbd>.
 
