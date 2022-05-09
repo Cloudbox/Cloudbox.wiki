@@ -22,15 +22,44 @@ Before you start, you should install the current version of rclone on your local
 
 1. Type `n` for "New remote" and press <kbd class="platform-all">Enter</kbd>. 
 
-   ![](https://i.imgur.com/vYZn9Sb.png)
+   ```
+   rclone config
+   Current remotes:
+
+   No remotes found make a new one
+   n) New remote
+   s) Set configuration password
+   q) Quit config
+   n/s/q> n
+   ```
 
 1. For "name", type in `google` and press <kbd class="platform-all">Enter</kbd>.
 
    ![](https://i.imgur.com/7N97EGa.png)
+   ```
+   n/s/q> n
+   name> foobar
+   ```
 
 1. For "Type of storage", type in `drive`, or the corresponding number, and press <kbd class="platform-all">Enter</kbd>.  Note that this list is constantly changing, will be much longer, and the numbers won't match what's shown here.  **Read what's on the screen.**
 
-   ![](https://i.imgur.com/CPuWt5u.png)
+   ```
+   name> foobar
+   Option Storage.
+   Type of storage to configure.
+   Choose a number from below, or type in your own value.
+    1 / 1Fichier
+      \ (fichier)
+   ...
+   16 / Google Cloud Storage (this is not Google Drive)
+      \ (google cloud storage)
+   17 / Google Drive
+      \ (drive)
+   ...
+   46 / seafile
+      \ (seafile)
+   Storage> drive
+   ```
 
 1. Create a [[Google Drive API Client ID and Client Secret]] for Rclone.
 
@@ -39,25 +68,79 @@ Before you start, you should install the current version of rclone on your local
 1. For "Google Application Client ID", paste the Client ID from Step #5, and press <kbd class="platform-all">Enter</kbd>.
 
    ![](https://i.imgur.com/59dHZqb.png)
+   ```
+   Storage> drive
+   Option client_id.
+   Google Application Client Id
+   Setting your own is recommended.
+   See https://rclone.org/drive/#making-your-own-client-id for how to create your own.
+   If you leave this blank, it will use an internal key which is low performance.
+   Enter a value. Press Enter to leave empty.
+   client_id> BINGBANGBOING
+   ```
 
 1. For "Google Application Client Secret", paste the Client Secret from Step #5, and press <kbd class="platform-all">Enter</kbd>.
 
-   ![](https://i.imgur.com/SqSsa8z.png)
+   ```
+   client_id> BINGBANGBOING
+   Option client_secret.
+   OAuth Client Secret.
+   Leave blank normally.
+   Enter a value. Press Enter to leave empty.
+   client_secret> FOOBARBAZ
+   ```
 
 1. For the "Scope that rclone should use when requesting access from drive", type in `drive`, or the corresponding number (i.e. `1`), to select "Full access all files, excluding Application Data Folder", and press <kbd class="platform-all">Enter</kbd>. 
 
    ![](https://i.imgur.com/P6o3cNz.png)
+   ```
+   Option scope.
+   Scope that rclone should use when requesting access from drive.
+   Choose a number from below, or type in your own value.
+   Press Enter to leave empty.
+    1 / Full access all files, excluding Application Data Folder.
+      \ (drive)
+    2 / Read-only access to file metadata and file contents.
+      \ (drive.readonly)
+      / Access to files created by rclone only.
+    3 | These are visible in the drive website.
+      | File authorization is revoked when the user deauthorizes the app.
+      \ (drive.file)
+      / Allows read and write access to the Application Data folder.
+    4 | This is not visible in the drive website.
+      \ (drive.appfolder)
+      / Allows read-only access to file metadata but
+    5 | does not allow any access to read or download file content.
+      \ (drive.metadata.readonly)
+   scope> 1
+   ```
 
 1. For "ID of the root folder", leave blank and press <kbd class="platform-all">Enter</kbd>. 
 
    ![](https://i.imgur.com/Bdsb6BM.png)
-
+   ```
+   Option root_folder_id.
+   ID of the root folder.
+   Leave blank normally.
+   Fill in to access "Computers" folders (see docs), or for rclone to use
+   a non root folder as its starting point.
+   Enter a value. Press Enter to leave empty.
+   root_folder_id>
+   ```
 1. For "Service Account Credentials JSON file path", leave blank and press <kbd class="platform-all">Enter</kbd>.
 
    (If you know what you're doing and want to use a service account file to authenticate, enter the path to the service account JSON file here)
 
    ![](https://i.imgur.com/eaXumNJ.png)
-
+   ```
+   Option service_account_file.
+   Service Account Credentials JSON file path.
+   Leave blank normally.
+   Needed only if you want use SA instead of interactive login.
+   Leading `~` will be expanded in the file name as will environment variables such as `${RCLONE_CONFIG_DIR}`.
+   Enter a value. Press Enter to leave empty.
+   service_account_file>
+   ```
 1. For "Edit advanced config", type `n` and press <kbd class="platform-all">Enter</kbd>.
 
    ![](https://i.imgur.com/kxH6x1N.png)
