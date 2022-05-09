@@ -86,9 +86,22 @@ Before you start, you should install the current version of rclone on your local
 
    ![](https://i.imgur.com/SCYqFgL.png)
 
-1. You will now be given a token. Copy it. 
+1. The browser should report success.
 
-   ![](https://i.imgur.com/waUb6qz.png)
+   ![image](https://user-images.githubusercontent.com/3865541/167507914-5968250c-a862-49d7-a17a-6a1664b3d0cf.png)
+
+1. And a token should show up in the terminal on your local computer:
+
+   ```
+   2022/05/09 22:56:09 NOTICE: Log in and authorize rclone for access
+   2022/05/09 22:56:09 NOTICE: Waiting for code...
+   2022/05/09 22:56:16 NOTICE: Got code
+   Paste the following into your remote machine --->
+   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+   ...
+   xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+   <---End paste
+   ```
 
 1. Paste the token at the rclone prompt and press <kbd class="platform-all">Enter</kbd>.
 
