@@ -27,7 +27,7 @@ You can use this guide to keep up with new additions/changes with Cloudbox.
    ```
    Among other things, this will show you the last commit message from the repo.  That specific commit message is not germane to performing the update.
 
-   For example, you'll see something like this:
+   For example, you'll see something like this [**absolutely not exactly this**]:
 
    ```bash
    ➜  cloudbox git:(master) cd ~/cloudbox && git fetch && git reset --hard @{u}
@@ -39,10 +39,10 @@ You can use this guide to keep up with new additions/changes with Cloudbox.
    From https://github.com/cloudbox/cloudbox
       cf5b0bd8..e5763494  master     -> origin/master
       acc03830..9003e8cf  develop    -> origin/develop
-   HEAD is now at e5763494 Plex: Use Official image.
+   HEAD is now at 1234abcd Docs: placeholder message for wiki use
    ```
 
-   The volume of output you see here will depend entirely on the state of your local repo.  If there have been no changes since you last retrieved the code, you'll probably see just one line, the last one shown above.  Also, that bit above was captured some time ago.  When you run it today the details of the last commit [the last line above] will be different.  Don't expect *that exact output*; expect something *similar* to that.
+   The volume of output you see here will depend entirely on the state of your local repo.  If there have been no changes since you last retrieved the code, you'll probably see just one line, something like the last one shown above.  The details of the last commit [the last line above] will be different to that one above, which is a placeholder here in the docs.  Don't expect *that exact output*; expect something *similar* to that.
 
 1. Run the Cloudbox installer with your preferred [[tag|Basics:-Cloudbox-Install-Types]] (`cloudbox`, `mediabox`, or `feederbox`). Add any "non-default" roles onto the list of tags, separated by a comma. 
    
